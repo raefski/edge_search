@@ -712,6 +712,49 @@ def apply_season_fppg(rows: list, coef: tuple | None = None) -> int:
     return n
 
 
+#: Props rows, calibrated on college results, after SEASON_FPPG:
+#:   fp' = max(a + b * fp + c * salary / 1000, 0)   (fp = the ladder mean, fantasy_mean(means))
+#: and the row's stat means scaled by fp' / fp, so the sim's split keeps the books' shape.
+#: Critique cycle 12 (2026-11-26, NCAAB_CRITIQUE_LOG.md). Props rows went straight from DK's
+#: milestone ladders (inverted at NBA-fitted overrounds) to the optimizer, never graded on
+#: college: from 11/9 they ran +2.01 high (654 rows / 21 slates, MAE 8.28), every salary tier
+#: +1.4..+2.7 and worst where the cash optimizer looks -- +0.4 in the lowest value (proj per $1K)
+#: quintile, +3.0 in the top two; props players filled 81% of replayed cash slots and scored
+#: 3.7 under projection when picked. This season's DK FPPG adds nothing here (its term fits to
+#: ~0: the books price it), unlike SEASON_FPPG on the no-props rows. FITTED: least squares on
+#: those 654 props rows (ESPN boxes, 11/9-11/25). Form chosen on train only (11/9-11/18, LOSO
+#: inside it: none 8.310, shift 8.119, x k 8.097, a+b fp 8.116, +salary 8.076); train-only fit
+#: (-0.126, 0.715, 0.856), fold ranges a -1.44..-0.11, b .717-.782, c .65-.91. HELD OUT
+#: (scripts/ncaab_lab.py, refit on the other slates): props MAE 8.28 -> 7.98, bias +2.01 -> -0.01
+#: (19 of 21 slates better); forward (fit <= 11/18, test 11/19-11/25, 334 rows) 8.25 -> 7.92;
+#: all-player MAE 5.356 -> 5.316 over 28 slates (22 better, 5 worse). Lineups (ncaab_lineup_lab,
+#: 21 boards 11/9+, 20 x 2 seed sets): cash pts / lineup +4.3 [+0.9, +8.0] (A +4.8 / B +3.8, 15
+#: of 21 boards better), forward with train-only constants +7.9 [+1.2, +14.6] (10 boards); cash
+#: Double Up pctile .357 -> .410 (+.044 [-.060, +.158], 7 slates: not enough data alone); GPP
+#: pts +5.9 [+1.7, +10.4]. On 11/2-11/8 (old model, ladders +0.40 there) props MAE unchanged
+#: (8.415 -> 8.418). Two boards carry much of the lineup gain (157015, 157021). Refit weekly:
+#: the level is DK's college ladder margin.
+PROPS_CAL = (-0.922, 0.749, 0.804)
+
+
+def apply_props_cal(rows: list, coef: tuple | None = None) -> int:
+    """PROPS_CAL on each props row (in place: `fp`, and `means` scaled to match when the row
+    has them); how many moved. Each moved row keeps its pre-calibration value in `pre_cal`."""
+    a, b, c = PROPS_CAL if coef is None else coef
+    n = 0
+    for r in rows:
+        if r["source"] != "props" or not r.get("salary"):
+            continue
+        fp = float(r["fp"])
+        new = max(a + b * fp + c * float(r["salary"]) / 1000.0, 0.0)
+        if r.get("means") and fp > 0:
+            k = new / fp
+            r["means"] = {s: v * k for s, v in r["means"].items()}
+        r["pre_cal"], r["fp"] = fp, new
+        n += 1
+    return n
+
+
 def apply_last_game(rows: list, coef: tuple | None = None, implied: dict | None = None) -> int:
     """Move each non-props row with a `last_min` (in place) by LAST_GAME, its minutes scaled
     by the team's `implied` points tonight; how many moved."""
@@ -875,6 +918,9 @@ def build_board(gid: int, meta: dict, client, n_sims: int = 2000, seed: int = 0)
     # season's; `base_proj` above stays the pre-LAST_GAME value, and the lab re-applies both.
     info["season_fppg"] = season_fppg_state(salaries, history)
     info["season_fppg"]["moved"] = (apply_season_fppg(pool) if info["season_fppg"]["fresh"] else 0)
+    # Then the props rows' own calibration (PROPS_CAL, cycle 12): `base_proj` for them stays
+    # the ladder mean, and the log's `props_cal` flag tells the lab to re-apply it from there.
+    info["props_cal"] = {"moved": apply_props_cal(pool), "coef": PROPS_CAL}
     # Last: a player whose props the books pulled ALONE earlier today (cycle 11, 2026-11-27).
     # College has no injury report; a lone pull while his game-mates stay quoted is the one
     # pre-tip scratch signal we collect (isolated pulls 4 of 13 DNP vs ~1% unflagged at 15+).
@@ -905,7 +951,7 @@ def build_board(gid: int, meta: dict, client, n_sims: int = 2000, seed: int = 0)
 # ---------------------------------------------------------------------------
 PROJ_LOG_COLS = ("date", "gid", "player", "team", "opp", "dk_pos", "salary", "proj", "sd",
                  "floor", "ceil", "own", "proj_source", "imputed", "status", "starter",
-                 "last_team", "last_mpg", "dk_fppg", "source", "implied", "base_proj")
+                 "last_team", "last_mpg", "dk_fppg", "source", "implied", "base_proj", "props_cal")
 
 
 def log_forward_test(pool, cash, gpp, gid, info, root: Path | None = None) -> dict:
@@ -922,7 +968,8 @@ def log_forward_test(pool, cash, gpp, gid, info, root: Path | None = None) -> di
              "dk_fppg": p.get("dk_fppg") if p.get("dk_fppg") is not None else "",
              "source": "live",
              "implied": p.get("implied") if p.get("implied") is not None else "",
-             "base_proj": p.get("base_fp", "")} for p in pool]
+             "base_proj": p.get("base_fp", ""),
+             "props_cal": 1 if "pre_cal" in p else ""} for p in pool]
     lineups = [{"mode": mode, "slot": slot, "player": p["name"], "team": p["team"],
                 "salary": p["salary"], "proj": p["proj"], "own": p.get("own")}
                for mode, res in (("cash", cash), ("gpp", gpp))

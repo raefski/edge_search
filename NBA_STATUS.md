@@ -549,7 +549,7 @@ last final game is on ESPN moves by `LAST_GAME` (cycle 2: 0.029 + 0.298 proj + 0
 held-out all MAE 5.80/5.88/5.51 -> 5.69/5.61/5.35). The log now has an `implied` column; older slates'
 implied points are in data/ncaab_implied_backfill.json. Replay: `harness run ncaab-lab -- report`. Held out on 4 slates all-player MAE 7.74/6.77/6.18/6.54
 -> 7.64/5.80/5.88/5.51, bench and cheap rank better everywhere; 3 real slates, refit as they come.
-Fetch: `edge/ncaab_espn.py` (cached in data/cache/ncaab_espn). Props rows untouched (no gain there).
+Fetch: `edge/ncaab_espn.py` (cached in data/cache/ncaab_espn). Props rows untouched by LAST_GAME (no gain there; PROPS_CAL, cycle 12, calibrates them).
 Torvik ratings lose to the market; the team-share fix and whole-slate ownership wait (log).
 **The log's `proj` is AFTER LAST_GAME from 11/7 on** (cycle 3, 2026-11-08): the lab used to apply it a
 second time (11/7's bench rows with a 20+ minute last game were logged at 15.5, replayed at ~5). The
@@ -570,6 +570,16 @@ of 20 fresh better), forward (fit <= 11/18) 5.446 -> 5.216 (9 of 9); lineups +5.
 (17 boards), Double Up pctile +.091 (5 slates, not enough data alone). `base_proj` is still
 pre-LAST_GAME: the lab (`ncaab_lab.held_out`) re-applies both layers. Next season: the switch fires
 with 1-3 games in DK's average, where the replay ran worse (11/9-11/11) -- weight by games played then.
+**Props rows calibrated, 2026-11-26** (NCAAB_CRITIQUE_LOG.md cycle 12): after SEASON_FPPG, every props
+row moves to `PROPS_CAL` = -0.922 + 0.749 x ladder mean + 0.804 x salary/$1K (floor 0; its stat means
+scaled to match; 654 props rows / 21 slates 11/9-11/25). The ladders (NBA-fitted overrounds) were never
+graded on college and ran +2.01 high from 11/9, worst at high proj per $1K, which is what cash builds
+pick (81% of replayed cash slots were props players, 3.7 under projection when picked). DK's FPPG adds
+nothing on props rows. Held out (lab, refit leave-one-slate-out): props MAE 8.28 -> 7.98, bias +2.01 ->
+-0.01; all MAE 5.356 -> 5.316 (28 slates, 22 better); cash pts/lineup +4.3 [+0.9, +8.0] (21 boards, both
+seed sets), forward with train-only constants +7.9 [+1.2, +14.6] (10 boards); Double Up pctile .357 ->
+.410 (7 slates, not enough data alone). The log's `props_cal` flag marks a props row whose `proj` is
+after it; `base_proj` stays the ladder mean and the lab re-applies PROPS_CAL from there. Refit weekly.
 **Props pulled = a late scratch, 2026-11-27** (NCAAB_CRITIQUE_LOG.md cycle 11): the board's LAST layer,
 after SEASON_FPPG. A non-props row whose props the books pulled ALONE earlier today (quoted in one scan,
 gone in the next while no game-mate vanished and 3+ stayed, still off now) is cut to `PULL_MULT` x 0.52 and

@@ -78,8 +78,13 @@ def _baked(gid: int, logged_implied) -> tuple | None:
 def base_projection(gid: int, r: dict, logged_implied) -> float:
     """The pre-LAST_GAME projection for a loaded row (`last_min`/`last_fp`/`implied`
     resolved; `proj` as logged; `logged_implied` = the raw log column)."""
-    if r["source"] == "props" or r["last_min"] is None:
+    if r["source"] == "props":
+        # PROPS_CAL (cycle 12) moved the logged proj from its build on: the ladder mean is base_proj
+        if r.get("props_cal") not in (None, "", "0") and r.get("base_proj") not in (None, ""):
+            return float(r["base_proj"])
         return r["proj"]                    # LAST_GAME never moves these rows
+    if r["last_min"] is None:
+        return r["proj"]
     if r.get("base_proj") not in (None, ""):
         return float(r["base_proj"])
     baked = _baked(gid, logged_implied)
@@ -162,21 +167,42 @@ def _torvik():
 
 
 def shipped(rows: list[dict], coef: tuple | None = None, season: tuple | None = None,
-            pull: bool = True) -> list[float]:
+            props: tuple | None = None, pull: bool = True) -> list[float]:
     """The board's projection for each row of ONE slate: as logged, then LAST_GAME, then
-    SEASON_FPPG when that slate's DK FPPG is this season's (`coef` / `season` to override),
-    then the props-pulled cut (cycle 11; `pull=False` stops before it, as SEASON_FPPG's fit
-    must: production applies it last)."""
+    SEASON_FPPG when that slate's DK FPPG is this season's, then PROPS_CAL on the props rows
+    (cycle 12; `coef` / `season` / `props` to override; props=(0, 1, 0) leaves them as logged),
+    then the props-pulled cut on non-props rows (cycle 11; `pull=False` stops before it, as
+    SEASON_FPPG's fit must: production applies it last)."""
     tmp = [{"source": r["source"], "fp": r["proj"], "last_min": r["last_min"], "last_fp": r["last_fp"],
-            "team": r["team"], "dk_fppg": r.get("dk_fppg")} for r in rows]
+            "team": r["team"], "dk_fppg": r.get("dk_fppg"), "salary": _num(r.get("salary"))}
+           for r in rows]
     RC.apply_last_game(tmp, coef, {r["team"]: r["implied"] for r in rows if r["implied"]})
     if rows and rows[0].get("fppg_fresh"):
         RC.apply_season_fppg(tmp, season)
+    RC.apply_props_cal(tmp, props)
     if pull:
         for t, r in zip(tmp, rows):
             if r.get("pulled") and r["source"] != "props":
                 t["fp"] *= ncaab_scratch.PULL_MULT
     return [t["fp"] for t in tmp]
+
+
+def fit_props(data: dict) -> tuple:
+    """PROPS_CAL's least squares (how the shipped constants were fit, cycle 12): props rows of
+    the fresh slates (DK FPPG this season's: 11/9 on), act ~ a + b * ladder mean + c * salary/1K.
+    The ladder mean is the logged proj -- LAST_GAME and SEASON_FPPG never move a props row."""
+    X, y = [], []
+    for rows in data.values():
+        if not (rows and rows[0].get("fppg_fresh")):
+            continue
+        for r in rows:
+            sal = _num(r.get("salary"))
+            if r["source"] == "props" and sal:
+                X.append([1.0, r["proj"], sal / 1000.0])
+                y.append(r["act"])
+    if len(y) < 50:                     # too few graded props rows to fit: leave them as logged
+        return (0.0, 1.0, 0.0)
+    return tuple(float(c) for c in np.linalg.lstsq(np.array(X), np.array(y), rcond=None)[0])
 
 
 def fit_season(data: dict, lg: tuple) -> tuple:
@@ -196,11 +222,11 @@ def fit_season(data: dict, lg: tuple) -> tuple:
 
 
 def held_out(data: dict, gid: int) -> list[float]:
-    """Slate `gid` with LAST_GAME and SEASON_FPPG both refit on the OTHER slates: the honest
-    LOSO baseline the report, the gate and the lineup lab all score."""
+    """Slate `gid` with LAST_GAME, SEASON_FPPG and PROPS_CAL all refit on the OTHER slates:
+    the honest LOSO baseline the report, the gate and the lineup lab all score."""
     others = {h: rs for h, rs in data.items() if h != gid}
     lg = fit_last_game([r for rs in others.values() for r in rs])
-    return shipped(data[gid], lg, fit_season(others, lg))
+    return shipped(data[gid], lg, fit_season(others, lg), fit_props(others))
 
 
 def fit_last_game(rows: list[dict]) -> tuple:
@@ -241,10 +267,10 @@ def report() -> int:
     for g, rows in data.items():
         print(_line(g, rows[0]["date"], metrics(rows, [r["proj"] for r in rows])))
     print(f"\nSHIPPED (LAST_GAME {RC.LAST_GAME}, in sample for 11/3-11/6; SEASON_FPPG {RC.SEASON_FPPG}"
-          f" on fresh slates, in sample from 11/9):")
+          f" on fresh slates, in sample from 11/9; PROPS_CAL {RC.PROPS_CAL}, in sample from 11/9):")
     for g, rows in data.items():
         print(_line(g, rows[0]["date"], metrics(rows, shipped(rows))))
-    print("\nLOSO (LAST_GAME + SEASON_FPPG refit on the other slates each time): the held-out baseline")
+    print("\nLOSO (LAST_GAME + SEASON_FPPG + PROPS_CAL refit on the other slates each time): the held-out baseline")
     pooled = []
     for g, rows in data.items():
         proj = held_out(data, g)

@@ -186,6 +186,17 @@ LESSONS = [
                  "0 min) out of 20/20 cash and 15/20 GPP replayed lineups, +25.6 / +21.3 pts per lineup. One slate "
                  "carries the money",
      "covers": [("ncaab", "2026-11-27")]},
+    {"id": "L21", "from": "ncaab", "mechanism": "a projection read straight off sportsbook ladders / lines (inverted "
+                                            "at a margin fitted in another sport, or never graded against this sport's "
+                                            "results) runs high where the optimizer shops (high proj per $1K): "
+                                            "calibrate it on results, a + b ladder mean + c salary, refit per fold",
+     "ref": "NCAAB critique cycle 12 (11/26, unattended, props rows)",
+     "evidence": "NCAAB props rows +2.01 high (654 rows / 21 slates), +0.4 in the lowest value quintile vs +3.0 in the "
+                 "top two; 81% of cash slots were props players, 3.7 under projection when picked. PROPS_CAL -0.922 + "
+                 ".749 ladder + .804 salary/1K: props MAE 8.28 -> 7.98, all MAE 5.356 -> 5.316 LOSO (28 slates), cash "
+                 "pts/lineup +4.3 [+0.9, +8.0] (21 boards, both seed sets), forward train-only +7.9 [+1.2, +14.6]. "
+                 "DK season FPPG added nothing on props rows",
+     "covers": [("ncaab", "2026-11-26")]},
     {"id": "L12", "from": "overlay", "mechanism": "late-listed re-posts priced on a pooled curve (overlay only)",
      "ref": "overlay cycle (11/9)", "evidence": "re-posts fill 0.88 of room; no DFS-model analogue",
      "covers": [("overlay", "2026-11-09")]},
@@ -529,6 +540,27 @@ TRANSFERS = [
      "where": "edge/dfs_run_nfl.py props read; NFL late-swap alerts",
      "data": "odds.db NFL prop scans + inactives",
      "probe": None, "target": "isolated pulls vs inactive lists: precision and lead minutes", "measured": None},
+    {"id": "T49", "lesson": "L21", "sport": "nba", "kind": "projection", "status": "handled",
+     "idea": "props ladders (HOOPS_OVERROUND) taken as the projection without a results fit",
+     "where": "edge/dfs_run_nba.py PROPS_BLEND / blend_props (fitted in scripts/nba_lineup_lab.py props-fit)",
+     "data": "NBA boards", "probe": None, "target": None,
+     "measured": {"at": "2026-11-26", "pts_lineup": 0.0,
+                  "note": "NBA already blends props with the model by a results-fitted a + b props + c model; check "
+                          "only that the blend is refit and that salary/value adds nothing on top."}},
+    {"id": "T50", "lesson": "L21", "sport": "ncaaf", "kind": "projection", "status": "measure",
+     "idea": "ladder-derived player means (LADDER_OVERROUND) never calibrated on college football results",
+     "where": "edge/dfs_run_ncaaf.py (dfs_ladder means), scripts/ncaaf_lab.py",
+     "data": "NCAAF boxed slates", "probe": None, "target": "props rows: bias by proj per $1K, a + b ladder + c salary LOSO",
+     "measured": None},
+    {"id": "T51", "lesson": "L21", "sport": "nfl", "kind": "projection", "status": "measure",
+     "idea": "prop-line player means taken as the projection; bias by value (proj per $1K) unmeasured",
+     "where": "edge/dfs_run_nfl.py", "data": "nflverse + graded NFL slates", "probe": None,
+     "target": "props-priced players: bias by value quintile, then a + b proj + c salary LOSO", "measured": None},
+    {"id": "T52", "lesson": "L21", "sport": "nhl", "kind": "projection", "status": "measure",
+     "idea": "prop-priced skater means: bias by value (proj per $1K) unmeasured",
+     "where": "edge/dfs_run_nhl.py, scripts/nhl_props_value.py, scripts/nhl_skater_lab.py",
+     "data": "graded NHL slates", "probe": None,
+     "target": "skaters with props: bias by value quintile, then a + b proj + c salary LOSO", "measured": None},
     {"id": "T20", "lesson": "L10", "sport": "nba", "kind": "ownership", "status": "null",
      "idea": "DK FPPG as an ownership input (NHL, NFL, NCAAF, NCAAB, NASCAR boards carry it; NBA's theory does not)",
      "where": "edge/dfs_nba_theory.py", "data": "26 GPP slates", "probe": None, "target": None,

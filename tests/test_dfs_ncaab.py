@@ -347,9 +347,11 @@ def test_forward_log_is_keyed_by_draft_group(cbb_slate, tmp_path):
     text = (tmp_path / "data" / "dfs_proj_log_ncaab.csv").read_text().splitlines()
     assert text[0].startswith("date,gid,player") and ",555," in text[1]
     # Cycle 3: the pre-LAST_GAME projection is logged, so the lab never applies it twice.
-    assert text[0].split(",")[-1] == "base_proj"
+    assert "base_proj" in text[0].split(",")
     assert all(p.get("base_fp") is not None for p in res["pool"])
     assert {"fresh", "share", "n", "moved"} <= set(res["stats"]["season_fppg"])   # cycle 8
+    assert text[0].split(",")[-1] == "props_cal"                                 # cycle 12
+    assert res["stats"]["props_cal"]["moved"] == sum("pre_cal" in p for p in res["pool"])
     assert (tmp_path / "data" / f"dfs_lineups_ncaab_{out['date']}.csv").read_text().startswith("gid,")
 
 
@@ -449,6 +451,53 @@ def test_season_fppg_switch_waits_for_dk_to_roll_the_average_over(monkeypatch):
     sal, hist = slate(30, 0)
     sal[0]["dk_fppg"] = None                                       # no DK number: not counted
     assert RC.season_fppg_state(sal, hist)["n"] == 29
+
+
+# ---------------------------------------------------------------------------
+# props rows calibrated on college results (PROPS_CAL): NCAAB_CRITIQUE_LOG.md cycle 12
+# ---------------------------------------------------------------------------
+def test_props_cal_moves_props_rows_only_and_keeps_the_split():
+    means = {"pts": 20.0, "reb": 6.0, "ast": 4.0}
+    rows = [{"source": "props", "fp": 36.0, "salary": 7000, "means": dict(means)},
+            {"source": "blend", "fp": 20.0, "salary": 6000, "means": None},
+            {"source": "props", "fp": 0.0, "salary": 3000, "means": {"pts": 0.0}},
+            {"source": "props", "fp": 10.0, "salary": None}]
+    assert RC.apply_props_cal(rows) == 2
+    a, b, c = RC.PROPS_CAL
+    want = a + b * 36.0 + c * 7.0
+    assert rows[0]["fp"] == pytest.approx(want) and rows[0]["pre_cal"] == 36.0
+    assert want < 36.0                                       # a high ladder comes down
+    k = want / 36.0
+    assert rows[0]["means"] == {s: pytest.approx(v * k) for s, v in means.items()}
+    assert rows[1]["fp"] == 20.0 and "pre_cal" not in rows[1]
+    assert rows[2]["fp"] == pytest.approx(max(a + c * 3.0, 0.0))  # zero ladder: means left alone
+    assert rows[3]["fp"] == 10.0                             # no salary: as is
+    rows = [{"source": "props", "fp": 30.0, "salary": 5000}]
+    RC.apply_props_cal(rows, (0.0, 1.0, 0.0))
+    assert rows[0]["fp"] == 30.0                             # identity coef: unchanged
+
+
+def test_lab_reapplies_props_cal_from_the_ladder_mean():
+    """The log's proj for a props row is after PROPS_CAL from cycle 12 on; the `props_cal` flag
+    sends the lab back to base_proj (the ladder mean) so it is never applied twice."""
+    import importlib.util
+    from pathlib import Path
+    spec = importlib.util.spec_from_file_location(
+        "ncaab_lab_t3", Path(__file__).resolve().parents[1] / "scripts" / "ncaab_lab.py")
+    L = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(L)
+    row = {"source": "props", "proj": 27.6, "base_proj": "30.1", "last_min": 30.0}
+    assert L.base_projection(1, dict(row), "80") == 27.6                     # before cycle 12
+    assert L.base_projection(1, dict(row, props_cal="1"), "80") == 30.1      # flagged: ladder mean
+    r = [{"source": "props", "proj": 30.0, "salary": "6000", "last_min": None, "last_fp": None,
+          "team": "A", "implied": None, "dk_fppg": None, "fppg_fresh": True}]
+    a, b, c = RC.PROPS_CAL
+    assert L.shipped(r) == [pytest.approx(a + b * 30.0 + c * 6.0)]
+    assert L.shipped(r, props=(0.0, 1.0, 0.0)) == [30.0]
+    data = {g: [dict(r[0], proj=p, act=0.9 * p + 1.0 * s / 1000, salary=str(s))]
+            for g, (p, s) in enumerate((p, s) for p in range(10, 40, 3) for s in range(3000, 9000, 700))}
+    assert L.fit_props(data) == pytest.approx((0.0, 0.9, 1.0), abs=1e-6)
+    assert L.fit_props({0: data[0]}) == (0.0, 1.0, 0.0)                     # too few rows: off
 
 
 def test_lab_applies_the_season_layer_only_on_fresh_slates():

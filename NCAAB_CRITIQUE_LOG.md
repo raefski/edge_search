@@ -921,3 +921,71 @@ Unattended gate (20261127-1611): **pass** -- re-gated after 7 forward days, then
 | split | state | n | clusters | main MAE | candidate MAE | loss diff [90%] | verdict |
 |---|---|---|---|---|---|---|---|
 | primary | all | 5,530 | 31 | 5.3774 | 5.3699 | -0.0075 [-0.0135, -0.0027] | better |
+
+## Cycle 12 (auto: props rows uncalibrated -- the DK ladder mean vs college results) — 2026-11-26, unattended
+
+(Ran as cycle 10 on 11/26; renumbered 12 on 11/27: the queued availability cycles -- 10 name slips, 11 props pulled -- merged first, both by Adam.)
+
+Scout: `{"target": "props rows uncalibrated: refit the DK ladder mean against this season's DK FPPG and salary, scored on cash lineups",
+"metric": "actual DK pts per cash lineup, variant - shipped paired by slate, set20 cash builds on every boxed board from 11/9, 2 seed sets (0-19, 100-119) + A/B split; money: cash set20 Double Up pctile / cashed / $ per $1 vs the real fields; guards: GPP set20 pctile, ncaab_lab all-player MAE LOSO (the gate); diagnostic props MAE/bias at $4K+",
+"harness": "ncaab_lineup_lab VARIANT on props rows: act ~ a + b*props_mean + c*dk_fppg (+ d*salary/1K) refit per fold after LAST_GAME + SEASON_FPPG; ncaab_lab report / gate as the guard",
+"split": "LOSO over boards from 11/9 (DK FPPG this season's); forward fit 11/9-11/18, test 11/19-11/25; 11/2-11/8 apart",
+"money_at_stake": "cash +37% [-42%, +116%] (17e/12s, +$22, mostly 11/17); no-overlay Double Ups -47% (11e/11s); 5-7 game slates -69% (7e/5s); GPP -37% (12e/10s, -$3)",
+"runner_ups": ["T37 field-aware cash (NHL 6c) with LOO cash ownership", "Torvik fingerprint join vs this season's FPPG (transfers)", "re-gate critique/ncaab-c6-regate at 5+ forward boxes"]}`
+Scout notes: the 4 name suspects are different players (two Caleb Williamses on 11/13, AUB and GU, matched per game);
+every collected odds market is read; the NBA Jr./III parser lesson is low priority here (RotoWire names come off the
+link title through rosters).
+
+Baseline (28 boxed slates, 4,896 rows, 157293 11/25 newly boxed): LOSO pooled all MAE **5.356**, priced 7.070 bias +0.81.
+
+**Hole (dfs-model-critic):** props rows go straight from DK milestone ladders (inverted at HOOPS_OVERROUND, graded
+on NBA only) to the optimizer with no calibration on college results. From 11/9: 654 props rows / 21 slates, MAE 8.28,
+bias **+2.01**, every salary tier high ($4-5K +2.17, $5-6K +1.78, $6-7K +2.74, $7-8K +1.81, $8K+ +1.38), and it grows
+with value (proj per $1K) -- the cash optimizer's currency: by value quintile +0.41 / +1.66 / +1.92 / +3.05 / +3.01;
+our ownership 30%+ rows +5.12 (40). Props players held 81% of replayed shipped cash slots and scored 3.70 under
+projection when picked. DK season FPPG adds nothing for props rows (bias flat across FPPG-proj buckets, term fits
+-0.002): the books price it. 11/2-11/8 props were not high (105 rows, +0.40).
+
+**Fix (shipped):** `PROPS_CAL` in edge/dfs_run_ncaab.py, after SEASON_FPPG, on every props row:
+fp' = max(-0.922 + 0.749 fp + 0.804 salary/1K, 0), stat means scaled by fp'/fp (the books' split kept); least squares
+on the 654 props rows 11/9-11/25. Train-only (11/9-11/18) fit (-0.126, 0.715, 0.856); LOSO fold ranges a -1.44..-0.11,
+b .717-.782, c .65-.91. `info["props_cal"]` on the page. The log gets a `props_cal` flag: from this build on a props
+row's `proj` is after PROPS_CAL and `base_proj` is the ladder mean, so scripts/ncaab_lab.py `base_projection` reads
+base_proj for flagged props rows (never applied twice -- cycle 3's lesson); `shipped(..., props)`, `fit_props` (fresh
+slates' props rows), and `held_out` refits it leave-one-slate-out (gate() untouched). Parity: the lab's full fit
+reproduces the shipped constants to 3 decimals and its LOSO the critic's 5.316.
+**Judgment call (form):** the critic picked the +salary form after LOSO on all 21 slates (all forms within 0.04). Re-
+decided on train only (LOSO inside 11/9-11/18, props MAE, 320 rows / 11 slates): none 8.310, shift 8.119, x k 8.097,
+a+b fp 8.116, **a+b fp+c sal 8.076**, b fp+c sal (no intercept) 8.060 -- the salary family wins on train; kept the
+intercept form (the one replayed in lineups; 0.016 apart is noise). Forward props MAE with train-only constants:
+8.253 -> 7.923 (sal) vs 7.959 / 7.935 / 7.947 (shift / scale / line).
+
+| held out | n | shipped | + PROPS_CAL |
+|---|---|---|---|
+| props MAE / bias, LOSO, 11/9+ | 654 rows / 21 slates | 8.28 / +2.01 | **7.98 / -0.01** (19 of 21 slates better) |
+| props by tier <$5K / 5-6 / 6-7 / 7-8 / 8K+ (bias) | 108/141/158/128/119 | +2.17 / +1.78 / +2.74 / +1.81 / +1.38 | -0.11 / -0.33 / +0.82 / -0.17 / -0.49 |
+| props forward (fit <= 11/18, test 11/19-11/25) | 334 / 10 | 8.25 / +2.27 | 7.92 / +0.52 |
+| props 11/2-11/8 (fit 11/9+ applied) | 105 / 6 | 8.415 / +0.40 | 8.418 / -1.29 |
+| all-player MAE LOSO (the gate, main vs branch) | 4,896 / 28 | 5.3560 | **5.3159** (-0.040 [-0.055, -0.025], **pass**; 22 better / 5 worse) |
+| priced MAE / bias | | 7.070 / +0.81 | 7.005 / +0.31 |
+| cash pts / lineup, 21 boards 11/9+ (set20 x 2 seed sets) | | 202.8 | **+4.29 [+0.90, +7.99]**; A +4.79 / B +3.79; 15 better / 6 worse |
+| cash pts / lineup, forward 11/19+, train-only constants (seeds 0-19) | 10 boards | 194.2 | +7.87 [+1.22, +14.56]; 7 / 3 |
+| cash Double Up pctile / cashed / $ per $1 | 10 contests / 7 slates | .357 / 30% / 0.60 | .410 / 41% / 0.82 (paired pctile +.044 [-.060, +.158], 4/2; $ +0.14 [-0.16, +0.48]) |
+| GPP pts / lineup (guard) | 21 boards | 202.9 | +5.90 [+1.73, +10.36]; A +5.48 / B +6.32 |
+| GPP pctile / cashed / $ (guard) | 5 contests / 5 slates | .421 / 9% / 0.27 | .464 / 16% / 0.43 |
+
+**Decision: SHIPPED (on the branch; the gate decides).** Player error better held out and forward, both seed sets
+agree on cash points with the interval clear of 0, the train-only forward lineups +7.9, both GPP guards better.
+Money: positive but its interval spans 0 (7 cash slates) -- not enough data alone. Risks: two boards carry much of the
+lineup mean (157015 +29, 157021 +26; without the top two +1.8, median board +2.3) and cycle 4's placebo moved cash
+points up to +4.1, about this size; cycle 5 tested this form null on 11 boards with the old model -- it pays now
+because SEASON_FPPG made the no-props rows honest, leaving props as the one biased tier. 11/2-11/8 boards were not
+lineup-replayed (155565 ~140 s a lineup). Refit weekly (the level is DK's college ladder margin). Transfer: lesson L18
+added; T39 NBA handled (PROPS_BLEND is already results-fitted), T40 NCAAF / T41 NFL / T42 NHL to measure.
+Not run: a live build (unattended; the build path is covered by tests/test_dfs_ncaab.py's slate fixture and the page
+AppTest).
+
+**Runner-ups:** (1) props starters on 10+ point favourites run +4.22 high, still +1.75 after the fix (65 rows):
+blowout minutes the ladders do not price; (2) props for Q-tagged players taken at face value: 5 rows, MAE 20.3, 4 DNP;
+(3) picked props players still miss +3.6 after the fix -- selection on noisy ladder means: a shrink toward the salary
+line weighted by how many rungs posted is untested.

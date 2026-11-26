@@ -185,6 +185,8 @@ def summary(res: dict, sport_label: str) -> None:
            f"{lg.get('moved', 0)} players moved by it" if (lg := info.get("last_game")) else "")
         + (f"<br>DK season average: {sf.get('moved', 0)} players moved by it"
            if (sf := info.get("season_fppg") or {}).get("fresh") else "")
+        + (f"<br>props calibrated to college results: {pc.get('moved', 0)} players"
+           if (pc := info.get("props_cal") or {}).get("moved") else "")
         # The props-pulled scratch check needs the scan history (desktop store); on the
         # snapshot it did not run, and the page says so (cycle 11, 2026-11-27).
         + (f"<br>props pulled check: {pp.get('check')}"
