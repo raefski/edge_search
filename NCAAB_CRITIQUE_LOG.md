@@ -989,3 +989,9 @@ AppTest).
 blowout minutes the ladders do not price; (2) props for Q-tagged players taken at face value: 5 rows, MAE 20.3, 4 DNP;
 (3) picked props players still miss +3.6 after the fix -- selection on noisy ladder means: a shrink toward the salary
 line weighted by how many rungs posted is untested.
+
+Unattended gate (20261126-0657): **pass** -- re-gated after 7 forward days, then merged unless vetoed
+
+| split | state | n | clusters | main MAE | candidate MAE | loss diff [90%] | verdict |
+|---|---|---|---|---|---|---|---|
+| primary | all | 4,896 | 28 | 5.3560 | 5.3159 | -0.0400 [-0.0550, -0.0247] | better |
