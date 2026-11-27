@@ -807,6 +807,8 @@ Unattended gate (20261127-1511): **review** -- waiting for Adam: harness critiqu
 - the cycle aimed at 'availability: players the field rosters that we zero', which this gate does not measure (dk points, minutes, projection); gate said fail: Adam decides on the cycle's held-out numbers
 
 
+**Cycle 10 merged by Adam 11/27 (gate said worse; why it shipped anyway).** The gate scores both sides on MAIN's truth, and this fix corrects the truth: 5 rows main graded 0 were played (Q Williams IV 8.75, Skytta 14.5, Krizanauskas 1.5, L'Etang 7.5 / 20.5). Rescored, 5,530 rows / 31 slates: as gated +0.0017 [+0.0008, +0.0035]; both on the corrected truth -0.0001 [-0.0019, +0.0010] (noise); the 5 rows left out +0.0008 [+0.0007, +0.0010], which is the lab's leave-one-slate-out refit of LAST_GAME / SEASON_FPPG shifting 3,296 rows by ~+0.005 (shipped constants unchanged). Production effect = the few re-joined players only. Gate lesson: a name / truth fix is judged on the corrected truth, or with the changed-truth rows out -- main's truth penalises it by construction.
+
 ## Cycle 11 (availability: late scratches -- pulled props as a scratch flag; queued) — 2026-11-27, unattended
 
 Queued target (Adam): "late scratches -- lineup slots lost to players ruled out after the build (NCAAB has
