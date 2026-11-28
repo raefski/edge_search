@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-11-28T16:58:43+00:00",
+"generated_at": "2026-11-28T17:28:32+00:00",
 "goalies": {
 "2026-11-28": {
 "ANA": {
@@ -2254,40 +2254,6 @@
 "pos": "rw",
 "pp": "PP2"
 },
-"Brennan Othmann": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 3,
-"blocks": 5,
-"gamesPlayed": 10,
-"goals": 1,
-"points": 4,
-"powerplayAssists": 1,
-"powerplayGoals": 0,
-"powerplayPoints": 1,
-"shots": 13,
-"toiMinutes": 98,
-"toiSeconds": 21
-},
-"last5": {
-"assists": 1,
-"blocks": 2,
-"gamesPlayed": 5,
-"goals": 1,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 7,
-"toiMinutes": 40,
-"toiSeconds": 21
-},
-"line": "F4",
-"pk": null,
-"pos": "rw",
-"pp": null
-},
 "Devin Cooley": {
 "gtd": false,
 "injury": null,
@@ -2494,6 +2460,40 @@
 "line": "F3",
 "pk": "PK2",
 "pos": "c",
+"pp": null
+},
+"Martin Pospisil": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 3,
+"blocks": 5,
+"gamesPlayed": 10,
+"goals": 1,
+"points": 4,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 12,
+"toiMinutes": 124,
+"toiSeconds": 14
+},
+"last5": {
+"assists": 2,
+"blocks": 3,
+"gamesPlayed": 5,
+"goals": 1,
+"points": 3,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 8,
+"toiMinutes": 59,
+"toiSeconds": 5
+},
+"line": "F4",
+"pk": null,
+"pos": "rw",
 "pp": null
 },
 "Matt Coronato": {
@@ -14300,36 +14300,36 @@
 "pos": "c",
 "pp": "PP1"
 },
-"Philipp Grubauer": {
-"gtd": true,
+"Nikke Kokko": {
+"gtd": false,
 "injury": null,
 "last10": {
 "gamesPlayed": 10,
-"goalieGoalsAgainst": 27,
-"goalieGoalsAgainstAvg": "3.18",
-"goalieLosses": 4,
-"goalieMinutes": 509,
+"goalieGoalsAgainst": 16,
+"goalieGoalsAgainstAvg": "3.33",
+"goalieLosses": 2,
+"goalieMinutes": 287,
 "goalieOvertimeLosses": 0,
-"goalieSavePercentage": "0.885",
-"goalieSaves": 207,
-"goalieSeconds": 48,
-"goalieShotsAgainst": 234,
+"goalieSavePercentage": "0.872",
+"goalieSaves": 109,
+"goalieSeconds": 38,
+"goalieShotsAgainst": 125,
 "goalieShutouts": 0,
-"goalieWins": 4
+"goalieWins": 3
 },
 "last5": {
 "gamesPlayed": 5,
 "goalieGoalsAgainst": 12,
-"goalieGoalsAgainstAvg": "2.88",
+"goalieGoalsAgainstAvg": "3.3",
 "goalieLosses": 2,
-"goalieMinutes": 249,
+"goalieMinutes": 217,
 "goalieOvertimeLosses": 0,
-"goalieSavePercentage": "0.902",
-"goalieSaves": 110,
-"goalieSeconds": 16,
-"goalieShotsAgainst": 122,
+"goalieSavePercentage": "0.875",
+"goalieSaves": 84,
+"goalieSeconds": 41,
+"goalieShotsAgainst": 96,
 "goalieShutouts": 0,
-"goalieWins": 1
+"goalieWins": 3
 },
 "line": "G2",
 "pk": null,
