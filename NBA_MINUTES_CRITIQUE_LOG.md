@@ -2168,3 +2168,18 @@ objective, so this null says nothing about it. Critic: a salary term on full-mar
 set; outside projections add nothing yet (496 rows / 7 dates).
 
 Decision: **no production change.** T38 -> null in scripts/dfs_transfer.py. Harness kept: `fieldcash`.
+
+Unattended gate (20261128-0700): **review** -- waiting for Adam: harness critique-loop --merge / --drop
+
+| split | state | n | clusters | main RMSE | candidate RMSE | loss diff [90%] | verdict |
+|---|---|---|---|---|---|---|---|
+| guard | confirmed | 6,680 | 35 | 5.8499 | 5.8499 | +0.0000 [+0.0000, +0.0000] | holds |
+| guard | inactives | 6,680 | 35 | 6.2275 | 6.2275 | +0.0000 [+0.0000, +0.0000] | holds |
+| primary | confirmed | 31,123 | 164 | 6.0510 | 6.0510 | +0.0000 [+0.0000, +0.0000] | unchanged |
+| primary | inactives | 31,123 | 164 | 6.4423 | 6.4423 | +0.0000 [+0.0000, +0.0000] | unchanged |
+| primary | tip-45 confirmed | 195 | 9 | 5.5938 | 5.5938 | +0.0000 [+0.0000, +0.0000] | unchanged |
+| primary | tip-45 expected | 8,186 | 33 | 5.2383 | 5.2383 | +0.0000 [+0.0000, +0.0000] | unchanged |
+| primary | tip-90 confirmed | 71 | 3 | 4.7877 | 4.7877 | +0.0000 [+0.0000, +0.0000] | unchanged |
+| primary | tip-90 expected | 8,310 | 33 | 5.5351 | 5.5351 | +0.0000 [+0.0000, +0.0000] | unchanged |
+- no primary state better beyond noise
+- the cycle aimed at 'field-aware cash (T38, L17) + under-projected chalk: cash $ per $1, nba_lineup_lab replay, LOO cash-ownership fit', which this gate does not measure (minutes); gate said fail: Adam decides on the cycle's held-out numbers
