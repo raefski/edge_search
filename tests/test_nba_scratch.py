@@ -326,3 +326,118 @@ def test_injury_report_keeps_a_suffix_split_off_by_layout_spaces():
     assert r._last_name("NOP@MEM 07:30 PM   Murphy   III") == "Murphy III"
     assert r._last_name("LAL@BOS  James") == "James"
     assert norm(r.full_name(r._last_name("Payton  II"), "Gary")) == norm("Gary Payton II")
+
+
+# ── a bench player promoted to start AFTER a logged GPP slate locked (2026-11-28) ──
+# 10/22-11/27: after-lock promoted starters were owned at a median 3.4%; the like-for-like swap
+# the board backs gained +8.1 a swap on 4 dates (not enough data: judged forward).
+_LOCK = datetime(2026, 10, 15, 23, 0, tzinfo=timezone.utc)       # 7:00 PM ET; NYK-PHI tips 7:30
+_LATE_NOW = datetime(2026, 10, 15, 23, 8, tzinfo=timezone.utc)
+_DK_POS = {**DK, ("milesmcbride", "NYK"): {**DK[("milesmcbride", "NYK")], "position": "PG/SG"}}
+_TIPS = {"NYK": datetime(2026, 10, 15, 23, 30, tzinfo=timezone.utc), "PHI": datetime(2026, 10, 15, 23, 30, tzinfo=timezone.utc)}
+
+
+def _gpp(slot="UTIL", team="PHI", salary=4200, proj=10.0, locked_salary=6000):
+    """A logged GPP lineup: one player whose game is still to tip + seven in a game under way (BOS)."""
+    return ([{"name": "Kelly Oubre Jr.", "team": team, "slot": slot, "salary": salary, "proj": proj}]
+            + [{"name": f"Locked {i}", "team": "BOS", "slot": s, "salary": locked_salary, "proj": 30.0}
+               for i, s in enumerate(("PG", "SG", "SF", "PF", "C", "G", "F"))])
+
+
+def _late(lineup=None, lock=_LOCK, teams=("NYK", "PHI", "BOS"), board=(15.0, 20.0), mode="gpp"):
+    return {"locks": {156043: lock}, "teams": {156043: set(teams)},
+            "lineups": {156043: {mode: lineup or _gpp()}},
+            "boards": {156043: {"milesmcbride": board}} if board else {}}
+
+
+def _late_alerts(night=None, now=_LATE_NOW, **kw):
+    _, seen = S.assess(_night(), HIST, {}, _DK_POS, {}, prime=True)
+    alerts, _ = S.assess(night or _night(promoted=True), HIST, {}, _DK_POS, seen, day=_DAY, now=now,
+                         labels={"156043": "Main 4g"}, late=_late(**kw))
+    return [a for a in alerts if a["key"].startswith("late:")], alerts
+
+
+def test_a_starter_promoted_after_lock_offers_the_like_for_like_swap_urgent_with_the_deadline():
+    late, alerts = _late_alerts()
+    a = late[0]
+    assert a["title"].startswith("🟢 LATE SWAP BY 7:30 PM · McBride STARTS after lock · for Oubre (UTIL)")
+    assert "in your GPP lineup · NYK vs PHI" in a["title"]
+    assert a["priority"] == "urgent" and "rotating_light" in a["tags"] and "green_circle" in a["tags"]
+    assert "gid=156043" in a["click"] and "mode=gpp" in a["click"] and a["click"].endswith("&improve=1")
+    assert "$3,900" in a["body"] and "Main 4g GPP" in a["body"] and a["players"] == ["2"] and not a["swap"]
+    # the plain 🟢 STARTS push still goes as before
+    assert any("🟢 McBride STARTS" in x["title"] and not x["key"].startswith("late:") for x in alerts)
+
+
+def test_no_late_swap_before_lock_after_his_tip_or_outside_the_slate():
+    assert not _late_alerts(now=datetime(2026, 10, 15, 22, 55, tzinfo=timezone.utc))[0]    # not locked yet
+    started = _night(promoted=True)
+    started[0]["status"] = "Q1 11:02"
+    assert not _late_alerts(night=started)[0]                                             # his game is on
+    assert not _late_alerts(teams=("BOS",))[0]                                            # not this slate's game
+    assert not _late_alerts(mode="cash")[0]                                               # GPP lineups only
+    assert _late_alerts(mode="gpp_ev")[0]                                                 # the star pick counts
+
+
+def test_the_swap_needs_a_fitting_slot_a_like_price_the_cap_and_the_margin():
+    now = _LATE_NOW
+    call = lambda lu, minutes=30.0, board=(15.0, 20.0): S.late_swaps(            # noqa: E731
+        "Miles McBride", "NYK", minutes, 1.0, 3900, "PG/SG", now, _TIPS, _late(lineup=lu, board=board))
+    assert call(_gpp())[0]["out"] == "Kelly Oubre Jr."                  # est 15 x 30/20 = 22.5 vs 10
+    assert call(_gpp())[0]["est"] == pytest.approx(22.5) and call(_gpp())[0]["gain"] == pytest.approx(12.5)
+    assert not call(_gpp(slot="C"))                                      # a PG/SG cannot play C
+    assert call(_gpp(slot="G")) and call(_gpp(slot="SG"))
+    assert not call(_gpp(salary=5000))                                   # more than $1,000 above him
+    assert call(_gpp(salary=4900))
+    assert not call(_gpp(salary=3500, locked_salary=6643))              # 50,001 - 3,500 + 3,900 > cap
+    assert not call(_gpp(proj=21.0))                                     # +1.5 < LATE_SWAP_MARGIN
+    assert not call(_gpp(team="BOS"))                                    # his man's game is under way
+    assert call(_gpp(), board=None)[0]["est"] == pytest.approx(30.0)     # no board row: minutes x pts/min
+    assert call(_gpp(), board=(15.0, 2.0))[0]["est"] == pytest.approx(30.0)    # a 2-min board role is no base
+    assert call(_gpp())[0]["deadline"] == _TIPS["NYK"]
+
+
+def test_late_context_reads_the_lineups_and_the_last_board_before_lock(tmp_path):
+    data = tmp_path / "data"
+    data.mkdir()
+    (data / "dfs_lineups_nba_2026-10-15.csv").write_text(
+        "gid,mode,slot,player,team,salary,proj,own\n"
+        "156043,gpp,UTIL,Kelly Oubre Jr.,PHI,4200,10.5,3.1\n"
+        "156043,cash,PG,Jalen Brunson,NY,9800,48.2,40.0\n")
+    (data / "dfs_proj_history_nba.csv").write_text(
+        "built_at,date,gid,player,team,opp,minutes,proj\n"
+        "2026-10-15T22:30:00+00:00,2026-10-15,156043,Miles McBride,NYK,PHI,18.0,11.0\n"
+        "2026-10-15T22:50:00+00:00,2026-10-15,156043,Miles McBride,NY,PHI,20.0,15.0\n"
+        "2026-10-15T22:50:00+00:00,2026-10-15,156043,Jayson Tatum,BOS,MIA,36.0,50.0\n"
+        "2026-10-15T23:20:00+00:00,2026-10-15,156043,Miles McBride,NYK,PHI,31.0,26.0\n"   # after lock: not the board
+        "2026-10-15T22:55:00+00:00,2026-10-15,999999,Miles McBride,NYK,PHI,40.0,40.0\n")
+    ctx = S.late_context(_DAY, {"locks": {"156043": "2026-10-15T23:00:00.0000000Z"}, "teams": {"156043": ["NYK", "PHI"]}},
+                         root=tmp_path)
+    assert ctx["locks"] == {156043: _LOCK} and ctx["teams"] == {156043: {"NYK", "PHI"}}
+    assert ctx["lineups"][156043]["gpp"] == [{"name": "Kelly Oubre Jr.", "team": "PHI", "slot": "UTIL",
+                                              "salary": 4200, "proj": 10.5}]
+    assert ctx["lineups"][156043]["cash"][0]["team"] == "NYK"           # DK's NY -> NYK
+    assert ctx["boards"] == {156043: {"milesmcbride": (15.0, 20.0), "jaysontatum": (50.0, 36.0)}}
+    assert S.late_context(date(2026, 10, 16), {}, root=tmp_path) == {"locks": {}, "teams": {}, "lineups": {}, "boards": {}}
+    # 2026-11-28: a slate the job's lobby never listed today -- the publisher's index has its lock,
+    # its own board has its teams
+    (data / "draftables_snapshot").mkdir()
+    (data / "draftables_snapshot" / "slates.json").write_text(json.dumps({"NBA": {"156043": {
+        "DraftGroupId": 156043, "GameTypeId": 70, "StartDate": "2026-10-15T23:00:00.0000000Z"}}}))
+    bare = S.late_context(_DAY, {}, root=tmp_path)
+    assert bare["locks"] == {156043: _LOCK} and bare["teams"] == {156043: {"NYK", "PHI", "BOS", "MIA"}}
+    assert bare["boards"] == ctx["boards"]
+
+
+def test_dk_players_keeps_each_slates_lock_teams_and_positions(monkeypatch):
+    from edge import dfs
+    monkeypatch.setattr(dfs, "draft_groups", lambda sport: [
+        {"DraftGroupId": 156043, "GameTypeId": 70, "GameCount": 4, "ContestStartTimeSuffix": None,
+         "StartDate": "2026-10-15T23:00:00.0000000Z", "StartDateEst": "2026-10-15T19:00:00.0000000"}])
+    monkeypatch.setattr(dfs, "fetch_draftables", lambda gid: {
+        "milesmcbride": {"name": "Miles McBride", "salary": 3900, "position": "PG/SG", "team": "NY", "dk_status": None}})
+    state = {}
+    players = S.dk_players(state, _LATE_NOW, _DAY)
+    assert players[("milesmcbride", "NYK")]["position"] == "PG/SG"
+    assert state["dk"]["locks"] == {"156043": "2026-10-15T23:00:00.0000000Z"}
+    assert state["dk"]["teams"] == {"156043": ["NYK"]}

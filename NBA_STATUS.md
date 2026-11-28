@@ -97,6 +97,48 @@ lineup-level, actual points of the optimizer's lineup vs the field), not player 
 
 Not done: the alert and Swap know the logged lineup, not the real DK entry. `late_swap` takes names, not DK slots, so a replacement that does not fit the open slot would be refused by DK. The after-lock log guard is NBA only. The NCAAB page has no Swap tab at all. Cloud's path has only been driven with AppTest and locally: first real proof is a live scratch.
 
+## LATE SWAP alert: a bench player promoted to start after lock (2026-11-28) -- a lead, judged forward
+
+Adam asked how to reach the NBA top 1% more often (0 of 61 GPP entries this season, best
+3.8%). In the GPP exports, the field's top-1% lineups carry 4.6 players at 6x salary,
+1.08 of them under 10% owned; his carried 0.12. Since the props blend (11/8, 13 slates)
+his lineups catch as many 6x players as the field, but they hold 1.06 fewer sub-10% players
+and +58 points more total ownership.
+
+The cheapest low-owned players a night offers are starts the field can't see in time.
+Over 10/22-11/27 there were 28 GPP draft groups. Tip times came from ESPN's scoreboard and
+the first starter sighting from `data/nba_lineup_log.csv`. Bench players at $6.5k or less
+promoted to start:
+
+| start first visible | n | GPP own, median | 6x |
+|---|---|---|---|
+| 2 h+ before lock | 74 | 11.4% | 34% |
+| 0-2 h before lock | 38 | 18.5% | 50% |
+| **after lock, before his tip** | **37 (17 dates)** | **3.4%** | **24%** |
+
+On points they are ordinary value plays (20.8 at $4.0k). Swapping every one into Adam's
+real entries, for his lowest-projected late player, LOST -7.9 a swap (41 swaps / 16
+dates, 16 better). The rule that ships is like for like. Out goes a logged GPP player whose
+game has not tipped, priced at most $1,000 above the promoted player, in a slot his DK
+position fills, with the cap kept. The swap needs his projection, the last pre-lock board's
+x tonight's minutes / the board's minutes, to beat that player by 2 pts. It made 4 swaps on
+4 dates, +8.1 pts each (3 better; estimated +8.6); field percentile .494 -> .376. **Four
+swaps is not enough data.**
+
+`harness/nba_scratch.py` `late_swaps` / `_late_alert`, pushed urgent:
+`🟢 LATE SWAP BY 10:00 PM · Proctor STARTS after lock · for Bryant (UTIL) in your GPP lineup`.
+A tap opens page 12's Swap tab with `improve=1`, which turns re-optimise on: nobody in the
+lineup is OUT, so a plain swap would change nothing. The page's re-optimised lineup is the
+answer; the push is the cue. Locks come from DK's lobby (kept in the state) or the slate
+index draftables_publish keeps. Teams come from DK's draftables or the board. Constants:
+`LATE_SWAP_MARGIN` 2.0, `LATE_SWAP_BAND` $1,000. GPP lineups only (`gpp_ev` before
+`gpp`). The ordinary 🟢 STARTS push still goes as well.
+
+**Judge it** on the swaps it fires: points gained vs. the player swapped out, and distance
+to each contest's top-1% line. Drop it if the like-for-like swaps lose over ~15 fired
+swaps. The analysis scripts were scratch (not in the repo); the numbers are as run on
+2026-11-28.
+
 ## Measured (held out on 2025-26, fit on 2024-25)
 
 - **Points**: 7.65 DK pts mean |error|, corr 0.765 (29,311 player-games) vs last-10 average 7.88 / 0.743, season average 8.19 / 0.725. With the minutes he actually played: 4.54 / 0.909 → **minutes are most of the error**.

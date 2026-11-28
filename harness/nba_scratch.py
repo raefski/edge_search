@@ -40,6 +40,17 @@ tab. A last call follows SWAP_REMINDER before tip, since this job cannot see a D
 and so cannot know he already swapped. It knows the logged lineups only: a player
 added by hand on DK does not fire this.
 
+A bench player PROMOTED TO START AFTER A LOGGED GPP SLATE HAS LOCKED, in a game still to tip,
+is a late-swap chance the field mostly cannot take. When his estimated projection beats a
+like-priced player in the logged GPP lineup whose game has not tipped either, that is pushed
+urgent, with the swap it backs:
+
+    🟢 LATE SWAP BY 10:00 PM · Proctor STARTS after lock · for Bryant (UTIL) in your GPP lineup · DET vs MIL
+
+Adam, 2026-11-28 ("get into the top 1% more often"): the field's top-1% NBA lineups carry
+about one 6x player under 10% owned, his 0.12. Promoted starters whose start first showed
+after the slate locked are the cheapest such players the night offers (LATE_SWAP_* below).
+
 Every change the feeds show is appended to data/nba_lineup_log.csv (gitignored),
 which is how we learn when starters and inactives actually post.
 """
@@ -87,6 +98,22 @@ SWAP_REMINDER = timedelta(minutes=5)
 #: Urgent: a player this cheap reaching this many DK points per $1,000.
 URGENT_MAX_SALARY = 5000
 URGENT_VALUE = 6.0
+#: After lock: a promoted starter's swap is offered when his projection, rescaled to tonight's
+#: minutes, beats a logged GPP player priced at most LATE_SWAP_BAND above him by LATE_SWAP_MARGIN.
+#: Fitted 2026-11-28 on 10/22-11/27 (28 GPP draft groups, tips from ESPN's scoreboard, starts
+#: from data/nba_lineup_log.csv): the 37 bench players ($6.5k or less) whose start first showed
+#: AFTER the slate's lock were owned at a median 3.4% across the GPP exports (those visible in the
+#: last 2 h before lock 18.5%, n 38) and 24% scored 6x. Swapping every one into Adam's real
+#: entries for his lowest-projected late player lost -7.9 pts a swap (41 swaps / 16 dates, 16
+#: better). The like-for-like rule here made 4 swaps on 4 dates, +8.1 pts each (3 better;
+#: estimated +8.6), field percentile .494 -> .376. Margins 0 and 2 picked the same 4. That is
+#: not enough data: a lead judged forward, not a proven edge.
+LATE_SWAP_MARGIN = 2.0
+LATE_SWAP_BAND = 1000
+SALARY_CAP = 50000
+#: Which DK positions fill each NBA Classic slot.
+SLOT_POS = {"PG": {"PG"}, "SG": {"SG"}, "SF": {"SF"}, "PF": {"PF"}, "C": {"C"},
+            "G": {"PG", "SG"}, "F": {"SF", "PF"}, "UTIL": {"PG", "SG", "SF", "PF", "C"}}
 CLASSIC = 70
 #: The phone app's NBA page, opened on tap with the "Promoted / changed only" filter on.
 APP_URL = "https://edgesearch-h2dkcwvywzteys8e7tjk6v.streamlit.app/NBA_DFS?promoted=1"
@@ -150,16 +177,23 @@ def dk_players(state: dict, now: datetime, day: date) -> dict:
         for g in groups:
             row = dfs_slate.group_row(g)
             dk.setdefault("labels", {})[str(row["gid"])] = f"{row['label']} {row['games']}g"
+            if row["start"]:                    # the slate locks at its first tip (late_context)
+                dk.setdefault("locks", {})[str(row["gid"])] = row["start"]
         dk["groups"] = dk.get("groups", []) + [g for g in new if g not in dk.get("groups", [])]
         dk["lobby_at"] = now.isoformat()
     players: dict = {}
+    teams: dict = {}
     for gid in dk.get("groups", []):
         for info in dfs.fetch_draftables(gid).values():
-            key = f"{norm(info['name'])}|{nba.team(info['team'])}"
-            players.setdefault(key, {"salary": info["salary"], "status": info.get("dk_status"), "name": info["name"]})
+            team = nba.team(info["team"])
+            key = f"{norm(info['name'])}|{team}"
+            players.setdefault(key, {"salary": info["salary"], "status": info.get("dk_status"), "name": info["name"],
+                                     "position": info.get("position")})
+            teams.setdefault(str(gid), set()).add(team)
         # every group, biggest first: a locked main still lists its players (draftables
         # stay readable after lock), the later slates add their games
     dk["players"], dk["fetched"] = players, now.isoformat()
+    dk["teams"] = {g: sorted(t for t in ts if t) for g, ts in teams.items()}
     return {tuple(k.split("|")): v for k, v in players.items()}
 
 
@@ -170,13 +204,21 @@ def assess(games: list[dict], hist: dict, pos: dict, dk: dict, seen: dict,
            official_doubtful: set | None = None, lineups: dict | None = None,
            rotowire_out: set | None = None,
            day: date | None = None, labels: dict | None = None,
-           now: datetime | None = None) -> tuple[list, dict]:
+           now: datetime | None = None, late: dict | None = None) -> tuple[list, dict]:
     """(alerts, new `seen`) for tonight's games. `seen` = {player_id: {"out", "starter"}}
     from the previous run; an event fires on a change into OUT or into the starting five.
     `prime` = the day's first look: who is already out is old news (priced into DK's
     salaries) and does not fire; a promoted starter still does. `lineups` =
-    logged_lineups(): {(norm name, team): [(gid, mode)]}."""
+    logged_lineups(): {(norm name, team): [(gid, mode)]}. `late` = late_context(): with it,
+    a promoted starter also gets a LATE SWAP alert per locked GPP slate (late_swaps)."""
     alerts, now_seen = [], {}
+    # Each team's tip while its game is still to start; a game under way is locked in.
+    team_tip: dict = {}
+    if late and day:
+        for g in games:
+            t = tip_time(g.get("status"), day)
+            if t and not str(g["game_id"]).startswith("001"):
+                team_tip[g["home"]] = team_tip[g["away"]] = t
     for g in games:
         # Only a game that has not tipped can be swapped; preseason has no contests.
         tip = tip_time(g.get("status"), day) if lineups and day else None
@@ -268,7 +310,86 @@ def assess(games: list[dict], hist: dict, pos: dict, dk: dict, seen: dict,
             # An absence nobody absorbs is not worth a push, unless it is in a lineup.
             if gains or swap:
                 alerts.append(_alert(g, team, events, gains[:MAX_LISTED], swap, tip, labels, now))
+            if team_tip and now:
+                by_id = {row["id"]: row for row in rows}
+                for kind, p, d, _ in events:
+                    row, pj = by_id.get(str(p["id"])), proj.get(str(p["id"]))
+                    if kind != "promoted" or not row or not pj:
+                        continue
+                    try:
+                        for sw in late_swaps(p["name"], team, pj["minutes"], row["ppm"], d.get("salary"),
+                                             d.get("position"), now, team_tip, late):
+                            alerts.append(_late_alert(g, team, p, sw, labels, now))
+                    except Exception as exc:                # noqa: BLE001
+                        # never at the cost of the night's other alerts (an OUT in a lineup)
+                        print(f"late swap check failed for {p['name']} ({exc}); other alerts unaffected")
     return alerts, now_seen
+
+
+def late_swaps(name: str, team: str, minutes: float, ppm: float | None, salary, position: str | None,
+               now: datetime, team_tip: dict, late: dict) -> list[dict]:
+    """The swap a player PROMOTED TO START offers in each logged GPP lineup whose slate has
+    LOCKED while his game has not tipped: out goes the lineup's player with the most to lose
+    to him among those whose game has not tipped either, who fill a slot his DK position
+    can, cost at most LATE_SWAP_BAND more than him and keep the lineup under the cap, if his
+    projection beats theirs by LATE_SWAP_MARGIN.
+
+    His projection = the last pre-lock board's (props blend and all) x tonight's minutes /
+    the board's minutes: the board priced him as a bench player. Without a board row, the
+    minutes model x his DK points per minute. `late` = late_context(); one swap per slate."""
+    my_tip = team_tip.get(team)
+    pos = {x for x in str(position or "").split("/") if x}
+    if not salary or not pos or not my_tip or now >= my_tip:
+        return []
+    key, out = norm(name), []
+    for gid, modes in (late.get("lineups") or {}).items():
+        lock = (late.get("locks") or {}).get(gid)
+        if not lock or now < lock or team not in (late.get("teams") or {}).get(gid, ()):
+            continue
+        # what Adam enters in a GPP: the logged star pick before the optimiser's own (page 12)
+        lu = modes.get("gpp_ev") or modes.get("gpp") or []
+        if len(lu) != 8 or any(norm(r["name"]) == key for r in lu):
+            continue
+        board = (late.get("boards") or {}).get(gid, {}).get(key)
+        if board and board[1] >= 4:
+            est = board[0] * minutes / board[1]
+        elif ppm:
+            est = minutes * ppm
+        else:
+            continue
+        total, best = sum(r["salary"] for r in lu), None
+        for r in lu:
+            tip = team_tip.get(r["team"])
+            if not tip or tip <= now or not SLOT_POS.get(r["slot"], set()) & pos:
+                continue
+            if r["salary"] > salary + LATE_SWAP_BAND or total - r["salary"] + salary > SALARY_CAP:
+                continue
+            gain = est - r["proj"]
+            if gain >= LATE_SWAP_MARGIN and (best is None or gain > best["gain"]):
+                best = {"gid": gid, "out": r["name"], "slot": r["slot"], "out_proj": r["proj"], "est": est,
+                        "gain": gain, "salary": salary, "deadline": min(my_tip, tip)}
+        if best:
+            out.append(best)
+    return out
+
+
+def _late_alert(game: dict, team: str, p: dict, sw: dict, labels: dict | None, now: datetime) -> dict:
+    """The push for one late_swaps() answer: urgent, the deadline first, the Swap tab on tap
+    with re-optimise on (nobody in the lineup is OUT, so a plain swap would change nothing)."""
+    opp = game["home"] if team == game["away"] else game["away"]
+    where = (labels or {}).get(str(sw["gid"]), f"slate {sw['gid']}")
+    title = (f"🟢 LATE SWAP BY {_clock(sw['deadline'])} · {_surname(p['name'])} STARTS after lock · "
+             f"for {_surname(sw['out'])} ({sw['slot']}) in your GPP lineup · {team} vs {opp}")
+    body = "\n".join([
+        f"{p['name']} [{team}] ${sw['salary']:,} · ~{sw['est']:.0f} pts now vs {sw['out']} "
+        f"{sw['out_proj']:.0f} (+{sw['gain']:.0f}) · {where} GPP",
+        "Started after lock, so the field mostly can't follow: after-lock starters ran a median "
+        "3.4% owned (37 players, 10/22-11/27).",
+        "Tap: the Swap tab opens with re-optimise on. Ignore if you already swapped."])
+    return {"kind": "nba_scratch", "priority": "urgent", "title": title, "body": body,
+            "key": f"late:{p['id']}:{sw['gid']}", "tags": "rotating_light,green_circle,basketball",
+            "game": game["game_id"], "team": team, "players": [str(p["id"])], "preseason": False,
+            "click": swap_url(sw["gid"], "gpp", now) + "&improve=1", "swap": []}
 
 
 def _surname(name: str) -> str:
@@ -377,6 +498,78 @@ def lineup_index(day: date) -> dict:
             for r in rows:
                 out.setdefault((norm(r["name"] or ""), nba.team(r["team"])), []).append((gid, mode))
     return out
+
+
+def lineup_rows(day: date, root: Path = ROOT) -> dict:
+    """{gid: {mode: [{"name", "team", "slot", "salary", "proj"}]}}: the day's logged lineups
+    with what a swap needs. The desktop's own file -- this job runs where the autolog writes it
+    (edge.dfs_run_nba.logged_lineups reads GitHub's copy for the cloud page, names only)."""
+    f = root / "data" / f"dfs_lineups_nba_{day.isoformat()}.csv"
+    out: dict = {}
+    if not f.exists():
+        return out
+    with f.open(newline="") as fh:
+        for r in csv.DictReader(fh):
+            if not (r.get("gid") or "").isdigit():
+                continue
+            try:
+                row = {"name": r["player"], "team": nba.team(r["team"]), "slot": r["slot"],
+                       "salary": int(float(r["salary"])), "proj": float(r["proj"])}
+            except (KeyError, TypeError, ValueError):
+                continue
+            out.setdefault(int(r["gid"]), {}).setdefault(r.get("mode"), []).append(row)
+    return out
+
+
+def last_boards(gids, locks: dict, root: Path = ROOT) -> tuple[dict, dict]:
+    """({gid: {norm name: (proj, minutes)}}, {gid: teams}): each slate's last build at or
+    before its lock, from data/dfs_proj_history_nba.csv (one row per player per build; its
+    teams = every row's team and opponent)."""
+    from edge.dfs_slate import parse_time
+    f = root / "data" / "dfs_proj_history_nba.csv"
+    if not gids or not f.exists():
+        return {}, {}
+    best: dict = {}
+    with f.open(newline="") as fh:
+        for r in csv.DictReader(fh):
+            gid = int(r["gid"]) if (r.get("gid") or "").isdigit() else None
+            at = parse_time(r.get("built_at"))
+            if gid not in gids or not at or (locks.get(gid) and at > locks[gid]):
+                continue
+            if gid not in best or at > best[gid][0]:
+                best[gid] = (at, {}, set())
+            if at == best[gid][0]:
+                best[gid][2].update(t for t in (nba.team(r.get("team")), nba.team(r.get("opp"))) if t)
+                try:
+                    best[gid][1][norm(r["player"])] = (float(r["proj"]), float(r["minutes"] or 0))
+                except (TypeError, ValueError):
+                    pass
+    return ({gid: rows for gid, (_, rows, _) in best.items()},
+            {gid: teams for gid, (_, _, teams) in best.items() if teams})
+
+
+def late_context(day: date, dkstate: dict, root: Path = ROOT) -> dict:
+    """What late_swaps() needs: each slate's lock and teams, its logged lineups and its last
+    pre-lock board. Locks and teams come from DK's lobby and draftables (kept in the state by
+    dk_players) or else -- the lobby is read hourly and drops a slate at its first tip, so a
+    slate this job's lobby never listed today (2026-11-28: the state predated this code) --
+    from the index draftables_publish keeps until a slate's last tip, and the board itself."""
+    from edge.dfs import SLATE_INDEX_NAME
+    from edge.dfs_slate import parse_time
+    locks = {int(g): t for g, s in (dkstate.get("locks") or {}).items() if (t := parse_time(s))}
+    try:
+        index = json.loads((root / "data" / "draftables_snapshot" / SLATE_INDEX_NAME).read_text()).get("NBA") or {}
+    except (OSError, ValueError):
+        index = {}
+    for g, row in index.items():
+        if str(g).isdigit() and (t := parse_time(row.get("StartDate"))):
+            locks.setdefault(int(g), t)
+    lineups = lineup_rows(day, root)
+    boards, board_teams = last_boards(set(lineups), locks, root)
+    teams = {int(g): set(ts) for g, ts in (dkstate.get("teams") or {}).items()}
+    for g, ts in board_teams.items():
+        teams.setdefault(g, ts)
+    return {"locks": locks, "teams": teams, "lineups": lineups, "boards": boards}
 
 
 def _log_changes(games: list[dict], dk: dict, prev: dict, now: datetime) -> dict:
@@ -505,18 +698,23 @@ def run(do_push: bool = False, day: str | None = None) -> list[dict]:
             print(f"DK unavailable ({exc}); using NBA.com only")
         if do_push:                                         # the timer's runs are the record
             state["log"] = _log_changes(games, dk, state.get("log", {}), now)
-    lineups = None
+    lineups = late = None
     if not replay:
         try:
             lineups = lineup_index(d)
         except Exception as exc:                            # noqa: BLE001
             # Say so in the job's log: the alerts still fire, without the swap wording.
             print(f"logged lineups unreadable ({exc}); no swap alerts this run")
+        try:
+            late = late_context(d, state.get("dk", {}))
+        except Exception as exc:                            # noqa: BLE001
+            print(f"late-swap context unreadable ({exc}); no late swap alerts this run")
     alerts, seen = assess(games, hist, pos, dk, state.get("seen", {}),
                           prime=not replay and not state.get("seen"), windows=windows, extra=extra,
                           espn_out=espn_out, official_out=official_out,
                           name_ids=name_ids, official_doubtful=official_doubtful,
-                          lineups=lineups, day=d, rotowire_out=rotowire_out, labels=state.get("dk", {}).get("labels"), now=now)
+                          lineups=lineups, day=d, rotowire_out=rotowire_out, labels=state.get("dk", {}).get("labels"),
+                          now=now, late=late)
     new = [a for a in alerts if a["key"] not in state["sent"]]
     if any(a["preseason"] for a in new):
         new = sorted(new, key=lambda a: a["preseason"])[:PRESEASON_MAX_PUSH]

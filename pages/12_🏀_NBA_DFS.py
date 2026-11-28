@@ -446,7 +446,10 @@ with t_swap:
     st.caption("Starts as the lineup logged for this slate before lock." if logged_lu else
                "⚠️ No lineup is logged for this slate: this is the app's current build, which has already "
                "dropped anyone ruled out. Enter your real lineup or it will say no swap is needed.")
-    improve = st.toggle("Also re-optimise the healthy unlocked slots", value=False, key="nba_swap_improve",
+    # A LATE SWAP alert (harness/nba_scratch._late_alert) links with improve=1: nobody in the
+    # lineup is OUT, so only re-optimising can bring in the player promoted after lock.
+    improve = st.toggle("Also re-optimise the healthy unlocked slots", value=_link_param("improve") == "1",
+                        key="nba_swap_improve",
                         help="Off: only replace OUT players (keeps your build). On: re-optimise every "
                              "slot whose game has not tipped.")
     if len(entered) == 8 and (st.button("🔁 Late swap", width="stretch") or swap_link):

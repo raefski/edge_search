@@ -118,3 +118,9 @@ def test_an_unreadable_index_says_so(night):
     at = _page()
     assert any("Locked slates could not be read" in w.value for w in at.sidebar.warning)
     assert at.sidebar.selectbox[0].value.startswith("Main")
+
+
+def test_a_late_swap_link_opens_with_re_optimise_on(night):
+    # harness/nba_scratch._late_alert: nobody in the lineup is OUT, so the link turns re-optimise on
+    assert _page(gid=str(GID), swap="1", mode="cash", at="5", improve="1").toggle(key="nba_swap_improve").value
+    assert not _page(gid=str(GID), swap="1", mode="cash", at="6").toggle(key="nba_swap_improve").value

@@ -579,6 +579,34 @@ GRAVEYARD = [
     {"idea": "salary saver (Mans rule)", "sports": "nfl",
      "evidence": "loses in the 10/31-11/1 replay; dropping top chalk is the live lead (decide ~12/6)",
      "when": "2026-11-01", "retest": "~12/6 with the GPP dollar replay"},
+    # Five quick probes of 2026-11-28 (Adam: "think outside the box" for the NBA top 1%),
+    # in-sample checks from session scratch scripts, not held-out cycles -- numbers as run.
+    {"idea": "arena / scorekeeper effects on box-score stats (van Bommel & Bornn 2017: Utah vs Atlanta "
+             "assists, 2015-16)", "sports": "nba",
+     "evidence": "2023-24..2025-26 team-game logs, team + opponent + arena fixed effects: the arena effect "
+                 "barely repeats season to season (DK points r .13/.22/.06; AST .07/.13/.27; BLK .28/.19/-.01); "
+                 "persistent part ~0.5% of DK points (~1 pt a team-game, ~0.1 a player), AST 1.2%, BLK 3%",
+     "when": "2026-11-28", "retest": "-"},
+    {"idea": "left-digit salary pricing: the field over-rosters $X,700-$X,900 vs $X,000-$X,200", "sports": "nba",
+     "evidence": "GPP ownership residual on our own_pred + value + salary, 45 draft groups / 2,782 player-slates: "
+                 "+5.1% log-own [se 4.0], no pattern across the hundreds digit ($000 -9.9 +-4.6 the only bin "
+                 "past 2 se, of 10)", "when": "2026-11-28", "retest": "-"},
+    {"idea": "player-specific volatility (last season's per-minute CV, 3PA share) for the sim's spread",
+     "sports": "nba",
+     "evidence": "2,282 player-slates 10/20-11/27 (proj >= 12): sd of (actual - proj) / sd_formula is "
+                 "0.92-1.02 across CV quintiles with no trend, P(z > 1.28) .07-.12, 3PA terciles .94-.99 -- "
+                 "the shared sd = 5.91 + 0.202 proj leaves nothing a player's history adds",
+     "when": "2026-11-28", "retest": "market-implied spread (DK milestone ladders), a different input"},
+    {"idea": "stack games likely to go to overtime (close spreads) for the top 1%", "sports": "nba",
+     "evidence": "OT in 4.7% of 3,971 games (2023-27); top-1% lineups held +0.25 OT-game players vs the "
+                 "rest [se .32], 5/11 contests, 8 slates -- OT makes smashes, but too rarely to aim at",
+     "when": "2026-11-28", "retest": "-"},
+    {"idea": "bet where our (market-blended) board and RotoWire disagree (Benter's model-vs-public second stage)",
+     "sports": "nba",
+     "evidence": "5 GPP draft groups since RotoWire capture (11/18): board and RotoWire rarely disagree by 4+ "
+                 "(13 + 53 of 383 players); actual ~ 0.87 board + 0.10 RotoWire; field ownership follows our "
+                 "value (0.73) as much as RotoWire's (0.50) -- not enough data, nothing to exploit yet",
+     "when": "2026-11-28", "retest": "15+ graded GPP slates with outside projections (harness run outside-nba)"},
 ]
 
 

@@ -258,6 +258,7 @@ EDGE_RULES: list[tuple[str, str]] = [
     (r"^pickem_polymarket$", "ingest"),
     (r"^dfs_outside$", "ingest"),  # other sites' free NBA projections, logged beside ours
     (r"^(nba_minutes|nba_minutes_gap|nba_minutes_ml|nba_project|nba_ceiling_quantiles|nba_courtiq)$", "model"),
+    (r"^ncaab_scratch$", "model"),  # props pulled alone -> projection x PULL_MULT (NCAAB cycle 11)
     (r"^scrollrail$", "app"),
     (r"^(dfs_opt|dfs_leverage|dfs_swap|dfs_roster|dfs_lineup|sgp|parlay)", "optimize"),
     (r"(_sim$|_theory$|_field$|_onoff$|dfs_project|dfs_ladder|pickem_strategy|pickem_features|"
