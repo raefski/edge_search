@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-11-28T19:29:42+00:00",
+"generated_at": "2026-11-28T20:28:29+00:00",
 "goalies": {
 "2026-11-28": {
 "ANA": {
@@ -12516,7 +12516,7 @@
 "line": "F2",
 "pk": null,
 "pos": "rw",
-"pp": "PP2"
+"pp": null
 },
 "Dan Vladar": {
 "gtd": false,
@@ -12583,7 +12583,7 @@
 "toiMinutes": 61,
 "toiSeconds": 59
 },
-"line": "D4",
+"line": "D3",
 "pk": null,
 "pos": "rd",
 "pp": "PP2"
@@ -12692,6 +12692,40 @@
 "pos": "g",
 "pp": null
 },
+"Matvei Michkov": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 6,
+"blocks": 2,
+"gamesPlayed": 10,
+"goals": 1,
+"points": 7,
+"powerplayAssists": 1,
+"powerplayGoals": 0,
+"powerplayPoints": 1,
+"shots": 11,
+"toiMinutes": 166,
+"toiSeconds": 18
+},
+"last5": {
+"assists": 4,
+"blocks": 2,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 4,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 7,
+"toiMinutes": 81,
+"toiSeconds": 38
+},
+"line": "F3",
+"pk": null,
+"pos": "rw",
+"pp": "PP2"
+},
 "Michael Bunting": {
 "gtd": false,
 "injury": null,
@@ -12721,7 +12755,7 @@
 "toiMinutes": 54,
 "toiSeconds": 21
 },
-"line": "F3",
+"line": "F4",
 "pk": null,
 "pos": "lw",
 "pp": "PP1"
@@ -12859,7 +12893,7 @@
 },
 "line": "F3",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": "PP1"
 },
 "Rasmus Ristolainen": {
@@ -12928,40 +12962,6 @@
 "line": "F4",
 "pk": "PK1",
 "pos": "c",
-"pp": null
-},
-"Simon Benoit": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 1,
-"blocks": 9,
-"gamesPlayed": 10,
-"goals": 1,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 11,
-"toiMinutes": 137,
-"toiSeconds": 53
-},
-"last5": {
-"assists": 1,
-"blocks": 6,
-"gamesPlayed": 5,
-"goals": 1,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 4,
-"toiMinutes": 66,
-"toiSeconds": 26
-},
-"line": "D3",
-"pk": null,
-"pos": "rd",
 "pp": null
 },
 "Travis Konecny": {
