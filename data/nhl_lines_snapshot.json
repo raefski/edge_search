@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-11-28T16:28:40+00:00",
+"generated_at": "2026-11-28T16:29:31+00:00",
 "goalies": {
 "2026-11-28": {
 "ANA": {
@@ -16151,9 +16151,9 @@
 "toiMinutes": 67,
 "toiSeconds": 8
 },
-"line": "F2",
+"line": "F4",
 "pk": null,
-"pos": "rw",
+"pos": "c",
 "pp": "PP2"
 },
 "Ilya Mikheyev": {
@@ -16253,9 +16253,9 @@
 "toiMinutes": 102,
 "toiSeconds": 22
 },
-"line": "F2",
+"line": "F1",
 "pk": null,
-"pos": "lw",
+"pos": "rw",
 "pp": "PP1"
 },
 "Jeffrey Viel": {
@@ -16389,7 +16389,7 @@
 "toiMinutes": 99,
 "toiSeconds": 50
 },
-"line": "F1",
+"line": "F2",
 "pk": null,
 "pos": "rw",
 "pp": "PP1"
@@ -16457,13 +16457,13 @@
 "toiMinutes": 66,
 "toiSeconds": 18
 },
-"line": "F4",
+"line": "F2",
 "pk": null,
-"pos": "c",
+"pos": "lw",
 "pp": "PP1"
 },
 "Victor Hedman": {
-"gtd": false,
+"gtd": true,
 "injury": null,
 "last10": {
 "assists": 0,
@@ -16494,7 +16494,7 @@
 "line": "D3",
 "pk": "PK2",
 "pos": "ld",
-"pp": "PP2"
+"pp": null
 },
 "Yanni Gourde": {
 "gtd": false,
@@ -16528,7 +16528,7 @@
 "line": "F3",
 "pk": null,
 "pos": "rw",
-"pp": null
+"pp": "PP2"
 },
 "Zemgus Girgensons": {
 "gtd": false,
