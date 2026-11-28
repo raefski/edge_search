@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-11-28T13:58:37+00:00",
+"generated_at": "2026-11-28T15:58:35+00:00",
 "goalies": {
 "2026-11-28": {
 "ANA": {
@@ -32,7 +32,7 @@
 },
 "FLA": {
 "goalie": "Akira Schmid",
-"status": null
+"status": "Likely"
 },
 "LAK": {
 "goalie": "Anton Forsberg",
@@ -64,7 +64,7 @@
 },
 "PHI": {
 "goalie": "Joseph Woll",
-"status": null
+"status": "Confirmed"
 },
 "PIT": {
 "goalie": "Arturs Silovs",
@@ -100,7 +100,7 @@
 },
 "WPG": {
 "goalie": "Nico Daws",
-"status": null
+"status": "Confirmed"
 },
 "WSH": {
 "goalie": "Charlie Lindgren",
@@ -16633,7 +16633,7 @@
 "goalieShutouts": 0,
 "goalieWins": 2
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -16702,42 +16702,8 @@
 "toiSeconds": 17
 },
 "line": "F4",
-"pk": "PK1",
+"pk": "PK2",
 "pos": "lw",
-"pp": null
-},
-"Chris Tanev": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 0,
-"blocks": 19,
-"gamesPlayed": 10,
-"goals": 1,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 5,
-"toiMinutes": 178,
-"toiSeconds": 51
-},
-"last5": {
-"assists": 0,
-"blocks": 7,
-"gamesPlayed": 5,
-"goals": 1,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 2,
-"toiMinutes": 80,
-"toiSeconds": 38
-},
-"line": "D2",
-"pk": "PK1",
-"pos": "rd",
 "pp": null
 },
 "Colton Sissons": {
@@ -16770,7 +16736,7 @@
 "toiSeconds": 52
 },
 "line": "F2",
-"pk": "PK2",
+"pk": "PK1",
 "pos": "c",
 "pp": null
 },
@@ -16906,7 +16872,7 @@
 "toiSeconds": 31
 },
 "line": "D1",
-"pk": "PK1",
+"pk": "PK2",
 "pos": "ld",
 "pp": null
 },
@@ -17007,10 +16973,44 @@
 "toiMinutes": 101,
 "toiSeconds": 24
 },
-"line": "D3",
+"line": "D2",
 "pk": "PK2",
 "pos": "ld",
 "pp": "PP2"
+},
+"Nick Blankenburg": {
+"gtd": true,
+"injury": null,
+"last10": {
+"assists": 1,
+"blocks": 11,
+"gamesPlayed": 10,
+"goals": 1,
+"points": 2,
+"powerplayAssists": 1,
+"powerplayGoals": 0,
+"powerplayPoints": 1,
+"shots": 7,
+"toiMinutes": 134,
+"toiSeconds": 34
+},
+"last5": {
+"assists": 0,
+"blocks": 2,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 5,
+"toiMinutes": 62,
+"toiSeconds": 20
+},
+"line": "D3",
+"pk": null,
+"pos": "rd",
+"pp": null
 },
 "Nick Paul": {
 "gtd": false,
@@ -17075,8 +17075,8 @@
 "toiMinutes": 102,
 "toiSeconds": 35
 },
-"line": "D2",
-"pk": null,
+"line": "D3",
+"pk": "PK1",
 "pos": "ld",
 "pp": "PP2"
 },
@@ -17111,7 +17111,7 @@
 "goalieShutouts": 0,
 "goalieWins": 0
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -17179,8 +17179,8 @@
 "toiMinutes": 91,
 "toiSeconds": 28
 },
-"line": "D3",
-"pk": "PK2",
+"line": "D2",
+"pk": "PK1",
 "pos": "rd",
 "pp": null
 },
