@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-11-28T21:13:37+00:00",
+"generated_at": "2026-11-28T21:43:40+00:00",
 "goalies": {
 "2026-11-28": {
 "ANA": {
@@ -13238,7 +13238,7 @@
 "line": "F2",
 "pk": null,
 "pos": "c",
-"pp": "PP2"
+"pp": "PP1"
 },
 "Blake Lizotte": {
 "gtd": false,
@@ -13440,9 +13440,43 @@
 "toiSeconds": 55
 },
 "line": "F3",
-"pk": null,
+"pk": "PK2",
 "pos": "c",
 "pp": "PP2"
+},
+"Justin Brazeau": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 0,
+"blocks": 6,
+"gamesPlayed": 10,
+"goals": 1,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 12,
+"toiMinutes": 106,
+"toiSeconds": 52
+},
+"last5": {
+"assists": 0,
+"blocks": 4,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 4,
+"toiMinutes": 49,
+"toiSeconds": 33
+},
+"line": "F3",
+"pk": null,
+"pos": "rw",
+"pp": null
 },
 "Kaedan Korczak": {
 "gtd": false,
@@ -13512,40 +13546,6 @@
 "pos": "rd",
 "pp": "PP2"
 },
-"Rickard Rakell": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 2,
-"blocks": 5,
-"gamesPlayed": 10,
-"goals": 4,
-"points": 6,
-"powerplayAssists": 2,
-"powerplayGoals": 2,
-"powerplayPoints": 4,
-"shots": 31,
-"toiMinutes": 195,
-"toiSeconds": 35
-},
-"last5": {
-"assists": 1,
-"blocks": 3,
-"gamesPlayed": 5,
-"goals": 3,
-"points": 4,
-"powerplayAssists": 1,
-"powerplayGoals": 1,
-"powerplayPoints": 2,
-"shots": 20,
-"toiMinutes": 96,
-"toiSeconds": 31
-},
-"line": "F1",
-"pk": "PK2",
-"pos": "rw",
-"pp": "PP1"
-},
 "Rutger McGroarty": {
 "gtd": false,
 "injury": null,
@@ -13578,7 +13578,7 @@
 "line": "F3",
 "pk": null,
 "pos": "lw",
-"pp": null
+"pp": "PP2"
 },
 "Samuel Girard": {
 "gtd": false,
@@ -13781,7 +13781,7 @@
 "toiMinutes": 71,
 "toiSeconds": 16
 },
-"line": "F3",
+"line": "F1",
 "pk": "PK2",
 "pos": "rw",
 "pp": "PP2"
