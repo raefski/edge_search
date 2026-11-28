@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-11-28T20:28:29+00:00",
+"generated_at": "2026-11-28T20:58:51+00:00",
 "goalies": {
 "2026-11-28": {
 "ANA": {
@@ -32,7 +32,7 @@
 },
 "FLA": {
 "goalie": "Akira Schmid",
-"status": "Likely"
+"status": "Confirmed"
 },
 "LAK": {
 "goalie": "Anton Forsberg",
@@ -96,7 +96,7 @@
 },
 "VGK": {
 "goalie": "Adin Hill",
-"status": null
+"status": "Confirmed"
 },
 "WPG": {
 "goalie": "Nico Daws",
@@ -8397,7 +8397,7 @@
 "toiMinutes": 110,
 "toiSeconds": 40
 },
-"line": "D2",
+"line": "D3",
 "pk": "PK1",
 "pos": "rd",
 "pp": null
@@ -8431,7 +8431,7 @@
 "toiMinutes": 80,
 "toiSeconds": 8
 },
-"line": "F1",
+"line": "F3",
 "pk": null,
 "pos": "rw",
 "pp": "PP2"
@@ -8533,7 +8533,7 @@
 "toiMinutes": 76,
 "toiSeconds": 10
 },
-"line": "D3",
+"line": "D1",
 "pk": null,
 "pos": "rd",
 "pp": null
@@ -8671,7 +8671,7 @@
 "toiMinutes": 92,
 "toiSeconds": 10
 },
-"line": "F3",
+"line": "F1",
 "pk": "PK1",
 "pos": "rw",
 "pp": null
@@ -8843,7 +8843,7 @@
 "toiMinutes": 110,
 "toiSeconds": 9
 },
-"line": "D1",
+"line": "D2",
 "pk": "PK2",
 "pos": "rd",
 "pp": "PP2"
@@ -18655,9 +18655,9 @@
 "toiMinutes": 55,
 "toiSeconds": 31
 },
-"line": "F4",
+"line": "F1",
 "pk": null,
-"pos": "lw",
+"pos": "rw",
 "pp": "PP2"
 },
 "Brayden McNabb": {
@@ -18723,8 +18723,8 @@
 "toiMinutes": 74,
 "toiSeconds": 15
 },
-"line": "F1",
-"pk": null,
+"line": "F3",
+"pk": "PK1",
 "pos": "lw",
 "pp": null
 },
@@ -18827,7 +18827,7 @@
 "toiMinutes": 66,
 "toiSeconds": 56
 },
-"line": "F3",
+"line": "F1",
 "pk": null,
 "pos": "lw",
 "pp": "PP2"
@@ -18895,7 +18895,7 @@
 "toiMinutes": 91,
 "toiSeconds": 51
 },
-"line": "D2",
+"line": "D3",
 "pk": "PK1",
 "pos": "ld",
 "pp": null
@@ -18933,40 +18933,6 @@
 "pk": null,
 "pos": "rw",
 "pp": null
-},
-"Mark Stone": {
-"gtd": true,
-"injury": null,
-"last10": {
-"assists": 3,
-"blocks": 6,
-"gamesPlayed": 10,
-"goals": 1,
-"points": 4,
-"powerplayAssists": 3,
-"powerplayGoals": 1,
-"powerplayPoints": 4,
-"shots": 12,
-"toiMinutes": 192,
-"toiSeconds": 57
-},
-"last5": {
-"assists": 2,
-"blocks": 1,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 2,
-"powerplayAssists": 2,
-"powerplayGoals": 0,
-"powerplayPoints": 2,
-"shots": 6,
-"toiMinutes": 96,
-"toiSeconds": 45
-},
-"line": "F1",
-"pk": "PK1",
-"pos": "rw",
-"pp": "PP1"
 },
 "Mitch Marner": {
 "gtd": false,
@@ -19065,9 +19031,43 @@
 "toiMinutes": 83,
 "toiSeconds": 57
 },
-"line": "D3",
+"line": "D2",
 "pk": "PK2",
 "pos": "ld",
+"pp": "PP2"
+},
+"Raphael Lavoie": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 1,
+"blocks": 0,
+"gamesPlayed": 10,
+"goals": 1,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 10,
+"toiMinutes": 103,
+"toiSeconds": 16
+},
+"last5": {
+"assists": 0,
+"blocks": 0,
+"gamesPlayed": 5,
+"goals": 1,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 3,
+"toiMinutes": 42,
+"toiSeconds": 9
+},
+"line": "F4",
+"pk": null,
+"pos": "lw",
 "pp": null
 },
 "Rasmus Andersson": {
@@ -19136,7 +19136,7 @@
 "line": "D1",
 "pk": null,
 "pos": "rd",
-"pp": "PP2"
+"pp": "PP1"
 },
 "Tomas Hertl": {
 "gtd": false,
