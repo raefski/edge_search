@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-11-28T16:29:31+00:00",
+"generated_at": "2026-11-28T16:58:43+00:00",
 "goalies": {
 "2026-11-28": {
 "ANA": {
@@ -20,7 +20,7 @@
 },
 "DAL": {
 "goalie": "Jake Oettinger",
-"status": null
+"status": "Confirmed"
 },
 "DET": {
 "goalie": "Daniil Tarasov",
@@ -109,8 +109,8 @@
 },
 "2026-11-29": {
 "BOS": {
-"goalie": "Jeremy Swayman",
-"status": null
+"goalie": "Michael DiPietro",
+"status": "Confirmed"
 },
 "CHI": {
 "goalie": "Spencer Knight",
@@ -296,7 +296,7 @@
 "line": "F4",
 "pk": null,
 "pos": "lw",
-"pp": null
+"pp": "PP2"
 },
 "Ian Moore": {
 "gtd": false,
@@ -503,40 +503,6 @@
 "pk": null,
 "pos": "c",
 "pp": "PP1"
-},
-"Nico Myatovic": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 1,
-"blocks": 1,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 5,
-"toiMinutes": 126,
-"toiSeconds": 4
-},
-"last5": {
-"assists": 1,
-"blocks": 0,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 4,
-"toiMinutes": 59,
-"toiSeconds": 50
-},
-"line": "F4",
-"pk": null,
-"pos": "rw",
-"pp": "PP2"
 },
 "Nikita Nesterenko": {
 "gtd": false,
@@ -2972,7 +2938,7 @@
 "line": "F3",
 "pk": null,
 "pos": "rw",
-"pp": null
+"pp": "PP2"
 },
 "Anton Frondell": {
 "gtd": false,
@@ -3037,7 +3003,7 @@
 "toiMinutes": 94,
 "toiSeconds": 48
 },
-"line": "D2",
+"line": "D3",
 "pk": "PK2",
 "pos": "rd",
 "pp": "PP2"
@@ -3175,7 +3141,7 @@
 "toiMinutes": 78,
 "toiSeconds": 1
 },
-"line": "D3",
+"line": "D2",
 "pk": "PK2",
 "pos": "rd",
 "pp": null
@@ -3280,7 +3246,7 @@
 "line": "D3",
 "pk": null,
 "pos": "ld",
-"pp": "PP2"
+"pp": null
 },
 "Landon Slaggert": {
 "gtd": false,
@@ -3460,7 +3426,7 @@
 "line": "F3",
 "pk": "PK2",
 "pos": "c",
-"pp": "PP2"
+"pp": "PP1"
 },
 "Sam Rinzel": {
 "gtd": false,
@@ -3564,7 +3530,7 @@
 "line": "F2",
 "pk": "PK2",
 "pos": "rw",
-"pp": "PP1"
+"pp": "PP2"
 }
 },
 "COL": {
@@ -3597,10 +3563,10 @@
 "toiMinutes": 62,
 "toiSeconds": 50
 },
-"line": "F4",
+"line": "F3",
 "pk": null,
-"pos": "lw",
-"pp": null
+"pos": "rw",
+"pp": "PP1"
 },
 "Artturi Lehkonen": {
 "gtd": false,
@@ -4146,7 +4112,7 @@
 "line": "D2",
 "pk": "PK2",
 "pos": "rd",
-"pp": "PP1"
+"pp": null
 },
 "Scott Wedgewood": {
 "gtd": false,
@@ -4247,9 +4213,9 @@
 "toiMinutes": 40,
 "toiSeconds": 1
 },
-"line": "F3",
+"line": "F4",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": null
 }
 },
@@ -5864,7 +5830,7 @@
 "line": "D3",
 "pk": null,
 "pos": "ld",
-"pp": null
+"pp": "PP2"
 },
 "Jason Dickinson": {
 "gtd": false,
@@ -6034,7 +6000,7 @@
 "line": "D1",
 "pk": null,
 "pos": "ld",
-"pp": "PP2"
+"pp": null
 },
 "Max Jones": {
 "gtd": false,
@@ -10591,7 +10557,7 @@
 "toiMinutes": 51,
 "toiSeconds": 48
 },
-"line": "F3",
+"line": "F4",
 "pk": null,
 "pos": "rw",
 "pp": "PP2"
@@ -10695,7 +10661,7 @@
 "goalieShutouts": 0,
 "goalieWins": 4
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -10831,7 +10797,7 @@
 "toiMinutes": 75,
 "toiSeconds": 40
 },
-"line": "F4",
+"line": "F3",
 "pk": null,
 "pos": "rw",
 "pp": "PP2"
@@ -10969,7 +10935,7 @@
 "goalieShutouts": 0,
 "goalieWins": 2
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -11488,7 +11454,7 @@
 "line": "F3",
 "pk": null,
 "pos": "c",
-"pp": "PP2"
+"pp": null
 },
 "Mika Zibanejad": {
 "gtd": false,
@@ -11658,7 +11624,7 @@
 "line": "F1",
 "pk": null,
 "pos": "lw",
-"pp": null
+"pp": "PP2"
 },
 "Tye Kartye": {
 "gtd": false,
@@ -12482,7 +12448,7 @@
 "line": "D2",
 "pk": "PK1",
 "pos": "ld",
-"pp": "PP2"
+"pp": null
 },
 "Christian Dvorak": {
 "gtd": false,
@@ -12547,9 +12513,9 @@
 "toiMinutes": 55,
 "toiSeconds": 22
 },
-"line": "F4",
+"line": "F2",
 "pk": null,
-"pos": "lw",
+"pos": "rw",
 "pp": "PP2"
 },
 "Dan Vladar": {
@@ -12620,7 +12586,7 @@
 "line": "D4",
 "pk": null,
 "pos": "rd",
-"pp": null
+"pp": "PP2"
 },
 "Denver Barkey": {
 "gtd": false,
@@ -12758,7 +12724,7 @@
 "line": "F3",
 "pk": null,
 "pos": "lw",
-"pp": null
+"pp": "PP1"
 },
 "Nick Seeler": {
 "gtd": false,
@@ -13064,7 +13030,7 @@
 "line": "D1",
 "pk": "PK1",
 "pos": "ld",
-"pp": "PP2"
+"pp": null
 },
 "Trevor Zegras": {
 "gtd": false,
@@ -13132,7 +13098,7 @@
 "line": "F1",
 "pk": "PK2",
 "pos": "lw",
-"pp": "PP1"
+"pp": "PP2"
 }
 },
 "PIT": {
@@ -13439,7 +13405,7 @@
 "toiMinutes": 97,
 "toiSeconds": 49
 },
-"line": "F1",
+"line": "F2",
 "pk": null,
 "pos": "lw",
 "pp": "PP1"
@@ -13747,7 +13713,7 @@
 "toiMinutes": 88,
 "toiSeconds": 2
 },
-"line": "F2",
+"line": "F1",
 "pk": null,
 "pos": "lw",
 "pp": "PP1"
@@ -16738,6 +16704,40 @@
 "pos": "c",
 "pp": null
 },
+"Dakota Mermis": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 1,
+"blocks": 7,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 9,
+"toiMinutes": 137,
+"toiSeconds": 55
+},
+"last5": {
+"assists": 1,
+"blocks": 3,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 6,
+"toiMinutes": 68,
+"toiSeconds": 26
+},
+"line": "D3",
+"pk": null,
+"pos": "rd",
+"pp": null
+},
 "Darren Raddysh": {
 "gtd": false,
 "injury": null,
@@ -16975,40 +16975,6 @@
 "pk": "PK2",
 "pos": "ld",
 "pp": "PP2"
-},
-"Nick Blankenburg": {
-"gtd": true,
-"injury": null,
-"last10": {
-"assists": 1,
-"blocks": 11,
-"gamesPlayed": 10,
-"goals": 1,
-"points": 2,
-"powerplayAssists": 1,
-"powerplayGoals": 0,
-"powerplayPoints": 1,
-"shots": 7,
-"toiMinutes": 134,
-"toiSeconds": 34
-},
-"last5": {
-"assists": 0,
-"blocks": 2,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 5,
-"toiMinutes": 62,
-"toiSeconds": 20
-},
-"line": "D3",
-"pk": null,
-"pos": "rd",
-"pp": null
 },
 "Nick Paul": {
 "gtd": false,
