@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-11-28T23:43:57+00:00",
+"generated_at": "2026-11-28T23:47:18+00:00",
 "goalies": {
 "2026-11-28": {
 "ANA": {
@@ -19582,38 +19582,38 @@
 "pos": "rw",
 "pp": "PP1"
 },
-"Henry Thrun": {
+"Haydn Fleury": {
 "gtd": false,
 "injury": null,
 "last10": {
-"assists": 0,
-"blocks": 14,
+"assists": 3,
+"blocks": 9,
 "gamesPlayed": 10,
 "goals": 0,
-"points": 0,
-"powerplayAssists": 0,
+"points": 3,
+"powerplayAssists": 2,
 "powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 2,
-"toiMinutes": 158,
-"toiSeconds": 56
+"powerplayPoints": 2,
+"shots": 9,
+"toiMinutes": 136,
+"toiSeconds": 2
 },
 "last5": {
-"assists": 0,
-"blocks": 6,
+"assists": 2,
+"blocks": 3,
 "gamesPlayed": 5,
 "goals": 0,
-"points": 0,
-"powerplayAssists": 0,
+"points": 2,
+"powerplayAssists": 2,
 "powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 1,
-"toiMinutes": 76,
-"toiSeconds": 47
+"powerplayPoints": 2,
+"shots": 6,
+"toiMinutes": 56,
+"toiSeconds": 6
 },
 "line": "D3",
 "pk": null,
-"pos": "rd",
+"pos": "ld",
 "pp": null
 },
 "Josh Morrissey": {
@@ -19715,7 +19715,7 @@
 },
 "line": "D3",
 "pk": "PK2",
-"pos": "ld",
+"pos": "rd",
 "pp": null
 },
 "Mark Scheifele": {
@@ -19856,6 +19856,40 @@
 "pos": "g",
 "pp": null
 },
+"Nino Niederreiter": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 0,
+"blocks": 2,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 13,
+"toiMinutes": 109,
+"toiSeconds": 57
+},
+"last5": {
+"assists": 0,
+"blocks": 1,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 4,
+"toiMinutes": 47,
+"toiSeconds": 28
+},
+"line": "F4",
+"pk": null,
+"pos": "rw",
+"pp": null
+},
 "Stuart Skinner": {
 "gtd": false,
 "injury": null,
@@ -19890,40 +19924,6 @@
 "line": "G2",
 "pk": null,
 "pos": "g",
-"pp": null
-},
-"Tyrel Bauer": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 0,
-"blocks": 7,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 3,
-"toiMinutes": 82,
-"toiSeconds": 19
-},
-"last5": {
-"assists": 0,
-"blocks": 2,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 1,
-"toiMinutes": 27,
-"toiSeconds": 18
-},
-"line": "F4",
-"pk": null,
-"pos": "rw",
 "pp": null
 },
 "Viggo Bj\u00f6rck": {
