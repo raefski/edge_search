@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-11-28T15:59:23+00:00",
+"generated_at": "2026-11-28T16:28:40+00:00",
 "goalies": {
 "2026-11-28": {
 "ANA": {
@@ -8,7 +8,7 @@
 },
 "CAR": {
 "goalie": "Pyotr Kochetkov",
-"status": null
+"status": "Confirmed"
 },
 "CGY": {
 "goalie": "Dustin Wolf",
@@ -92,7 +92,7 @@
 },
 "UTA": {
 "goalie": "Sebastian Cossa",
-"status": null
+"status": "Likely"
 },
 "VGK": {
 "goalie": "Adin Hill",
@@ -911,44 +911,10 @@
 "toiMinutes": 77,
 "toiSeconds": 38
 },
-"line": "D3",
+"line": null,
 "pk": "PK1",
-"pos": "rd",
+"pos": null,
 "pp": null
-},
-"David Pastrnak": {
-"gtd": true,
-"injury": null,
-"last10": {
-"assists": 10,
-"blocks": 3,
-"gamesPlayed": 10,
-"goals": 3,
-"points": 13,
-"powerplayAssists": 6,
-"powerplayGoals": 0,
-"powerplayPoints": 6,
-"shots": 38,
-"toiMinutes": 183,
-"toiSeconds": 18
-},
-"last5": {
-"assists": 4,
-"blocks": 1,
-"gamesPlayed": 5,
-"goals": 2,
-"points": 6,
-"powerplayAssists": 3,
-"powerplayGoals": 0,
-"powerplayPoints": 3,
-"shots": 15,
-"toiMinutes": 80,
-"toiSeconds": 40
-},
-"line": "F1",
-"pk": null,
-"pos": "rw",
-"pp": "PP1"
 },
 "Elias Lindholm": {
 "gtd": false,
@@ -1047,7 +1013,7 @@
 "toiMinutes": 103,
 "toiSeconds": 18
 },
-"line": "D1",
+"line": "D3",
 "pk": null,
 "pos": "ld",
 "pp": null
@@ -1084,6 +1050,40 @@
 "line": "F1",
 "pk": null,
 "pos": "lw",
+"pp": "PP1"
+},
+"James Hagens": {
+"gtd": true,
+"injury": null,
+"last10": {
+"assists": 4,
+"blocks": 11,
+"gamesPlayed": 10,
+"goals": 4,
+"points": 8,
+"powerplayAssists": 1,
+"powerplayGoals": 0,
+"powerplayPoints": 1,
+"shots": 23,
+"toiMinutes": 133,
+"toiSeconds": 40
+},
+"last5": {
+"assists": 1,
+"blocks": 3,
+"gamesPlayed": 5,
+"goals": 2,
+"points": 3,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 10,
+"toiMinutes": 71,
+"toiSeconds": 39
+},
+"line": "F2",
+"pk": null,
+"pos": "rw",
 "pp": "PP2"
 },
 "Jeremy Swayman": {
@@ -1122,6 +1122,40 @@
 "pos": "g",
 "pp": null
 },
+"Jonathan Aspirot": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 0,
+"blocks": 15,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 10,
+"toiMinutes": 158,
+"toiSeconds": 45
+},
+"last5": {
+"assists": 0,
+"blocks": 10,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 8,
+"toiMinutes": 78,
+"toiSeconds": 15
+},
+"line": "D1",
+"pk": null,
+"pos": "ld",
+"pp": null
+},
 "Marat Khusnutdinov": {
 "gtd": false,
 "injury": null,
@@ -1151,9 +1185,9 @@
 "toiMinutes": 70,
 "toiSeconds": 45
 },
-"line": "F2",
+"line": "F3",
 "pk": "PK1",
-"pos": "rw",
+"pos": "lw",
 "pp": null
 },
 "Mark Kastelic": {
@@ -1221,7 +1255,7 @@
 },
 "line": "D3",
 "pk": null,
-"pos": "ld",
+"pos": "rd",
 "pp": "PP2"
 },
 "Matthew Poitras": {
@@ -1323,9 +1357,9 @@
 "toiMinutes": 88,
 "toiSeconds": 24
 },
-"line": "F3",
+"line": "F1",
 "pk": null,
-"pos": "lw",
+"pos": "rw",
 "pp": "PP1"
 },
 "Nikita Zadorov": {
@@ -4729,7 +4763,7 @@
 "toiMinutes": 85,
 "toiSeconds": 25
 },
-"line": "F1",
+"line": "F2",
 "pk": null,
 "pos": "c",
 "pp": "PP1"
@@ -4899,7 +4933,7 @@
 "toiMinutes": 99,
 "toiSeconds": 3
 },
-"line": "F2",
+"line": "F1",
 "pk": null,
 "pos": "c",
 "pp": "PP1"
@@ -6312,42 +6346,6 @@
 "pos": "rd",
 "pp": "PP2"
 },
-"Akira Schmid": {
-"gtd": false,
-"injury": null,
-"last10": {
-"gamesPlayed": 10,
-"goalieGoalsAgainst": 28,
-"goalieGoalsAgainstAvg": "2.89",
-"goalieLosses": 3,
-"goalieMinutes": 580,
-"goalieOvertimeLosses": 1,
-"goalieSavePercentage": "0.887",
-"goalieSaves": 219,
-"goalieSeconds": 2,
-"goalieShotsAgainst": 247,
-"goalieShutouts": 0,
-"goalieWins": 6
-},
-"last5": {
-"gamesPlayed": 5,
-"goalieGoalsAgainst": 13,
-"goalieGoalsAgainstAvg": "2.58",
-"goalieLosses": 1,
-"goalieMinutes": 301,
-"goalieOvertimeLosses": 1,
-"goalieSavePercentage": "0.9",
-"goalieSaves": 117,
-"goalieSeconds": 55,
-"goalieShotsAgainst": 130,
-"goalieShutouts": 0,
-"goalieWins": 3
-},
-"line": "G1",
-"pk": null,
-"pos": "g",
-"pp": null
-},
 "Aleksander Barkov": {
 "gtd": false,
 "injury": null,
@@ -6416,6 +6414,40 @@
 "pos": "c",
 "pp": "PP2"
 },
+"Bokondji Imama": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 0,
+"blocks": 4,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 7,
+"toiMinutes": 82,
+"toiSeconds": 55
+},
+"last5": {
+"assists": 0,
+"blocks": 1,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 4,
+"toiMinutes": 45,
+"toiSeconds": 11
+},
+"line": "F4",
+"pk": null,
+"pos": "lw",
+"pp": null
+},
 "Brad Marchand": {
 "gtd": false,
 "injury": null,
@@ -6448,7 +6480,7 @@
 "line": "F3",
 "pk": null,
 "pos": "rw",
-"pp": "PP2"
+"pp": null
 },
 "Brady Tkachuk": {
 "gtd": false,
@@ -6584,41 +6616,7 @@
 "line": "F3",
 "pk": "PK1",
 "pos": "lw",
-"pp": null
-},
-"Garnet Hathaway": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 0,
-"blocks": 8,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 3,
-"toiMinutes": 99,
-"toiSeconds": 2
-},
-"last5": {
-"assists": 0,
-"blocks": 4,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 1,
-"toiMinutes": 43,
-"toiSeconds": 51
-},
-"line": "F4",
-"pk": null,
-"pos": "lw",
-"pp": null
+"pp": "PP2"
 },
 "Gustav Forsling": {
 "gtd": false,
@@ -9257,7 +9255,7 @@
 "goalieShutouts": 0,
 "goalieWins": 3
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -9395,7 +9393,7 @@
 "goalieShutouts": 0,
 "goalieWins": 2
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -12036,7 +12034,7 @@
 "line": "D2",
 "pk": "PK2",
 "pos": "rd",
-"pp": null
+"pp": "PP2"
 },
 "Linus Ullmark": {
 "gtd": false,
@@ -12242,7 +12240,7 @@
 "line": "F3",
 "pk": "PK1",
 "pos": "c",
-"pp": "PP2"
+"pp": null
 },
 "Samuel Ersson": {
 "gtd": false,
@@ -14540,7 +14538,7 @@
 "toiSeconds": 16
 },
 "line": "F1",
-"pk": null,
+"pk": "PK2",
 "pos": "rw",
 "pp": "PP2"
 },
@@ -14916,7 +14914,7 @@
 "toiSeconds": 30
 },
 "line": "D1",
-"pk": "PK1",
+"pk": "PK2",
 "pos": "rd",
 "pp": null
 },
@@ -14984,7 +14982,7 @@
 "toiSeconds": 6
 },
 "line": "D2",
-"pk": "PK2",
+"pk": "PK1",
 "pos": "ld",
 "pp": null
 },
@@ -15052,7 +15050,7 @@
 "toiSeconds": 32
 },
 "line": "F3",
-"pk": "PK2",
+"pk": "PK1",
 "pos": "c",
 "pp": null
 },
@@ -15088,7 +15086,7 @@
 "line": "F2",
 "pk": null,
 "pos": "rw",
-"pp": "PP2"
+"pp": "PP1"
 },
 "Will Smith": {
 "gtd": false,
@@ -15122,7 +15120,7 @@
 "line": "F3",
 "pk": null,
 "pos": "rw",
-"pp": "PP1"
+"pp": "PP2"
 },
 "Yaroslav Askarov": {
 "gtd": false,
@@ -15190,7 +15188,7 @@
 "toiSeconds": 40
 },
 "line": "F4",
-"pk": "PK1",
+"pk": null,
 "pos": "c",
 "pp": null
 }
@@ -17317,7 +17315,7 @@
 "toiMinutes": 103,
 "toiSeconds": 57
 },
-"line": "D1",
+"line": "D2",
 "pk": "PK2",
 "pos": "rd",
 "pp": null
@@ -17521,9 +17519,9 @@
 "toiMinutes": 24,
 "toiSeconds": 31
 },
-"line": "D3",
+"line": "D1",
 "pk": null,
-"pos": "ld",
+"pos": "rd",
 "pp": null
 },
 "Jack McBain": {
@@ -17795,10 +17793,10 @@
 "toiMinutes": 113,
 "toiSeconds": 30
 },
-"line": "D2",
+"line": "D3",
 "pk": "PK1",
-"pos": "rd",
-"pp": "PP2"
+"pos": "ld",
+"pp": null
 },
 "Mikhail Sergachev": {
 "gtd": false,
@@ -17936,7 +17934,7 @@
 "line": "D3",
 "pk": null,
 "pos": "rd",
-"pp": null
+"pp": "PP2"
 }
 },
 "VAN": {
@@ -18726,7 +18724,7 @@
 "toiSeconds": 55
 },
 "line": "D1",
-"pk": "PK2",
+"pk": "PK1",
 "pos": "ld",
 "pp": null
 },
@@ -19136,7 +19134,7 @@
 "toiSeconds": 26
 },
 "line": "D2",
-"pk": "PK1",
+"pk": "PK2",
 "pos": "rd",
 "pp": "PP2"
 },
@@ -20062,7 +20060,7 @@
 "toiSeconds": 54
 },
 "line": "F2",
-"pk": "PK1",
+"pk": "PK2",
 "pos": "rw",
 "pp": "PP2"
 },
@@ -20404,7 +20402,7 @@
 "toiSeconds": 37
 },
 "line": "F4",
-"pk": "PK2",
+"pk": null,
 "pos": "rw",
 "pp": "PP1"
 },
@@ -20644,7 +20642,7 @@
 "toiSeconds": 59
 },
 "line": "F1",
-"pk": null,
+"pk": "PK1",
 "pos": "rw",
 "pp": "PP1"
 },
