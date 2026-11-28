@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-11-28T15:58:35+00:00",
+"generated_at": "2026-11-28T15:59:23+00:00",
 "goalies": {
 "2026-11-28": {
 "ANA": {
@@ -917,7 +917,7 @@
 "pp": null
 },
 "David Pastrnak": {
-"gtd": false,
+"gtd": true,
 "injury": null,
 "last10": {
 "assists": 10,
@@ -980,7 +980,7 @@
 "toiSeconds": 42
 },
 "line": "F2",
-"pk": null,
+"pk": "PK1",
 "pos": "c",
 "pp": "PP1"
 },
@@ -1014,7 +1014,7 @@
 "toiSeconds": 51
 },
 "line": "F3",
-"pk": "PK2",
+"pk": null,
 "pos": "c",
 "pp": "PP2"
 },
@@ -1152,7 +1152,7 @@
 "toiSeconds": 45
 },
 "line": "F2",
-"pk": "PK2",
+"pk": "PK1",
 "pos": "rw",
 "pp": null
 },
@@ -1186,7 +1186,7 @@
 "toiSeconds": 6
 },
 "line": "F4",
-"pk": "PK1",
+"pk": null,
 "pos": "rw",
 "pp": null
 },
@@ -1392,7 +1392,7 @@
 "toiSeconds": 40
 },
 "line": "F1",
-"pk": "PK1",
+"pk": null,
 "pos": "c",
 "pp": "PP1"
 },
@@ -1426,7 +1426,7 @@
 "toiSeconds": 26
 },
 "line": "F4",
-"pk": null,
+"pk": "PK2",
 "pos": "c",
 "pp": null
 },
@@ -1460,7 +1460,7 @@
 "toiSeconds": 43
 },
 "line": "F4",
-"pk": null,
+"pk": "PK2",
 "pos": "lw",
 "pp": null
 },
