@@ -139,6 +139,98 @@ to each contest's top-1% line. Drop it if the like-for-like swaps lose over ~15 
 swaps. The analysis scripts were scratch (not in the repo); the numbers are as run on
 2026-11-28.
 
+## Top 1%: the ruler and three tests from the 11/28 list (2026-11-28)
+
+Items 2-4 of the same list (item 1 is the LATE SWAP alert above). Every replay below is
+the faithful production replay (`dfs_strategy_doe.NBA`: the model alone before 11/9, the
+LODO props blend + shrink after), scored on DK points against the real exported fields.
+Except for the two repo pieces named here, the scripts were scratch; numbers are as run.
+
+**The ruler (item 3), in the repo.** `scripts/dfs_strategy_doe.py` (`ruler_z`,
+`pi_top1`, `ruler_table`; `report` prints it for every GPP arm). A top-1% finish is
+1-in-100, so counting them can't separate two builds in a season. The ruler places each
+lineup in the slate's pooled GPP field (every live entry in every exported GPP contest
+on the draft group) as a probit z of its percentile; top 1% means z > 2.326. A normal
+fit over (date × seed) gives the top-1% rate, with a date bootstrap for the range.
+- **Validated where finishes can be counted.** On Adam's 61 entries, the predicted top-10%
+  rate is .109 against .115 seen, and the top-50% rate .579 against .574.
+- **Spread matters.** About 2 sd short of the line, adding 0.1 to the sd of z is worth about
+  2.4× adding 0.1 to its mean.
+
+| who (GPP) | lineups / dates | z mean / sd | top 1% (ruler) | ROI |
+|---|---|---|---|---|
+| Adam, distinct lineups, 10/20-11/27 | 42 / 30 | +0.13 / 0.85 | 0.47% [0.07, 1.23] | |
+| production replay, all dates | 400 / 30 | +0.24 / 0.92 | 1.13% | +11% |
+| production replay, since 11/9 | 160 / 13 | +0.66 / 0.82 | 2.19% | +83% |
+
+On the same 16 boards since 11/9, Adam's real entries trail the replay by −0.40 z
+[−0.69, −0.11]. Since 11/13 they are level: −0.07 [−0.38, +0.23] over 9 dates.
+
+Re-judged with the ruler:
+- **The 11/17 EV-vs-field pick is still null:** +0.15 [−1.13, +2.15] over 43 contests /
+  24 dates.
+- **The 26 DOE GPP arms** (11/20 rows, backdated blend, 25 dates × 5 seeds): none beats
+  base. The contrarian arms widen z and read +0.5 to +1.5, with ranges crossing 0. The
+  chalk arms are significantly lower: own −5 at p70/p99, and p99 alone.
+
+**The barbell (item 4): dead as a rule.** The test used 12 arms: exactly k long shots
+(projected own < 10%) for k = 0-3, locking the best 1-2 by P(6x)/own or by P(6x), and
+the DOE's contrarian arms. It covered 40 boards / 30 dates × 10 seeds, with one sim per
+board and seed shared by every arm. Our projected own is right where this needs it:
+players we put under 10% finish under 10% in GPPs 79-98% of the time.
+- **Production already holds about one long shot:** 1.06 players under 10% field
+  ownership per lineup.
+- **Forcing none hurts:** top 1% −0.90 [−1.93, −0.15], ROI −52% [−109, −12].
+- **Forcing two or three costs points and adds no top-1%:** two long shots, ROI −43%
+  [−82, −11].
+- **Big slates:** on 4+ game slates (21 dates), every forced arm trails production.
+- **Since 11/9:** every forced arm trails too (two long shots −1.89 [−4.48, −0.22]). The
+  leave-one-date-out pick of k is production on 13 of 13 dates.
+- **The one lead:** on 2-3 game slates (15 dates), locking the best P(6x)/own long shot
+  read +1.15 [−1.19, +5.33]. Three nights carry it.
+
+**Pull the goalie (item 2): dead.**
+- **Data:** cached ESPN play-by-play matches the box score's DK points exactly for 97% of
+  6,268 player-games, which gives every player's points at the swap moment.
+- **The line target:** every field entry is simulated with our draws, so the top-1% line
+  moves when the leaders' late players boom. The simulated line's median runs +2 vs the
+  real one, and the real line lands at its 45th-51st percentile on average (50th =
+  calibrated).
+- **The test:** re-pick the not-yet-started players to maximise P(beat the line), against
+  re-picking them for mean.
+
+| lineups | decision | changed | pts | $ / $1 | better / worse |
+|---|---|---|---|---|---|
+| production replay, 260 / 25 dates | first late wave (60+ min after first tip) | 79 | −0.9 [−2.7, +0.7] | −0.10 | 36 / 43 |
+| production replay, 260 / 25 dates | last wave | 87 | −2.1 [−4.5, +0.2] | −0.12 | 32 / 55 |
+| Adam's entries, 26 / 23 dates | first / last wave | 10 / 10 | −4.8 / −3.2 | −0.26 / −0.22 | 3/7, 4/6 |
+
+The model promised a small gain in P(top 1%), and the swaps lost. Picking late players by
+modelled tail selects on model error.
+
+**The simulated top-1% pick: a lead, judged forward.** `scripts/nba_top1_pick_lab.py`.
+This tests item 3's objective directly. For each real GPP contest it enters the `hoops()`
+frontier candidate with the best simulated P(top 1%) (`edge.dfs_leverage.contest_ev`),
+over 40 boards × 5 seeds.
+- **All dates:** null, −0.11 [−0.93, +0.96], at −4.5 pts.
+- **Before 11/9:** −0.31.
+- **Since 11/9 (13 dates):** 1.98% → **4.43% (+2.45 [−0.02, +5.64])**, $ +0.12 [−0.48,
+  +0.90], −5.5 pts, better on 6 dates, worse on 6, level on 1.
+- **What drives it:** the gain is spread, not average: the sd of z goes .78 → 1.06, and
+  top-5% finishes seen go 9 → 11.
+- **The caveat:** I chose the era split after looking.
+
+Judge it on nights after 11/28 (`--since 2026-11-29`): ship it at ~15 GPP dates if the
+difference stays above 0 with dollars not behind; drop it if negative.
+
+**Calibration warning.** `contest_ev`'s simulated P(top 1%) for our lineups runs 4-9× too
+high: 13.8% modelled vs 1.5% on the ruler over all dates, and 7.4% vs 2.0% since 11/9. The
+simulated field (ownership draws under the cap) is softer than the real one, so read the
+candidates' ranking, never the number. At the swap moment, the sim also expected our
+lineups to score 30 more points than they did before 11/9 (3.5 since). The NFL page, MLB
+app and MMA page print a P(top 1%) from the same kind of field sim; it is unmeasured
+there.
+
 ## Measured (held out on 2025-26, fit on 2024-25)
 
 - **Points**: 7.65 DK pts mean |error|, corr 0.765 (29,311 player-games) vs last-10 average 7.88 / 0.743, season average 8.19 / 0.725. With the minutes he actually played: 4.54 / 0.909 → **minutes are most of the error**.

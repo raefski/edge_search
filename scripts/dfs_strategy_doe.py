@@ -247,6 +247,87 @@ def contest_meta(sport: str) -> dict:
     return out
 
 
+# ---- the top-1% ruler (2026-11-28) ------------------------------------------------------
+# A top-1% finish is a 1-in-100 event, so counting them cannot separate two constructions
+# in a season: Adam's NBA GPP entries had 0 in 61 (10/20-11/27), and $ ROI is carried by the
+# same few deep finishes. The ruler places EVERY lineup in the slate's whole GPP field --
+# every live entry of every exported GPP contest on the draft group, pooled (the big
+# contests dominate: the field Adam mostly plays) -- on a probit scale, z = Phi^-1 of its
+# mid-rank percentile, so top 1% <=> z > 2.326. A normal fit of z over (date x seed) turns
+# every lineup into evidence about the top-1% rate, and it shows WHY a construction gets
+# there: at ~2 sd short of the line, +0.1 in the spread of z is worth ~2.4x +0.1 in its mean.
+# Checked 11/28 where hits are common enough to count: Adam's 61 entries (30 dates), mean
+# z +0.18 / sd 0.89, top 10% fit .109 vs actual .115, top 50% .579 vs .574, top-1% fit 0.8%
+# (vs 0 seen); the 26 GPP arms of the 11/20 rows, top 10% fit vs actual within ~.04 each.
+# Dates are the unit (bootstrap), never contests: entries in one slate share one outcome.
+Z_TOP1 = 2.3263478740408408          # Phi^-1(0.99)
+_GPP_FIELD: dict = {}
+
+
+def gpp_field(sport: str = "nba") -> dict:
+    """{draft group: every live GPP entry's points, sorted ascending} (contests.db, pooled)."""
+    if sport not in _GPP_FIELD:
+        c = sqlite3.connect(ROOT / "data" / "contests.db")
+        acc = defaultdict(list)
+        for dg, pts in c.execute("select k.draft_group, e.points from entry e join contest k using(contest_id) "
+                                 "where k.sport=? and k.type='gpp' and e.points is not null", (sport.upper(),)):
+            acc[dg].append(pts)
+        _GPP_FIELD[sport] = {dg: np.sort(np.array(v, dtype=float)) for dg, v in acc.items()}
+    return _GPP_FIELD[sport]
+
+
+def ruler_z(field: np.ndarray, x: float) -> float:
+    """Probit of x's mid-rank percentile in the pooled field ((below + ties/2 + 1/2) / (n + 1))."""
+    from statistics import NormalDist
+    lo, hi = np.searchsorted(field, x, "left"), np.searchsorted(field, x, "right")
+    return NormalDist().inv_cdf((lo + 0.5 * (hi - lo) + 0.5) / (len(field) + 1))
+
+
+def pi_top1(zs) -> float:
+    """Top-1% rate implied by a normal fit of the ruler's z values."""
+    from statistics import NormalDist
+    z = np.asarray(zs, float)
+    if len(z) < 3 or z.std(ddof=1) <= 0:
+        return float("nan")
+    return 1.0 - NormalDist().cdf((Z_TOP1 - z.mean()) / z.std(ddof=1))
+
+
+def ruler_table(rows, sport: str, n_boot: int = 2000) -> list[dict]:
+    """Per GPP arm: mean / sd of z, the fitted top-1% rate (90% range over dates) and its
+    paired difference from `base`. One z per (date, board, seed): the contests on a board
+    share the lineup and the field."""
+    fields = gpp_field(sport)
+    z = defaultdict(dict)
+    for r in rows:
+        if r["mode"] == "gpp" and r["gid"] in fields:
+            z[r["arm"]][(r["date"], r["gid"], r["seed"])] = ruler_z(fields[r["gid"]], r["points"])
+    if "base" not in z:
+        return []
+    rng = np.random.default_rng(0)
+    out = []
+    for arm, zz in z.items():
+        keys = [k for k in zz if k in z["base"]]
+        by = defaultdict(list)
+        for k in keys:
+            by[k[0]].append(k)
+        dates = sorted(by)
+
+        def stat(pick):
+            kk = [k for d in pick for k in by[d]]
+            a = pi_top1([zz[k] for k in kk])
+            return a, a - pi_top1([z["base"][k] for k in kk])
+        est = stat(dates)
+        bs = np.array([stat([dates[i] for i in rng.integers(0, len(dates), len(dates))]) for _ in range(n_boot)])
+        v = np.array([zz[k] for k in keys])
+        out.append({"arm": arm, "n": len(v), "dates": len(dates), "z_mean": float(v.mean()),
+                    "z_sd": float(v.std(ddof=1)), "top1": est[0], "lo": float(np.nanpercentile(bs[:, 0], 5)),
+                    "hi": float(np.nanpercentile(bs[:, 0], 95)), "diff": est[1],
+                    "dlo": float(np.nanpercentile(bs[:, 1], 5)), "dhi": float(np.nanpercentile(bs[:, 1], 95)),
+                    "top10_seen": float(np.mean(v > 1.2815515655446004)), "top1_seen": int((v > Z_TOP1).sum())})
+    out.sort(key=lambda t: -t["top1"])
+    return out
+
+
 # ---- analysis -------------------------------------------------------------------------
 def _boot(by_date: dict, n=4000, seed=0) -> tuple:
     """(mean, lo, hi) of the per-contest mean, resampling DATES (90%)."""
@@ -320,6 +401,18 @@ def report(sport: str) -> dict:
             print(f"  {d['dim']:8s} {d['bucket']:14s} n={d['n']:3d} c / {d['dates']:2d} d  base {d['roi']:+7.1%} "
                   f"[{d['lo']:+7.1%},{d['hi']:+7.1%}]  best-arm {d['best_arm']} {d['best_roi']:+.1%}")
         summary["modes"][mode] = {"contests": len(base), "dates": n_dates, "arms": table, "lodo": lodo, "dims": dims}
+        if mode == "gpp":
+            rt = ruler_table(rows, sport)
+            print("\ntop-1% ruler (each lineup's probit percentile in the slate's pooled GPP field; "
+                  "normal-fit top-1% rate, 90% range over dates):")
+            print(f"{'arm':22s} {'z mean':>7s} {'z sd':>5s} {'top 1%':>7s} {'range':>15s}  {'vs base':>7s} {'range':>17s}"
+                  "  top10 seen  top1 seen")
+            for t in rt:
+                flag = " *" if t["dlo"] > 0 else (" -" if t["dhi"] < 0 else "")
+                print(f"{t['arm']:22s} {t['z_mean']:+7.2f} {t['z_sd']:5.2f} {t['top1']:7.2%} [{t['lo']:5.2%},{t['hi']:5.2%}]  "
+                      f"{t['diff']:+7.2%} [{t['dlo']:+6.2%},{t['dhi']:+6.2%}]  {t['top10_seen']:9.3f}  "
+                      f"{t['top1_seen']:3d}/{t['n']}{flag}")
+            summary["modes"][mode]["ruler"] = rt
     (OUT / f"summary_{sport}.json").write_text(json.dumps(summary, indent=1, default=str))
     return summary
 

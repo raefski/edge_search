@@ -239,6 +239,7 @@ RULES: list[tuple[str, str]] = [
     (r"^buzz_(?!fit)|^tout_|^pickem_pool|^pickem_session|^dfs_entry_history", "ingest"),
     (r"^dfs_props_roi$|^dfs_transfer$", "evaluate"),  # props-vs-ROI study; cross-sport lesson ledger the scout reads
     (r"^dfs_strategy_doe$", "evaluate"),  # construction arms scored in DK dollars vs the real fields
+    (r"^nba_top1_pick_lab$", "evaluate"),  # NBA GPP pick by simulated P(top 1%), judged forward (11/28 lead)
     (r"(publish|mirror_app)", "publish"),
     (r"(calibration|backtest|_fit\b|_fit_|fit$|grade|_eval|validate|replay|measure|"
      r"compare|parity|sweep|accuracy|trust|meta|contest_db|contest_stats|transferability|plot|"

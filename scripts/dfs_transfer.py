@@ -607,6 +607,26 @@ GRAVEYARD = [
                  "(13 + 53 of 383 players); actual ~ 0.87 board + 0.10 RotoWire; field ownership follows our "
                  "value (0.73) as much as RotoWire's (0.50) -- not enough data, nothing to exploit yet",
      "when": "2026-11-28", "retest": "15+ graded GPP slates with outside projections (harness run outside-nba)"},
+    # Items #2-#4 of the same list, tested 11/28 on the faithful lineup replay and scored by the
+    # top-1% ruler (dfs_strategy_doe.ruler_table) and DK dollars. Scratch scripts; numbers as run.
+    {"idea": "barbell GPP build: force exactly k long shots (projected own < 10%) beside a chalk core, "
+             "or lock the best long shot by P(6x) / ownership (Taleb)", "sports": "nba",
+     "evidence": "40 GPP boards / 30 dates x 10 seeds, one sim per board+seed for every arm: production "
+                 "already holds ~1 sub-10% player (1.06 by field own) at ruler top-1% 1.13%, ROI +11%. "
+                 "Forcing 0 is worse (top-1% -0.90 [-1.93,-0.15], ROI -52% [-109,-12]); 1 = same; 2-3 lower "
+                 "points with no top-1% gain (bar2 ROI -43% [-82,-11]); LODO pick of k ROI -5%. On 4+ game "
+                 "slates (21 dates) every forced arm trails production. Only lead: on 2-3 game slates "
+                 "(15 dates) locking the best ratio long shot read +1.15 top-1% [-1.19,+5.33], carried by 3 nights",
+     "when": "2026-11-28", "retest": "15+ more 2-3 game GPP slates, for the small-slate lock-one lead only"},
+    {"idea": "pull the goalie at late swap (Asness & Brown): when behind, re-pick the not-yet-started players "
+             "for P(beat the top-1% line), not their mean", "sports": "nba",
+     "evidence": "ESPN play-by-play (DK pts exact for 97% of 6,268 player-games) gives every player's points at "
+                 "the swap moment; every field entry simulated with our draws, so the line moves with the "
+                 "leaders' late players (median line +2 vs real, PIT .45-.51). vs re-picking for mean: production "
+                 "replay 260 lineups / 25 dates, first late wave -0.9 pts [-2.7,+0.7], -$0.10/$1, 36 better / 43 "
+                 "worse; last wave -2.1 [-4.5,+0.2], 32/55; Adam's 26 entries -3.2 to -4.8 (10 changed). The "
+                 "model promised +0.2 pts of P(top 1%) and lost: picking late players by modelled tail selects "
+                 "on model error", "when": "2026-11-28", "retest": "-"},
 ]
 
 
