@@ -231,6 +231,37 @@ lineups to score 30 more points than they did before 11/9 (3.5 since). The NFL p
 app and MMA page print a P(top 1%) from the same kind of field sim; it is unmeasured
 there.
 
+**Why NFL works and NBA doesn't (2026-11-29), on the same yardsticks.**
+
+| GPP | NFL | NBA |
+|---|---|---|
+| Adam's lineups on the ruler (z vs the pooled field) | +0.72 [+0.41, +1.03], 16 dates | +0.13 [−0.10, +0.34], 30 dates |
+| Adam's mean finish percentile | .73 (42 contests) | .51 (59) |
+| player DK points explained by salary alone (R²) | .29 | .54 |
+| what our projection adds beyond salary | +.075 | +.029 (+.038 since 11/9) |
+| field lineups that are exact duplicates | 6% | 18% |
+
+NBA prices already hold most of what we know, so the optimizer's NBA "value" was mostly
+projection error. Since 11/9, the replay of production's NBA build sits at z +0.66 (13
+dates), near NFL's level. NFL's profits come from overlays and from formats that pay the
+top ~30% (Triple Ups, small GPPs); filled NFL GPPs with no overlay made +4%. Those small
+NFL fields are not soft: by held-out skill they are the toughest fields (Triple Ups .538
+vs .518 in big fields). NFL wins because Adam's NFL lineups beat the field.
+
+**Predator mapping (item 7): not a rule.** Each entrant's skill is a shrunk mean finish
+percentile, measured on OTHER dates.
+- **Fields matter:** the same player finishes ~2.4 pct points lower per +1 sd of field
+  strength (NBA GPP, 13,944 entrant-contests, entrant fixed effects, significant).
+- **But Adam's NBA GPPs barely differ:** the sd of field strength across them is .008.
+- **Where sharks sit:** the top-2% regulars are in the small fields (5.4% of entries at
+  ≤100 vs 1.3% at 1000+).
+- **Dollars:** the weakest-field third (big, top-heavy GPPs) lost the most: replay −45%,
+  Adam −63%.
+- **Same night:** fewest vs most named sharks gave the replay +$0.95 / $1 (better on 9 of 11
+  nights), but Adam's real entries only +$0.32 (5 of 11).
+- **Verdict:** field size confounds it, and there is not enough data; in the graveyard,
+  with a retest at 30+ same-format nights.
+
 ## Measured (held out on 2025-26, fit on 2024-25)
 
 - **Points**: 7.65 DK pts mean |error|, corr 0.765 (29,311 player-games) vs last-10 average 7.88 / 0.743, season average 8.19 / 0.725. With the minutes he actually played: 4.54 / 0.909 → **minutes are most of the error**.

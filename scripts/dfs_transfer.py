@@ -627,6 +627,16 @@ GRAVEYARD = [
                  "worse; last wave -2.1 [-4.5,+0.2], 32/55; Adam's 26 entries -3.2 to -4.8 (10 changed). The "
                  "model promised +0.2 pts of P(top 1%) and lost: picking late players by modelled tail selects "
                  "on model error", "when": "2026-11-28", "retest": "-"},
+    {"idea": "predator mapping: enter the contests where sharks are scarce (field strength from who entered, "
+             "skill measured on OTHER dates)", "sports": "nba,nfl",
+     "evidence": "contests.db, entrant skill = shrunk mean finish pct on other dates. Fields matter: the same "
+                 "player finishes ~2.4 pct points lower per +1 sd field strength (NBA GPP, 13,944 entrant-contests, "
+                 "entrant fixed effects, [-12.0,-3.4] raw); NFL -7.4. But Adam's NBA GPPs barely differ (sd .008); "
+                 "top-2% regulars sit in small fields (<=100: 5.4% of entries vs 1.3% in 1000+; Triple Ups 7%), "
+                 "and the weakest-field third lost most ($ replay -45%, Adam -63%: big top-heavy GPPs). Same night, "
+                 "fewest vs most named sharks: replay +$0.95 (9/11 nights), Adam +$0.32 (5/11) -- mixed, field "
+                 "size confounds it. NFL's profitable small fields / Triple Ups are the TOUGHEST by skill",
+     "when": "2026-11-29", "retest": "30+ nights with 2+ NBA GPPs of the same format (shark count vs $)"},
 ]
 
 
