@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-11-29T15:58:23+00:00",
+"generated_at": "2026-11-29T16:28:35+00:00",
 "goalies": {
 "2026-11-29": {
 "BOS": {
@@ -1543,9 +1543,9 @@
 "toiMinutes": 108,
 "toiSeconds": 36
 },
-"line": "F1",
+"line": "F3",
 "pk": "PK1",
-"pos": "rw",
+"pos": "c",
 "pp": "PP1"
 },
 "Cole Sillinger": {
@@ -1579,7 +1579,7 @@
 },
 "line": "F3",
 "pk": "PK2",
-"pos": "c",
+"pos": "rw",
 "pp": null
 },
 "Damon Severson": {
@@ -1648,6 +1648,40 @@
 "line": "D2",
 "pk": null,
 "pos": "rd",
+"pp": null
+},
+"Dmitri Voronkov": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 2,
+"blocks": 1,
+"gamesPlayed": 10,
+"goals": 1,
+"points": 3,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 5,
+"toiMinutes": 91,
+"toiSeconds": 22
+},
+"last5": {
+"assists": 1,
+"blocks": 1,
+"gamesPlayed": 5,
+"goals": 1,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 2,
+"toiMinutes": 53,
+"toiSeconds": 13
+},
+"line": "F1",
+"pk": null,
+"pos": "rw",
 "pp": null
 },
 "Erik Gudbranson": {
@@ -1781,9 +1815,9 @@
 "toiMinutes": 70,
 "toiSeconds": 19
 },
-"line": "F3",
+"line": "F4",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": null
 },
 "Jake Christiansen": {
@@ -1990,40 +2024,6 @@
 "line": "F4",
 "pk": "PK2",
 "pos": "rw",
-"pp": null
-},
-"Ryan Lomberg": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 0,
-"blocks": 0,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 6,
-"toiMinutes": 66,
-"toiSeconds": 0
-},
-"last5": {
-"assists": 0,
-"blocks": 0,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 2,
-"toiMinutes": 30,
-"toiSeconds": 15
-},
-"line": "F4",
-"pk": null,
-"pos": "lw",
 "pp": null
 },
 "Sean Monahan": {
