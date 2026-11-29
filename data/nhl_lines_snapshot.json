@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-11-29T15:29:25+00:00",
+"generated_at": "2026-11-29T15:58:23+00:00",
 "goalies": {
 "2026-11-29": {
 "BOS": {
@@ -45,7 +45,7 @@
 "status": null
 },
 "OTT": {
-"goalie": "Samuel Ersson",
+"goalie": "Linus Ullmark",
 "status": null
 },
 "PHI": {
@@ -57,7 +57,7 @@
 "status": null
 },
 "TOR": {
-"goalie": "Sergei Bobrovsky",
+"goalie": "Anthony Stolarz",
 "status": null
 },
 "UTA": {
@@ -5565,9 +5565,9 @@
 "toiMinutes": 46,
 "toiSeconds": 6
 },
-"line": "F4",
+"line": "F2",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": "PP2"
 },
 "Artem Zub": {
@@ -5738,6 +5738,40 @@
 "line": "F1",
 "pk": null,
 "pos": "lw",
+"pp": "PP2"
+},
+"Hayden Hodgson": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 1,
+"blocks": 2,
+"gamesPlayed": 10,
+"goals": 1,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 3,
+"toiMinutes": 50,
+"toiSeconds": 58
+},
+"last5": {
+"assists": 1,
+"blocks": 1,
+"gamesPlayed": 5,
+"goals": 1,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 1,
+"toiMinutes": 25,
+"toiSeconds": 52
+},
+"line": "F4",
+"pk": null,
+"pos": "rw",
 "pp": null
 },
 "Jake Sanderson": {
@@ -5806,7 +5840,7 @@
 "line": "D2",
 "pk": "PK2",
 "pos": "rd",
-"pp": "PP2"
+"pp": null
 },
 "Linus Ullmark": {
 "gtd": false,
@@ -5839,7 +5873,7 @@
 "goalieShutouts": 0,
 "goalieWins": 4
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -5946,40 +5980,6 @@
 "pos": "rd",
 "pp": null
 },
-"Philip Tomasino": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 2,
-"blocks": 2,
-"gamesPlayed": 10,
-"goals": 2,
-"points": 4,
-"powerplayAssists": 1,
-"powerplayGoals": 0,
-"powerplayPoints": 1,
-"shots": 9,
-"toiMinutes": 93,
-"toiSeconds": 7
-},
-"last5": {
-"assists": 1,
-"blocks": 1,
-"gamesPlayed": 5,
-"goals": 2,
-"points": 3,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 5,
-"toiMinutes": 42,
-"toiSeconds": 4
-},
-"line": "F2",
-"pk": null,
-"pos": "lw",
-"pp": null
-},
 "Ridly Greig": {
 "gtd": false,
 "injury": null,
@@ -6045,7 +6045,7 @@
 "goalieShutouts": 0,
 "goalieWins": 2
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -6254,7 +6254,7 @@
 "line": "D2",
 "pk": "PK1",
 "pos": "ld",
-"pp": null
+"pp": "PP2"
 },
 "Christian Dvorak": {
 "gtd": false,
@@ -6288,7 +6288,7 @@
 "line": "F1",
 "pk": "PK2",
 "pos": "c",
-"pp": "PP2"
+"pp": "PP1"
 },
 "Cole Knuble": {
 "gtd": false,
@@ -6392,7 +6392,7 @@
 "line": "F2",
 "pk": null,
 "pos": "c",
-"pp": "PP1"
+"pp": "PP2"
 },
 "Jamie Drysdale": {
 "gtd": false,
@@ -6666,7 +6666,7 @@
 "line": "F3",
 "pk": null,
 "pos": "lw",
-"pp": "PP1"
+"pp": "PP2"
 },
 "Rasmus Ristolainen": {
 "gtd": false,
@@ -6802,7 +6802,7 @@
 "line": "F1",
 "pk": null,
 "pos": "rw",
-"pp": "PP2"
+"pp": "PP1"
 },
 "Travis Sanheim": {
 "gtd": false,
@@ -6904,7 +6904,7 @@
 "line": "F1",
 "pk": "PK2",
 "pos": "lw",
-"pp": "PP2"
+"pp": "PP1"
 }
 },
 "PIT": {
@@ -7010,7 +7010,7 @@
 "line": "F1",
 "pk": null,
 "pos": "rw",
-"pp": "PP2"
+"pp": null
 },
 "Ben Kindel": {
 "gtd": false,
@@ -7282,7 +7282,7 @@
 "line": "F2",
 "pk": null,
 "pos": "rw",
-"pp": null
+"pp": "PP2"
 },
 "Kaedan Korczak": {
 "gtd": false,
