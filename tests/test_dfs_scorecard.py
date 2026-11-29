@@ -71,3 +71,35 @@ def test_players_and_three_zoom_levels(capsys):
     sc.show_player(card, "NCAAF", "jeremiyah love")   # suffix and case do not matter
     out = capsys.readouterr().out
     assert "NCAAF" in out and "Jeremiyah Love Jr. (NCAAF RB, ND): 6 slates" in out
+
+
+def test_finish_percentile_bands_and_a_random_entry_in_the_same_contests():
+    # a win in a 20-entry field is the 100th percentile (counts as 99th+), but a random entry wins 1 in 20
+    small = [entry("2026-07-01", "NBA", "gpp", 1, 5, 1, field=20, beat=1.0)]
+    s, bands = sc.finish_stats(small)
+    assert s["median"] == 100.0 and s["top1"] == 1.0 and s["top1_exp"] == 0.05
+    # brute force the random baseline: every place equally likely, finish = 1 - (place - 1) / (n - 1)
+    for n in (2, 20, 99, 100, 101, 178, 1189):
+        for (a, b, _) in sc.FIN_BANDS:
+            want = sum(1 for p in range(1, n + 1) if (1 - (p - 1) / (n - 1)) >= a - 1e-12
+                       and (b is None or (1 - (p - 1) / (n - 1)) < b - 1e-12)) / n
+            got = (sc.places_at_or_above(a, n) - (0 if b is None else sc.places_at_or_above(b, n))) / n
+            assert abs(got - want) < 1e-12, (n, a, b)
+    # shares add to 1 and so do the random baselines; median / mean in percentile points
+    rows = [entry(f"2026-07-0{d}", "NBA", "gpp", 1, 0, d, field=1000, beat=bt)
+            for d, bt in enumerate((0.995, 0.92, 0.6, 0.4, 0.1), 1)]
+    s, bands = sc.finish_stats(rows)
+    assert abs(sum(b["share"] for b in bands) - 1) < 1e-9 and abs(sum(b["exp"] for b in bands) - 1) < 1e-3
+    assert (s["median"], s["mean"], s["top10"], s["under50"]) == (60.0, 60.3, 0.4, 0.4)
+    assert s["slates"] == 5 and s["enough_data"] is True and sc.ordinal(s["mean"]) == "60th"
+    assert [sc.ordinal(v) for v in (1, 2, 3, 11, 12, 13, 21, 62.5, 100)] == \
+        ["1st", "2nd", "3rd", "11th", "12th", "13th", "21st", "63rd", "100th"]
+
+
+def test_finish_table_keeps_cash_and_gpp_apart():
+    entries = [entry(f"2026-07-0{d}", "NFL", t, 5, 0, d * 10 + i, beat=0.2 * d - 0.1)
+               for d in range(1, 6) for i, t in enumerate(("cash", "gpp"))]
+    card = sc.scorecard(entries, [], [dict(sport="NFL", slate="1", date="2026-07-01", name="QB", pos="QB",
+                                           proj=10.0, actual=11.0)])
+    assert {r["type"] for r in card["finish"]} == {"cash", "gpp"}
+    assert len(card["finish_bands"]) == len(card["finish"]) * len(sc.FIN_BANDS)

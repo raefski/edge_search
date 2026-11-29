@@ -18,11 +18,14 @@ python3 scripts/dfs_scorecard.py show NCAAF "Sam Leavitt"   # 30 ft: one player 
 
 | View | What it shows |
 |---|---|
-| `show` | Cash and GPP ROI per sport with 90% ranges and the last 5 slates; projection R², MAE and bias per sport with the weakest position; which contest groups made and lost money across all sports (field size, contest size, slate size, overlay, overlay alert) |
-| `show <SPORT>` | That sport's ROI, its last 10 slates, every contest group (cash and GPP apart), accuracy by position, the players we projected most too low and most too high (with the field's GPP ownership vs our guess), its last code updates |
+| `show` | Cash and GPP ROI per sport with 90% ranges and the last 5 slates; median finish percentile per sport and how often you finish 90th or better, against a random entry in the same contests; projection R², MAE and bias per sport with the weakest position; which contest groups made and lost money across all sports (field size, contest size, slate size, overlay, overlay alert) |
+| `show <SPORT>` | That sport's ROI, its finish percentiles (median, average, 99th+ / 90th+ / under 50th, each against a random entry in the same contests), its last 10 slates, every contest group (cash and GPP apart), accuracy by position, the players we projected most too low and most too high (with the field's GPP ownership vs our guess), its last code updates |
 | `show <SPORT> "<player>"` | That player's every graded slate: salary, projected, actual, miss, field GPP ownership, our ownership guess. Part of a name works; Jr./III and capitals don't matter |
 
 "thin" marks anything under 5 slates. Bias above 0 means we project too low.
+Finish percentile is the share of the field you beat (100th = a win, 50th = the median entry): it
+reads lineup quality without the payout table, so it moves less than GPP ROI. The ROI dashboard's
+"Where you finish" card shows the same numbers.
 To hand it to Claude: *"rebuild the DFS scorecard and tell me what's working"*
 (Claude reads `data/dfs_scorecard.json`, the same numbers as the ROI dashboard).
 New contest exports go in first: `python3 -m harness run import-contests`.

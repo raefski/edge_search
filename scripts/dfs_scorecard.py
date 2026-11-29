@@ -19,6 +19,10 @@ can never quote a number without its n. Tables:
                     size, slate size, overlay at lock, overlay alert)
   slates            period x sport x type x slate date: that night, the last 5
                     slates, and to date (ROI, field beaten, running profit)
+  finish            period x sport x type (cash, GPP): median and average finish
+                    percentile, how often 99th+ / 90th+ / under 50th, each next
+                    to a random entry in the same contests
+  finish_bands      the same per finish band (99th+ ... under 50th)
   code_updates      commits that changed one sport's model code
   projection_accuracy  sport x position (and all sports x sport): MAE, bias,
                     R^2, the fitted line
@@ -63,6 +67,13 @@ DEFINITIONS = {
                       "standard error x 1.645); roi_lo is floored at -100%",
     "cash_rate": "share of entries that won anything",
     "beat": "share of the field an entry finished ahead of, averaged: 1 = won, 0.5 = median entry",
+    "finish.median, finish.mean": "finish percentile, 0-100 = 100 x beat (100 = won, 50 = median entry): the "
+                                  "median and the average over the group's entries",
+    "finish.top1, top10, under50": "share of entries that finished 99th percentile or better, 90th or better, "
+                                   "under 50th; *_exp = a random entry's share in the same contests (a win in a "
+                                   "20-entry field is the 100th percentile but a 1-in-20 chance)",
+    "finish_bands": "share of entries per finish band (99th+, 95th-99th, 90th-95th, 75th-90th, 50th-75th, "
+                    "under 50th) and exp = a random entry's share in the same contests",
     "est_share": "share of entries whose payout is estimated from a stretched payout table rather than DK's "
                  "own winnings (0 when the DK entry-history export covers every contest)",
     "slate_roi": "distribution of nightly ROI, one value per slate date (each night counts the same, whatever "
@@ -117,6 +128,46 @@ def roi_stats(rows):
         enough_data=k >= ENOUGH_SLATES)
 
 
+# Finish percentile (2026-11-29, Adam: "add percentiles I finish in ... an alternative method to
+# see how well I do"): 100 x the share of the field an entry beat, so 100 = won and 50 = the median
+# entry. It ignores how DK pays, so it reads lineup quality where GPP ROI swings on a few finishes.
+# Each band is compared with a RANDOM entry in the same contests: a win in a 20-entry field is the
+# 100th percentile but a 1-in-20 chance, so the baseline for "99th+" there is 5%, not 1%. Same
+# bands and arithmetic as the dashboard's finishStats().
+FIN_BANDS = ((0.99, None, "99th+"), (0.95, 0.99, "95th–99th"), (0.90, 0.95, "90th–95th"),
+             (0.75, 0.90, "75th–90th"), (0.50, 0.75, "50th–75th"), (0.0, 0.50, "Under 50th"))
+
+
+def places_at_or_above(a, n):
+    """Places in an n-entry field whose finish 1 - (place - 1) / (n - 1) is at least a."""
+    return n if a <= 0 else min(n, math.floor(1 + (1 - a) * (n - 1) + 1e-9))
+
+
+def finish_stats(rows):
+    """(summary, bands) for one group of entries: the median and average finish percentile, and per
+    band the share of entries that finished there next to a random entry's share in the same contests."""
+    rs = [e for e in rows if e["beat"] is not None and (e["field"] or 0) > 1]
+    n = len(rs)
+    bands = []
+    for i, (a, b, label) in enumerate(FIN_BANDS, 1):
+        k = sum(1 for e in rs if e["beat"] >= a and (b is None or e["beat"] < b))
+        exp = statistics.fmean((places_at_or_above(a, e["field"]) - (0 if b is None else places_at_or_above(b, e["field"])))
+                               / e["field"] for e in rs) if n else None
+        bands.append(dict(order=i, band=label, n=k, share=r4(k / n) if n else None, exp=r4(exp)))
+    one = lambda v: math.floor(v * 1000 + 0.5) / 10  # noqa: E731  -- percentile points, 1 decimal (JS Math.round)
+    top10 = sum(x["n"] for x in bands[:3])
+    summary = dict(
+        entries=n, slates=len({e["date"] for e in rs}),
+        median=one(statistics.median(e["beat"] for e in rs)) if n else None,
+        mean=one(statistics.fmean(e["beat"] for e in rs)) if n else None,
+        top1=bands[0]["share"], top1_exp=bands[0]["exp"],
+        top10=r4(top10 / n) if n else None,
+        top10_exp=r4(statistics.fmean(places_at_or_above(0.90, e["field"]) / e["field"] for e in rs)) if n else None,
+        under50=bands[5]["share"], under50_exp=bands[5]["exp"],
+        enough_data=len({e["date"] for e in rs}) >= ENOUGH_SLATES)
+    return summary, bands
+
+
 def quantile(v, q):
     """d3.quantileSorted (R-7), as the page's boxes use."""
     i = (len(v) - 1) * q
@@ -162,7 +213,7 @@ DIMS = {
 
 
 def scorecard(entries, updates, proj):
-    roi, groups, slates = [], [], []
+    roi, groups, slates, finish, finish_bands = [], [], [], [], []
     for period, start in PERIODS.items():
         inp = [e for e in entries if start is None or e["date"] >= start]
         sports = sorted({e["sport"] for e in inp})
@@ -199,6 +250,11 @@ def scorecard(entries, updates, proj):
                         cum_net=round(cum_net, 2)))
                 if typ == "all":
                     continue
+                fs, fb = finish_stats(rows)
+                if fs["entries"]:
+                    finish.append(dict(period=period, sport=sport, type=typ, **fs))
+                    finish_bands.extend(dict(period=period, sport=sport, type=typ, entries=fs["entries"],
+                                             slates=fs["slates"], **b) for b in fb)
                 for dim, pick in DIMS.items():
                     bucketed = defaultdict(list)
                     for e in rows:
@@ -280,7 +336,7 @@ def scorecard(entries, updates, proj):
                    "git log of edge/"]),
         thresholds=dict(enough_slates=ENOUGH_SLATES, enough_players=ENOUGH_PLAYERS),
         definitions=DEFINITIONS,
-        roi=roi, contest_groups=groups, slates=slates,
+        roi=roi, contest_groups=groups, slates=slates, finish=finish, finish_bands=finish_bands,
         code_updates=[{k: u[k] for k in ("sport", "date", "hash", "subject", "n_sports")} for u in updates],
         projection_accuracy=acc, players=players, player_games=games,
     )
@@ -290,6 +346,26 @@ def scorecard(entries, updates, proj):
 
 def pct(v, sign=True):
     return "  -  " if v is None else f"{v * 100:+.0f}%" if sign else f"{v * 100:.0f}%"
+
+
+def pct1(v):
+    return "  -  " if v is None else f"{v * 100:.1f}%"
+
+
+def ordinal(v):
+    """62.3 -> '62nd' (the dashboard's fmt.ord: Math.round, then the suffix)."""
+    if v is None:
+        return "-"
+    n = math.floor(v + 0.5)
+    return f"{n}{'th' if 11 <= n % 100 <= 13 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
+
+
+def finish_line(f):
+    return (f"median {ordinal(f['median']):>5}  avg {ordinal(f['mean']):>5}  "
+            f"99th+ {pct1(f['top1'])} (random {pct1(f['top1_exp'])})  "
+            f"90th+ {pct(f['top10'], False)} (random {pct(f['top10_exp'], False)})  "
+            f"under 50th {pct(f['under50'], False)}  {f['entries']}e/{f['slates']}s"
+            + ("" if f["enough_data"] else " thin"))
 
 
 def roi_cell(r):
@@ -310,6 +386,18 @@ def show_all(card):
         last = [x for x in card["slates"] if (x["period"], x["sport"], x["type"]) == ("model", sp, "all")]
         print(f"  {sp:7} {roi_cell(roi.get(('model', sp, 'cash'))):34} {roi_cell(roi.get(('model', sp, 'gpp'))):34} "
               f"{pct(last[-1]['roll5_roi']) if last else '-'}")
+    fin = {(r["period"], r["sport"], r["type"]): r for r in card.get("finish", [])}
+    if fin:
+        print("\nFinish percentile since the models started (100 = won, 50 = median entry): median, "
+              "and how often 90th+ vs a random entry in the same contests")
+        print(f"  {'sport':7} {'cash':30} {'GPP':30}")
+        for sp in ["all", *sports]:
+            cells = []
+            for typ in ("cash", "gpp"):
+                f = fin.get(("model", sp, typ))
+                cells.append("-" if not f else f"{ordinal(f['median'])}  90th+ {pct(f['top10'], False)} vs "
+                             f"{pct(f['top10_exp'], False)}" + ("" if f["enough_data"] else " thin"))
+            print(f"  {sp:7} {cells[0]:30} {cells[1]:30}")
     print("\nProjection accuracy (our pre-lock points vs DK points, drafted players): "
           "bias > 0 = we project too low")
     print(f"  {'sport':7} {'R2':>5} {'MAE':>5} {'bias':>6} {'players':>7} {'slates':>6}  weakest position (R2)")
@@ -348,6 +436,14 @@ def show_sport(card, sport):
             if r:
                 print(f"  {period:5} {typ:4} {roi_cell(r):40} cashed {pct(r['cash_rate'], False):>4}  "
                       f"beat {pct(r['beat'], False):>4}  net ${r['net']:,.0f}")
+    fin = {(r["period"], r["type"]): r for r in card.get("finish", []) if r["sport"] == sport}
+    if fin:
+        print("\nFinish percentile (100 x share of the field beaten: 100 = won, 50 = median entry); "
+              "random = a random entry in the same contests")
+        for period in ("model", "all"):
+            for typ in ("cash", "gpp"):
+                if (period, typ) in fin:
+                    print(f"  {period:5} {typ:4} {finish_line(fin[(period, typ)])}")
     print("\nLast 10 slates (cash + GPP): ROI that night, last 5, running profit")
     for x in [x for x in card["slates"] if (x["period"], x["sport"], x["type"]) == ("model", sport, "all")][-10:]:
         print(f"  {x['date']}  {x['entries']:2}e  {pct(x['roi']):>6}  last5 {pct(x['roll5_roi']):>6}  "
