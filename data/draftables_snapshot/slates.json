@@ -168,16 +168,6 @@
 "StartDateEst": "2026-11-25T20:00:00.0000000",
 "last_start": "2026-12-01T01:15:00.0000000Z"
 },
-"157066": {
-"ContestStartTimeSuffix": null,
-"DraftGroupId": 157066,
-"DraftGroupTag": "Featured",
-"GameCount": 9,
-"GameTypeId": 1,
-"StartDate": "2026-11-29T18:00:00.0000000Z",
-"StartDateEst": "2026-11-29T13:00:00.0000000",
-"last_start": "2026-11-29T21:25:00.0000000Z"
-},
 "157068": {
 "ContestStartTimeSuffix": " (Sun-Mon)",
 "DraftGroupId": 157068,
@@ -188,26 +178,6 @@
 "StartDateEst": "2026-11-29T13:00:00.0000000",
 "last_start": "2026-12-01T01:15:00.0000000Z"
 },
-"157069": {
-"ContestStartTimeSuffix": " (Afternoon Only)",
-"DraftGroupId": 157069,
-"DraftGroupTag": "Featured",
-"GameCount": 3,
-"GameTypeId": 1,
-"StartDate": "2026-11-29T21:05:00.0000000Z",
-"StartDateEst": "2026-11-29T16:05:00.0000000",
-"last_start": "2026-11-29T21:25:00.0000000Z"
-},
-"157070": {
-"ContestStartTimeSuffix": " (Afternoon Turbo)",
-"DraftGroupId": 157070,
-"DraftGroupTag": "",
-"GameCount": 2,
-"GameTypeId": 1,
-"StartDate": "2026-11-29T21:25:00.0000000Z",
-"StartDateEst": "2026-11-29T16:25:00.0000000",
-"last_start": "2026-11-29T21:25:00.0000000Z"
-},
 "157071": {
 "ContestStartTimeSuffix": " (Primetime)",
 "DraftGroupId": 157071,
@@ -217,36 +187,6 @@
 "StartDate": "2026-11-30T01:20:00.0000000Z",
 "StartDateEst": "2026-11-29T20:20:00.0000000",
 "last_start": "2026-12-01T01:15:00.0000000Z"
-},
-"157083": {
-"ContestStartTimeSuffix": " (NE @ LAC)",
-"DraftGroupId": 157083,
-"DraftGroupTag": "",
-"GameCount": 1,
-"GameTypeId": 96,
-"StartDate": "2026-11-29T21:05:00.0000000Z",
-"StartDateEst": "2026-11-29T16:05:00.0000000",
-"last_start": "2026-11-29T21:05:00.0000000Z"
-},
-"157084": {
-"ContestStartTimeSuffix": " (SEA @ SF)",
-"DraftGroupId": 157084,
-"DraftGroupTag": "Featured",
-"GameCount": 1,
-"GameTypeId": 96,
-"StartDate": "2026-11-29T21:25:00.0000000Z",
-"StartDateEst": "2026-11-29T16:25:00.0000000",
-"last_start": "2026-11-29T21:25:00.0000000Z"
-},
-"157085": {
-"ContestStartTimeSuffix": " (WAS @ ARI)",
-"DraftGroupId": 157085,
-"DraftGroupTag": "",
-"GameCount": 1,
-"GameTypeId": 96,
-"StartDate": "2026-11-29T21:25:00.0000000Z",
-"StartDateEst": "2026-11-29T16:25:00.0000000",
-"last_start": "2026-11-29T21:25:00.0000000Z"
 },
 "157086": {
 "ContestStartTimeSuffix": " (LV @ CLE)",
@@ -347,56 +287,6 @@
 "StartDate": "2026-11-30T21:00:00.0000000Z",
 "StartDateEst": "2026-11-30T16:00:00.0000000",
 "last_start": "2026-11-30T21:00:00.0000000Z"
-},
-"157535": {
-"ContestStartTimeSuffix": " (Afternoon Only)",
-"DraftGroupId": 157535,
-"DraftGroupTag": "Featured",
-"GameCount": 3,
-"GameTypeId": 1,
-"StartDate": "2026-11-29T21:05:00.0000000Z",
-"StartDateEst": "2026-11-29T16:05:00.0000000",
-"last_start": "2026-11-29T21:25:00.0000000Z"
-},
-"157536": {
-"ContestStartTimeSuffix": " (Afternoon Turbo)",
-"DraftGroupId": 157536,
-"DraftGroupTag": "",
-"GameCount": 2,
-"GameTypeId": 1,
-"StartDate": "2026-11-29T21:25:00.0000000Z",
-"StartDateEst": "2026-11-29T16:25:00.0000000",
-"last_start": "2026-11-29T21:25:00.0000000Z"
-},
-"157537": {
-"ContestStartTimeSuffix": " (NE @ LAC)",
-"DraftGroupId": 157537,
-"DraftGroupTag": "",
-"GameCount": 1,
-"GameTypeId": 96,
-"StartDate": "2026-11-29T21:05:00.0000000Z",
-"StartDateEst": "2026-11-29T16:05:00.0000000",
-"last_start": "2026-11-29T21:05:00.0000000Z"
-},
-"157539": {
-"ContestStartTimeSuffix": " (WAS @ ARI)",
-"DraftGroupId": 157539,
-"DraftGroupTag": "",
-"GameCount": 1,
-"GameTypeId": 96,
-"StartDate": "2026-11-29T21:25:00.0000000Z",
-"StartDateEst": "2026-11-29T16:25:00.0000000",
-"last_start": "2026-11-29T21:25:00.0000000Z"
-},
-"157543": {
-"ContestStartTimeSuffix": " (SEA @ SF)",
-"DraftGroupId": 157543,
-"DraftGroupTag": "Featured",
-"GameCount": 1,
-"GameTypeId": 96,
-"StartDate": "2026-11-29T21:25:00.0000000Z",
-"StartDateEst": "2026-11-29T16:25:00.0000000",
-"last_start": "2026-11-29T21:25:00.0000000Z"
 }
 },
 "NHL": {
