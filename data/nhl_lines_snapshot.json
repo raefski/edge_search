@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-11-28T23:58:51+00:00",
+"generated_at": "2026-11-29T00:13:55+00:00",
 "goalies": {
 "2026-11-28": {
 "ANA": {
@@ -10387,7 +10387,7 @@
 "toiMinutes": 97,
 "toiSeconds": 27
 },
-"line": "D1",
+"line": "D2",
 "pk": "PK1",
 "pos": "ld",
 "pp": null
@@ -10455,7 +10455,7 @@
 "toiMinutes": 74,
 "toiSeconds": 27
 },
-"line": "D2",
+"line": "D3",
 "pk": "PK2",
 "pos": "ld",
 "pp": null
@@ -10523,9 +10523,9 @@
 "toiMinutes": 78,
 "toiSeconds": 44
 },
-"line": "F2",
+"line": "F1",
 "pk": null,
-"pos": "c",
+"pos": "lw",
 "pp": "PP1"
 },
 "Calum Ritchie": {
@@ -10729,7 +10729,7 @@
 "toiMinutes": 93,
 "toiSeconds": 47
 },
-"line": "D3",
+"line": "D1",
 "pk": "PK2",
 "pos": "ld",
 "pp": null
@@ -10763,9 +10763,9 @@
 "toiMinutes": 94,
 "toiSeconds": 33
 },
-"line": "F1",
+"line": "F2",
 "pk": null,
-"pos": "rw",
+"pos": "c",
 "pp": "PP1"
 },
 "Matias Maccelli": {
@@ -10831,7 +10831,7 @@
 "toiMinutes": 79,
 "toiSeconds": 23
 },
-"line": "D3",
+"line": "D2",
 "pk": null,
 "pos": "rd",
 "pp": null
@@ -10969,9 +10969,9 @@
 "toiMinutes": 94,
 "toiSeconds": 30
 },
-"line": "F1",
+"line": "F2",
 "pk": "PK1",
-"pos": "lw",
+"pos": "rw",
 "pp": "PP2"
 },
 "Tony DeAngelo": {
@@ -11003,7 +11003,7 @@
 "toiMinutes": 102,
 "toiSeconds": 39
 },
-"line": "D2",
+"line": "D3",
 "pk": null,
 "pos": "rd",
 "pp": "PP2"
@@ -11037,7 +11037,7 @@
 "toiMinutes": 80,
 "toiSeconds": 15
 },
-"line": "F2",
+"line": "F1",
 "pk": null,
 "pos": "rw",
 "pp": "PP1"
@@ -12554,40 +12554,6 @@
 "pos": "g",
 "pp": null
 },
-"David Jiricek": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 2,
-"blocks": 13,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 2,
-"powerplayAssists": 2,
-"powerplayGoals": 0,
-"powerplayPoints": 2,
-"shots": 9,
-"toiMinutes": 143,
-"toiSeconds": 8
-},
-"last5": {
-"assists": 1,
-"blocks": 4,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 1,
-"powerplayGoals": 0,
-"powerplayPoints": 1,
-"shots": 4,
-"toiMinutes": 61,
-"toiSeconds": 59
-},
-"line": "D3",
-"pk": null,
-"pos": "rd",
-"pp": "PP2"
-},
 "Denver Barkey": {
 "gtd": false,
 "injury": null,
@@ -12692,40 +12658,6 @@
 "pos": "g",
 "pp": null
 },
-"Matvei Michkov": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 6,
-"blocks": 2,
-"gamesPlayed": 10,
-"goals": 1,
-"points": 7,
-"powerplayAssists": 1,
-"powerplayGoals": 0,
-"powerplayPoints": 1,
-"shots": 11,
-"toiMinutes": 166,
-"toiSeconds": 18
-},
-"last5": {
-"assists": 4,
-"blocks": 2,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 4,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 7,
-"toiMinutes": 81,
-"toiSeconds": 38
-},
-"line": "F3",
-"pk": null,
-"pos": "rw",
-"pp": "PP2"
-},
 "Michael Bunting": {
 "gtd": false,
 "injury": null,
@@ -12755,10 +12687,10 @@
 "toiMinutes": 54,
 "toiSeconds": 21
 },
-"line": "F4",
+"line": "F3",
 "pk": null,
-"pos": "lw",
-"pp": "PP1"
+"pos": "rw",
+"pp": "PP2"
 },
 "Nick Seeler": {
 "gtd": false,
@@ -12862,6 +12794,40 @@
 "pos": "rw",
 "pp": null
 },
+"Oliver Bonk": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 1,
+"blocks": 10,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 1,
+"powerplayAssists": 1,
+"powerplayGoals": 0,
+"powerplayPoints": 1,
+"shots": 10,
+"toiMinutes": 164,
+"toiSeconds": 4
+},
+"last5": {
+"assists": 0,
+"blocks": 4,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 6,
+"toiMinutes": 77,
+"toiSeconds": 17
+},
+"line": "D3",
+"pk": null,
+"pos": "rd",
+"pp": "PP2"
+},
 "Porter Martone": {
 "gtd": false,
 "injury": null,
@@ -12962,6 +12928,40 @@
 "line": "F4",
 "pk": "PK1",
 "pos": "c",
+"pp": null
+},
+"Simon Benoit": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 1,
+"blocks": 9,
+"gamesPlayed": 10,
+"goals": 1,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 11,
+"toiMinutes": 137,
+"toiSeconds": 53
+},
+"last5": {
+"assists": 1,
+"blocks": 6,
+"gamesPlayed": 5,
+"goals": 1,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 4,
+"toiMinutes": 66,
+"toiSeconds": 26
+},
+"line": "D4",
+"pk": null,
+"pos": "ld",
 "pp": null
 },
 "Travis Konecny": {
