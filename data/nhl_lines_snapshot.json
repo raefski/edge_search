@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-11-29T17:58:35+00:00",
+"generated_at": "2026-11-29T19:25:53+00:00",
 "goalies": {
 "2026-11-29": {
 "BOS": {
@@ -8,11 +8,11 @@
 },
 "CHI": {
 "goalie": "Spencer Knight",
-"status": null
+"status": "Confirmed"
 },
 "MIN": {
 "goalie": "Filip Gustavsson",
-"status": null
+"status": "Confirmed"
 },
 "VAN": {
 "goalie": "Leevi Merilainen",
@@ -2193,7 +2193,7 @@
 "toiMinutes": 57,
 "toiSeconds": 18
 },
-"line": "F3",
+"line": "F4",
 "pk": null,
 "pos": "rw",
 "pp": "PP2"
@@ -2261,7 +2261,7 @@
 "toiMinutes": 94,
 "toiSeconds": 48
 },
-"line": "D3",
+"line": "D2",
 "pk": "PK2",
 "pos": "rd",
 "pp": "PP2"
@@ -2399,7 +2399,7 @@
 "toiMinutes": 78,
 "toiSeconds": 1
 },
-"line": "D2",
+"line": "D3",
 "pk": "PK2",
 "pos": "rd",
 "pp": null
@@ -2477,7 +2477,7 @@
 "injury": null,
 "last10": {},
 "last5": {},
-"line": "F4",
+"line": "F3",
 "pk": null,
 "pos": "rw",
 "pp": null
@@ -2613,9 +2613,9 @@
 "toiMinutes": 71,
 "toiSeconds": 58
 },
-"line": "F1",
+"line": "F2",
 "pk": null,
-"pos": "lw",
+"pos": "rw",
 "pp": "PP2"
 },
 "Ryan Greene": {
@@ -2751,9 +2751,9 @@
 "toiMinutes": 72,
 "toiSeconds": 52
 },
-"line": "F2",
+"line": "F1",
 "pk": "PK2",
-"pos": "rw",
+"pos": "lw",
 "pp": "PP2"
 },
 "Wyatt Kaiser": {
@@ -2894,40 +2894,6 @@
 "pos": "rd",
 "pp": "PP1"
 },
-"Danila Yurov": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 2,
-"blocks": 13,
-"gamesPlayed": 10,
-"goals": 3,
-"points": 5,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 17,
-"toiMinutes": 163,
-"toiSeconds": 24
-},
-"last5": {
-"assists": 1,
-"blocks": 6,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 9,
-"toiMinutes": 80,
-"toiSeconds": 54
-},
-"line": "F3",
-"pk": null,
-"pos": "c",
-"pp": "PP2"
-},
 "David Spacek": {
 "gtd": false,
 "injury": null,
@@ -2960,7 +2926,7 @@
 "line": "D3",
 "pk": null,
 "pos": "rd",
-"pp": null
+"pp": "PP2"
 },
 "Filip Gustavsson": {
 "gtd": false,
@@ -3369,9 +3335,43 @@
 "toiMinutes": 52,
 "toiSeconds": 17
 },
-"line": "F4",
+"line": "F3",
 "pk": null,
 "pos": "rw",
+"pp": null
+},
+"Nico Sturm": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 2,
+"blocks": 5,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 5,
+"toiMinutes": 111,
+"toiSeconds": 7
+},
+"last5": {
+"assists": 1,
+"blocks": 3,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 1,
+"toiMinutes": 54,
+"toiSeconds": 7
+},
+"line": "F4",
+"pk": null,
+"pos": "c",
 "pp": null
 },
 "Ryan Hartman": {
@@ -3403,7 +3403,7 @@
 "toiMinutes": 59,
 "toiSeconds": 29
 },
-"line": "F4",
+"line": "F3",
 "pk": "PK2",
 "pos": "c",
 "pp": "PP2"
@@ -3437,7 +3437,7 @@
 "toiMinutes": 59,
 "toiSeconds": 39
 },
-"line": "F3",
+"line": "F4",
 "pk": "PK2",
 "pos": "rw",
 "pp": null
