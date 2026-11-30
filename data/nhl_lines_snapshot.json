@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-11-30T16:59:06+00:00",
+"generated_at": "2026-11-30T17:29:08+00:00",
 "goalies": {
 "2026-11-30": {
 "CAR": {
@@ -32,7 +32,7 @@
 },
 "PHI": {
 "goalie": "Dan Vladar",
-"status": "Likely"
+"status": "Confirmed"
 },
 "PIT": {
 "goalie": "Sergei Murashov",
@@ -82,7 +82,7 @@
 },
 "EDM": {
 "goalie": "Devon Levi",
-"status": null
+"status": "Confirmed"
 },
 "FLA": {
 "goalie": "Jacob Markstrom",
@@ -2495,7 +2495,7 @@
 "pp": null
 },
 "Logan Stankoven": {
-"gtd": false,
+"gtd": true,
 "injury": null,
 "last10": {
 "assists": 8,
@@ -13822,7 +13822,7 @@
 "line": "D2",
 "pk": "PK1",
 "pos": "ld",
-"pp": "PP2"
+"pp": null
 },
 "Christian Dvorak": {
 "gtd": false,
@@ -13857,40 +13857,6 @@
 "pk": "PK2",
 "pos": "c",
 "pp": "PP1"
-},
-"Cole Knuble": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 1,
-"blocks": 4,
-"gamesPlayed": 10,
-"goals": 2,
-"points": 3,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 11,
-"toiMinutes": 112,
-"toiSeconds": 58
-},
-"last5": {
-"assists": 0,
-"blocks": 2,
-"gamesPlayed": 5,
-"goals": 1,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 5,
-"toiMinutes": 55,
-"toiSeconds": 6
-},
-"line": "F2",
-"pk": null,
-"pos": "rw",
-"pp": null
 },
 "Dan Vladar": {
 "gtd": false,
@@ -14032,6 +13998,40 @@
 "pos": "g",
 "pp": null
 },
+"Matvei Michkov": {
+"gtd": true,
+"injury": null,
+"last10": {
+"assists": 6,
+"blocks": 2,
+"gamesPlayed": 10,
+"goals": 1,
+"points": 7,
+"powerplayAssists": 1,
+"powerplayGoals": 0,
+"powerplayPoints": 1,
+"shots": 11,
+"toiMinutes": 166,
+"toiSeconds": 18
+},
+"last5": {
+"assists": 4,
+"blocks": 2,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 4,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 7,
+"toiMinutes": 81,
+"toiSeconds": 38
+},
+"line": "F3",
+"pk": null,
+"pos": "rw",
+"pp": "PP2"
+},
 "Michael Bunting": {
 "gtd": false,
 "injury": null,
@@ -14063,8 +14063,8 @@
 },
 "line": "F3",
 "pk": null,
-"pos": "rw",
-"pp": "PP2"
+"pos": "lw",
+"pp": null
 },
 "Nick Seeler": {
 "gtd": false,
@@ -14202,6 +14202,40 @@
 "pos": "rd",
 "pp": "PP2"
 },
+"Owen Tippett": {
+"gtd": true,
+"injury": null,
+"last10": {
+"assists": 4,
+"blocks": 5,
+"gamesPlayed": 10,
+"goals": 3,
+"points": 7,
+"powerplayAssists": 1,
+"powerplayGoals": 2,
+"powerplayPoints": 3,
+"shots": 24,
+"toiMinutes": 141,
+"toiSeconds": 9
+},
+"last5": {
+"assists": 3,
+"blocks": 2,
+"gamesPlayed": 5,
+"goals": 2,
+"points": 5,
+"powerplayAssists": 0,
+"powerplayGoals": 1,
+"powerplayPoints": 1,
+"shots": 13,
+"toiMinutes": 73,
+"toiSeconds": 19
+},
+"line": "F2",
+"pk": null,
+"pos": "lw",
+"pp": "PP2"
+},
 "Porter Martone": {
 "gtd": false,
 "injury": null,
@@ -14231,10 +14265,10 @@
 "toiMinutes": 69,
 "toiSeconds": 50
 },
-"line": "F3",
+"line": "F2",
 "pk": null,
-"pos": "lw",
-"pp": "PP2"
+"pos": "rw",
+"pp": "PP1"
 },
 "Rasmus Ristolainen": {
 "gtd": false,
@@ -14304,40 +14338,6 @@
 "pos": "c",
 "pp": null
 },
-"Simon Benoit": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 1,
-"blocks": 10,
-"gamesPlayed": 10,
-"goals": 1,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 7,
-"toiMinutes": 130,
-"toiSeconds": 46
-},
-"last5": {
-"assists": 1,
-"blocks": 6,
-"gamesPlayed": 5,
-"goals": 1,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 2,
-"toiMinutes": 59,
-"toiSeconds": 29
-},
-"line": "D4",
-"pk": null,
-"pos": "ld",
-"pp": null
-},
 "Travis Konecny": {
 "gtd": false,
 "injury": null,
@@ -14370,7 +14370,7 @@
 "line": "F1",
 "pk": null,
 "pos": "rw",
-"pp": "PP1"
+"pp": "PP2"
 },
 "Travis Sanheim": {
 "gtd": false,
@@ -14435,7 +14435,7 @@
 "toiMinutes": 86,
 "toiSeconds": 26
 },
-"line": "F2",
+"line": "F4",
 "pk": null,
 "pos": "lw",
 "pp": "PP1"
