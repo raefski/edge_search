@@ -1,14 +1,14 @@
 {
-"generated_at": "2026-11-30T16:00:02+00:00",
+"generated_at": "2026-11-30T16:29:28+00:00",
 "goalies": {
 "2026-11-30": {
 "CAR": {
-"goalie": "Pyotr Kochetkov",
-"status": null
+"goalie": "Brandon Bussi",
+"status": "Likely"
 },
 "CBJ": {
 "goalie": "Cam Talbot",
-"status": null
+"status": "Confirmed"
 },
 "CHI": {
 "goalie": "Drew Commesso",
@@ -36,7 +36,7 @@
 },
 "PIT": {
 "goalie": "Sergei Murashov",
-"status": null
+"status": "Confirmed"
 },
 "TOR": {
 "goalie": "Anthony Stolarz",
@@ -2251,7 +2251,7 @@
 "goalieShutouts": 0,
 "goalieWins": 4
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -2627,7 +2627,7 @@
 "goalieShutouts": 0,
 "goalieWins": 4
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
