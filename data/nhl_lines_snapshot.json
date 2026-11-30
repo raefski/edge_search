@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-11-30T17:30:53+00:00",
+"generated_at": "2026-11-30T17:59:16+00:00",
 "goalies": {
 "2026-11-30": {
 "CAR": {
@@ -20,7 +20,7 @@
 },
 "NSH": {
 "goalie": "Juuse Saros",
-"status": null
+"status": "Confirmed"
 },
 "NYR": {
 "goalie": "Joonas Korpisalo",
@@ -28,7 +28,7 @@
 },
 "OTT": {
 "goalie": "Linus Ullmark",
-"status": null
+"status": "Confirmed"
 },
 "PHI": {
 "goalie": "Dan Vladar",
@@ -44,7 +44,7 @@
 },
 "UTA": {
 "goalie": "Karel Vejmelka",
-"status": null
+"status": "Likely"
 },
 "WPG": {
 "goalie": "Stuart Skinner",
@@ -11526,6 +11526,40 @@
 "pos": "rw",
 "pp": "PP2"
 },
+"Reid Schaefer": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 2,
+"blocks": 7,
+"gamesPlayed": 10,
+"goals": 1,
+"points": 3,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 8,
+"toiMinutes": 112,
+"toiSeconds": 32
+},
+"last5": {
+"assists": 1,
+"blocks": 5,
+"gamesPlayed": 5,
+"goals": 1,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 6,
+"toiMinutes": 62,
+"toiSeconds": 25
+},
+"line": "F3",
+"pk": null,
+"pos": "lw",
+"pp": null
+},
 "Roman Josi": {
 "gtd": false,
 "injury": null,
@@ -11695,40 +11729,6 @@
 "pk": null,
 "pos": "lw",
 "pp": "PP1"
-},
-"Vitali Pinchuk": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 0,
-"blocks": 2,
-"gamesPlayed": 10,
-"goals": 1,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 10,
-"toiMinutes": 87,
-"toiSeconds": 56
-},
-"last5": {
-"assists": 0,
-"blocks": 1,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 3,
-"toiMinutes": 49,
-"toiSeconds": 42
-},
-"line": "F3",
-"pk": null,
-"pos": "lw",
-"pp": null
 }
 },
 "NYI": {
@@ -13133,7 +13133,7 @@
 "toiMinutes": 46,
 "toiSeconds": 6
 },
-"line": "F2",
+"line": "F4",
 "pk": null,
 "pos": "lw",
 "pp": "PP2"
@@ -13308,40 +13308,6 @@
 "pos": "lw",
 "pp": "PP2"
 },
-"Hayden Hodgson": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 1,
-"blocks": 2,
-"gamesPlayed": 10,
-"goals": 1,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 3,
-"toiMinutes": 50,
-"toiSeconds": 58
-},
-"last5": {
-"assists": 1,
-"blocks": 1,
-"gamesPlayed": 5,
-"goals": 1,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 1,
-"toiMinutes": 25,
-"toiSeconds": 52
-},
-"line": "F4",
-"pk": null,
-"pos": "rw",
-"pp": null
-},
 "Jake Sanderson": {
 "gtd": false,
 "injury": null,
@@ -13511,7 +13477,7 @@
 },
 "line": "F4",
 "pk": null,
-"pos": "lw",
+"pos": "rw",
 "pp": null
 },
 "Nikolas Matinpalo": {
@@ -13546,6 +13512,40 @@
 "line": "D3",
 "pk": null,
 "pos": "rd",
+"pp": null
+},
+"Philip Tomasino": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 2,
+"blocks": 2,
+"gamesPlayed": 10,
+"goals": 2,
+"points": 4,
+"powerplayAssists": 1,
+"powerplayGoals": 0,
+"powerplayPoints": 1,
+"shots": 9,
+"toiMinutes": 93,
+"toiSeconds": 7
+},
+"last5": {
+"assists": 1,
+"blocks": 1,
+"gamesPlayed": 5,
+"goals": 2,
+"points": 3,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 5,
+"toiMinutes": 42,
+"toiSeconds": 4
+},
+"line": "F2",
+"pk": null,
+"pos": "lw",
 "pp": null
 },
 "Ridly Greig": {
