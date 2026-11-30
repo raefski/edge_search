@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-11-30T16:29:28+00:00",
+"generated_at": "2026-11-30T16:59:06+00:00",
 "goalies": {
 "2026-11-30": {
 "CAR": {
@@ -24,15 +24,15 @@
 },
 "NYR": {
 "goalie": "Joonas Korpisalo",
-"status": "Likely"
+"status": "Confirmed"
 },
 "OTT": {
 "goalie": "Linus Ullmark",
 "status": null
 },
 "PHI": {
-"goalie": "Joseph Woll",
-"status": null
+"goalie": "Dan Vladar",
+"status": "Likely"
 },
 "PIT": {
 "goalie": "Sergei Murashov",
@@ -654,7 +654,7 @@
 "powerplayPoints": 0,
 "shots": 17,
 "toiMinutes": 185,
-"toiSeconds": 29
+"toiSeconds": 31
 },
 "last5": {
 "assists": 2,
@@ -667,7 +667,7 @@
 "powerplayPoints": 0,
 "shots": 11,
 "toiMinutes": 96,
-"toiSeconds": 11
+"toiSeconds": 13
 },
 "line": "D2",
 "pk": null,
@@ -722,7 +722,7 @@
 "powerplayPoints": 1,
 "shots": 20,
 "toiMinutes": 217,
-"toiSeconds": 2
+"toiSeconds": 0
 },
 "last5": {
 "assists": 3,
@@ -735,7 +735,7 @@
 "powerplayPoints": 1,
 "shots": 11,
 "toiMinutes": 111,
-"toiSeconds": 47
+"toiSeconds": 45
 },
 "line": "D2",
 "pk": null,
