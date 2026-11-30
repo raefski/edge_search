@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-11-30T13:59:23+00:00",
+"generated_at": "2026-11-30T15:29:03+00:00",
 "goalies": {
 "2026-11-30": {
 "CAR": {
@@ -48,7 +48,7 @@
 },
 "WPG": {
 "goalie": "Stuart Skinner",
-"status": null
+"status": "Likely"
 }
 },
 "2026-12-01": {
@@ -57,7 +57,7 @@
 "status": null
 },
 "BOS": {
-"goalie": "Michael DiPietro",
+"goalie": "Jeremy Swayman",
 "status": null
 },
 "BUF": {
@@ -93,7 +93,7 @@
 "status": null
 },
 "MIN": {
-"goalie": "Filip Gustavsson",
+"goalie": "Jesper Wallstedt",
 "status": null
 },
 "NJD": {
@@ -1083,7 +1083,7 @@
 "goalieShutouts": 0,
 "goalieWins": 2
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -1289,7 +1289,7 @@
 "goalieShutouts": 0,
 "goalieWins": 3
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -9018,7 +9018,7 @@
 "toiSeconds": 41
 },
 "line": "F2",
-"pk": "PK1",
+"pk": null,
 "pos": "lw",
 "pp": "PP2"
 },
@@ -9086,7 +9086,7 @@
 "toiSeconds": 29
 },
 "line": "D1",
-"pk": "PK2",
+"pk": "PK1",
 "pos": "rd",
 "pp": "PP1"
 },
@@ -9155,7 +9155,7 @@
 "goalieShutouts": 0,
 "goalieWins": 1
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -9225,7 +9225,7 @@
 "goalieShutouts": 0,
 "goalieWins": 2
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -9260,7 +9260,7 @@
 "toiSeconds": 59
 },
 "line": "F1",
-"pk": null,
+"pk": "PK2",
 "pos": "c",
 "pp": "PP1"
 },
@@ -9294,7 +9294,7 @@
 "toiSeconds": 49
 },
 "line": "D1",
-"pk": "PK1",
+"pk": null,
 "pos": "ld",
 "pp": null
 },
@@ -9396,7 +9396,7 @@
 "toiSeconds": 56
 },
 "line": "F1",
-"pk": null,
+"pk": "PK2",
 "pos": "rw",
 "pp": "PP1"
 },
@@ -9430,7 +9430,7 @@
 "toiSeconds": 42
 },
 "line": "D2",
-"pk": null,
+"pk": "PK1",
 "pos": "ld",
 "pp": null
 },
@@ -9600,7 +9600,7 @@
 "toiSeconds": 21
 },
 "line": "F3",
-"pk": "PK2",
+"pk": null,
 "pos": "c",
 "pp": "PP2"
 },
@@ -9634,7 +9634,7 @@
 "toiSeconds": 30
 },
 "line": "F4",
-"pk": "PK2",
+"pk": "PK1",
 "pos": "rw",
 "pp": null
 },
@@ -9668,7 +9668,7 @@
 "toiSeconds": 15
 },
 "line": "D3",
-"pk": "PK1",
+"pk": "PK2",
 "pos": "ld",
 "pp": null
 }
