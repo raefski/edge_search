@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-01T22:29:34+00:00",
+"generated_at": "2026-12-01T23:28:59+00:00",
 "goalies": {
 "2026-12-01": {
 "ANA": {
@@ -11184,40 +11184,6 @@
 "pos": "c",
 "pp": "PP1"
 },
-"Barclay Goodrow": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 1,
-"blocks": 8,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 3,
-"toiMinutes": 114,
-"toiSeconds": 7
-},
-"last5": {
-"assists": 1,
-"blocks": 3,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 2,
-"toiMinutes": 67,
-"toiSeconds": 31
-},
-"line": "F4",
-"pk": "PK1",
-"pos": "lw",
-"pp": null
-},
 "Cameron Lund": {
 "gtd": false,
 "injury": null,
@@ -11330,40 +11296,6 @@
 "pos": "ld",
 "pp": "PP1"
 },
-"Eric Pohlkamp": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 2,
-"blocks": 17,
-"gamesPlayed": 10,
-"goals": 1,
-"points": 3,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 11,
-"toiMinutes": 165,
-"toiSeconds": 18
-},
-"last5": {
-"assists": 0,
-"blocks": 7,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 6,
-"toiMinutes": 89,
-"toiSeconds": 29
-},
-"line": "D3",
-"pk": null,
-"pos": "rd",
-"pp": "PP2"
-},
 "Ivar Stenberg": {
 "gtd": false,
 "injury": null,
@@ -11431,6 +11363,40 @@
 "pk": "PK1",
 "pos": "rd",
 "pp": null
+},
+"Luca Cagnoni": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 0,
+"blocks": 9,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 16,
+"toiMinutes": 172,
+"toiSeconds": 58
+},
+"last5": {
+"assists": 0,
+"blocks": 5,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 10,
+"toiMinutes": 80,
+"toiSeconds": 28
+},
+"line": "D3",
+"pk": null,
+"pos": "rd",
+"pp": "PP2"
 },
 "Macklin Celebrini": {
 "gtd": false,
@@ -11600,6 +11566,40 @@
 "line": "D2",
 "pk": "PK2",
 "pos": "ld",
+"pp": null
+},
+"Ty Dellandrea": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 2,
+"blocks": 8,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 8,
+"toiMinutes": 130,
+"toiSeconds": 39
+},
+"last5": {
+"assists": 1,
+"blocks": 4,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 4,
+"toiMinutes": 72,
+"toiSeconds": 3
+},
+"line": "F4",
+"pk": "PK1",
+"pos": "lw",
 "pp": null
 },
 "Tyler Toffoli": {
