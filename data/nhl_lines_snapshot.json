@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-01T18:59:25+00:00",
+"generated_at": "2026-12-01T19:29:08+00:00",
 "goalies": {
 "2026-12-01": {
 "ANA": {
@@ -67,8 +67,8 @@
 "status": "Confirmed"
 },
 "VGK": {
-"goalie": "Adin Hill",
-"status": null
+"goalie": "Carter Hart",
+"status": "Confirmed"
 },
 "WSH": {
 "goalie": "Logan Thompson",
@@ -3563,7 +3563,7 @@
 "toiMinutes": 73,
 "toiSeconds": 17
 },
-"line": "F2",
+"line": "F1",
 "pk": "PK1",
 "pos": "rw",
 "pp": "PP2"
@@ -3739,7 +3739,7 @@
 },
 "line": "F3",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": "PP2"
 },
 "Jason Robertson": {
@@ -3771,7 +3771,7 @@
 "toiMinutes": 107,
 "toiSeconds": 20
 },
-"line": "F2",
+"line": "F1",
 "pk": null,
 "pos": "lw",
 "pp": "PP1"
@@ -3805,7 +3805,7 @@
 "toiMinutes": 74,
 "toiSeconds": 41
 },
-"line": "F3",
+"line": "F2",
 "pk": "PK2",
 "pos": "lw",
 "pp": "PP2"
@@ -3873,7 +3873,7 @@
 "toiMinutes": 103,
 "toiSeconds": 17
 },
-"line": "F1",
+"line": "F2",
 "pk": null,
 "pos": "rw",
 "pp": "PP1"
@@ -4015,7 +4015,7 @@
 "pp": null
 },
 "Roope Hintz": {
-"gtd": true,
+"gtd": false,
 "injury": null,
 "last10": {
 "assists": 7,
@@ -4043,7 +4043,7 @@
 "toiMinutes": 76,
 "toiSeconds": 33
 },
-"line": "F2",
+"line": "F1",
 "pk": null,
 "pos": "c",
 "pp": "PP1"
@@ -4077,9 +4077,9 @@
 "toiMinutes": 73,
 "toiSeconds": 36
 },
-"line": "F1",
+"line": "F3",
 "pk": "PK1",
-"pos": "lw",
+"pos": "c",
 "pp": null
 },
 "Thomas Harley": {
@@ -4181,7 +4181,7 @@
 },
 "line": "F3",
 "pk": null,
-"pos": "c",
+"pos": "rw",
 "pp": "PP2"
 },
 "Wyatt Johnston": {
@@ -4213,7 +4213,7 @@
 "toiMinutes": 96,
 "toiSeconds": 22
 },
-"line": "F1",
+"line": "F2",
 "pk": null,
 "pos": "c",
 "pp": "PP1"
@@ -14517,7 +14517,7 @@
 "goalieShutouts": 0,
 "goalieWins": 1
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -14655,7 +14655,7 @@
 "goalieShutouts": 0,
 "goalieWins": 3
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
