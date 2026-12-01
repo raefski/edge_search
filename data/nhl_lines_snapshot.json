@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-01T17:27:15+00:00",
+"generated_at": "2026-12-01T17:57:15+00:00",
 "goalies": {
 "2026-12-01": {
 "ANA": {
@@ -56,7 +56,7 @@
 },
 "SEA": {
 "goalie": "Joey Daccord",
-"status": null
+"status": "Likely"
 },
 "SJS": {
 "goalie": "Yaroslav Askarov",
@@ -64,7 +64,7 @@
 },
 "VAN": {
 "goalie": "Kevin Lankinen",
-"status": "Likely"
+"status": "Confirmed"
 },
 "VGK": {
 "goalie": "Adin Hill",
@@ -9914,40 +9914,6 @@
 "pos": "lw",
 "pp": null
 },
-"Declan Carlile": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 2,
-"blocks": 14,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 13,
-"toiMinutes": 170,
-"toiSeconds": 6
-},
-"last5": {
-"assists": 1,
-"blocks": 8,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 9,
-"toiMinutes": 86,
-"toiSeconds": 10
-},
-"line": "D3",
-"pk": "PK2",
-"pos": "ld",
-"pp": null
-},
 "Erik Karlsson": {
 "gtd": false,
 "injury": null,
@@ -9979,7 +9945,7 @@
 },
 "line": "D1",
 "pk": "PK2",
-"pos": "ld",
+"pos": "rd",
 "pp": "PP1"
 },
 "Evgeni Malkin": {
@@ -10079,7 +10045,7 @@
 "toiMinutes": 92,
 "toiSeconds": 15
 },
-"line": "D1",
+"line": "D3",
 "pk": "PK1",
 "pos": "rd",
 "pp": null
@@ -10113,8 +10079,8 @@
 "toiMinutes": 102,
 "toiSeconds": 44
 },
-"line": "D3",
-"pk": null,
+"line": "D2",
+"pk": "PK2",
 "pos": "rd",
 "pp": "PP2"
 },
@@ -10215,7 +10181,7 @@
 "toiMinutes": 98,
 "toiSeconds": 46
 },
-"line": "D2",
+"line": "D3",
 "pk": null,
 "pos": "ld",
 "pp": null
@@ -10290,6 +10256,40 @@
 "pos": "c",
 "pp": "PP1"
 },
+"Spencer Stastney": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 1,
+"blocks": 9,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 10,
+"toiMinutes": 174,
+"toiSeconds": 5
+},
+"last5": {
+"assists": 0,
+"blocks": 6,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 2,
+"toiMinutes": 90,
+"toiSeconds": 54
+},
+"line": "D2",
+"pk": null,
+"pos": "ld",
+"pp": null
+},
 "Tommy Novak": {
 "gtd": false,
 "injury": null,
@@ -10353,9 +10353,9 @@
 "toiMinutes": 93,
 "toiSeconds": 47
 },
-"line": "D2",
+"line": "D1",
 "pk": "PK1",
-"pos": "rd",
+"pos": "ld",
 "pp": null
 },
 "Ville Koivunen": {
