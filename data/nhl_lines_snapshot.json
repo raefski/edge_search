@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-01T16:59:09+00:00",
+"generated_at": "2026-12-01T17:27:15+00:00",
 "goalies": {
 "2026-12-01": {
 "ANA": {
@@ -20,7 +20,7 @@
 },
 "COL": {
 "goalie": "Mackenzie Blackwood",
-"status": null
+"status": "Confirmed"
 },
 "DAL": {
 "goalie": "Jake Oettinger",
@@ -116,7 +116,7 @@
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 15,
+"shots": 16,
 "toiMinutes": 168,
 "toiSeconds": 54
 },
@@ -129,7 +129,7 @@
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 7,
+"shots": 8,
 "toiMinutes": 91,
 "toiSeconds": 4
 },
@@ -12537,7 +12537,7 @@
 "injury": null,
 "last10": {
 "assists": 2,
-"blocks": 10,
+"blocks": 11,
 "gamesPlayed": 10,
 "goals": 1,
 "points": 3,
@@ -12550,7 +12550,7 @@
 },
 "last5": {
 "assists": 0,
-"blocks": 7,
+"blocks": 8,
 "gamesPlayed": 5,
 "goals": 0,
 "points": 0,
