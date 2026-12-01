@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-01T18:28:55+00:00",
+"generated_at": "2026-12-01T18:28:38+00:00",
 "goalies": {
 "2026-12-01": {
 "ANA": {
@@ -271,8 +271,8 @@
 },
 "line": "F4",
 "pk": null,
-"pos": "rw",
-"pp": null
+"pos": "lw",
+"pp": "PP2"
 },
 "Ian Moore": {
 "gtd": false,
@@ -511,7 +511,7 @@
 },
 "line": "F4",
 "pk": "PK2",
-"pos": "lw",
+"pos": "c",
 "pp": null
 },
 "Pavel Mintyukov": {
@@ -548,40 +548,6 @@
 "pos": "ld",
 "pp": null
 },
-"Roger McQueen": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 1,
-"blocks": 9,
-"gamesPlayed": 10,
-"goals": 1,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 11,
-"toiMinutes": 134,
-"toiSeconds": 59
-},
-"last5": {
-"assists": 1,
-"blocks": 5,
-"gamesPlayed": 5,
-"goals": 1,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 6,
-"toiMinutes": 73,
-"toiSeconds": 6
-},
-"line": "F4",
-"pk": null,
-"pos": "c",
-"pp": "PP2"
-},
 "Ryan Poehling": {
 "gtd": false,
 "injury": null,
@@ -615,6 +581,40 @@
 "pk": null,
 "pos": "c",
 "pp": "PP2"
+},
+"Sam Colangelo": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 1,
+"blocks": 3,
+"gamesPlayed": 10,
+"goals": 1,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 11,
+"toiMinutes": 93,
+"toiSeconds": 2
+},
+"last5": {
+"assists": 1,
+"blocks": 2,
+"gamesPlayed": 5,
+"goals": 1,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 7,
+"toiMinutes": 52,
+"toiSeconds": 33
+},
+"line": "F4",
+"pk": null,
+"pos": "rw",
+"pp": null
 },
 "Stian Solberg": {
 "gtd": false,
