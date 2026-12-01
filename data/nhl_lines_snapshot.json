@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-01T13:58:57+00:00",
+"generated_at": "2026-12-01T14:57:23+00:00",
 "goalies": {
 "2026-12-01": {
 "ANA": {
@@ -81,7 +81,7 @@
 "status": null
 },
 "PIT": {
-"goalie": "Sergei Murashov",
+"goalie": "Arturs Silovs",
 "status": null
 },
 "STL": {
@@ -7988,7 +7988,7 @@
 "line": "F1",
 "pk": null,
 "pos": "rw",
-"pp": "PP2"
+"pp": "PP1"
 },
 "Jacob Fowler": {
 "gtd": false,
@@ -8128,7 +8128,7 @@
 "line": "F2",
 "pk": null,
 "pos": "rw",
-"pp": "PP1"
+"pp": "PP2"
 },
 "Lane Hutson": {
 "gtd": false,
@@ -9739,7 +9739,7 @@
 "goalieShutouts": 0,
 "goalieWins": 1
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -10251,7 +10251,7 @@
 "goalieShutouts": 0,
 "goalieWins": 2
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -15513,7 +15513,7 @@
 "pp": null
 },
 "Josh Morrissey": {
-"gtd": true,
+"gtd": false,
 "injury": null,
 "last10": {
 "assists": 6,
