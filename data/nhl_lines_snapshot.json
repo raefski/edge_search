@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-01T23:28:59+00:00",
+"generated_at": "2026-12-01T23:44:17+00:00",
 "goalies": {
 "2026-12-01": {
 "ANA": {
@@ -5827,7 +5827,7 @@
 "toiMinutes": 81,
 "toiSeconds": 55
 },
-"line": "F2",
+"line": "F1",
 "pk": null,
 "pos": "lw",
 "pp": "PP1"
@@ -5861,7 +5861,7 @@
 "toiMinutes": 85,
 "toiSeconds": 48
 },
-"line": "F1",
+"line": "F2",
 "pk": null,
 "pos": "lw",
 "pp": "PP2"
@@ -13834,6 +13834,40 @@
 "pos": "rw",
 "pp": "PP1"
 },
+"Cameron Crotty": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 0,
+"blocks": 6,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 4,
+"toiMinutes": 112,
+"toiSeconds": 14
+},
+"last5": {
+"assists": 0,
+"blocks": 2,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 1,
+"toiMinutes": 47,
+"toiSeconds": 16
+},
+"line": "D3",
+"pk": "PK2",
+"pos": "rd",
+"pp": null
+},
 "Chase Wouters": {
 "gtd": false,
 "injury": null,
@@ -13935,40 +13969,6 @@
 "pk": "PK1",
 "pos": "lw",
 "pp": "PP2"
-},
-"Elias Nils Pettersson": {
-"gtd": true,
-"injury": null,
-"last10": {
-"assists": 0,
-"blocks": 14,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 13,
-"toiMinutes": 165,
-"toiSeconds": 6
-},
-"last5": {
-"assists": 0,
-"blocks": 5,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 4,
-"toiMinutes": 63,
-"toiSeconds": 34
-},
-"line": "D3",
-"pk": "PK1",
-"pos": "ld",
-"pp": null
 },
 "Filip Hronek": {
 "gtd": false,
@@ -14101,8 +14101,8 @@
 "toiMinutes": 89,
 "toiSeconds": 9
 },
-"line": "D2",
-"pk": "PK2",
+"line": "D1",
+"pk": "PK1",
 "pos": "ld",
 "pp": null
 },
@@ -14171,9 +14171,43 @@
 "goalieShutouts": 0,
 "goalieWins": 0
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
+"pp": null
+},
+"Kirill Kudryavtsev": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 4,
+"blocks": 12,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 4,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 11,
+"toiMinutes": 168,
+"toiSeconds": 5
+},
+"last5": {
+"assists": 2,
+"blocks": 5,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 6,
+"toiMinutes": 86,
+"toiSeconds": 42
+},
+"line": "D3",
+"pk": null,
+"pos": "ld",
 "pp": null
 },
 "Leevi Merilainen": {
@@ -14207,7 +14241,7 @@
 "goalieShutouts": 0,
 "goalieWins": 1
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -14309,9 +14343,9 @@
 "toiMinutes": 51,
 "toiSeconds": 38
 },
-"line": "D3",
+"line": "D2",
 "pk": "PK2",
-"pos": "rd",
+"pos": "ld",
 "pp": null
 },
 "Marco Rossi": {
@@ -14414,7 +14448,7 @@
 "line": "D2",
 "pk": null,
 "pos": "rd",
-"pp": null
+"pp": "PP2"
 },
 "Ty Mueller": {
 "gtd": false,
@@ -14449,40 +14483,6 @@
 "pk": "PK1",
 "pos": "c",
 "pp": null
-},
-"Zeev Buium": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 3,
-"blocks": 10,
-"gamesPlayed": 10,
-"goals": 3,
-"points": 6,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 9,
-"toiMinutes": 240,
-"toiSeconds": 49
-},
-"last5": {
-"assists": 2,
-"blocks": 5,
-"gamesPlayed": 5,
-"goals": 3,
-"points": 5,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 8,
-"toiMinutes": 128,
-"toiSeconds": 26
-},
-"line": "D1",
-"pk": null,
-"pos": "ld",
-"pp": "PP2"
 }
 },
 "VGK": {
