@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-01T23:44:17+00:00",
+"generated_at": "2026-12-01T23:58:52+00:00",
 "goalies": {
 "2026-12-01": {
 "ANA": {
@@ -2225,9 +2225,9 @@
 "toiMinutes": 60,
 "toiSeconds": 23
 },
-"line": "F3",
+"line": "F4",
 "pk": null,
-"pos": "lw",
+"pos": "rw",
 "pp": "PP2"
 },
 "Devin Cooley": {
@@ -2261,7 +2261,7 @@
 "goalieShutouts": 0,
 "goalieWins": 1
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -2297,7 +2297,7 @@
 "goalieShutouts": 0,
 "goalieWins": 2
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -2535,9 +2535,9 @@
 "toiMinutes": 75,
 "toiSeconds": 2
 },
-"line": "F4",
+"line": "F3",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": "PP1"
 },
 "Maxim Tsyplakov": {
@@ -16265,7 +16265,7 @@
 },
 "line": "D3",
 "pk": null,
-"pos": "rd",
+"pos": "ld",
 "pp": null
 },
 "Justin Sourdif": {
@@ -16505,7 +16505,7 @@
 },
 "line": "D3",
 "pk": "PK2",
-"pos": "ld",
+"pos": "rd",
 "pp": "PP2"
 },
 "Tom Wilson": {
