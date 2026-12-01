@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-01T17:57:15+00:00",
+"generated_at": "2026-12-01T18:28:55+00:00",
 "goalies": {
 "2026-12-01": {
 "ANA": {
@@ -60,7 +60,7 @@
 },
 "SJS": {
 "goalie": "Yaroslav Askarov",
-"status": null
+"status": "Confirmed"
 },
 "VAN": {
 "goalie": "Kevin Lankinen",
@@ -2877,9 +2877,9 @@
 "toiMinutes": 60,
 "toiSeconds": 27
 },
-"line": "F3",
+"line": "F4",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": "PP1"
 },
 "Artturi Lehkonen": {
@@ -3258,6 +3258,40 @@
 "pos": "g",
 "pp": null
 },
+"Mike Reilly": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 2,
+"blocks": 9,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 9,
+"toiMinutes": 129,
+"toiSeconds": 40
+},
+"last5": {
+"assists": 0,
+"blocks": 5,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 2,
+"toiMinutes": 64,
+"toiSeconds": 32
+},
+"line": "D3",
+"pk": null,
+"pos": "ld",
+"pp": null
+},
 "Nazem Kadri": {
 "gtd": false,
 "injury": null,
@@ -3325,40 +3359,6 @@
 "pk": "PK2",
 "pos": "rw",
 "pp": "PP1"
-},
-"Noah Juulsen": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 2,
-"blocks": 14,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 4,
-"toiMinutes": 138,
-"toiSeconds": 32
-},
-"last5": {
-"assists": 1,
-"blocks": 5,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 3,
-"toiMinutes": 70,
-"toiSeconds": 51
-},
-"line": "D3",
-"pk": null,
-"pos": "ld",
-"pp": null
 },
 "Parker Kelly": {
 "gtd": false,
@@ -3527,9 +3527,9 @@
 "toiMinutes": 32,
 "toiSeconds": 30
 },
-"line": "F4",
+"line": "F3",
 "pk": null,
-"pos": "lw",
+"pos": "rw",
 "pp": null
 }
 },
