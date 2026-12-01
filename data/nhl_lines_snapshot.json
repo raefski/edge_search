@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-01T19:29:08+00:00",
+"generated_at": "2026-12-01T19:59:08+00:00",
 "goalies": {
 "2026-12-01": {
 "ANA": {
@@ -24,7 +24,7 @@
 },
 "DAL": {
 "goalie": "Jake Oettinger",
-"status": null
+"status": "Confirmed"
 },
 "DET": {
 "goalie": "Daniil Tarasov",
@@ -44,7 +44,7 @@
 },
 "MIN": {
 "goalie": "Jesper Wallstedt",
-"status": null
+"status": "Confirmed"
 },
 "NJD": {
 "goalie": "Connor Hellebuyck",
@@ -3604,21 +3604,21 @@
 "pos": "g",
 "pp": null
 },
-"Colin Blackwell": {
+"David Perron": {
 "gtd": false,
 "injury": null,
 "last10": {
-"assists": 1,
+"assists": 0,
 "blocks": 2,
 "gamesPlayed": 10,
-"goals": 0,
+"goals": 1,
 "points": 1,
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 10,
-"toiMinutes": 103,
-"toiSeconds": 40
+"shots": 11,
+"toiMinutes": 106,
+"toiSeconds": 30
 },
 "last5": {
 "assists": 0,
@@ -3629,9 +3629,9 @@
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 4,
-"toiMinutes": 53,
-"toiSeconds": 43
+"shots": 1,
+"toiMinutes": 52,
+"toiSeconds": 59
 },
 "line": "F4",
 "pk": null,
@@ -5827,7 +5827,7 @@
 "toiMinutes": 81,
 "toiSeconds": 55
 },
-"line": "F1",
+"line": "F2",
 "pk": null,
 "pos": "lw",
 "pp": "PP1"
@@ -5861,7 +5861,7 @@
 "toiMinutes": 85,
 "toiSeconds": 48
 },
-"line": "F2",
+"line": "F1",
 "pk": null,
 "pos": "lw",
 "pp": "PP2"
@@ -5897,7 +5897,7 @@
 },
 "line": "D3",
 "pk": null,
-"pos": "rd",
+"pos": "ld",
 "pp": null
 },
 "Eetu Luostarinen": {
@@ -6106,6 +6106,40 @@
 "pos": "ld",
 "pp": null
 },
+"Radko Gudas": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 1,
+"blocks": 13,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 13,
+"toiMinutes": 141,
+"toiSeconds": 49
+},
+"last5": {
+"assists": 1,
+"blocks": 6,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 8,
+"toiMinutes": 70,
+"toiSeconds": 16
+},
+"line": "D3",
+"pk": null,
+"pos": "rd",
+"pp": null
+},
 "Sam Bennett": {
 "gtd": false,
 "injury": null,
@@ -6241,40 +6275,6 @@
 "pk": "PK2",
 "pos": "rd",
 "pp": "PP1"
-},
-"Uvis Balinskis": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 1,
-"blocks": 2,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 8,
-"toiMinutes": 144,
-"toiSeconds": 44
-},
-"last5": {
-"assists": 0,
-"blocks": 0,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 6,
-"toiMinutes": 67,
-"toiSeconds": 51
-},
-"line": "D3",
-"pk": null,
-"pos": "ld",
-"pp": null
 }
 },
 "LAK": {
@@ -6345,40 +6345,6 @@
 "pk": null,
 "pos": "c",
 "pp": "PP2"
-},
-"Alex Turcotte": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 1,
-"blocks": 6,
-"gamesPlayed": 10,
-"goals": 1,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 10,
-"toiMinutes": 111,
-"toiSeconds": 47
-},
-"last5": {
-"assists": 1,
-"blocks": 3,
-"gamesPlayed": 5,
-"goals": 1,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 8,
-"toiMinutes": 47,
-"toiSeconds": 16
-},
-"line": "F4",
-"pk": null,
-"pos": "c",
-"pp": null
 },
 "Andre Lee": {
 "gtd": false,
@@ -6927,6 +6893,40 @@
 "pk": "PK2",
 "pos": "c",
 "pp": "PP1"
+},
+"Scott Laughton": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 2,
+"blocks": 6,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 9,
+"toiMinutes": 121,
+"toiSeconds": 41
+},
+"last5": {
+"assists": 1,
+"blocks": 3,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 6,
+"toiMinutes": 58,
+"toiSeconds": 23
+},
+"line": "F4",
+"pk": null,
+"pos": "c",
+"pp": null
 },
 "Trevor Moore": {
 "gtd": false,
