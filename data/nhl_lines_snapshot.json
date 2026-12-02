@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-02T17:59:16+00:00",
+"generated_at": "2026-12-02T18:29:09+00:00",
 "goalies": {
 "2026-12-02": {
 "MTL": {
@@ -8,7 +8,7 @@
 },
 "PIT": {
 "goalie": "Arturs Silovs",
-"status": null
+"status": "Confirmed"
 },
 "STL": {
 "goalie": "Joel Hofer",
@@ -16,7 +16,7 @@
 },
 "TBL": {
 "goalie": "Andrei Vasilevskiy",
-"status": null
+"status": "Likely"
 },
 "UTA": {
 "goalie": "Karel Vejmelka",
@@ -1529,7 +1529,7 @@
 "toiMinutes": 106,
 "toiSeconds": 46
 },
-"line": "F1",
+"line": "F2",
 "pk": null,
 "pos": "c",
 "pp": "PP1"
@@ -1735,7 +1735,7 @@
 "toiMinutes": 49,
 "toiSeconds": 25
 },
-"line": "F1",
+"line": "F2",
 "pk": null,
 "pos": "rw",
 "pp": null
@@ -1975,7 +1975,7 @@
 "toiMinutes": 102,
 "toiSeconds": 10
 },
-"line": "F2",
+"line": "F1",
 "pk": null,
 "pos": "rw",
 "pp": "PP1"
@@ -2009,7 +2009,7 @@
 "toiMinutes": 78,
 "toiSeconds": 7
 },
-"line": "F2",
+"line": "F1",
 "pk": null,
 "pos": "c",
 "pp": "PP2"
@@ -2043,7 +2043,7 @@
 "toiMinutes": 101,
 "toiSeconds": 14
 },
-"line": "F2",
+"line": "F1",
 "pk": null,
 "pos": "lw",
 "pp": "PP1"
@@ -2145,7 +2145,7 @@
 "toiMinutes": 94,
 "toiSeconds": 3
 },
-"line": "F1",
+"line": "F2",
 "pk": "PK1",
 "pos": "lw",
 "pp": "PP2"
@@ -16693,7 +16693,7 @@
 },
 "line": "F4",
 "pk": "PK2",
-"pos": "rw",
+"pos": "lw",
 "pp": null
 },
 "Colton Sissons": {
@@ -16728,40 +16728,6 @@
 "line": "F3",
 "pk": "PK1",
 "pos": "c",
-"pp": null
-},
-"Dakota Joshua": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 1,
-"blocks": 6,
-"gamesPlayed": 10,
-"goals": 2,
-"points": 3,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 7,
-"toiMinutes": 111,
-"toiSeconds": 32
-},
-"last5": {
-"assists": 0,
-"blocks": 5,
-"gamesPlayed": 5,
-"goals": 2,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 5,
-"toiMinutes": 57,
-"toiSeconds": 56
-},
-"line": "F4",
-"pk": null,
-"pos": "lw",
 "pp": null
 },
 "Dakota Mermis": {
@@ -17102,7 +17068,7 @@
 "line": "F1",
 "pk": "PK2",
 "pos": "lw",
-"pp": "PP2"
+"pp": null
 },
 "Oliver Ekman-Larsson": {
 "gtd": false,
@@ -17133,10 +17099,10 @@
 "toiMinutes": 102,
 "toiSeconds": 31
 },
-"line": "D2",
+"line": "D3",
 "pk": "PK1",
 "pos": "rd",
-"pp": null
+"pp": "PP2"
 },
 "Sergei Bobrovsky": {
 "gtd": false,
@@ -17237,7 +17203,7 @@
 "toiMinutes": 92,
 "toiSeconds": 55
 },
-"line": "D3",
+"line": "D2",
 "pk": "PK1",
 "pos": "rd",
 "pp": null
@@ -17275,6 +17241,40 @@
 "pk": null,
 "pos": "rw",
 "pp": "PP2"
+},
+"Zack MacEwen": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 1,
+"blocks": 5,
+"gamesPlayed": 10,
+"goals": 1,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 8,
+"toiMinutes": 96,
+"toiSeconds": 44
+},
+"last5": {
+"assists": 0,
+"blocks": 0,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 3,
+"toiMinutes": 46,
+"toiSeconds": 21
+},
+"line": "F4",
+"pk": null,
+"pos": "rw",
+"pp": null
 }
 },
 "UTA": {
