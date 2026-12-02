@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-01T23:58:52+00:00",
+"generated_at": "2026-12-02T00:14:04+00:00",
 "goalies": {
 "2026-12-01": {
 "ANA": {
@@ -48,7 +48,7 @@
 },
 "NJD": {
 "goalie": "Connor Hellebuyck",
-"status": "Likely"
+"status": "Confirmed"
 },
 "NYI": {
 "goalie": "Ilya Sorokin",
@@ -11109,9 +11109,9 @@
 "toiMinutes": 72,
 "toiSeconds": 55
 },
-"line": "F3",
+"line": "F4",
 "pk": "PK2",
-"pos": "c",
+"pos": "lw",
 "pp": "PP2"
 },
 "Alex Nedeljkovic": {
@@ -11331,7 +11331,7 @@
 "pp": "PP1"
 },
 "Jacob Trouba": {
-"gtd": true,
+"gtd": false,
 "injury": null,
 "last10": {
 "assists": 2,
@@ -11597,9 +11597,9 @@
 "toiMinutes": 72,
 "toiSeconds": 3
 },
-"line": "F4",
+"line": "F3",
 "pk": "PK1",
-"pos": "lw",
+"pos": "c",
 "pp": null
 },
 "Tyler Toffoli": {
