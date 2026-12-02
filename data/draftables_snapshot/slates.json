@@ -230,6 +230,26 @@
 "StartDateEst": "2026-12-06T13:00:00.0000000",
 "last_start": "2026-12-08T01:15:00.0000000Z"
 },
+"157400": {
+"ContestStartTimeSuffix": " (Afternoon Only)",
+"DraftGroupId": 157400,
+"DraftGroupTag": "Featured",
+"GameCount": 4,
+"GameTypeId": 1,
+"StartDate": "2026-12-06T21:05:00.0000000Z",
+"StartDateEst": "2026-12-06T16:05:00.0000000",
+"last_start": "2026-12-06T21:25:00.0000000Z"
+},
+"157401": {
+"ContestStartTimeSuffix": " (Afternoon Turbo)",
+"DraftGroupId": 157401,
+"DraftGroupTag": "",
+"GameCount": 2,
+"GameTypeId": 1,
+"StartDate": "2026-12-06T21:25:00.0000000Z",
+"StartDateEst": "2026-12-06T16:25:00.0000000",
+"last_start": "2026-12-06T21:25:00.0000000Z"
+},
 "157403": {
 "ContestStartTimeSuffix": " (KC @ LAR)",
 "DraftGroupId": 157403,
@@ -299,6 +319,46 @@
 "StartDate": "2026-12-06T18:00:00.0000000Z",
 "StartDateEst": "2026-12-06T13:00:00.0000000",
 "last_start": "2026-12-06T18:00:00.0000000Z"
+},
+"157411": {
+"ContestStartTimeSuffix": " (PHI @ ARI)",
+"DraftGroupId": 157411,
+"DraftGroupTag": "",
+"GameCount": 1,
+"GameTypeId": 96,
+"StartDate": "2026-12-06T21:05:00.0000000Z",
+"StartDateEst": "2026-12-06T16:05:00.0000000",
+"last_start": "2026-12-06T21:05:00.0000000Z"
+},
+"157412": {
+"ContestStartTimeSuffix": " (MIA @ DEN)",
+"DraftGroupId": 157412,
+"DraftGroupTag": "",
+"GameCount": 1,
+"GameTypeId": 96,
+"StartDate": "2026-12-06T21:05:00.0000000Z",
+"StartDateEst": "2026-12-06T16:05:00.0000000",
+"last_start": "2026-12-06T21:05:00.0000000Z"
+},
+"157413": {
+"ContestStartTimeSuffix": " (BUF @ NE)",
+"DraftGroupId": 157413,
+"DraftGroupTag": "Featured",
+"GameCount": 1,
+"GameTypeId": 96,
+"StartDate": "2026-12-06T21:25:00.0000000Z",
+"StartDateEst": "2026-12-06T16:25:00.0000000",
+"last_start": "2026-12-06T21:25:00.0000000Z"
+},
+"157414": {
+"ContestStartTimeSuffix": " (CAR @ MIN)",
+"DraftGroupId": 157414,
+"DraftGroupTag": "",
+"GameCount": 1,
+"GameTypeId": 96,
+"StartDate": "2026-12-06T21:25:00.0000000Z",
+"StartDateEst": "2026-12-06T16:25:00.0000000",
+"last_start": "2026-12-06T21:25:00.0000000Z"
 },
 "157417": {
 "ContestStartTimeSuffix": " (2H KC @ LAR)",
