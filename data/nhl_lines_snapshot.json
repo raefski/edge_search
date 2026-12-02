@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-02T18:29:09+00:00",
+"generated_at": "2026-12-02T19:29:20+00:00",
 "goalies": {
 "2026-12-02": {
 "MTL": {
@@ -12,7 +12,7 @@
 },
 "STL": {
 "goalie": "Joel Hofer",
-"status": "Likely"
+"status": "Confirmed"
 },
 "TBL": {
 "goalie": "Andrei Vasilevskiy",
@@ -11274,7 +11274,7 @@
 "line": "F3",
 "pk": null,
 "pos": "lw",
-"pp": null
+"pp": "PP2"
 },
 "J.T. Miller": {
 "gtd": false,
@@ -11718,7 +11718,7 @@
 "line": "F2",
 "pk": "PK1",
 "pos": "lw",
-"pp": "PP2"
+"pp": null
 },
 "Vladislav Gavrikov": {
 "gtd": false,
@@ -12539,7 +12539,7 @@
 "toiMinutes": 93,
 "toiSeconds": 53
 },
-"line": "F1",
+"line": "F3",
 "pk": "PK2",
 "pos": "c",
 "pp": "PP2"
@@ -12713,7 +12713,7 @@
 "toiMinutes": 74,
 "toiSeconds": 26
 },
-"line": "F3",
+"line": "F1",
 "pk": null,
 "pos": "rw",
 "pp": "PP1"
@@ -12815,7 +12815,7 @@
 "toiMinutes": 67,
 "toiSeconds": 58
 },
-"line": "F3",
+"line": "F1",
 "pk": "PK1",
 "pos": "c",
 "pp": null
@@ -12919,7 +12919,7 @@
 },
 "line": "F2",
 "pk": null,
-"pos": "lw",
+"pos": "rw",
 "pp": "PP2"
 },
 "Porter Martone": {
@@ -12951,9 +12951,9 @@
 "toiMinutes": 69,
 "toiSeconds": 55
 },
-"line": "F2",
+"line": "F4",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": "PP1"
 },
 "Rasmus Ristolainen": {
@@ -13055,7 +13055,7 @@
 },
 "line": "F1",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": "PP2"
 },
 "Travis Sanheim": {
@@ -13121,7 +13121,7 @@
 "toiMinutes": 90,
 "toiSeconds": 13
 },
-"line": "F4",
+"line": "F2",
 "pk": null,
 "pos": "lw",
 "pp": "PP1"
@@ -13155,9 +13155,9 @@
 "toiMinutes": 92,
 "toiSeconds": 47
 },
-"line": "F1",
+"line": "F3",
 "pk": "PK2",
-"pos": "lw",
+"pos": "rw",
 "pp": "PP2"
 }
 },
@@ -19225,7 +19225,7 @@
 "goalieShutouts": 0,
 "goalieWins": 4
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -19261,7 +19261,7 @@
 "goalieShutouts": 0,
 "goalieWins": 2
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
