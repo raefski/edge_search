@@ -1,15 +1,5 @@
 {
 "CBB": {
-"157388": {
-"ContestStartTimeSuffix": null,
-"DraftGroupId": 157388,
-"DraftGroupTag": "Featured",
-"GameCount": 10,
-"GameTypeId": 98,
-"StartDate": "2026-12-02T00:00:00.0000000Z",
-"StartDateEst": "2026-12-01T19:00:00.0000000",
-"last_start": "2026-12-02T03:00:00.0000000Z"
-},
 "157583": {
 "ContestStartTimeSuffix": null,
 "DraftGroupId": 157583,
@@ -330,26 +320,6 @@
 "StartDateEst": "2026-12-06T13:00:00.0000000",
 "last_start": "2026-12-06T18:00:00.0000000Z"
 },
-"157462": {
-"ContestStartTimeSuffix": " (Madden Stream)",
-"DraftGroupId": 157462,
-"DraftGroupTag": "Featured",
-"GameCount": 3,
-"GameTypeId": 158,
-"StartDate": "2026-12-01T23:00:00.0000000Z",
-"StartDateEst": "2026-12-01T18:00:00.0000000",
-"last_start": "2026-12-02T03:00:00.0000000Z"
-},
-"157465": {
-"ContestStartTimeSuffix": " (Madden Stream DET @ TEN)",
-"DraftGroupId": 157465,
-"DraftGroupTag": "Featured",
-"GameCount": 1,
-"GameTypeId": 159,
-"StartDate": "2026-12-02T03:00:00.0000000Z",
-"StartDateEst": "2026-12-01T22:00:00.0000000",
-"last_start": "2026-12-02T03:00:00.0000000Z"
-},
 "157466": {
 "ContestStartTimeSuffix": " (Madden Stream Early)",
 "DraftGroupId": 157466,
@@ -442,36 +412,6 @@
 }
 },
 "NHL": {
-"157514": {
-"ContestStartTimeSuffix": null,
-"DraftGroupId": 157514,
-"DraftGroupTag": "Featured",
-"GameCount": 9,
-"GameTypeId": 125,
-"StartDate": "2026-12-02T00:00:00.0000000Z",
-"StartDateEst": "2026-12-01T19:00:00.0000000",
-"last_start": "2026-12-02T03:00:00.0000000Z"
-},
-"157519": {
-"ContestStartTimeSuffix": " (Late)",
-"DraftGroupId": 157519,
-"DraftGroupTag": "",
-"GameCount": 3,
-"GameTypeId": 125,
-"StartDate": "2026-12-02T02:40:00.0000000Z",
-"StartDateEst": "2026-12-01T21:40:00.0000000",
-"last_start": "2026-12-02T03:00:00.0000000Z"
-},
-"157520": {
-"ContestStartTimeSuffix": " (VGK @ LAK)",
-"DraftGroupId": 157520,
-"DraftGroupTag": "Featured",
-"GameCount": 1,
-"GameTypeId": 127,
-"StartDate": "2026-12-02T03:00:00.0000000Z",
-"StartDateEst": "2026-12-01T22:00:00.0000000",
-"last_start": "2026-12-02T03:00:00.0000000Z"
-},
 "157522": {
 "ContestStartTimeSuffix": null,
 "DraftGroupId": 157522,
