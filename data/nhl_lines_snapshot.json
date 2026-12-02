@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-02T13:59:04+00:00",
+"generated_at": "2026-12-02T14:59:14+00:00",
 "goalies": {
 "2026-12-02": {
 "MTL": {
@@ -5095,7 +5095,7 @@
 "toiMinutes": 67,
 "toiSeconds": 18
 },
-"line": "D3",
+"line": "D2",
 "pk": null,
 "pos": "rd",
 "pp": null
@@ -5337,7 +5337,7 @@
 "toiMinutes": 112,
 "toiSeconds": 18
 },
-"line": "D2",
+"line": "D3",
 "pk": "PK2",
 "pos": "rd",
 "pp": "PP2"
@@ -10654,7 +10654,7 @@
 "line": "F2",
 "pk": "PK2",
 "pos": "lw",
-"pp": "PP2"
+"pp": null
 },
 "Ilya Sorokin": {
 "gtd": false,
@@ -10962,7 +10962,7 @@
 "line": "F4",
 "pk": null,
 "pos": "lw",
-"pp": null
+"pp": "PP2"
 },
 "Semyon Varlamov": {
 "gtd": false,
@@ -14701,7 +14701,7 @@
 "toiMinutes": 79,
 "toiSeconds": 46
 },
-"line": "F1",
+"line": "F3",
 "pk": "PK2",
 "pos": "rw",
 "pp": null
@@ -15143,7 +15143,7 @@
 "toiMinutes": 75,
 "toiSeconds": 58
 },
-"line": "F3",
+"line": "F1",
 "pk": null,
 "pos": "rw",
 "pp": "PP2"
