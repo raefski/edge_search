@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-02T17:29:23+00:00",
+"generated_at": "2026-12-02T17:59:16+00:00",
 "goalies": {
 "2026-12-02": {
 "MTL": {
@@ -20,11 +20,11 @@
 },
 "UTA": {
 "goalie": "Karel Vejmelka",
-"status": null
+"status": "Likely"
 },
 "WPG": {
-"goalie": "Nico Daws",
-"status": null
+"goalie": "Stuart Skinner",
+"status": "Likely"
 }
 },
 "2026-12-03": {
@@ -17310,7 +17310,7 @@
 "line": "F2",
 "pk": null,
 "pos": "lw",
-"pp": "PP1"
+"pp": "PP2"
 },
 "Andrew Peeke": {
 "gtd": false,
@@ -17346,40 +17346,6 @@
 "pos": "rd",
 "pp": null
 },
-"Artem Duda": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 1,
-"blocks": 8,
-"gamesPlayed": 10,
-"goals": 1,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 10,
-"toiMinutes": 166,
-"toiSeconds": 46
-},
-"last5": {
-"assists": 0,
-"blocks": 0,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 3,
-"toiMinutes": 71,
-"toiSeconds": 40
-},
-"line": "D4",
-"pk": null,
-"pos": "ld",
-"pp": null
-},
 "Barrett Hayton": {
 "gtd": false,
 "injury": null,
@@ -17409,7 +17375,7 @@
 "toiMinutes": 74,
 "toiSeconds": 16
 },
-"line": "F2",
+"line": "F3",
 "pk": null,
 "pos": "c",
 "pp": "PP2"
@@ -17447,6 +17413,40 @@
 "pk": null,
 "pos": "lw",
 "pp": "PP1"
+},
+"Daniil But": {
+"gtd": true,
+"injury": null,
+"last10": {
+"assists": 3,
+"blocks": 4,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 3,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 15,
+"toiMinutes": 101,
+"toiSeconds": 30
+},
+"last5": {
+"assists": 3,
+"blocks": 3,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 3,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 10,
+"toiMinutes": 55,
+"toiSeconds": 0
+},
+"line": "F3",
+"pk": null,
+"pos": "rw",
+"pp": null
 },
 "Dmitri Simashev": {
 "gtd": false,
@@ -17581,42 +17581,8 @@
 },
 "line": "F3",
 "pk": "PK2",
-"pos": "c",
+"pos": "lw",
 "pp": null
-},
-"Kailer Yamamoto": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 6,
-"blocks": 3,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 6,
-"powerplayAssists": 2,
-"powerplayGoals": 0,
-"powerplayPoints": 2,
-"shots": 11,
-"toiMinutes": 169,
-"toiSeconds": 26
-},
-"last5": {
-"assists": 1,
-"blocks": 1,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 1,
-"toiMinutes": 75,
-"toiSeconds": 57
-},
-"line": "F3",
-"pk": null,
-"pos": "rw",
-"pp": "PP2"
 },
 "Karel Vejmelka": {
 "gtd": false,
@@ -17753,8 +17719,42 @@
 },
 "line": "F4",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": null
+},
+"Logan Cooley": {
+"gtd": true,
+"injury": null,
+"last10": {
+"assists": 7,
+"blocks": 6,
+"gamesPlayed": 10,
+"goals": 7,
+"points": 14,
+"powerplayAssists": 3,
+"powerplayGoals": 3,
+"powerplayPoints": 6,
+"shots": 20,
+"toiMinutes": 197,
+"toiSeconds": 56
+},
+"last5": {
+"assists": 4,
+"blocks": 3,
+"gamesPlayed": 5,
+"goals": 4,
+"points": 8,
+"powerplayAssists": 0,
+"powerplayGoals": 1,
+"powerplayPoints": 1,
+"shots": 9,
+"toiMinutes": 95,
+"toiSeconds": 5
+},
+"line": "F2",
+"pk": null,
+"pos": "c",
+"pp": "PP1"
 },
 "MacKenzie Weegar": {
 "gtd": false,
@@ -17923,9 +17923,9 @@
 "toiMinutes": 66,
 "toiSeconds": 11
 },
-"line": "F3",
+"line": "F4",
 "pk": null,
-"pos": "lw",
+"pos": "rw",
 "pp": "PP2"
 },
 "Zac Jones": {
