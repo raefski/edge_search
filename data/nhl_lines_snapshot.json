@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-02T15:02:20+00:00",
+"generated_at": "2026-12-02T15:29:16+00:00",
 "goalies": {
 "2026-12-02": {
 "MTL": {
@@ -29,7 +29,7 @@
 },
 "2026-12-03": {
 "BUF": {
-"goalie": "Colten Ellis",
+"goalie": "Ukko-Pekka Luukkonen",
 "status": null
 },
 "CAR": {
@@ -196,42 +196,6 @@
 "line": "F4",
 "pk": "PK1",
 "pos": "lw",
-"pp": null
-},
-"Colten Ellis": {
-"gtd": false,
-"injury": null,
-"last10": {
-"gamesPlayed": 10,
-"goalieGoalsAgainst": 25,
-"goalieGoalsAgainstAvg": "3.07",
-"goalieLosses": 3,
-"goalieMinutes": 487,
-"goalieOvertimeLosses": 1,
-"goalieSavePercentage": "0.88",
-"goalieSaves": 184,
-"goalieSeconds": 11,
-"goalieShotsAgainst": 209,
-"goalieShutouts": 1,
-"goalieWins": 3
-},
-"last5": {
-"gamesPlayed": 5,
-"goalieGoalsAgainst": 17,
-"goalieGoalsAgainstAvg": "3.89",
-"goalieLosses": 2,
-"goalieMinutes": 261,
-"goalieOvertimeLosses": 1,
-"goalieSavePercentage": "0.86",
-"goalieSaves": 104,
-"goalieSeconds": 20,
-"goalieShotsAgainst": 121,
-"goalieShutouts": 0,
-"goalieWins": 1
-},
-"line": "G1",
-"pk": null,
-"pos": "g",
 "pp": null
 },
 "Conor Timmins": {
@@ -811,6 +775,42 @@
 "pk": null,
 "pos": "rw",
 "pp": "PP1"
+},
+"Ukko-Pekka Luukkonen": {
+"gtd": false,
+"injury": null,
+"last10": {
+"gamesPlayed": 10,
+"goalieGoalsAgainst": 30,
+"goalieGoalsAgainstAvg": "3.3",
+"goalieLosses": 3,
+"goalieMinutes": 545,
+"goalieOvertimeLosses": 2,
+"goalieSavePercentage": "0.89",
+"goalieSaves": 242,
+"goalieSeconds": 49,
+"goalieShotsAgainst": 272,
+"goalieShutouts": 0,
+"goalieWins": 5
+},
+"last5": {
+"gamesPlayed": 5,
+"goalieGoalsAgainst": 15,
+"goalieGoalsAgainstAvg": "3.67",
+"goalieLosses": 2,
+"goalieMinutes": 244,
+"goalieOvertimeLosses": 0,
+"goalieSavePercentage": "0.877",
+"goalieSaves": 107,
+"goalieSeconds": 40,
+"goalieShotsAgainst": 122,
+"goalieShutouts": 0,
+"goalieWins": 3
+},
+"line": "G1",
+"pk": null,
+"pos": "g",
+"pp": null
 }
 },
 "CAR": {
@@ -4276,7 +4276,7 @@
 "line": "F1",
 "pk": "PK1",
 "pos": "rw",
-"pp": "PP2"
+"pp": null
 },
 "Casey DeSmith": {
 "gtd": false,
@@ -4346,7 +4346,7 @@
 "line": "F4",
 "pk": null,
 "pos": "rw",
-"pp": null
+"pp": "PP2"
 },
 "Esa Lindell": {
 "gtd": false,
@@ -7020,7 +7020,7 @@
 "line": "F1",
 "pk": null,
 "pos": "rw",
-"pp": "PP2"
+"pp": "PP1"
 },
 "Alex Laferriere": {
 "gtd": false,
@@ -7054,7 +7054,7 @@
 "line": "F1",
 "pk": null,
 "pos": "c",
-"pp": "PP2"
+"pp": "PP1"
 },
 "Andre Lee": {
 "gtd": false,
@@ -7500,7 +7500,7 @@
 "line": "F2",
 "pk": null,
 "pos": "lw",
-"pp": "PP1"
+"pp": "PP2"
 },
 "Mats Zuccarello": {
 "gtd": false,
@@ -7534,7 +7534,7 @@
 "line": "F2",
 "pk": null,
 "pos": "rw",
-"pp": "PP1"
+"pp": "PP2"
 },
 "Mikey Anderson": {
 "gtd": false,
@@ -7808,7 +7808,7 @@
 "line": "D3",
 "pk": null,
 "pos": "rd",
-"pp": "PP2"
+"pp": null
 },
 "Filip Gustavsson": {
 "gtd": false,
@@ -8047,7 +8047,7 @@
 "toiMinutes": 50,
 "toiSeconds": 45
 },
-"line": "F4",
+"line": "F3",
 "pk": null,
 "pos": "lw",
 "pp": null
@@ -8186,7 +8186,7 @@
 "line": "F3",
 "pk": "PK1",
 "pos": "c",
-"pp": null
+"pp": "PP2"
 },
 "Nick Foligno": {
 "gtd": false,
@@ -8319,7 +8319,7 @@
 "toiMinutes": 61,
 "toiSeconds": 15
 },
-"line": "F3",
+"line": "F4",
 "pk": "PK1",
 "pos": "lw",
 "pp": null
