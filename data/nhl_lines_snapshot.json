@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-03T20:29:13+00:00",
+"generated_at": "2026-12-03T20:57:27+00:00",
 "goalies": {
 "2026-12-03": {
 "BUF": {
@@ -15926,7 +15926,7 @@
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 29,
+"shots": 30,
 "toiMinutes": 148,
 "toiSeconds": 43
 },
@@ -15939,7 +15939,7 @@
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 16,
+"shots": 17,
 "toiMinutes": 78,
 "toiSeconds": 2
 },
@@ -16152,40 +16152,6 @@
 "pos": "rw",
 "pp": "PP1"
 },
-"Gregor Biber": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 1,
-"blocks": 2,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 5,
-"toiMinutes": 53,
-"toiSeconds": 22
-},
-"last5": {
-"assists": 1,
-"blocks": 2,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 5,
-"toiMinutes": 53,
-"toiSeconds": 22
-},
-"line": "D4",
-"pk": null,
-"pos": "ld",
-"pp": null
-},
 "Jack McBain": {
 "gtd": false,
 "injury": null,
@@ -16264,10 +16230,10 @@
 "goalieLosses": 4,
 "goalieMinutes": 613,
 "goalieOvertimeLosses": 2,
-"goalieSavePercentage": "0.87",
-"goalieSaves": 214,
+"goalieSavePercentage": "0.871",
+"goalieSaves": 216,
 "goalieSeconds": 18,
-"goalieShotsAgainst": 246,
+"goalieShotsAgainst": 248,
 "goalieShutouts": 2,
 "goalieWins": 4
 },
@@ -16278,10 +16244,10 @@
 "goalieLosses": 1,
 "goalieMinutes": 310,
 "goalieOvertimeLosses": 0,
-"goalieSavePercentage": "0.879",
-"goalieSaves": 116,
+"goalieSavePercentage": "0.881",
+"goalieSaves": 118,
 "goalieSeconds": 11,
-"goalieShotsAgainst": 132,
+"goalieShotsAgainst": 134,
 "goalieShutouts": 1,
 "goalieWins": 4
 },
@@ -16494,6 +16460,40 @@
 "line": "G1",
 "pk": null,
 "pos": "g",
+"pp": null
+},
+"Tomas Lavoie": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 0,
+"blocks": 2,
+"gamesPlayed": 3,
+"goals": 1,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 3,
+"toiMinutes": 41,
+"toiSeconds": 8
+},
+"last5": {
+"assists": 0,
+"blocks": 2,
+"gamesPlayed": 3,
+"goals": 1,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 3,
+"toiMinutes": 41,
+"toiSeconds": 8
+},
+"line": "D4",
+"pk": null,
+"pos": "rd",
 "pp": null
 },
 "Vincent Trocheck": {
