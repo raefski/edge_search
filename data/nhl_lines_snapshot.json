@@ -1,10 +1,10 @@
 {
-"generated_at": "2026-12-03T17:29:42+00:00",
+"generated_at": "2026-12-03T18:00:49+00:00",
 "goalies": {
 "2026-12-03": {
 "BUF": {
-"goalie": "Alex Lyon",
-"status": null
+"goalie": "Ukko-Pekka Luukkonen",
+"status": "Likely"
 },
 "CAR": {
 "goalie": "Pyotr Kochetkov",
@@ -40,7 +40,7 @@
 },
 "FLA": {
 "goalie": "Jacob Markstrom",
-"status": null
+"status": "Confirmed"
 },
 "LAK": {
 "goalie": "Darcy Kuemper",
@@ -105,7 +105,7 @@
 "status": null
 },
 "BUF": {
-"goalie": "Alex Lyon",
+"goalie": "Ukko-Pekka Luukkonen",
 "status": null
 },
 "CHI": {
@@ -853,7 +853,7 @@
 "goalieShutouts": 0,
 "goalieWins": 0
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -1501,7 +1501,7 @@
 "goalieShutouts": 0,
 "goalieWins": 3
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -2914,39 +2914,39 @@
 "pos": "rw",
 "pp": "PP2"
 },
-"Aydar Suniev": {
+"Brayden Pachal": {
 "gtd": false,
 "injury": null,
 "last10": {
-"assists": 2,
-"blocks": 10,
+"assists": 3,
+"blocks": 16,
 "gamesPlayed": 10,
-"goals": 0,
-"points": 2,
+"goals": 1,
+"points": 4,
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 21,
-"toiMinutes": 117,
-"toiSeconds": 46
+"shots": 6,
+"toiMinutes": 151,
+"toiSeconds": 53
 },
 "last5": {
-"assists": 1,
+"assists": 2,
 "blocks": 8,
 "gamesPlayed": 5,
-"goals": 0,
-"points": 1,
+"goals": 1,
+"points": 3,
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 10,
-"toiMinutes": 57,
-"toiSeconds": 47
+"shots": 2,
+"toiMinutes": 80,
+"toiSeconds": 50
 },
-"line": "F4",
+"line": "D4",
 "pk": null,
-"pos": "rw",
-"pp": "PP2"
+"pos": "rd",
+"pp": null
 },
 "Devin Cooley": {
 "gtd": false,
@@ -3324,7 +3324,7 @@
 "line": "F1",
 "pk": "PK1",
 "pos": "c",
-"pp": null
+"pp": "PP2"
 },
 "Morgan Frost": {
 "gtd": false,
@@ -3595,9 +3595,9 @@
 "toiMinutes": 127,
 "toiSeconds": 40
 },
-"line": "D2",
+"line": "D1",
 "pk": "PK1",
-"pos": "rd",
+"pos": "ld",
 "pp": null
 },
 "Andrew Mangiapane": {
@@ -3632,7 +3632,7 @@
 "line": "F4",
 "pk": null,
 "pos": "rw",
-"pp": "PP2"
+"pp": null
 },
 "Anton Frondell": {
 "gtd": false,
@@ -3699,7 +3699,7 @@
 },
 "line": "D3",
 "pk": "PK2",
-"pos": "ld",
+"pos": "rd",
 "pp": "PP2"
 },
 "Cole Smith": {
@@ -3733,40 +3733,6 @@
 },
 "line": "F4",
 "pk": "PK1",
-"pos": "lw",
-"pp": null
-},
-"Dillon Boucher": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 0,
-"blocks": 2,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 2,
-"toiMinutes": 79,
-"toiSeconds": 53
-},
-"last5": {
-"assists": 0,
-"blocks": 1,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 0,
-"toiMinutes": 38,
-"toiSeconds": 18
-},
-"line": "F3",
-"pk": null,
 "pos": "lw",
 "pp": null
 },
@@ -3837,7 +3803,7 @@
 },
 "line": "D3",
 "pk": "PK2",
-"pos": "rd",
+"pos": "ld",
 "pp": null
 },
 "Frank Nazar": {
@@ -3905,7 +3871,7 @@
 },
 "line": "D2",
 "pk": "PK1",
-"pos": "ld",
+"pos": "rd",
 "pp": null
 },
 "Jordan Greenway": {
@@ -3939,7 +3905,7 @@
 },
 "line": "F3",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": null
 },
 "Luke Glendening": {
@@ -4110,7 +4076,7 @@
 "line": "F3",
 "pk": "PK2",
 "pos": "c",
-"pp": "PP1"
+"pp": "PP2"
 },
 "Sam Rinzel": {
 "gtd": false,
@@ -4211,10 +4177,44 @@
 "toiMinutes": 81,
 "toiSeconds": 54
 },
-"line": "F1",
+"line": "F3",
 "pk": "PK2",
-"pos": "lw",
+"pos": "rw",
 "pp": "PP2"
+},
+"Tyler Bertuzzi": {
+"gtd": true,
+"injury": null,
+"last10": {
+"assists": 4,
+"blocks": 3,
+"gamesPlayed": 10,
+"goals": 4,
+"points": 8,
+"powerplayAssists": 2,
+"powerplayGoals": 2,
+"powerplayPoints": 4,
+"shots": 17,
+"toiMinutes": 166,
+"toiSeconds": 48
+},
+"last5": {
+"assists": 4,
+"blocks": 0,
+"gamesPlayed": 5,
+"goals": 4,
+"points": 8,
+"powerplayAssists": 2,
+"powerplayGoals": 2,
+"powerplayPoints": 4,
+"shots": 14,
+"toiMinutes": 78,
+"toiSeconds": 55
+},
+"line": "F1",
+"pk": null,
+"pos": "lw",
+"pp": "PP1"
 },
 "Wyatt Kaiser": {
 "gtd": false,
@@ -4245,7 +4245,7 @@
 "toiMinutes": 97,
 "toiSeconds": 16
 },
-"line": "D1",
+"line": "D2",
 "pk": null,
 "pos": "ld",
 "pp": null
@@ -4490,40 +4490,6 @@
 "pos": "ld",
 "pp": "PP2"
 },
-"Fedor Svechkov": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 1,
-"blocks": 7,
-"gamesPlayed": 10,
-"goals": 1,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 11,
-"toiMinutes": 109,
-"toiSeconds": 54
-},
-"last5": {
-"assists": 1,
-"blocks": 4,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 8,
-"toiMinutes": 56,
-"toiSeconds": 26
-},
-"line": "F3",
-"pk": null,
-"pos": "c",
-"pp": null
-},
 "Gabriel Landeskog": {
 "gtd": false,
 "injury": null,
@@ -4627,7 +4593,7 @@
 "pp": null
 },
 "Mackenzie Blackwood": {
-"gtd": false,
+"gtd": true,
 "injury": null,
 "last10": {
 "gamesPlayed": 10,
@@ -4657,7 +4623,7 @@
 "goalieShutouts": 1,
 "goalieWins": 4
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -4764,6 +4730,40 @@
 "pos": "rw",
 "pp": "PP1"
 },
+"Noah Juulsen": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 2,
+"blocks": 14,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 4,
+"toiMinutes": 138,
+"toiSeconds": 32
+},
+"last5": {
+"assists": 1,
+"blocks": 5,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 3,
+"toiMinutes": 70,
+"toiSeconds": 51
+},
+"line": "D4",
+"pk": null,
+"pos": "rd",
+"pp": null
+},
 "Parker Kelly": {
 "gtd": false,
 "injury": null,
@@ -4863,7 +4863,7 @@
 "goalieShutouts": 1,
 "goalieWins": 2
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -6408,7 +6408,7 @@
 "toiSeconds": 15
 },
 "line": "F1",
-"pk": "PK2",
+"pk": null,
 "pos": "c",
 "pp": "PP1"
 },
@@ -6550,38 +6550,38 @@
 "pos": "lw",
 "pp": "PP2"
 },
-"Jake Walman": {
+"Jason Dickinson": {
 "gtd": false,
 "injury": null,
 "last10": {
-"assists": 1,
-"blocks": 10,
+"assists": 2,
+"blocks": 11,
 "gamesPlayed": 10,
+"goals": 0,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 11,
+"toiMinutes": 129,
+"toiSeconds": 18
+},
+"last5": {
+"assists": 1,
+"blocks": 5,
+"gamesPlayed": 5,
 "goals": 0,
 "points": 1,
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 15,
-"toiMinutes": 136,
-"toiSeconds": 41
+"shots": 7,
+"toiMinutes": 64,
+"toiSeconds": 32
 },
-"last5": {
-"assists": 0,
-"blocks": 7,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 8,
-"toiMinutes": 67,
-"toiSeconds": 57
-},
-"line": "D4",
-"pk": null,
-"pos": "ld",
+"line": "F3",
+"pk": "PK2",
+"pos": "c",
 "pp": null
 },
 "Kasperi Kapanen": {
@@ -6749,7 +6749,7 @@
 "toiMinutes": 45,
 "toiSeconds": 4
 },
-"line": "F3",
+"line": "F4",
 "pk": null,
 "pos": "c",
 "pp": null
@@ -6887,7 +6887,7 @@
 },
 "line": "F4",
 "pk": null,
-"pos": "c",
+"pos": "rw",
 "pp": "PP2"
 },
 "Tristan Jarry": {
@@ -10489,9 +10489,9 @@
 "toiMinutes": 74,
 "toiSeconds": 46
 },
-"line": "D3",
+"line": "D1",
 "pk": "PK2",
-"pos": "ld",
+"pos": "rd",
 "pp": null
 },
 "Bo Horvat": {
@@ -10763,7 +10763,7 @@
 "toiMinutes": 108,
 "toiSeconds": 22
 },
-"line": "D1",
+"line": "D3",
 "pk": "PK2",
 "pos": "ld",
 "pp": null
@@ -10865,7 +10865,7 @@
 "toiMinutes": 82,
 "toiSeconds": 31
 },
-"line": "D2",
+"line": "D3",
 "pk": null,
 "pos": "rd",
 "pp": null
@@ -10901,7 +10901,7 @@
 },
 "line": "D1",
 "pk": "PK1",
-"pos": "rd",
+"pos": "ld",
 "pp": "PP1"
 },
 "Mitchell Chaffee": {
@@ -11071,7 +11071,7 @@
 "toiMinutes": 96,
 "toiSeconds": 16
 },
-"line": "D3",
+"line": "D2",
 "pk": null,
 "pos": "rd",
 "pp": "PP2"
@@ -14094,7 +14094,7 @@
 "line": "D3",
 "pk": null,
 "pos": "ld",
-"pp": "PP1"
+"pp": "PP2"
 },
 "Ivar Stenberg": {
 "gtd": false,
@@ -14196,7 +14196,7 @@
 "line": "D3",
 "pk": null,
 "pos": "rd",
-"pp": "PP2"
+"pp": "PP1"
 },
 "Macklin Celebrini": {
 "gtd": false,
