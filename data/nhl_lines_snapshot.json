@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-03T18:59:05+00:00",
+"generated_at": "2026-12-03T19:29:04+00:00",
 "goalies": {
 "2026-12-03": {
 "BUF": {
@@ -48,7 +48,7 @@
 },
 "MIN": {
 "goalie": "Jesper Wallstedt",
-"status": null
+"status": "Confirmed"
 },
 "NJD": {
 "goalie": "Connor Hellebuyck",
@@ -8465,44 +8465,10 @@
 "toiMinutes": 135,
 "toiSeconds": 53
 },
-"line": "D1",
-"pk": "PK1",
+"line": "D2",
+"pk": "PK2",
 "pos": "rd",
-"pp": "PP1"
-},
-"David Spacek": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 3,
-"blocks": 9,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 3,
-"powerplayAssists": 1,
-"powerplayGoals": 0,
-"powerplayPoints": 1,
-"shots": 5,
-"toiMinutes": 120,
-"toiSeconds": 19
-},
-"last5": {
-"assists": 1,
-"blocks": 5,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 2,
-"toiMinutes": 58,
-"toiSeconds": 4
-},
-"line": "D3",
-"pk": null,
-"pos": "rd",
-"pp": null
+"pp": "PP2"
 },
 "Filip Gustavsson": {
 "gtd": false,
@@ -8569,10 +8535,10 @@
 "toiMinutes": 105,
 "toiSeconds": 48
 },
-"line": "D2",
-"pk": "PK2",
+"line": "D1",
+"pk": "PK1",
 "pos": "rd",
-"pp": "PP2"
+"pp": null
 },
 "Jesper Wallstedt": {
 "gtd": false,
@@ -8673,8 +8639,8 @@
 "toiMinutes": 119,
 "toiSeconds": 40
 },
-"line": "D1",
-"pk": null,
+"line": "D2",
+"pk": "PK1",
 "pos": "ld",
 "pp": null
 },
@@ -8809,8 +8775,8 @@
 "toiMinutes": 93,
 "toiSeconds": 13
 },
-"line": "D2",
-"pk": "PK1",
+"line": "D3",
+"pk": null,
 "pos": "ld",
 "pp": null
 },
@@ -8950,6 +8916,40 @@
 "pos": "c",
 "pp": null
 },
+"Quinn Hughes": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 11,
+"blocks": 10,
+"gamesPlayed": 10,
+"goals": 5,
+"points": 16,
+"powerplayAssists": 5,
+"powerplayGoals": 0,
+"powerplayPoints": 5,
+"shots": 23,
+"toiMinutes": 286,
+"toiSeconds": 59
+},
+"last5": {
+"assists": 6,
+"blocks": 3,
+"gamesPlayed": 5,
+"goals": 2,
+"points": 8,
+"powerplayAssists": 3,
+"powerplayGoals": 0,
+"powerplayPoints": 3,
+"shots": 12,
+"toiMinutes": 133,
+"toiSeconds": 21
+},
+"line": "D1",
+"pk": null,
+"pos": "ld",
+"pp": "PP1"
+},
 "Ryan Hartman": {
 "gtd": false,
 "injury": null,
@@ -9049,7 +9049,7 @@
 },
 "line": "D3",
 "pk": "PK2",
-"pos": "ld",
+"pos": "rd",
 "pp": null
 }
 },
@@ -17322,40 +17322,6 @@
 "pos": "g",
 "pp": null
 },
-"Alexander Holtz": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 3,
-"blocks": 1,
-"gamesPlayed": 10,
-"goals": 2,
-"points": 5,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 18,
-"toiMinutes": 125,
-"toiSeconds": 12
-},
-"last5": {
-"assists": 2,
-"blocks": 0,
-"gamesPlayed": 5,
-"goals": 1,
-"points": 3,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 12,
-"toiMinutes": 64,
-"toiSeconds": 58
-},
-"line": "F3",
-"pk": null,
-"pos": "rw",
-"pp": "PP2"
-},
 "Braeden Bowman": {
 "gtd": false,
 "injury": null,
@@ -17453,7 +17419,7 @@
 "toiMinutes": 73,
 "toiSeconds": 0
 },
-"line": "F2",
+"line": "F3",
 "pk": "PK1",
 "pos": "lw",
 "pp": null
@@ -17902,6 +17868,40 @@
 "pos": "c",
 "pp": "PP1"
 },
+"Trevor Connelly": {
+"gtd": true,
+"injury": null,
+"last10": {
+"assists": 6,
+"blocks": 8,
+"gamesPlayed": 10,
+"goals": 3,
+"points": 9,
+"powerplayAssists": 0,
+"powerplayGoals": 1,
+"powerplayPoints": 1,
+"shots": 32,
+"toiMinutes": 148,
+"toiSeconds": 47
+},
+"last5": {
+"assists": 3,
+"blocks": 4,
+"gamesPlayed": 5,
+"goals": 3,
+"points": 6,
+"powerplayAssists": 0,
+"powerplayGoals": 1,
+"powerplayPoints": 1,
+"shots": 13,
+"toiMinutes": 70,
+"toiSeconds": 54
+},
+"line": "F2",
+"pk": null,
+"pos": "lw",
+"pp": "PP2"
+},
 "Victor Olofsson": {
 "gtd": false,
 "injury": null,
@@ -17933,7 +17933,7 @@
 },
 "line": "F3",
 "pk": null,
-"pos": "lw",
+"pos": "rw",
 "pp": "PP1"
 },
 "William Karlsson": {
