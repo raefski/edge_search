@@ -461,16 +461,23 @@ TRANSFERS = [
      "idea": "GPP p90 build percentile vs a median build",
      "where": "edge/dfs_nascar_theory.py GPP_PCT", "data": "graded races", "probe": None, "target": None,
      "measured": None},
-    {"id": "T37", "lesson": "L17", "sport": "ncaab", "kind": "projection", "status": "measure",
+    {"id": "T37", "lesson": "L17", "sport": "ncaab", "kind": "projection", "status": "null",
      "idea": "cash lineup on its own 25th percentile ignores a tiny, chalk-heavy Double Up field",
      "where": "edge/dfs_ncaab_theory.py CASH_PCT; edge/dfs_field.py (cash_line), dfs_sim.optimize_cash_vs_field",
      "data": "17 cash exports / 12 slates (field median 21; top player 75% owned, top-8 summed 450%)",
      "probe": None, "target": "cash lineups: field-aware objective, replayed in ncaab_lineup_lab with a LOO cash-ownership fit",
-     "measured": {"at": "2026-11-25", "pts_lineup": 0.0,
+     "measured": {"at": "2026-12-03", "pts_lineup": -2.4,
                   "note": "Adam's cash lineups far below the field's chalk (summed own < field median - 60) beat .18 of "
                           "the field vs .55 near it before 11/8, but from 11/8 (props era) the relation is gone (r -0.32, "
                           "11 entries): confounded with the old model -- needs the held-out replay. Cycle 9: the "
-                          "build PERCENTILE is null; this is a different objective (relative to the field)."}},
+                          "build PERCENTILE is null; this is a different objective (relative to the field). "
+                          "NCAAB cycle 13 (12/3): NULL. ncaab_lineup_lab `field`, 12 slates / 17 Double Ups x 40 "
+                          "paired seeds, cash ownership LOSO (MAE 4.83 -> 4.49): pts -2.4 [-7.2, +2.2], $ per $1 "
+                          "0.69 -> 0.60 [-0.33, +0.13], 9/12 slates better on pts but 11/17 -15; shares 6.7 of 8 "
+                          "players with p25. The board rates our p25 lineup 1.00 pctile in every real field "
+                          "(actual .42), P(clear) .74-.94 vs 39% real: no field-aware objective can see past "
+                          "that. Lead: realised cash own adds +6 pts per 100% owned beyond our proj (ceiling "
+                          "+10.8 pts/lineup) -- needs an own_hat from OUTSIDE our board (dfs_outside_ncaab)."}},
     {"id": "T38", "lesson": "L17", "sport": "nba", "kind": "projection", "status": "measure",
      "idea": "cash lineup on its own 30th percentile ignores a small, chalk-heavy Double Up field",
      "where": "edge/dfs_nba_theory.py CASH_PCT; edge/dfs_field.py, dfs_sim.optimize_cash_vs_field",
@@ -491,7 +498,10 @@ TRANSFERS = [
      "where": "edge/dfs_run_ncaab.py cash build (CASH_PCT climb)",
      "data": "scripts/ncaab_lineup_lab.py, 17 cash exports / 12 slates",
      "probe": None, "target": "cash lineups: cash-only salary blend (1-w)proj + w k_pos salary_k, k forward, w fixed",
-     "measured": None},
+     "measured": {"at": "2026-12-03", "pts_lineup": 0.5,
+                  "note": "NCAAB cycle 13 critic (side test, 10 seeds per set, 12 cash slates): w 0.5 +0.5 [-4.8, "
+                          "+5.9], 5 better / 7 worse; w 0.3 -5.2. Looks null; confirm at 20 x 2 seeds before "
+                          "closing."}},
     {"id": "T41", "lesson": "L18", "sport": "nfl", "kind": "projection", "status": "measure",
      "idea": "cash lineup ranks on a projection that may overrate cheap players vs DK salary (skips priced chalk)",
      "where": "edge/dfs_run_nfl.py cash build",

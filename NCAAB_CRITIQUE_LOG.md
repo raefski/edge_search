@@ -1003,3 +1003,60 @@ Unattended gate (20261203-0658): **re-gate pass, merged**
 | split | state | n | clusters | main MAE | candidate MAE | loss diff [90%] | verdict |
 |---|---|---|---|---|---|---|---|
 | primary | all | 6,881 | 38 | 5.3992 | 5.3400 | -0.0592 [-0.0786, -0.0396] | better |
+
+
+## Cycle 13 (queued: field-aware cash; T37 / L17 from NHL 6c) — 2026-12-03, unattended
+
+Queued target (Adam): "Double Up fields are tiny and chalk-heavy; build cash to beat the simulated chalk line, not
+on our own floor ... replay in ncaab_lineup_lab with a LOO cash-ownership fit, dollar-scored". Matches T37 (L17,
+from NHL_STATUS 6c, shipped there 10/10). Metric: cash lineups vs the REAL Double Ups of their own draft group --
+actual DK pts/lineup, field percentile, cashed, $ per $1 -- paired with shipped (own 25th percentile) by board and
+seed, 2 seed sets (0-19, 100-119), bootstrap by slate. 12 replayable cash slates / 17 Double Ups (156656 has no box).
+
+**Harness (built this cycle, kept):** `scripts/ncaab_lineup_lab.py field [--seeds 0-19,100-119]`. Cash ownership =
+add_ownership (value w, salary w, cap) picked from OWN_GRID by squared error on the OTHER cash slates' %Drafted
+(cash contests only, missing = 0%); 300 field lineups drawn from it (dfs_field.sample_field + NHL's one damped rate
+correction); the line per simulation = the 55th percentile of the field (Double Ups pay ~45%); the climb maximises
+mean logistic((total - line) / 4) -- NHL's objective, width doubled for college scores. Same sim and seed as the
+floor build, so the pair differs only in the objective.
+
+Cash ownership, held out (LOSO; weights 1.6/0.45 or 2.2/0.9, cap 70 every fold): MAE per row **4.83 -> 4.49**, 11 of
+12 slates better. But our top-8 summed ownership is 110-460 against the field's 326-500: our board does not see the
+chalk the field sees.
+
+| field-aware vs shipped p25 | shipped | field-aware | diff [90%, by slate] | slates better / worse |
+|---|---|---|---|---|
+| DK pts / lineup (680 lineup x contest rows) | 195.4 | 193.0 | -2.41 [-7.22, +2.22] | 9 / 3 |
+| seed set A / B pts | | | -2.78 / -2.03 | |
+| field pctile | .402 | .373 | -.029 [-.094, +.037] | |
+| cashed | 35% | 30% | -.049 [-.165, +.066] | |
+| $ per $1 | 0.69 | 0.60 | -.097 [-.330, +.132] | 8 / 3 |
+| props era 11/9+ (8 slates / 11 contests) $ | 0.70 | 0.51 | -.195 [-.468, +.156] | |
+| first half 11/2-11/14 (7 / 9) $ | 0.68 | 0.78 | +.100 [+.064, +.150] | |
+| second half 11/15+ (5 / 8) $ | 0.71 | 0.39 | -.319 [-.579, +.170] | |
+
+The two builds share 6.7 of 8 players (identical 39% of 480 pairs). The median slate is mildly better (+1 pt,
++.02 pctile), but 11/17 (156662, a 59-row board, 8-19 entrants) is -15.3 pts / -0.71 $: field-aware leaned harder on
+the chalk that busted (Chinyelu, 50% cash-owned, 10.25 pts) and on Boogie Fland (1 pt; the availability hole of
+cycle 11). Sign test on points 9/12, p = .07 one-sided; no slate excluded.
+
+**Critic (dfs-model-critic, independent):** the hole is not the objective but the board's view of the field. Rated
+on our own projections, the shipped p25 lineup outranks EVERY real entry in all 17 Double Ups (board pctile 1.00,
+actual .42); our lineups ran 10.2 under projection while the field's ran 14.3 over (-24.4 pts/slate, se 5.2, 12 of 12
+slates). The board gives our lineup P(clear) .74-.94 against a real 39%, so a "clear the line" objective computed
+inside the same sim has nothing to work with (on 156344 shipped, field-aware with fitted ownership, field-aware with
+REAL ownership, and beat-the-mean all built the same eight). The field's information is outside our board: adding
+b x realised cash ownership (b ~6 pts per 100% owned, a ~-0.7, LOSO) is a +10.8 [+3.9, +17.7] pts/lineup ceiling
+(A +13.3 / B +8.3, 8/4 slates, $ 0.78 -> 1.03; 5 seeds per set) -- not live: ownership is not known before lock. An
+own_hat from our own proj + salary gets b ~0.5-1 and the tilt costs -3.6 [-7.7, 0.0]. NCAAF's cash salary blend (T40)
+at w 0.5: +0.5 [-4.8, +5.9], 5 better / 7 worse; w 0.3 -5.2 (10 seeds per set) -- null.
+
+**Decision: NOT SHIPPED.** The held-out mean is worse on points and dollars (intervals span 0) and the forward half
+is worse; CASH_PCT 25 stays. T37 -> null (scripts/dfs_transfer.py). Production untouched; the lab command is the
+harness for a re-test (NBA's T38 is the same idea on 27 cash slates).
+
+**Runner-ups:** (1) a cash ownership estimate from OUTSIDE our board (RotoWire / LineStar projections in
+data/dfs_outside_ncaab.csv, logged on only 1 graded cash slate so far) feeding proj_cash = proj + a + b own_hat,
+a / b refit LOSO -- test at 5+ cash slates with outside logs; (2) the page's projected cash line and lineup total
+are badly optimistic (board P(cash) ~.85 vs .39 real; lineup ~10 high, field line ~14 low) -- display honesty;
+(3) T40 (NCAAF cash salary blend) measured null here at w 0.3 / 0.5 with 10 seeds per set -- confirm at 20 x 2.

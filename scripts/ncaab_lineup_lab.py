@@ -6,6 +6,7 @@ logged pre-lock board, scored with DK / box-score points against the real contes
     python3 scripts/ncaab_lineup_lab.py report [--n 20]        # field pctile / cashed / $ return, by mode
     python3 scripts/ncaab_lineup_lab.py rows OUT.json          # one row per lineup x contest (critics)
     python3 scripts/ncaab_lineup_lab.py gate OUT.jsonl         # rows for harness/critique_gate.py
+    python3 scripts/ncaab_lineup_lab.py field [--seeds 0-19,100-119]  # field-aware cash vs shipped (cycle 13)
 
 Why it exists (NCAAB critique cycle 4, 2026-11-10, target picked by the dfs-target-scout).
 Cycles 1-3 improved player DK-points MAE (scripts/ncaab_lab.py, pooled 6.35 -> 6.09) while
@@ -324,6 +325,160 @@ def build(variant: str, gids: list[int], n: int = SET_N, workers: int = WORKERS)
 
 
 # ---------------------------------------------------------------------------
+# Field-aware cash (NCAAB cycle 13, T37 from NHL 6c): beat the simulated Double Up field's
+# cash line instead of maximising the lineup's own 25th percentile
+# ---------------------------------------------------------------------------
+#: Double Ups pay 10 of 17-23 (5 of 8-9): the line is the (1 - PAY_FRAC) quantile of the field.
+FIELD_PAY_FRAC = 0.45
+FIELD_N = 300
+#: Logistic width (DK points) of "clears the line" -- NHL's 2.0 (dfs_nhl_field.SMOOTH) scaled to
+#: college's ~2x larger lineup scores.
+FIELD_SMOOTH = 4.0
+#: The cash-ownership grid fitted leave one slate out: add_ownership's (value, salary) weights
+#: and cap, on cash contests only (never pooled with GPP).
+OWN_GRID = [(v, s, c) for v in (0.6, 1.1, 1.6, 2.2, 3.0) for s in (0.0, 0.45, 0.9, 1.4)
+            for c in (70.0, 85.0, 95.0)]
+
+
+def cash_own_truth(gid: int) -> dict:
+    """{norm name: mean cash-field %Drafted over the slate's Double Ups} (missing = 0%)."""
+    c = sqlite3.connect(DB)
+    cids = [k for (k,) in c.execute("select contest_id from contest where sport='NCAAB' and type='cash' "
+                                    "and draft_group=?", (gid,))]
+    if not cids:
+        return {}
+    tot = defaultdict(float)
+    for k in cids:
+        for pn, pct in c.execute("select player_norm, pct_drafted from player_result where contest_id=?", (k,)):
+            tot[pn] += float(pct or 0.0)
+    return {k: v / len(cids) for k, v in tot.items()}
+
+
+def _own_sse(pool: list[dict], truth: dict, w: tuple) -> tuple[float, int]:
+    rows = [dict(p, proj=p["target"]) for p in pool]
+    theory.add_ownership(rows, weights=w[:2], max_own=w[2], key="cash_own")
+    names = [norm(p["name"]) for p in rows]
+    dup = {n for n in names if names.count(n) > 1}
+    e = [(p["cash_own"] - truth.get(n, 0.0)) ** 2 for p, n in zip(rows, names) if n not in dup]
+    return float(sum(e)), len(e)
+
+
+_OWN_TABLE: dict = {}
+
+
+def own_table(gids: list[int], variant: str = "shipped") -> dict:
+    """{gid: [sse per OWN_GRID point]} on each cash slate's board under `variant`."""
+    B = boards()
+    for gid in gids:
+        if gid in _OWN_TABLE:
+            continue
+        truth = cash_own_truth(gid)
+        if not truth:
+            continue
+        pool, _ = make_pool(gid, B[gid], VARIANTS[variant](gid, B[gid], B))
+        _OWN_TABLE[gid] = [_own_sse(pool, truth, w) for w in OWN_GRID]
+    return _OWN_TABLE
+
+
+def fit_cash_own(exclude: int, gids: list[int]) -> tuple:
+    """The grid point with the least squared error on the OTHER cash slates (LOSO)."""
+    T = own_table(gids)
+    others = [g for g in T if g != exclude]
+    sse = [sum(T[g][k][0] for g in others) for k in range(len(OWN_GRID))]
+    return OWN_GRID[int(np.argmin(sse))]
+
+
+def _sample_field(pool: list[dict], own: np.ndarray, seed: int, n: int = FIELD_N) -> list:
+    """Legal field lineups whose rates track `own` (one damped correction, NHL's)."""
+    from edge import dfs_field
+    rows = [dict(p, pos=sorted(p["slots"])) for p in pool]
+    dfs_opt_ncaab.prepare(rows)
+    ok = lambda lu: dfs_opt_ncaab.valid(lu, range(len(lu)))  # noqa: E731
+    w = np.maximum(own, 1e-4)
+    field = []
+    for rnd in range(2):
+        field = dfs_field.sample_field(rows, w, list(dfs_opt_ncaab.NCAAB.slots), ok, n=n,
+                                       seed=seed * 7 + rnd)
+        if not field:
+            return []
+        seen = np.bincount(np.array(field).ravel(), minlength=len(pool)) / len(field)
+        w = w * np.clip(np.sqrt((own + 0.005) / (seen + 0.005)), 0.5, 2.0)
+    return field
+
+
+def _climb_line(pool, sim, line, seed, iters=ITERS, smooth=FIELD_SMOOTH):
+    """climb.search with the objective swapped: mean logistic((total - line) / smooth)."""
+    import random
+    from edge import dfs_opt_climb as climb
+    R = dfs_opt_ncaab.NCAAB
+    climb.prepare(pool, R)
+    rng = random.Random(seed)
+    usable = [i for i, p in enumerate(pool) if p.get("salary") and p["_mask"]]
+
+    def val(i):
+        return (pool[i].get("floor") or 0.0) / pool[i]["salary"] * 1000.0
+    by_slot = {}
+    for slot in set(R.slots):
+        bit = climb.mask(R, {slot})
+        elig = [i for i in usable if pool[i]["_mask"] & bit]
+        by_slot[slot] = sorted(elig, key=lambda i: -(val(i) + 0.12 * (pool[i].get("floor") or 0)))
+    by_key = sorted(usable, key=lambda i: -(pool[i].get("proj") or 0))
+    by_val = sorted(usable, key=lambda i: -val(i))
+    cand = sorted(set(by_key[:R.cand_top]) | set(by_val[:R.cand_top])
+                  | {i for lst in by_slot.values() for i in lst[:8]})
+
+    def obj(tot):
+        return (1.0 / (1.0 + np.exp(-(tot - line[:, None]) / smooth))).mean(axis=0)
+    best, best_v = None, -1.0
+    for _ in range(iters):
+        idx = climb._fill(rng, pool, by_slot, R)
+        if idx is None:
+            continue
+        idx = list(idx)
+        totals = sim[:, idx].sum(axis=1)
+        cur_v = float(obj(totals[:, None])[0])
+        improved = True
+        while improved:
+            improved = False
+            for s in range(len(idx)):
+                arr = np.array([j for j in cand if j not in idx
+                                and climb.valid(pool, idx[:s] + [j] + idx[s + 1:], R)])
+                if not len(arr):
+                    continue
+                base = totals - sim[:, idx[s]]
+                sc = obj(base[:, None] + sim[:, arr])
+                k = int(np.argmax(sc))
+                if sc[k] > cur_v + 1e-9:
+                    idx[s] = int(arr[k])
+                    totals = base + sim[:, idx[s]]
+                    cur_v = float(sc[k])
+                    improved = True
+        if cur_v > best_v:
+            best, best_v = idx, cur_v
+    return best, best_v
+
+
+def lineup_field(pool: list[dict], games: dict, seed: int, own_w: tuple) -> list[str]:
+    """The field-aware cash lineup for one seed: same sim as the floor build (seed), field drawn
+    from the cash-ownership model `own_w`, line per simulation, climb on P(clear)."""
+    pool = [dict(p, means=dict(p["means"])) for p in pool]
+    sim = simulate(pool, games, seed)
+    theory.add_ownership(pool, weights=own_w[:2], max_own=own_w[2], key="cash_own")
+    own = np.array([p["cash_own"] / 100.0 for p in pool])
+    field = _sample_field(pool, own, seed)
+    if not field:
+        return []
+    line = np.quantile(np.stack([sim[:, lu].sum(1) for lu in field], 1), 1.0 - FIELD_PAY_FRAC, axis=1)
+    idx, _ = _climb_line(pool, sim, line, seed)
+    return [pool[i]["name"] for i in idx] if idx else []
+
+
+def _field_job(args):
+    gid, pool, games, seed, own_w = args
+    return gid, seed, lineup_field(pool, games, seed, own_w)
+
+
+# ---------------------------------------------------------------------------
 # Scoring
 # ---------------------------------------------------------------------------
 def contest_rows(gid: int, mode: str, lineups: list[list[str]], date: str, label: str) -> list[dict]:
@@ -447,6 +602,52 @@ def gate(path: str, n: int = SET_N) -> int:
     return 0
 
 
+def _pair_job(a):
+    kind, gid, pool, games, seed, w = a
+    lu = lineup(pool, games, "cash", seed) if kind == "floor" else lineup_field(pool, games, seed, w)
+    return kind, gid, seed, lu
+
+
+def field_cash(seeds: list[int], workers: int = WORKERS) -> int:
+    """Shipped cash (own 25th percentile) vs field-aware cash, paired by board and seed, every cash
+    slate with a box, cash ownership fitted leave one slate out (OWN_GRID). NCAAB cycle 13."""
+    B, F, lab = boards(), fields(), _lab_rows()
+    gids = sorted(g for g in F if g in B and g in lab and any(t == "cash" for _, t, _, _ in F[g]))
+    jobs = []
+    for g in gids:
+        w = fit_cash_own(g, gids)
+        pool, games = make_pool(g, B[g], VARIANTS["shipped"](g, B[g], B))
+        jobs += [(k, g, pool, games, s, w) for s in seeds for k in ("floor", "field")]
+    lus = {}
+    with ProcessPoolExecutor(workers) as ex:
+        for kind, g, s, lu in ex.map(_pair_job, jobs, chunksize=1):
+            lus[(kind, g, s)] = lu
+    rows = []
+    for g in gids:
+        for s in seeds:
+            a, b = lus[("floor", g, s)], lus[("field", g, s)]
+            pa, pb = score(g, a), score(g, b)
+            if pa is None or pb is None:
+                continue
+            for cid, typ, field, line in F[g]:
+                if typ == "cash":
+                    rows.append({"g": g, "pa": pa, "pb": pb, "qa": (field < pa).mean(), "qb": (field < pb).mean(),
+                                 "ca": float(pa >= line), "cb": float(pb >= line),
+                                 "ra": payout(cid, field, pa), "rb": payout(cid, field, pb)})
+    cl = np.array([r["g"] for r in rows])
+    print(f"# field-aware cash vs shipped, {len(gids)} slates, {len({r['g'] for r in rows})} graded, "
+          f"{len(rows)} lineup x Double Up rows, seeds {seeds[0]}..{seeds[-1]}\n")
+    print("| metric | shipped (p25) | field-aware | diff [90%, by slate] | slates better / worse |")
+    print("|---|---|---|---|---|")
+    for k, nm in (("p", "DK pts"), ("q", "field pctile"), ("c", "cashed"), ("r", "$ per $1")):
+        a, b = np.array([r[k + "a"] for r in rows]), np.array([r[k + "b"] for r in rows])
+        m, lo, hi = _boot(cl, b - a)
+        per = [np.mean([r[k + "b"] - r[k + "a"] for r in rows if r["g"] == g]) for g in gids]
+        print(f"| {nm} | {a.mean():.3f} | {b.mean():.3f} | {m:+.3f} [{lo:+.3f}, {hi:+.3f}] | "
+              f"{sum(x > 1e-9 for x in per)} / {sum(x < -1e-9 for x in per)} |")
+    return 0
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -457,11 +658,17 @@ def main() -> int:
     d = sub.add_parser("rows")
     d.add_argument("out")
     d.add_argument("--n", type=int, default=SET_N)
+    fc = sub.add_parser("field", help="field-aware cash vs shipped, paired (NCAAB cycle 13)")
+    fc.add_argument("--seeds", default="0-19,100-119")
     g = sub.add_parser("gate")
     g.add_argument("out")
     a = ap.parse_args()
     if a.cmd == "parity":
         return parity()
+    if a.cmd == "field":
+        seeds = [s for part in a.seeds.split(",") for s in range(int(part.split("-")[0]),
+                                                                  int(part.split("-")[-1]) + 1)]
+        return field_cash(seeds)
     if a.cmd == "gate":
         return gate(a.out)
     if a.cmd == "rows":
