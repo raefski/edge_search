@@ -997,3 +997,9 @@ Unattended gate (20261126-0657): **pass** -- re-gated after 7 forward days, then
 | split | state | n | clusters | main MAE | candidate MAE | loss diff [90%] | verdict |
 |---|---|---|---|---|---|---|---|
 | primary | all | 4,896 | 28 | 5.3560 | 5.3159 | -0.0400 [-0.0550, -0.0247] | better |
+
+Unattended gate (20261203-0658): **re-gate pass, merged**
+
+| split | state | n | clusters | main MAE | candidate MAE | loss diff [90%] | verdict |
+|---|---|---|---|---|---|---|---|
+| primary | all | 6,881 | 38 | 5.3992 | 5.3400 | -0.0592 [-0.0786, -0.0396] | better |
