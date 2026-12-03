@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-02T21:14:03+00:00",
+"generated_at": "2026-12-03T00:29:04+00:00",
 "goalies": {
 "2026-12-02": {
 "MTL": {
@@ -16,7 +16,7 @@
 },
 "TBL": {
 "goalie": "Andrei Vasilevskiy",
-"status": "Likely"
+"status": "Confirmed"
 },
 "UTA": {
 "goalie": "Karel Vejmelka",
@@ -8491,9 +8491,9 @@
 "toiMinutes": 71,
 "toiSeconds": 23
 },
-"line": "F3",
+"line": "F4",
 "pk": null,
-"pos": "lw",
+"pos": "rw",
 "pp": "PP2"
 },
 "Arber Xhekaj": {
@@ -8767,7 +8767,7 @@
 },
 "line": "F3",
 "pk": "PK1",
-"pos": "rw",
+"pos": "lw",
 "pp": null
 },
 "Jakub Dobes": {
@@ -8835,7 +8835,7 @@
 "toiMinutes": 66,
 "toiSeconds": 15
 },
-"line": "F4",
+"line": "F3",
 "pk": null,
 "pos": "rw",
 "pp": null
@@ -15942,40 +15942,6 @@
 "pos": "g",
 "pp": null
 },
-"Anthony Cirelli": {
-"gtd": true,
-"injury": null,
-"last10": {
-"assists": 5,
-"blocks": 6,
-"gamesPlayed": 10,
-"goals": 2,
-"points": 7,
-"powerplayAssists": 1,
-"powerplayGoals": 1,
-"powerplayPoints": 2,
-"shots": 13,
-"toiMinutes": 169,
-"toiSeconds": 16
-},
-"last5": {
-"assists": 0,
-"blocks": 3,
-"gamesPlayed": 5,
-"goals": 1,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 1,
-"powerplayPoints": 1,
-"shots": 6,
-"toiMinutes": 92,
-"toiSeconds": 31
-},
-"line": "F1",
-"pk": "PK2",
-"pos": "lw",
-"pp": "PP2"
-},
 "Brayden Point": {
 "gtd": false,
 "injury": null,
@@ -16007,7 +15973,7 @@
 },
 "line": "F1",
 "pk": null,
-"pos": "c",
+"pos": "rw",
 "pp": "PP1"
 },
 "Charle-Edouard D'Astous": {
@@ -16111,7 +16077,7 @@
 },
 "line": "F3",
 "pk": null,
-"pos": "lw",
+"pos": "c",
 "pp": null
 },
 "Emil Lilleberg": {
@@ -16143,7 +16109,7 @@
 "toiMinutes": 76,
 "toiSeconds": 50
 },
-"line": "D3",
+"line": "D2",
 "pk": "PK2",
 "pos": "rd",
 "pp": null
@@ -16281,7 +16247,7 @@
 },
 "line": "F1",
 "pk": "PK2",
-"pos": "rw",
+"pos": "lw",
 "pp": "PP1"
 },
 "Jeffrey Viel": {
@@ -16415,10 +16381,44 @@
 "toiMinutes": 90,
 "toiSeconds": 32
 },
-"line": "D2",
+"line": "D3",
 "pk": "PK2",
 "pos": "rd",
 "pp": null
+},
+"Nick Abruzzese": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 2,
+"blocks": 0,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 2,
+"powerplayAssists": 1,
+"powerplayGoals": 0,
+"powerplayPoints": 1,
+"shots": 4,
+"toiMinutes": 61,
+"toiSeconds": 33
+},
+"last5": {
+"assists": 2,
+"blocks": 0,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 2,
+"powerplayAssists": 1,
+"powerplayGoals": 0,
+"powerplayPoints": 1,
+"shots": 4,
+"toiMinutes": 52,
+"toiSeconds": 30
+},
+"line": "F3",
+"pk": null,
+"pos": "lw",
+"pp": "PP2"
 },
 "Ryan McDonagh": {
 "gtd": false,
@@ -16483,7 +16483,7 @@
 "toiMinutes": 67,
 "toiSeconds": 24
 },
-"line": "F3",
+"line": "F1",
 "pk": null,
 "pos": "c",
 "pp": "PP2"
@@ -16552,8 +16552,8 @@
 "toiSeconds": 53
 },
 "line": "F2",
-"pk": null,
-"pos": "c",
+"pk": "PK2",
+"pos": "rw",
 "pp": "PP2"
 },
 "Zemgus Girgensons": {
@@ -16587,7 +16587,7 @@
 },
 "line": "F2",
 "pk": "PK1",
-"pos": "rw",
+"pos": "c",
 "pp": null
 }
 },
