@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-03T18:30:24+00:00",
+"generated_at": "2026-12-03T18:59:05+00:00",
 "goalies": {
 "2026-12-03": {
 "BUF": {
@@ -13303,7 +13303,7 @@
 },
 "line": "F2",
 "pk": "PK2",
-"pos": "c",
+"pos": "lw",
 "pp": "PP1"
 },
 "Curtis Douglas": {
@@ -13337,7 +13337,7 @@
 },
 "line": "F4",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": null
 },
 "Frederick Gaudreau": {
@@ -13369,7 +13369,7 @@
 "toiMinutes": 89,
 "toiSeconds": 35
 },
-"line": "F3",
+"line": "F2",
 "pk": "PK1",
 "pos": "c",
 "pp": "PP2"
@@ -13405,37 +13405,37 @@
 },
 "line": "F4",
 "pk": null,
-"pos": "lw",
+"pos": "rw",
 "pp": null
 },
-"Jani Nyman": {
+"Jagger Firkus": {
 "gtd": false,
 "injury": null,
 "last10": {
-"assists": 2,
+"assists": 0,
 "blocks": 3,
 "gamesPlayed": 10,
-"goals": 1,
-"points": 3,
+"goals": 2,
+"points": 2,
 "powerplayAssists": 0,
-"powerplayGoals": 1,
-"powerplayPoints": 1,
-"shots": 12,
-"toiMinutes": 111,
-"toiSeconds": 45
+"powerplayGoals": 2,
+"powerplayPoints": 2,
+"shots": 13,
+"toiMinutes": 99,
+"toiSeconds": 57
 },
 "last5": {
 "assists": 0,
 "blocks": 1,
 "gamesPlayed": 5,
-"goals": 0,
-"points": 0,
+"goals": 2,
+"points": 2,
 "powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 6,
-"toiMinutes": 48,
-"toiSeconds": 22
+"powerplayGoals": 2,
+"powerplayPoints": 2,
+"shots": 11,
+"toiMinutes": 72,
+"toiSeconds": 53
 },
 "line": "F3",
 "pk": null,
@@ -13645,7 +13645,7 @@
 },
 "line": "F3",
 "pk": null,
-"pos": "lw",
+"pos": "c",
 "pp": "PP2"
 },
 "Matty Beniers": {
@@ -13781,7 +13781,7 @@
 "toiMinutes": 67,
 "toiSeconds": 58
 },
-"line": "F2",
+"line": "F3",
 "pk": "PK2",
 "pos": "lw",
 "pp": null
@@ -17322,6 +17322,40 @@
 "pos": "g",
 "pp": null
 },
+"Alexander Holtz": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 3,
+"blocks": 1,
+"gamesPlayed": 10,
+"goals": 2,
+"points": 5,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 18,
+"toiMinutes": 125,
+"toiSeconds": 12
+},
+"last5": {
+"assists": 2,
+"blocks": 0,
+"gamesPlayed": 5,
+"goals": 1,
+"points": 3,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 12,
+"toiMinutes": 64,
+"toiSeconds": 58
+},
+"line": "F3",
+"pk": null,
+"pos": "rw",
+"pp": "PP2"
+},
 "Braeden Bowman": {
 "gtd": false,
 "injury": null,
@@ -17419,7 +17453,7 @@
 "toiMinutes": 73,
 "toiSeconds": 0
 },
-"line": "F3",
+"line": "F2",
 "pk": "PK1",
 "pos": "lw",
 "pp": null
@@ -17868,40 +17902,6 @@
 "pos": "c",
 "pp": "PP1"
 },
-"Trevor Connelly": {
-"gtd": true,
-"injury": null,
-"last10": {
-"assists": 6,
-"blocks": 8,
-"gamesPlayed": 10,
-"goals": 3,
-"points": 9,
-"powerplayAssists": 0,
-"powerplayGoals": 1,
-"powerplayPoints": 1,
-"shots": 32,
-"toiMinutes": 148,
-"toiSeconds": 47
-},
-"last5": {
-"assists": 3,
-"blocks": 4,
-"gamesPlayed": 5,
-"goals": 3,
-"points": 6,
-"powerplayAssists": 0,
-"powerplayGoals": 1,
-"powerplayPoints": 1,
-"shots": 13,
-"toiMinutes": 70,
-"toiSeconds": 54
-},
-"line": "F2",
-"pk": null,
-"pos": "lw",
-"pp": "PP2"
-},
 "Victor Olofsson": {
 "gtd": false,
 "injury": null,
@@ -17933,7 +17933,7 @@
 },
 "line": "F3",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": "PP1"
 },
 "William Karlsson": {
@@ -18348,40 +18348,6 @@
 "pos": "rd",
 "pp": null
 },
-"Justin Holl": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 0,
-"blocks": 6,
-"gamesPlayed": 10,
-"goals": 3,
-"points": 3,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 6,
-"toiMinutes": 141,
-"toiSeconds": 16
-},
-"last5": {
-"assists": 0,
-"blocks": 4,
-"gamesPlayed": 5,
-"goals": 2,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 2,
-"toiMinutes": 63,
-"toiSeconds": 51
-},
-"line": "D3",
-"pk": null,
-"pos": "ld",
-"pp": null
-},
 "Justin Sourdif": {
 "gtd": false,
 "injury": null,
@@ -18619,7 +18585,7 @@
 },
 "line": "D3",
 "pk": "PK2",
-"pos": "rd",
+"pos": "ld",
 "pp": "PP2"
 },
 "Tom Wilson": {
@@ -18655,6 +18621,40 @@
 "pk": "PK1",
 "pos": "rw",
 "pp": "PP2"
+},
+"Vincent Desharnais": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 3,
+"blocks": 15,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 3,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 3,
+"toiMinutes": 187,
+"toiSeconds": 15
+},
+"last5": {
+"assists": 2,
+"blocks": 7,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 2,
+"toiMinutes": 89,
+"toiSeconds": 30
+},
+"line": "D3",
+"pk": null,
+"pos": "rd",
+"pp": null
 }
 }
 }
