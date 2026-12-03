@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-03T13:59:11+00:00",
+"generated_at": "2026-12-03T14:59:12+00:00",
 "goalies": {
 "2026-12-03": {
 "BUF": {
@@ -14606,7 +14606,7 @@
 "toiSeconds": 9
 },
 "line": "F4",
-"pk": "PK1",
+"pk": null,
 "pos": "lw",
 "pp": null
 },
@@ -14640,7 +14640,7 @@
 "toiSeconds": 26
 },
 "line": "D3",
-"pk": null,
+"pk": "PK2",
 "pos": "rd",
 "pp": null
 },
@@ -14742,7 +14742,7 @@
 "toiSeconds": 37
 },
 "line": "F2",
-"pk": null,
+"pk": "PK2",
 "pos": "rw",
 "pp": "PP2"
 },
@@ -15018,7 +15018,7 @@
 "toiSeconds": 29
 },
 "line": "D2",
-"pk": "PK2",
+"pk": null,
 "pos": "ld",
 "pp": null
 },
@@ -15120,7 +15120,7 @@
 "toiSeconds": 59
 },
 "line": "F3",
-"pk": null,
+"pk": "PK1",
 "pos": "c",
 "pp": "PP2"
 },
@@ -15188,7 +15188,7 @@
 "toiSeconds": 44
 },
 "line": "F4",
-"pk": "PK1",
+"pk": null,
 "pos": "c",
 "pp": null
 },
@@ -15222,7 +15222,7 @@
 "toiSeconds": 47
 },
 "line": "F1",
-"pk": "PK2",
+"pk": "PK1",
 "pos": "c",
 "pp": "PP1"
 }
