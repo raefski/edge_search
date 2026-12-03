@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-03T15:59:03+00:00",
+"generated_at": "2026-12-03T16:28:55+00:00",
 "goalies": {
 "2026-12-03": {
 "BUF": {
@@ -15,8 +15,8 @@
 "status": null
 },
 "CGY": {
-"goalie": "Devin Cooley",
-"status": null
+"goalie": "Dustin Wolf",
+"status": "Confirmed"
 },
 "CHI": {
 "goalie": "Spencer Knight",
@@ -32,7 +32,7 @@
 },
 "DET": {
 "goalie": "Daniil Tarasov",
-"status": "Likely"
+"status": "Confirmed"
 },
 "EDM": {
 "goalie": "Devon Levi",
@@ -68,7 +68,7 @@
 },
 "OTT": {
 "goalie": "Linus Ullmark",
-"status": null
+"status": "Confirmed"
 },
 "PHI": {
 "goalie": "Joseph Woll",
@@ -79,8 +79,8 @@
 "status": null
 },
 "SJS": {
-"goalie": "Yaroslav Askarov",
-"status": null
+"goalie": "Alex Nedeljkovic",
+"status": "Confirmed"
 },
 "TOR": {
 "goalie": "Sergei Bobrovsky",
@@ -121,7 +121,7 @@
 "status": null
 },
 "SJS": {
-"goalie": "Yaroslav Askarov",
+"goalie": "Alex Nedeljkovic",
 "status": null
 },
 "STL": {
@@ -1543,7 +1543,7 @@
 "pp": "PP2"
 },
 "Andrei Svechnikov": {
-"gtd": false,
+"gtd": true,
 "injury": null,
 "last10": {
 "assists": 3,
@@ -1748,6 +1748,40 @@
 "pos": "rd",
 "pp": null
 },
+"Jesperi Kotkaniemi": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 3,
+"blocks": 4,
+"gamesPlayed": 10,
+"goals": 2,
+"points": 5,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 9,
+"toiMinutes": 111,
+"toiSeconds": 50
+},
+"last5": {
+"assists": 1,
+"blocks": 2,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 1,
+"toiMinutes": 56,
+"toiSeconds": 12
+},
+"line": "F4",
+"pk": null,
+"pos": "c",
+"pp": null
+},
 "Jordan Martinook": {
 "gtd": false,
 "injury": null,
@@ -1777,7 +1811,7 @@
 "toiMinutes": 72,
 "toiSeconds": 38
 },
-"line": "F4",
+"line": "F3",
 "pk": "PK1",
 "pos": "lw",
 "pp": null
@@ -1915,42 +1949,8 @@
 },
 "line": "F4",
 "pk": "PK2",
-"pos": "c",
-"pp": null
-},
-"Nikolaj Ehlers": {
-"gtd": true,
-"injury": null,
-"last10": {
-"assists": 10,
-"blocks": 2,
-"gamesPlayed": 10,
-"goals": 2,
-"points": 12,
-"powerplayAssists": 6,
-"powerplayGoals": 0,
-"powerplayPoints": 6,
-"shots": 27,
-"toiMinutes": 158,
-"toiSeconds": 28
-},
-"last5": {
-"assists": 6,
-"blocks": 0,
-"gamesPlayed": 5,
-"goals": 2,
-"points": 8,
-"powerplayAssists": 5,
-"powerplayGoals": 0,
-"powerplayPoints": 5,
-"shots": 11,
-"toiMinutes": 78,
-"toiSeconds": 11
-},
-"line": "F3",
-"pk": null,
 "pos": "lw",
-"pp": "PP1"
+"pp": "PP2"
 },
 "Pyotr Kochetkov": {
 "gtd": false,
@@ -2088,7 +2088,7 @@
 "line": "F3",
 "pk": "PK2",
 "pos": "rw",
-"pp": "PP2"
+"pp": "PP1"
 },
 "Shayne Gostisbehere": {
 "gtd": false,
@@ -2125,7 +2125,7 @@
 "pp": "PP1"
 },
 "Taylor Hall": {
-"gtd": false,
+"gtd": true,
 "injury": null,
 "last10": {
 "assists": 8,
@@ -10695,7 +10695,7 @@
 "goalieShutouts": 0,
 "goalieWins": 3
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -11003,7 +11003,7 @@
 "goalieShutouts": 0,
 "goalieWins": 1
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -13887,7 +13887,7 @@
 },
 "line": "F4",
 "pk": "PK2",
-"pos": "lw",
+"pos": "rw",
 "pp": "PP2"
 },
 "Alex Nedeljkovic": {
@@ -13921,7 +13921,7 @@
 "goalieShutouts": 0,
 "goalieWins": 2
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -13960,38 +13960,38 @@
 "pos": "c",
 "pp": "PP1"
 },
-"Cameron Lund": {
+"Barclay Goodrow": {
 "gtd": false,
 "injury": null,
 "last10": {
 "assists": 1,
-"blocks": 4,
+"blocks": 8,
 "gamesPlayed": 10,
 "goals": 0,
 "points": 1,
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 8,
-"toiMinutes": 111,
-"toiSeconds": 21
+"shots": 3,
+"toiMinutes": 114,
+"toiSeconds": 7
 },
 "last5": {
-"assists": 0,
+"assists": 1,
 "blocks": 3,
 "gamesPlayed": 5,
 "goals": 0,
-"points": 0,
+"points": 1,
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 1,
-"toiMinutes": 56,
-"toiSeconds": 32
+"shots": 2,
+"toiMinutes": 67,
+"toiSeconds": 31
 },
 "line": "F4",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": null
 },
 "Collin Graf": {
@@ -14023,7 +14023,7 @@
 "toiMinutes": 79,
 "toiSeconds": 46
 },
-"line": "F3",
+"line": "F2",
 "pk": "PK2",
 "pos": "rw",
 "pp": null
@@ -14329,9 +14329,9 @@
 "toiMinutes": 72,
 "toiSeconds": 57
 },
-"line": "F2",
+"line": "F3",
 "pk": null,
-"pos": "lw",
+"pos": "c",
 "pp": "PP2"
 },
 "Nolan Allan": {
@@ -14399,7 +14399,7 @@
 },
 "line": "F3",
 "pk": "PK1",
-"pos": "c",
+"pos": "rw",
 "pp": null
 },
 "Tyler Toffoli": {
@@ -14433,7 +14433,7 @@
 },
 "line": "F2",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": "PP1"
 },
 "Will Smith": {
@@ -14501,7 +14501,7 @@
 "goalieShutouts": 0,
 "goalieWins": 2
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
