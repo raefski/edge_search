@@ -1060,3 +1060,5 @@ data/dfs_outside_ncaab.csv, logged on only 1 graded cash slate so far) feeding p
 a / b refit LOSO -- test at 5+ cash slates with outside logs; (2) the page's projected cash line and lineup total
 are badly optimistic (board P(cash) ~.85 vs .39 real; lineup ~10 high, field line ~14 low) -- display honesty;
 (3) T40 (NCAAF cash salary blend) measured null here at w 0.3 / 0.5 with 10 seeds per set -- confirm at 20 x 2.
+
+Unattended gate (20261203-0710): **not shipped (log / harness only, verified)**
