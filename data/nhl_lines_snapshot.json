@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-03T18:28:53+00:00",
+"generated_at": "2026-12-03T18:29:38+00:00",
 "goalies": {
 "2026-12-03": {
 "BUF": {
@@ -16634,40 +16634,6 @@
 "pos": "rw",
 "pp": "PP1"
 },
-"Cameron Crotty": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 0,
-"blocks": 6,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 3,
-"toiMinutes": 113,
-"toiSeconds": 28
-},
-"last5": {
-"assists": 0,
-"blocks": 2,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 1,
-"toiMinutes": 45,
-"toiSeconds": 49
-},
-"line": "D3",
-"pk": "PK2",
-"pos": "rd",
-"pp": null
-},
 "Chase Wouters": {
 "gtd": false,
 "injury": null,
@@ -16733,7 +16699,7 @@
 },
 "line": "F4",
 "pk": "PK2",
-"pos": "rw",
+"pos": "lw",
 "pp": null
 },
 "Drew O'Connor": {
@@ -16765,9 +16731,43 @@
 "toiMinutes": 86,
 "toiSeconds": 21
 },
-"line": "F3",
+"line": "F1",
 "pk": "PK1",
 "pos": "lw",
+"pp": null
+},
+"Elias Nils Pettersson": {
+"gtd": true,
+"injury": null,
+"last10": {
+"assists": 0,
+"blocks": 14,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 13,
+"toiMinutes": 165,
+"toiSeconds": 6
+},
+"last5": {
+"assists": 0,
+"blocks": 5,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 4,
+"toiMinutes": 63,
+"toiSeconds": 34
+},
+"line": "D2",
+"pk": "PK2",
+"pos": "ld",
 "pp": null
 },
 "Filip Hronek": {
@@ -16833,7 +16833,7 @@
 "toiMinutes": 61,
 "toiSeconds": 49
 },
-"line": "F2",
+"line": "F3",
 "pk": null,
 "pos": "c",
 "pp": "PP2"
@@ -16867,7 +16867,7 @@
 "toiMinutes": 84,
 "toiSeconds": 5
 },
-"line": "F1",
+"line": "F3",
 "pk": null,
 "pos": "lw",
 "pp": "PP1"
@@ -17109,7 +17109,7 @@
 "toiMinutes": 77,
 "toiSeconds": 40
 },
-"line": "F3",
+"line": "F4",
 "pk": "PK2",
 "pos": "rw",
 "pp": "PP2"
@@ -17143,9 +17143,9 @@
 "toiMinutes": 57,
 "toiSeconds": 36
 },
-"line": "D2",
+"line": "D3",
 "pk": "PK2",
-"pos": "ld",
+"pos": "rd",
 "pp": null
 },
 "Marco Rossi": {
@@ -17211,9 +17211,9 @@
 "toiMinutes": 67,
 "toiSeconds": 34
 },
-"line": "F4",
+"line": "F3",
 "pk": null,
-"pos": "lw",
+"pos": "rw",
 "pp": "PP2"
 },
 "Tom Willander": {
@@ -17279,7 +17279,7 @@
 "toiMinutes": 73,
 "toiSeconds": 55
 },
-"line": "F3",
+"line": "F2",
 "pk": "PK1",
 "pos": "c",
 "pp": null
