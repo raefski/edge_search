@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-03T18:00:49+00:00",
+"generated_at": "2026-12-03T18:28:53+00:00",
 "goalies": {
 "2026-12-03": {
 "BUF": {
@@ -36,7 +36,7 @@
 },
 "EDM": {
 "goalie": "Devon Levi",
-"status": null
+"status": "Confirmed"
 },
 "FLA": {
 "goalie": "Jacob Markstrom",
@@ -75,8 +75,8 @@
 "status": "Confirmed"
 },
 "SEA": {
-"goalie": "Joey Daccord",
-"status": null
+"goalie": "Nikke Kokko",
+"status": "Likely"
 },
 "SJS": {
 "goalie": "Alex Nedeljkovic",
@@ -96,7 +96,7 @@
 },
 "WSH": {
 "goalie": "Logan Thompson",
-"status": null
+"status": "Confirmed"
 }
 },
 "2026-12-04": {
@@ -4183,7 +4183,7 @@
 "pp": "PP2"
 },
 "Tyler Bertuzzi": {
-"gtd": true,
+"gtd": false,
 "injury": null,
 "last10": {
 "assists": 4,
