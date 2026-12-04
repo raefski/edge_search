@@ -1126,3 +1126,5 @@ positive. Lab rerun this cycle:
 **Runner-ups:** (1) RotoWire projection + salary as inputs to a cash ownership estimate (cycle 13's runner-up 1;
 RotoWire logs no ownership); (2) LineStar's 7-15-player coverage is dead weight: drop it or find a full feed;
 (3) RotoWire's minutes as a role signal against our last-game minutes (untested; blank for some teams).
+
+Unattended gate (20261204-0658): **not shipped (log / harness only, verified)**
