@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-04T21:44:14+00:00",
+"generated_at": "2026-12-04T21:45:11+00:00",
 "goalies": {
 "2026-12-04": {
 "ANA": {
@@ -15228,40 +15228,6 @@
 }
 },
 "SJS": {
-"Adam Gaudette": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 2,
-"blocks": 2,
-"gamesPlayed": 10,
-"goals": 3,
-"points": 5,
-"powerplayAssists": 0,
-"powerplayGoals": 1,
-"powerplayPoints": 1,
-"shots": 9,
-"toiMinutes": 123,
-"toiSeconds": 41
-},
-"last5": {
-"assists": 2,
-"blocks": 0,
-"gamesPlayed": 5,
-"goals": 1,
-"points": 3,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 5,
-"toiMinutes": 67,
-"toiSeconds": 13
-},
-"line": "F4",
-"pk": "PK2",
-"pos": "rw",
-"pp": "PP2"
-},
 "Alex Nedeljkovic": {
 "gtd": false,
 "injury": null,
@@ -15396,7 +15362,7 @@
 "toiSeconds": 53
 },
 "line": "F2",
-"pk": "PK2",
+"pk": "PK1",
 "pos": "rw",
 "pp": null
 },
@@ -15535,6 +15501,40 @@
 "pk": "PK1",
 "pos": "rd",
 "pp": null
+},
+"Kiefer Sherwood": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 2,
+"blocks": 2,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 16,
+"toiMinutes": 159,
+"toiSeconds": 26
+},
+"last5": {
+"assists": 0,
+"blocks": 1,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 8,
+"toiMinutes": 75,
+"toiSeconds": 14
+},
+"line": "F3",
+"pk": "PK2",
+"pos": "rw",
+"pp": "PP2"
 },
 "Luca Cagnoni": {
 "gtd": false,
@@ -15769,8 +15769,8 @@
 "toiMinutes": 73,
 "toiSeconds": 10
 },
-"line": "F3",
-"pk": "PK1",
+"line": "F4",
+"pk": "PK2",
 "pos": "rw",
 "pp": null
 },
