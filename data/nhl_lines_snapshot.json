@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-04T13:58:58+00:00",
+"generated_at": "2026-12-04T15:28:53+00:00",
 "goalies": {
 "2026-12-04": {
 "ANA": {
@@ -20,7 +20,7 @@
 },
 "SEA": {
 "goalie": "Joey Daccord",
-"status": null
+"status": "Likely"
 },
 "SJS": {
 "goalie": "Yaroslav Askarov",
@@ -61,7 +61,7 @@
 "status": null
 },
 "DET": {
-"goalie": "Daniil Tarasov",
+"goalie": "John Gibson",
 "status": null
 },
 "FLA": {
@@ -4318,7 +4318,7 @@
 "line": "F4",
 "pk": null,
 "pos": "rw",
-"pp": null
+"pp": "PP2"
 },
 "Anton Frondell": {
 "gtd": false,
@@ -4383,9 +4383,9 @@
 "toiMinutes": 83,
 "toiSeconds": 49
 },
-"line": "D3",
+"line": "D2",
 "pk": "PK2",
-"pos": "rd",
+"pos": "ld",
 "pp": "PP2"
 },
 "Cole Smith": {
@@ -4660,7 +4660,7 @@
 "line": "F2",
 "pk": null,
 "pos": "lw",
-"pp": "PP2"
+"pp": null
 },
 "Roman Kantserov": {
 "gtd": false,
@@ -4793,7 +4793,7 @@
 "toiMinutes": 108,
 "toiSeconds": 42
 },
-"line": "D1",
+"line": "D3",
 "pk": null,
 "pos": "rd",
 "pp": "PP1"
@@ -4931,9 +4931,9 @@
 "toiMinutes": 99,
 "toiSeconds": 38
 },
-"line": "D2",
+"line": "D1",
 "pk": null,
-"pos": "ld",
+"pos": "rd",
 "pp": null
 }
 },
@@ -4970,7 +4970,7 @@
 "line": "F4",
 "pk": null,
 "pos": "rw",
-"pp": null
+"pp": "PP1"
 },
 "Artturi Lehkonen": {
 "gtd": false,
@@ -5343,9 +5343,9 @@
 "toiMinutes": 64,
 "toiSeconds": 2
 },
-"line": "D3",
+"line": "D4",
 "pk": null,
-"pos": "ld",
+"pos": "rd",
 "pp": null
 },
 "Nazem Kadri": {
@@ -5445,9 +5445,9 @@
 "toiMinutes": 71,
 "toiSeconds": 44
 },
-"line": "D4",
+"line": "D3",
 "pk": null,
-"pos": "rd",
+"pos": "ld",
 "pp": null
 },
 "Parker Kelly": {
@@ -5516,7 +5516,7 @@
 "line": "D2",
 "pk": "PK2",
 "pos": "rd",
-"pp": "PP1"
+"pp": null
 },
 "Scott Wedgewood": {
 "gtd": false,
@@ -6339,7 +6339,7 @@
 "toiMinutes": 97,
 "toiSeconds": 35
 },
-"line": "D2",
+"line": "D3",
 "pk": null,
 "pos": "ld",
 "pp": null
@@ -6407,9 +6407,9 @@
 "toiMinutes": 76,
 "toiSeconds": 8
 },
-"line": "D3",
+"line": "D2",
 "pk": "PK2",
-"pos": "ld",
+"pos": "rd",
 "pp": null
 },
 "Andrew Copp": {
@@ -6579,7 +6579,7 @@
 "goalieShutouts": 1,
 "goalieWins": 2
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -6683,7 +6683,7 @@
 "goalieShutouts": 1,
 "goalieWins": 1
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -6719,7 +6719,7 @@
 },
 "line": "D2",
 "pk": "PK2",
-"pos": "rd",
+"pos": "ld",
 "pp": "PP2"
 },
 "Keegan Kolesar": {
@@ -11968,7 +11968,7 @@
 "line": "F1",
 "pk": null,
 "pos": "rw",
-"pp": "PP1"
+"pp": "PP2"
 },
 "Glenn Gawdin": {
 "gtd": false,
@@ -12480,7 +12480,7 @@
 "line": "F1",
 "pk": "PK2",
 "pos": "lw",
-"pp": "PP2"
+"pp": "PP1"
 }
 },
 "OTT": {
@@ -12686,7 +12686,7 @@
 "line": "F1",
 "pk": null,
 "pos": "lw",
-"pp": "PP2"
+"pp": null
 },
 "Jake Sanderson": {
 "gtd": false,
@@ -12926,7 +12926,7 @@
 "line": "F3",
 "pk": "PK1",
 "pos": "c",
-"pp": null
+"pp": "PP2"
 },
 "Samuel Ersson": {
 "gtd": false,
@@ -12996,7 +12996,7 @@
 "line": "F2",
 "pk": "PK1",
 "pos": "c",
-"pp": "PP1"
+"pp": "PP2"
 },
 "Stephen Halliday": {
 "gtd": false,
@@ -13030,7 +13030,7 @@
 "line": "F4",
 "pk": null,
 "pos": "c",
-"pp": "PP2"
+"pp": "PP1"
 },
 "Thomas Chabot": {
 "gtd": false,
