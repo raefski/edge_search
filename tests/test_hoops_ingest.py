@@ -56,3 +56,26 @@ def test_snapshot_keeps_injury_status_but_not_dks_none(monkeypatch, tmp_path):
     assert dfs.save_draftables_snapshot(1) == 2
     snap = json.loads((tmp_path / "1.json").read_text())
     assert "status" not in snap[0] and snap[1]["status"] == "O"
+
+
+def test_ct_college_games_missing_from_fanduel_still_ingest_from_draftkings():
+    # FanDuel CT omits in-state college games, so under strict matching DK's
+    # UConn quotes had no event to attach to (odds.db: zero UConn events, 12/4).
+    from edge.arb.draftkings_league import DraftKingsLeague
+    from edge.arb.models import Board
+    dk = DraftKingsLeague.__new__(DraftKingsLeague)
+    payload = {
+        "events": [{"id": "1", "name": "UConn @ Illinois", "startEventDate": "2026-12-05T00:00:00Z"},
+                   {"id": "2", "name": "Duke @ Harvard", "startEventDate": "2026-12-05T00:00:00Z"}],
+        "markets": [{"id": "m1", "eventId": "1", "name": "Moneyline"},
+                    {"id": "m2", "eventId": "2", "name": "Moneyline"}],
+        "selections": []}
+    b = Board()
+    st = dk.ingest(b, payload, "basketball_ncaab", strict_match=True)
+    assert st["ct_hidden_added"] == 1
+    # the anchor decision itself: only the CT team bypasses strict matching
+    from edge.arb.draftkings_league import _ct_hidden
+    assert _ct_hidden("basketball_ncaab", "Illinois", "UConn")
+    assert _ct_hidden("americanfootball_ncaaf", "UConn", "Boston College")
+    assert not _ct_hidden("basketball_ncaab", "Harvard", "Duke")
+    assert not _ct_hidden("basketball_wnba", "Atlanta Dream", "Connecticut")

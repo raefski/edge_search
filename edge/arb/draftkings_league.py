@@ -36,6 +36,29 @@ LEAGUE_IDS = {
     "americanfootball_ncaaf": 87637, "basketball_ncaab": 92483,
 }
 FULL_GAME_CATEGORY = 493       # "Game Lines"
+
+# Connecticut college teams. CT law bars betting on in-state colleges (outside
+# 4+-team tournaments), and FanDuel CT -- which anchors every event on the
+# board -- leaves those games out of its feed entirely, so under strict
+# matching DraftKings' quotes for them had nothing to attach to and were
+# dropped: odds.db held ZERO UConn events through 2026-12-04 while DK's CT
+# host served UConn @ Illinois with spread/total/ML and the full points /
+# rebounds / assists / threes ladders (checked live 2026-12-04, identical on
+# the nj host). For these teams only, an unmatched DK college game becomes its
+# own `dk:` event -- the id prefix records that DK, not FanDuel, is the
+# anchor. Everyone else stays strict: a loose DK event elsewhere is usually a
+# naming mismatch that would duplicate an FD event.
+CT_HIDDEN_COLLEGE_SPORTS = {"basketball_ncaab", "americanfootball_ncaaf"}
+CT_HIDDEN_TEAMS = {"uconn", "connecticut", "yale", "quinnipiac", "fairfield",
+                   "sacred heart", "central connecticut", "central connecticut state",
+                   "ccsu", "hartford"}
+
+
+def _ct_hidden(sport_key: str, home: str, away: str) -> bool:
+    if sport_key not in CT_HIDDEN_COLLEGE_SPORTS:
+        return False
+    return any(re.sub(r"[^a-z ]", "", (t or "").lower()).strip() in CT_HIDDEN_TEAMS
+               for t in (home, away))
 # Prop categories worth pulling. The league payload lists every category and
 # subcategory for free, so these are filtered from it rather than guessed --
 # but a category id that does not EXIST filters to nothing and looks exactly
@@ -441,8 +464,10 @@ class DraftKingsLeague:
             target = match_event(board, home, away, when, sport_key)
             if target is None:
                 stats["unmatched"] += 1
-                if strict_match:
+                if strict_match and not _ct_hidden(sport_key, home, away):
                     continue
+                if strict_match:
+                    stats["ct_hidden_added"] = stats.get("ct_hidden_added", 0) + 1
                 target = EventMeta(f"dk:{ev.get('id')}", sport_key, sport_key,
                                    when, home, away)
             else:
