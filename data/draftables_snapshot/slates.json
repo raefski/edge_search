@@ -370,6 +370,26 @@
 "StartDateEst": "2026-12-07T20:15:00.0000000",
 "last_start": "2026-12-08T01:15:00.0000000Z"
 },
+"157418": {
+"ContestStartTimeSuffix": " (2H HOU @ PIT)",
+"DraftGroupId": 157418,
+"DraftGroupTag": "",
+"GameCount": 1,
+"GameTypeId": 108,
+"StartDate": "2026-12-07T02:20:00.0000000Z",
+"StartDateEst": "2026-12-06T21:20:00.0000000",
+"last_start": "2026-12-07T02:20:00.0000000Z"
+},
+"157419": {
+"ContestStartTimeSuffix": " (2H DAL @ SEA)",
+"DraftGroupId": 157419,
+"DraftGroupTag": "",
+"GameCount": 1,
+"GameTypeId": 108,
+"StartDate": "2026-12-08T02:15:00.0000000Z",
+"StartDateEst": "2026-12-07T21:15:00.0000000",
+"last_start": "2026-12-08T02:15:00.0000000Z"
+},
 "157478": {
 "ContestStartTimeSuffix": " (Madden Stream)",
 "DraftGroupId": 157478,
@@ -429,6 +449,46 @@
 "StartDate": "2026-12-06T18:00:00.0000000Z",
 "StartDateEst": "2026-12-06T13:00:00.0000000",
 "last_start": "2026-12-06T18:00:00.0000000Z"
+},
+"157791": {
+"ContestStartTimeSuffix": " (Madden Stream)",
+"DraftGroupId": 157791,
+"DraftGroupTag": "Featured",
+"GameCount": 3,
+"GameTypeId": 158,
+"StartDate": "2026-12-07T17:00:00.0000000Z",
+"StartDateEst": "2026-12-07T12:00:00.0000000",
+"last_start": "2026-12-07T21:00:00.0000000Z"
+},
+"157792": {
+"ContestStartTimeSuffix": " (Madden Stream SF @ BUF)",
+"DraftGroupId": 157792,
+"DraftGroupTag": "",
+"GameCount": 1,
+"GameTypeId": 159,
+"StartDate": "2026-12-07T17:00:00.0000000Z",
+"StartDateEst": "2026-12-07T12:00:00.0000000",
+"last_start": "2026-12-07T17:00:00.0000000Z"
+},
+"157793": {
+"ContestStartTimeSuffix": " (Madden Stream PIT @ DEN)",
+"DraftGroupId": 157793,
+"DraftGroupTag": "",
+"GameCount": 1,
+"GameTypeId": 159,
+"StartDate": "2026-12-07T19:00:00.0000000Z",
+"StartDateEst": "2026-12-07T14:00:00.0000000",
+"last_start": "2026-12-07T19:00:00.0000000Z"
+},
+"157794": {
+"ContestStartTimeSuffix": " (Madden Stream KC @ ARI)",
+"DraftGroupId": 157794,
+"DraftGroupTag": "",
+"GameCount": 1,
+"GameTypeId": 159,
+"StartDate": "2026-12-07T21:00:00.0000000Z",
+"StartDateEst": "2026-12-07T16:00:00.0000000",
+"last_start": "2026-12-07T21:00:00.0000000Z"
 },
 "157905": {
 "ContestStartTimeSuffix": " (HOU @ PIT)",
