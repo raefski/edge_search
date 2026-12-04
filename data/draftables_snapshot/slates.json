@@ -134,6 +134,16 @@
 "StartDate": "2026-12-05T15:00:00.0000000Z",
 "StartDateEst": "2026-12-05T10:00:00.0000000",
 "last_start": "2026-12-05T19:40:00.0000000Z"
+},
+"157886": {
+"ContestStartTimeSuffix": " (Late)",
+"DraftGroupId": 157886,
+"DraftGroupTag": "Featured",
+"GameCount": 8,
+"GameTypeId": 169,
+"StartDate": "2026-12-05T17:00:00.0000000Z",
+"StartDateEst": "2026-12-05T12:00:00.0000000",
+"last_start": "2026-12-05T19:40:00.0000000Z"
 }
 },
 "NAS": {},
@@ -147,6 +157,16 @@
 "StartDate": "2026-12-05T00:00:00.0000000Z",
 "StartDateEst": "2026-12-04T19:00:00.0000000",
 "last_start": "2026-12-05T02:30:00.0000000Z"
+},
+"156305": {
+"ContestStartTimeSuffix": null,
+"DraftGroupId": 156305,
+"DraftGroupTag": "Featured",
+"GameCount": 2,
+"GameTypeId": 70,
+"StartDate": "2026-12-06T00:30:00.0000000Z",
+"StartDateEst": "2026-12-05T19:30:00.0000000",
+"last_start": "2026-12-06T03:00:00.0000000Z"
 },
 "157830": {
 "ContestStartTimeSuffix": " (PHI @ ATL)",
@@ -177,6 +197,36 @@
 "StartDate": "2026-12-05T03:30:00.0000000Z",
 "StartDateEst": "2026-12-04T22:30:00.0000000",
 "last_start": "2026-12-05T03:30:00.0000000Z"
+},
+"157838": {
+"ContestStartTimeSuffix": " (BOS @ DET)",
+"DraftGroupId": 157838,
+"DraftGroupTag": "Featured",
+"GameCount": 1,
+"GameTypeId": 81,
+"StartDate": "2026-12-06T00:30:00.0000000Z",
+"StartDateEst": "2026-12-05T19:30:00.0000000",
+"last_start": "2026-12-06T00:30:00.0000000Z"
+},
+"157839": {
+"ContestStartTimeSuffix": " (MEM @ POR)",
+"DraftGroupId": 157839,
+"DraftGroupTag": "Featured",
+"GameCount": 1,
+"GameTypeId": 81,
+"StartDate": "2026-12-06T03:00:00.0000000Z",
+"StartDateEst": "2026-12-05T22:00:00.0000000",
+"last_start": "2026-12-06T03:00:00.0000000Z"
+},
+"157841": {
+"ContestStartTimeSuffix": " (2H MEM @ POR)",
+"DraftGroupId": 157841,
+"DraftGroupTag": "",
+"GameCount": 1,
+"GameTypeId": 112,
+"StartDate": "2026-12-06T04:00:00.0000000Z",
+"StartDateEst": "2026-12-05T23:00:00.0000000",
+"last_start": "2026-12-06T04:00:00.0000000Z"
 }
 },
 "NFL": {
