@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-04T21:45:11+00:00",
+"generated_at": "2026-12-04T21:59:14+00:00",
 "goalies": {
 "2026-12-04": {
 "ANA": {
@@ -15332,6 +15332,40 @@
 "pos": "lw",
 "pp": null
 },
+"Cameron Lund": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 1,
+"blocks": 4,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 8,
+"toiMinutes": 111,
+"toiSeconds": 21
+},
+"last5": {
+"assists": 0,
+"blocks": 3,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 1,
+"toiMinutes": 56,
+"toiSeconds": 32
+},
+"line": "F4",
+"pk": null,
+"pos": "rw",
+"pp": null
+},
 "Collin Graf": {
 "gtd": false,
 "injury": null,
@@ -15706,25 +15740,25 @@
 "pos": "c",
 "pp": "PP2"
 },
-"Nolan Allan": {
+"Sam Dickinson": {
 "gtd": false,
 "injury": null,
 "last10": {
 "assists": 1,
-"blocks": 7,
+"blocks": 8,
 "gamesPlayed": 10,
-"goals": 1,
-"points": 2,
+"goals": 0,
+"points": 1,
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 9,
-"toiMinutes": 164,
-"toiSeconds": 44
+"shots": 10,
+"toiMinutes": 195,
+"toiSeconds": 41
 },
 "last5": {
 "assists": 0,
-"blocks": 4,
+"blocks": 5,
 "gamesPlayed": 5,
 "goals": 0,
 "points": 0,
@@ -15732,8 +15766,8 @@
 "powerplayGoals": 0,
 "powerplayPoints": 0,
 "shots": 5,
-"toiMinutes": 93,
-"toiSeconds": 46
+"toiMinutes": 85,
+"toiSeconds": 58
 },
 "line": "D2",
 "pk": "PK2",
@@ -15771,7 +15805,7 @@
 },
 "line": "F4",
 "pk": "PK2",
-"pos": "rw",
+"pos": "c",
 "pp": null
 },
 "Tyler Toffoli": {
@@ -15876,40 +15910,6 @@
 "line": "G1",
 "pk": null,
 "pos": "g",
-"pp": null
-},
-"Zack Ostapchuk": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 0,
-"blocks": 7,
-"gamesPlayed": 10,
-"goals": 2,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 6,
-"toiMinutes": 107,
-"toiSeconds": 25
-},
-"last5": {
-"assists": 0,
-"blocks": 4,
-"gamesPlayed": 5,
-"goals": 1,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 2,
-"toiMinutes": 51,
-"toiSeconds": 16
-},
-"line": "F4",
-"pk": null,
-"pos": "c",
 "pp": null
 }
 },
