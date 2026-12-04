@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-04T15:59:15+00:00",
+"generated_at": "2026-12-04T16:59:03+00:00",
 "goalies": {
 "2026-12-04": {
 "ANA": {
@@ -28,7 +28,7 @@
 },
 "STL": {
 "goalie": "Joel Hofer",
-"status": null
+"status": "Confirmed"
 },
 "VAN": {
 "goalie": "Leevi Merilainen",
@@ -38,7 +38,7 @@
 "2026-12-05": {
 "BOS": {
 "goalie": "Jeremy Swayman",
-"status": null
+"status": "Confirmed"
 },
 "CAR": {
 "goalie": "Pyotr Kochetkov",
@@ -16084,40 +16084,6 @@
 "pos": "rd",
 "pp": null
 },
-"Dalibor Dvorsky": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 1,
-"blocks": 4,
-"gamesPlayed": 10,
-"goals": 2,
-"points": 3,
-"powerplayAssists": 1,
-"powerplayGoals": 0,
-"powerplayPoints": 1,
-"shots": 13,
-"toiMinutes": 115,
-"toiSeconds": 18
-},
-"last5": {
-"assists": 0,
-"blocks": 2,
-"gamesPlayed": 5,
-"goals": 1,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 5,
-"toiMinutes": 58,
-"toiSeconds": 14
-},
-"line": "F4",
-"pk": null,
-"pos": "rw",
-"pp": "PP2"
-},
 "Dylan Holloway": {
 "gtd": false,
 "injury": null,
@@ -16460,7 +16426,7 @@
 "line": "F2",
 "pk": null,
 "pos": "rw",
-"pp": null
+"pp": "PP2"
 },
 "Pavel Buchnevich": {
 "gtd": false,
@@ -16597,6 +16563,40 @@
 "pk": "PK1",
 "pos": "c",
 "pp": "PP1"
+},
+"Ross Johnston": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 0,
+"blocks": 7,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 8,
+"toiMinutes": 91,
+"toiSeconds": 23
+},
+"last5": {
+"assists": 0,
+"blocks": 3,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 3,
+"toiMinutes": 46,
+"toiSeconds": 55
+},
+"line": "F4",
+"pk": null,
+"pos": "rw",
+"pp": null
 }
 },
 "TBL": {
@@ -17561,7 +17561,7 @@
 "pp": "PP2"
 },
 "Gavin McKenna": {
-"gtd": false,
+"gtd": true,
 "injury": null,
 "last10": {
 "assists": 4,
