@@ -7121,3 +7121,92 @@ date,gid,player,team,opp,dk_pos,salary,proj,sd,floor,ceil,own,proj_source,impute
 2026-12-03,157585,Ben Safran,ELON,JMU,G,3000,0.33,0.85,0.0,1.5,0.4,bench,all,,0,,,,live,72.5,1.05,
 2026-12-03,157585,Pedro Sancho Moraga,WSU,SIU,G,3000,0.26,0.73,0.0,1.25,0.4,bench,all,Q,0,,,,live,77.0,0.735,
 2026-12-03,157585,Abdoulaye Konate,WIU,IU,G/F,3000,7.24,4.09,4.25,12.75,2.7,blend,all,,0,,,4.6,live,53.0,7.198,
+2026-12-04,157825,Patrick Ngongba II,DUKE,HARV,F,9500,30.64,8.74,24.25,42.5,41.7,props,fg3|stl|blk|tov,,1,Duke,21.884,35.5,live,86.75,31.533,1
+2026-12-04,157825,Silas Demary Jr.,UCONN,IL,G,9100,34.17,10.61,26.5,48.0,36.0,props,stl|blk|tov,,1,Connecticut,28.403,34.1,live,78.5,36.808,1
+2026-12-04,157825,Andrej Stojakovic,IL,UCONN,G,8700,31.7,9.33,25.25,43.5,32.2,props,fg3|stl|blk|tov,,1,Illinois,26.344,37.2,live,83.0,34.126,1
+2026-12-04,157825,Braylon Mullins,UCONN,IL,G,8600,30.93,10.3,23.44,44.5,30.4,props,stl|blk|tov,,1,Connecticut,28.212,27.1,live,78.5,33.508,1
+2026-12-04,157825,Quentin Coleman,IL,UCONN,G,8000,32.37,9.94,25.5,45.25,35.8,props,stl|blk|tov,,1,,,40.7,live,83.0,35.371,1
+2026-12-04,157825,Colben Landrew,UCONN,IL,F,7700,26.45,8.43,20.5,37.75,41.7,props,stl|blk|tov,,1,,,26.2,live,78.5,28.188,1
+2026-12-04,157825,David Mirkovic,IL,UCONN,F,7200,8.7,4.46,5.5,14.5,6.1,blend,all,,0,Illinois,29.465,,live,83.0,29.208,
+2026-12-04,157825,Brandon Rechsteiner,KSU,SHU,G,7200,27.5,9.59,20.75,40.0,24.8,props,stl|blk|tov,,1,,,29.7,live,68.25,30.32,1
+2026-12-04,157825,Tomislav Ivisic,IL,UCONN,F,7000,19.86,7.23,14.75,29.5,21.3,props,stl|blk|tov,,1,Illinois,25.371,25.3,live,83.0,20.077,1
+2026-12-04,157825,Cayden Boozer,DUKE,HARV,G,6800,23.03,7.38,17.75,33.0,16.4,props,fg3|stl|blk|tov,,1,Duke,22.795,23.7,live,86.75,24.366,1
+2026-12-04,157825,Na'jai Hines,UCONN,IL,F,6700,23.2,7.72,17.75,33.28,32.4,props,fg3|stl|blk|tov,,1,,,25.0,live,78.5,24.614,1
+2026-12-04,157825,Ethan Brown,IL,UCONN,G,6500,23.74,8.03,18.25,34.5,18.3,props,stl|blk|tov,,1,,,31.6,live,83.0,25.764,1
+2026-12-04,157825,Robert Hinton,HARV,DUKE,G,6400,20.75,7.51,15.5,30.75,13.3,blend,all,,0,Harvard,33.528,23.5,live,54.25,23.532,
+2026-12-04,157825,Jayden Ross,UCONN,IL,F,6300,20.43,7.63,15.0,30.75,24.3,props,stl|blk|tov,,1,Connecticut,17.463,18.0,live,78.5,21.709,1
+2026-12-04,157825,Brock Vice,KSU,SHU,F,6100,22.23,7.69,16.75,32.25,31.7,props,fg3|stl|blk|tov,,1,,,23.7,live,68.25,24.191,1
+2026-12-04,157825,Joaquim Boumtje Boumtje,DUKE,HARV,F,6000,20.6,7.18,15.5,30.25,26.0,props,ast|fg3|stl|blk|tov,,1,,,21.9,live,86.75,22.541,1
+2026-12-04,157825,John Blackwell,DUKE,HARV,G,6000,21.72,7.76,16.25,32.5,15.7,props,ast|stl|blk|tov,,1,,,17.9,live,86.75,23.668,1
+2026-12-04,157825,Thomas Batties II,HARV,DUKE,F,5900,19.83,7.41,14.5,29.75,23.9,blend,all,,0,Harvard,33.062,25.4,live,54.25,22.026,
+2026-12-04,157825,Stefan Vaaks,IL,UCONN,G,5800,18.85,7.18,13.5,28.5,11.5,props,stl|blk|tov,,0,,,28.3,live,83.0,20.136,1
+2026-12-04,157825,Elijah Fisher,SHU,KSU,G,5700,21.01,7.04,16.0,30.0,15.2,props,fg3|stl|blk|tov,,1,Seton Hall,20.682,22.6,live,75.25,22.976,1
+2026-12-04,157825,Dame Sarr,DUKE,HARV,G/F,5600,20.06,7.17,15.0,29.75,13.8,props,stl|blk|tov,,1,Duke,23.518,21.6,live,86.75,22.006,1
+2026-12-04,157825,Devin Williams,SHU,KSU,F,5500,15.44,5.68,11.5,23.0,13.7,blend,all,,0,,,17.5,live,75.25,16.727,
+2026-12-04,157825,Tey Barbour,HARV,DUKE,G,5500,17.71,7.49,12.25,27.75,10.4,blend,all,,0,Harvard,33.628,23.0,live,54.25,20.19,
+2026-12-04,157825,Roddie Anderson,SHU,KSU,G,5400,21.69,7.63,16.25,31.28,17.9,props,stl|blk|tov,,1,Xavier,23.764,22.2,live,75.25,24.441,1
+2026-12-04,157825,Jaden Schutt,KSU,SHU,G,5100,16.46,7.04,11.25,25.75,9.4,props,stl|blk|tov,,1,,,17.4,live,68.25,17.668,1
+2026-12-04,157825,Trey Parker,SHU,KSU,G,5000,17.41,6.31,13.0,25.5,11.0,blend,all,,0,Seton Hall,15.481,18.2,live,75.25,14.209,
+2026-12-04,157825,Dez Lindsay,KSU,SHU,F,4900,14.36,5.81,10.25,22.25,12.8,props,fg3|stl|blk|tov,,0,,,15.6,live,68.25,15.078,1
+2026-12-04,157825,Ben Eisendrath,HARV,DUKE,G,4900,14.98,5.92,10.75,22.75,7.9,blend,all,,0,Harvard,29.1,18.8,live,54.25,14.665,
+2026-12-04,157825,Simeon Wilcher,SHU,KSU,G,4700,14.45,6.11,10.25,22.5,7.6,blend,all,,1,,,13.7,live,75.25,14.251,
+2026-12-04,157825,Zavier Zens,IL,UCONN,F,4600,16.43,6.27,11.75,24.5,19.7,blend,all,,0,,,18.1,live,83.0,16.26,
+2026-12-04,157825,Jason Singleton,HARV,DUKE,G,4500,13.21,5.91,9.0,21.25,6.5,blend,all,,0,,,18.8,live,54.25,13.587,
+2026-12-04,157825,Isaiah Abraham,KSU,SHU,F,4400,15.95,5.96,11.75,24.0,19.5,props,fg3|stl|blk|tov,,1,,,17.7,live,68.25,17.661,1
+2026-12-04,157825,Caleb Foster,DUKE,HARV,G,4400,10.09,5.09,6.25,17.0,4.0,blend,all,,0,Duke,24.864,15.9,live,86.75,18.075,
+2026-12-04,157825,Terry Copeland Jr.,SHU,KSU,F,4300,12.6,5.28,8.75,19.5,10.9,blend,all,,1,,,17.2,live,75.25,14.828,
+2026-12-04,157825,Mihailo Petrovic,SHU,KSU,G,4300,16.05,6.14,11.5,24.5,11.0,props,fg3|stl|blk|tov,,1,,,15.3,live,75.25,17.844,1
+2026-12-04,157825,Zvonimir Ivisic,IL,UCONN,F,4200,14.12,5.81,9.75,21.5,14.9,blend,all,,0,Illinois,17.208,16.0,live,83.0,16.994,
+2026-12-04,157825,Oskar Giltay,UCONN,IL,F,4100,10.34,4.57,7.25,16.25,7.4,blend,all,,0,Stanford,14.556,11.4,live,78.5,13.175,
+2026-12-04,157825,Jaylen Alexander,KSU,SHU,G,4100,9.36,4.52,6.0,15.5,3.7,props,fg3|stl|blk|tov,,0,,,15.5,live,68.25,9.425,1
+2026-12-04,157825,Sebastian Wilkins,DUKE,HARV,G/F,4100,16.17,7.08,11.19,25.5,12.1,blend,all,,0,,,15.4,live,86.75,14.854,
+2026-12-04,157825,Luca Ace-Nasteski,HARV,DUKE,F,4000,10.15,4.87,6.75,16.75,7.3,blend,all,,0,Harvard,5.395,11.7,live,54.25,6.218,
+2026-12-04,157825,Junior County,UCONN,IL,G,4000,10.59,5.21,6.75,17.5,4.7,blend,all,,0,,,10.6,live,78.5,12.395,
+2026-12-04,157825,Timo Malovec,KSU,SHU,F,3900,13.53,5.82,9.5,21.25,15.0,props,stl|blk|tov,,1,,,13.8,live,68.25,14.988,1
+2026-12-04,157825,Rodney Brown,SHU,KSU,G,3900,5.82,3.68,3.0,11.0,2.0,bench,all,,0,,,12.3,live,75.25,4.075,
+2026-12-04,157825,Lincoln Williams,IL,UCONN,G,3700,14.23,6.2,9.75,22.5,10.2,blend,all,,1,,,17.2,live,83.0,14.594,
+2026-12-04,157825,Pape N'Diaye,KSU,SHU,F,3600,5.17,3.21,2.75,9.5,2.7,bench,all,,0,,,12.3,live,68.25,3.27,
+2026-12-04,157825,Egor Amosov,UCONN,IL,F,3500,3.98,2.82,2.0,8.0,2.1,bench,all,,0,,,6.5,live,78.5,2.974,
+2026-12-04,157825,Del Jones,SHU,KSU,G,3500,4.16,3.1,2.0,8.25,1.4,bench,all,,0,,,6.1,live,75.25,3.455,
+2026-12-04,157825,Landon Davis,IL,UCONN,F,3400,2.7,2.32,1.25,5.75,1.5,bench,all,,0,,,8.9,live,83.0,3.254,
+2026-12-04,157825,Montana Wheeler,KSU,SHU,G,3400,3.97,3.02,1.5,8.0,1.4,bench,all,,0,,,7.7,live,68.25,2.904,
+2026-12-04,157825,Mayar Wol,SHU,KSU,F,3300,2.63,2.25,1.25,5.75,1.5,bench,all,,0,,,5.6,live,75.25,3.405,
+2026-12-04,157825,Nils Machowski,UCONN,IL,G,3300,5.41,3.61,2.75,10.28,1.9,bench,all,,0,,,5.5,live,78.5,2.889,
+2026-12-04,157825,Julian Adigun,HARV,DUKE,F,3200,4.78,3.16,2.5,9.0,2.5,blend,all,,0,,,8.0,live,54.25,8.556,
+2026-12-04,157825,Abdulai Fanta Kabba,SHU,KSU,F,3200,0.31,0.77,0.0,1.25,0.8,bench,all,,0,,,4.3,live,75.25,3.275,
+2026-12-04,157825,Austin Hunt,HARV,DUKE,G,3200,1.29,1.69,0.0,3.5,0.8,blend,all,,0,Harvard,22.736,2.5,live,54.25,11.509,
+2026-12-04,157825,JT Rock,KSU,SHU,F,3100,4.39,2.95,2.25,8.5,2.3,bench,all,,0,,,5.3,live,68.25,2.713,
+2026-12-04,157825,Jason Jakstys,IL,UCONN,F,3100,2.91,2.41,1.25,6.25,1.6,bench,all,,0,Illinois,5.3,6.1,live,83.0,1.798,
+2026-12-04,157825,Kareem Thomas,SHU,KSU,G,3100,3.86,2.99,1.5,8.0,1.4,bench,all,,0,,,3.9,live,75.25,3.235,
+2026-12-04,157825,Lucas Morillo,IL,UCONN,G,3100,3.9,2.97,1.5,7.78,1.4,bench,all,,0,,,8.4,live,83.0,3.21,
+2026-12-04,157825,Avner Dror,HARV,DUKE,F,3000,0.13,0.5,0.0,0.0,0.8,bench,all,,0,Harvard,2.05,0.0,live,54.25,0.35,
+2026-12-04,157825,Kabir Narasimhan,HARV,DUKE,F,3000,0.0,0.0,0.0,0.0,0.7,blend,all,,0,,,1.3,live,54.25,6.345,
+2026-12-04,157825,Theo Airhienbuwa,SHU,KSU,F,3000,0.0,0.0,0.0,0.0,0.7,bench,all,,0,,,2.5,live,75.25,3.095,
+2026-12-04,157825,Maxime Meyer,DUKE,HARV,F,3000,1.34,1.64,0.0,3.5,1.0,bench,all,,0,,,7.3,live,86.75,3.171,
+2026-12-04,157825,Elmir Dzafic,UCONN,IL,F,3000,0.0,0.0,0.0,0.0,0.7,bench,all,,0,Arkansas,2.329,1.2,live,78.5,2.498,
+2026-12-04,157825,Isaiah Shaw,UCONN,IL,F,3000,1.34,1.62,0.0,3.5,1.0,bench,all,,0,,,0.0,live,78.5,1.05,
+2026-12-04,157825,Nash Stark,KSU,SHU,F,3000,0.0,0.0,0.0,0.0,0.7,bench,all,,0,,,1.4,live,68.25,2.402,
+2026-12-04,157825,Ilay Dolinski,SHU,KSU,F,3000,2.75,2.36,1.25,6.0,1.5,bench,all,,0,,,9.1,live,75.25,3.755,
+2026-12-04,157825,Devin Hutcherson,KSU,SHU,F,3000,2.05,1.98,0.0,4.75,1.3,bench,all,,0,,,2.6,live,68.25,2.498,
+2026-12-04,157825,Jacob Ross,UCONN,IL,F,3000,0.0,0.0,0.0,0.0,0.7,bench,all,,0,,,0.9,live,78.5,2.496,
+2026-12-04,157825,Kenan Parrish,HARV,DUKE,F,3000,0.0,0.0,0.0,0.0,0.7,bench,all,,0,Harvard,6.2,1.6,live,54.25,1.5,
+2026-12-04,157825,Cameron Williams,DUKE,HARV,F,3000,2.74,2.31,1.25,5.75,1.5,bench,all,,0,,,9.9,live,86.75,3.405,
+2026-12-04,157825,Ryan Sullivan,HARV,DUKE,F,3000,0.0,0.0,0.0,0.0,0.7,bench,all,,0,Harvard,7.419,4.0,live,54.25,1.946,
+2026-12-04,157825,Drew Scharnowski,DUKE,HARV,F,3000,2.95,2.46,1.25,6.25,1.6,bench,all,,0,,,9.8,live,86.75,3.396,
+2026-12-04,157825,Alex Touomou,HARV,DUKE,F,3000,0.38,0.88,0.0,1.5,0.8,bench,all,,0,,,,live,54.25,1.05,
+2026-12-04,157825,Joseph Quartey,HARV,DUKE,G,3000,0.13,0.52,0.0,0.0,0.6,bench,all,,0,Harvard,2.757,0.0,live,54.25,0.35,
+2026-12-04,157825,Nick Arnold,DUKE,HARV,G,3000,0.33,0.85,0.0,1.5,0.6,bench,all,,0,,,0.0,live,86.75,1.05,
+2026-12-04,157825,Darien Moore Jr.,SHU,KSU,G,3000,2.79,2.49,1.0,6.25,1.1,bench,all,,0,,,10.9,live,75.25,3.935,
+2026-12-04,157825,Jacob Theodosiou,DUKE,HARV,G,3000,0.0,0.0,0.0,0.0,0.5,bench,all,,0,,,1.0,live,86.75,2.606,
+2026-12-04,157825,Payton Pitts,HARV,DUKE,G,3000,0.0,0.0,0.0,0.0,0.5,bench,all,,0,Harvard,1.9,1.8,live,54.25,0.35,
+2026-12-04,157825,Dutch Dowdell,HARV,DUKE,G,3000,0.0,0.0,0.0,0.0,0.5,bench,all,,0,Harvard,3.725,1.2,live,54.25,0.655,
+2026-12-04,157825,Preston Merrick,HARV,DUKE,G,3000,0.0,0.0,0.0,0.0,0.5,blend,all,,0,,,1.6,live,54.25,6.43,
+2026-12-04,157825,Bryson Howard,DUKE,HARV,G,3000,1.51,1.82,0.0,4.0,0.8,bench,all,,0,,,7.6,live,86.75,3.198,
+2026-12-04,157825,Jaye Nash,UCONN,IL,G,3000,0.0,0.0,0.0,0.0,0.5,bench,all,,0,,,1.0,live,78.5,2.504,
+2026-12-04,157825,Andrej Kostic,KSU,SHU,G,3000,0.37,0.95,0.0,1.5,0.6,bench,all,,0,Kansas St.,13.73,2.9,live,68.25,3.44,
+2026-12-04,157825,Blake Fagbemi,IL,UCONN,G,3000,1.37,1.73,0.0,3.5,0.7,bench,all,,0,Illinois,3.646,5.4,live,83.0,0.72,
+2026-12-04,157825,Quentin McCoy,IL,UCONN,G,3000,0.0,0.0,0.0,0.0,0.5,bench,all,,0,Arizona St.,0.533,1.1,live,83.0,2.472,
+2026-12-04,157825,Brandon Burrell,HARV,DUKE,G,3000,1.28,1.67,0.0,3.5,0.7,blend,all,,0,,,1.2,live,54.25,6.316,
+2026-12-04,157825,Frankie Mannino,HARV,DUKE,G,3000,0.0,0.0,0.0,0.0,0.5,bench,all,,0,Harvard,8.771,3.7,live,54.25,1.785,
+2026-12-04,157825,Deron Rippey Jr.,DUKE,HARV,G,3000,1.67,1.94,0.0,4.5,0.8,bench,all,,0,,,7.3,live,86.75,3.171,
+2026-12-04,157825,Xavier Nesbitt,HARV,DUKE,G,3000,0.0,0.0,0.0,0.0,0.5,bench,all,,0,Harvard,5.057,1.6,live,54.25,0.606,
