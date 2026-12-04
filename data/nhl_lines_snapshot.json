@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-04T15:28:53+00:00",
+"generated_at": "2026-12-04T15:59:15+00:00",
 "goalies": {
 "2026-12-04": {
 "ANA": {
@@ -113,7 +113,7 @@
 "status": null
 },
 "UTA": {
-"goalie": "Sebastian Cossa",
+"goalie": "Karel Vejmelka",
 "status": null
 },
 "VAN": {
@@ -1712,7 +1712,7 @@
 "line": "F1",
 "pk": null,
 "pos": "c",
-"pp": "PP1"
+"pp": "PP2"
 },
 "Josh Doan": {
 "gtd": false,
@@ -1746,7 +1746,7 @@
 "line": "F3",
 "pk": null,
 "pos": "rw",
-"pp": "PP2"
+"pp": "PP1"
 },
 "Josh Norris": {
 "gtd": false,
@@ -1814,7 +1814,7 @@
 "line": "F3",
 "pk": null,
 "pos": "c",
-"pp": "PP2"
+"pp": null
 },
 "Louis Crevier": {
 "gtd": false,
@@ -1882,7 +1882,7 @@
 "line": "D1",
 "pk": "PK1",
 "pos": "ld",
-"pp": null
+"pp": "PP2"
 },
 "Olen Zellweger": {
 "gtd": false,
@@ -3976,7 +3976,7 @@
 "line": "F4",
 "pk": null,
 "pos": "lw",
-"pp": null
+"pp": "PP2"
 },
 "Mikael Backlund": {
 "gtd": false,
@@ -4010,7 +4010,7 @@
 "line": "F1",
 "pk": "PK1",
 "pos": "c",
-"pp": "PP2"
+"pp": null
 },
 "Morgan Frost": {
 "gtd": false,
@@ -8538,7 +8538,7 @@
 "line": "D2",
 "pk": "PK1",
 "pos": "rd",
-"pp": null
+"pp": "PP2"
 },
 "Jesper Wallstedt": {
 "gtd": false,
@@ -8846,7 +8846,7 @@
 "line": "F3",
 "pk": "PK1",
 "pos": "c",
-"pp": "PP2"
+"pp": null
 },
 "Nick Foligno": {
 "gtd": false,
@@ -14644,6 +14644,40 @@
 "pos": "rd",
 "pp": "PP2"
 },
+"Cale Fleury": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 3,
+"blocks": 15,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 3,
+"powerplayAssists": 1,
+"powerplayGoals": 0,
+"powerplayPoints": 1,
+"shots": 11,
+"toiMinutes": 138,
+"toiSeconds": 14
+},
+"last5": {
+"assists": 0,
+"blocks": 4,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 3,
+"toiMinutes": 56,
+"toiSeconds": 35
+},
+"line": "D4",
+"pk": null,
+"pos": "ld",
+"pp": null
+},
 "Chandler Stephenson": {
 "gtd": false,
 "injury": null,
@@ -14677,40 +14711,6 @@
 "pk": "PK2",
 "pos": "lw",
 "pp": "PP1"
-},
-"Curtis Douglas": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 1,
-"blocks": 6,
-"gamesPlayed": 10,
-"goals": 1,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 3,
-"toiMinutes": 66,
-"toiSeconds": 11
-},
-"last5": {
-"assists": 0,
-"blocks": 5,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 1,
-"toiMinutes": 27,
-"toiSeconds": 2
-},
-"line": "F4",
-"pk": null,
-"pos": "lw",
-"pp": null
 },
 "Frederick Gaudreau": {
 "gtd": false,
@@ -18171,7 +18171,7 @@
 "toiMinutes": 53,
 "toiSeconds": 55
 },
-"line": "F3",
+"line": "F4",
 "pk": null,
 "pos": "rw",
 "pp": "PP2"
@@ -18208,7 +18208,7 @@
 "line": "D1",
 "pk": "PK1",
 "pos": "ld",
-"pp": null
+"pp": "PP1"
 },
 "Dylan Guenther": {
 "gtd": false,
@@ -18309,7 +18309,7 @@
 "goalieShutouts": 1,
 "goalieWins": 4
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -18411,7 +18411,7 @@
 "toiMinutes": 51,
 "toiSeconds": 32
 },
-"line": "F4",
+"line": "F3",
 "pk": null,
 "pos": "rw",
 "pp": null
@@ -18515,7 +18515,7 @@
 "goalieShutouts": 0,
 "goalieWins": 2
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -18654,7 +18654,7 @@
 "line": "D2",
 "pk": null,
 "pos": "ld",
-"pp": "PP1"
+"pp": null
 }
 },
 "VAN": {
@@ -19927,7 +19927,7 @@
 "pp": "PP1"
 },
 "Trevor Connelly": {
-"gtd": true,
+"gtd": false,
 "injury": null,
 "last10": {
 "assists": 6,
