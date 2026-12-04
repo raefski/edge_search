@@ -1062,3 +1062,67 @@ are badly optimistic (board P(cash) ~.85 vs .39 real; lineup ~10 high, field lin
 (3) T40 (NCAAF cash salary blend) measured null here at w 0.3 / 0.5 with 10 seeds per set -- confirm at 20 x 2.
 
 Unattended gate (20261203-0710): **not shipped (log / harness only, verified)**
+
+
+## Cycle 14 (auto: RotoWire projections collected but unused) — 2026-12-04, unattended
+
+Scout (dfs-target-scout):
+```json
+{"target": "RotoWire projections collected but unused: blend them into the board",
+ "metric": "actual DK pts per set20 cash lineup, variant - shipped, paired by board, every boxed board with a RotoWire log, 2 seed sets (0-19, 100-119), bootstrap by slate; guards: set20 GPP pts, player MAE LOSO on rows with RotoWire",
+ "harness": "scripts/ncaab_lineup_lab.py with a variant proj' = a + b board + c rotowire (data/dfs_outside_ncaab.csv), refit LOSO",
+ "split": "LOSO over 7 boxed boards with RotoWire logs (157545, 157547, 157555, 157384, 157386, 157388, 157583; 11/27-12/2); forward fit 11/27-11/30, test 12/1-12/2",
+ "why": "cycles 5/13: the field knows things at lock our board does not; RotoWire is the only new pre-lock input",
+ "money_at_stake": "cash +34% overall (18e/13s) rests on one 2-game night; 5-7 game Double Ups -69% (7/5), 8+ game -60% (6/6)",
+ "runner_ups": ["T40 at 20 seeds x 2", "props starters on 10+ favourites +1.75 high after PROPS_CAL (65 rows)", "cash ownership from RotoWire/LineStar once exports after 11/27 arrive"]}
+```
+Name suspects (scout script): Chase/Caleb Foster, Reese/Robert Miller III, Dedan Thomas Jr. (LSU) / DJ Thomas (TCU) are
+different players; Taylor Bol Bowen already joins in production (`_agree`, same first name + surname). No name fix.
+No contest exports after 11/27, so the metric is lineup POINTS on boxed boards, not Double Up dollars.
+
+**Critic (dfs-model-critic, independent).** Hole: the board ignores RotoWire, which covers ~99% of our priced rows
+(1,344 of 1,351 lab rows join on norm(name) + DK salary; LineStar logs only 7-15 stars a slate: unusable). RotoWire
+alone is worse than ours (MAE 6.68 vs 5.29, +2.1 high, +3.1 on bench; a convex blend picks weight 0), but as a
+residual signal on priced rows it carries information: act - shipped = a + b (rw - shipped) on non-bench rows with
+rw > 1 (RotoWire's 0/1 = "no data": 13 of 14 such rows at 8+ proj played), LOSO a -0.44..-0.93, b 0.23..0.41.
+
+| player MAE, LOSO | n | shipped | tilt |
+|---|---|---|---|
+| touched rows | 773 | 7.503 | 7.505 |
+| touched, shipped proj 15+ | 453 | 8.523 | 8.408 (7/7 slates better) |
+| placebo (intercept only), 15+ | 453 | 8.523 | ~flat |
+| forward (fit 11/27-11/30, test 12/1-12/2), touched | 275 | 7.614 | 7.483 |
+
+| lineup pts, tilt - shipped (7 slates) | cash [90%, by slate] | better / worse | GPP guard |
+|---|---|---|---|
+| seeds 0-19 | +3.08 [-6.8, +14.1] | 4 / 3 | +7.84 |
+| seeds 100-119 | +6.98 [-3.6, +19.2] | 5 / 2 | +5.04 |
+| both (179.8 -> 184.8) | **+5.03 [-5.1, +16.7]** | 4 / 3 | +6.44 [-3.2, +16.4] |
+| placebo (intercept only), both | +0.48 [-0.7, +1.6] | 4 / 3 | +1.11 |
+| forward, 2 test slates | +6.53 | 2 / 0 | +9.72 |
+
+Cash by slate (LOSO): 157545 +38.6, 157547 +14.6, 157384 +7.4, 157583 +6.0, 157388 -1.3, 157386 -10.1, 157555 -20.1.
+Median +6.0; without 157545 the mean is **-0.6**. 157388 swings -1.3 -> +6.1 between the LOSO and forward constants:
+the lineups are very sensitive to this tilt. I re-read the critic's saved lineups (analyze.py) and got the same table.
+
+**Decision: NOT SHIPPED** (unattended, conservative). Both seed sets and the forward pair lean positive, GPP leans
+positive and the 15+ player MAE is better on 7/7 slates, but the cash interval spans 0 on 7 slates and one slate
+carries the mean. The judgment calls (non-bench only, rw > 1) were made by the critic on all 7 slates, not on train.
+Shipping would also change production capture (RotoWire is fetched only on CLI/autolog builds with outside=True;
+the phone build never sees it) and add a leak risk (a scratch posted after the capture), which is Adam's call.
+
+**Harness kept:** `scripts/ncaab_lineup_lab.py outside [--seeds 0-19,100-119]` = the `rw_tilt` variant (LOSO a, b
+over every boxed board with a RotoWire log) vs shipped, paired lineup points, cash and GPP, no export needed. Re-run
+it at 12+ boxed RotoWire boards (157585 12/3 needs its box); ship if the cash interval clears 0 with both seed sets
+positive. Lab rerun this cycle:
+
+| mode | shipped pts | rw_tilt pts | diff [90%, by slate] | slates better / worse | per slate |
+|---|---|---|---|---|---|
+| cash | 179.8 | 184.8 | +5.03 [-5.30, +16.76] | 4 / 3 | 157384:+7.4 157386:-10.1 157388:-1.3 157545:+38.6 157547:+14.6 157555:-20.1 157583:+6.0 |
+| gpp | 182.5 | 188.9 | +6.44 [-3.17, +16.50] | 4 / 3 | 157384:+16.9 157386:-4.6 157388:+16.0 157545:+16.6 157547:+27.5 157555:-17.3 157583:-10.1 |
+
+(the lab command reproduces the critic's scratch numbers exactly; cash interval [-5.30, +16.76].)
+
+**Runner-ups:** (1) RotoWire projection + salary as inputs to a cash ownership estimate (cycle 13's runner-up 1;
+RotoWire logs no ownership); (2) LineStar's 7-15-player coverage is dead weight: drop it or find a full feed;
+(3) RotoWire's minutes as a role signal against our last-game minutes (untested; blank for some teams).

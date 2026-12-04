@@ -7,6 +7,7 @@ logged pre-lock board, scored with DK / box-score points against the real contes
     python3 scripts/ncaab_lineup_lab.py rows OUT.json          # one row per lineup x contest (critics)
     python3 scripts/ncaab_lineup_lab.py gate OUT.jsonl         # rows for harness/critique_gate.py
     python3 scripts/ncaab_lineup_lab.py field [--seeds 0-19,100-119]  # field-aware cash vs shipped (cycle 13)
+    python3 scripts/ncaab_lineup_lab.py outside [--seeds 0-19,100-119]  # RotoWire tilt vs shipped (cycle 14)
 
 Why it exists (NCAAB critique cycle 4, 2026-11-10, target picked by the dfs-target-scout).
 Cycles 1-3 improved player DK-points MAE (scripts/ncaab_lab.py, pooled 6.35 -> 6.09) while
@@ -235,7 +236,56 @@ def _shipped(gid: int, rows: list[dict], data: dict) -> dict:
     return {_key(r): p for r, p in zip(lab[gid], proj)}
 
 
-VARIANTS: dict = {"shipped": _shipped, "as_logged": _as_logged}
+# ---------------------------------------------------------------------------
+# RotoWire tilt (NCAAB cycle 14, 2026-12-04; NOT shipped): data/dfs_outside_ncaab.csv logs
+# RotoWire's projection per board (CLI/autolog builds, edge/dfs_outside.capture_ncaab) and the
+# board never reads it. Variant: shipped + a + b (rw - shipped) on rows that are not bench, have
+# rw > 1 (RotoWire's 0/1 means "no data": 13 of 14 such rows at 8+ proj played) and join on
+# name + DK salary; a, b by OLS on the OTHER boxed boards with a RotoWire log (LOSO). Cycle 14
+# fit a -0.44..-0.93, b 0.23..0.41 on 773 rows / 7 slates. Re-test: `outside` command.
+# ---------------------------------------------------------------------------
+OUTSIDE = ROOT / "data" / "dfs_outside_ncaab.csv"
+_RW: dict = {}
+
+
+def rotowire() -> dict:
+    """{gid: {(norm name, salary): RotoWire proj}} (the last capture per board wins)."""
+    if not _RW and OUTSIDE.exists():
+        with OUTSIDE.open() as fh:
+            for r in csv.DictReader(fh):
+                if r.get("source") == "rotowire" and _f(r.get("proj")) is not None:
+                    _RW.setdefault(int(r["gid"]), {})[(norm(r["player"]), int(float(r["salary"] or 0)))] = \
+                        _f(r["proj"])
+    return _RW
+
+
+def _rw_rows(gid: int) -> list[tuple]:
+    """[(key, shipped, rw or None, actual, usable)] for one boxed board (shipped held out)."""
+    import ncaab_lab
+    lab, rw = _lab_rows(), rotowire().get(gid, {})
+    out = []
+    for r, p in zip(lab[gid], ncaab_lab.held_out(lab, gid)):
+        x = rw.get((norm(r["player"]), int(float(r["salary"]))))
+        out.append((_key(r), p, x, float(r["act"] or 0),
+                    x is not None and x > 1 and r["source"] != "bench"))
+    return out
+
+
+_RW_ROWS: dict = {}
+
+
+def _rw_tilt(gid: int, rows: list[dict], data: dict, train: list[int] | None = None) -> dict:
+    lab = _lab_rows()
+    gids = [g for g in rotowire() if g in lab]
+    for g in gids:
+        if g not in _RW_ROWS:
+            _RW_ROWS[g] = _rw_rows(g)
+    tr = [t for g in (train if train is not None else gids) if g != gid for t in _RW_ROWS[g] if t[4]]
+    b, a = np.polyfit([t[2] - t[1] for t in tr], [t[3] - t[1] for t in tr], 1)
+    return {k: (max(p + a + b * (x - p), 0.0) if ok else p) for k, p, x, _act, ok in _RW_ROWS[gid]}
+
+
+VARIANTS: dict = {"shipped": _shipped, "as_logged": _as_logged, "rw_tilt": _rw_tilt}
 
 
 # ---------------------------------------------------------------------------
@@ -648,6 +698,38 @@ def field_cash(seeds: list[int], workers: int = WORKERS) -> int:
     return 0
 
 
+def outside(seeds: list[int], workers: int = WORKERS) -> int:
+    """rw_tilt vs shipped: actual DK pts per lineup, cash and GPP, paired by board and seed, on every
+    boxed board with a RotoWire log (no contest export needed). NCAAB cycle 14."""
+    B, lab = boards(), _lab_rows()
+    gids = sorted(g for g in rotowire() if g in lab and g in B)
+    jobs, tags = [], []
+    for v in ("shipped", "rw_tilt"):
+        for g in gids:
+            pool, games = make_pool(g, B[g], VARIANTS[v](g, B[g], B))
+            for m in MODES:
+                for s in seeds:
+                    jobs.append((g, pool, games, m, s))
+                    tags.append(v)
+    pts = defaultdict(list)
+    with ProcessPoolExecutor(workers) as ex:
+        for v, (g, m, s, lu) in zip(tags, ex.map(_job, jobs, chunksize=1)):
+            x = score(g, lu)
+            if x is not None:
+                pts[(v, g, m)].append(x)
+    print(f"# rw_tilt vs shipped, {len(gids)} boxed boards with RotoWire, seeds {seeds[0]}..{seeds[-1]}\n")
+    print("| mode | shipped pts | rw_tilt pts | diff [90%, by slate] | slates better / worse | per slate |")
+    print("|---|---|---|---|---|---|")
+    for m in MODES:
+        d = np.array([np.mean(pts[("rw_tilt", g, m)]) - np.mean(pts[("shipped", g, m)]) for g in gids])
+        mean, lo, hi = _boot(np.array(gids), d)
+        sh = np.mean([np.mean(pts[("shipped", g, m)]) for g in gids])
+        print(f"| {m} | {sh:.1f} | {sh + mean:.1f} | {mean:+.2f} [{lo:+.2f}, {hi:+.2f}] | "
+              f"{int((d > 0).sum())} / {int((d < 0).sum())} | "
+              + " ".join(f"{g}:{x:+.1f}" for g, x in zip(gids, d)) + " |")
+    return 0
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -660,6 +742,8 @@ def main() -> int:
     d.add_argument("--n", type=int, default=SET_N)
     fc = sub.add_parser("field", help="field-aware cash vs shipped, paired (NCAAB cycle 13)")
     fc.add_argument("--seeds", default="0-19,100-119")
+    o = sub.add_parser("outside", help="RotoWire tilt vs shipped, paired lineup points (NCAAB cycle 14)")
+    o.add_argument("--seeds", default="0-19,100-119")
     g = sub.add_parser("gate")
     g.add_argument("out")
     a = ap.parse_args()
@@ -669,6 +753,9 @@ def main() -> int:
         seeds = [s for part in a.seeds.split(",") for s in range(int(part.split("-")[0]),
                                                                   int(part.split("-")[-1]) + 1)]
         return field_cash(seeds)
+    if a.cmd == "outside":
+        return outside([s for part in a.seeds.split(",") for s in range(int(part.split("-")[0]),
+                                                                       int(part.split("-")[-1]) + 1)])
     if a.cmd == "gate":
         return gate(a.out)
     if a.cmd == "rows":
