@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-04T21:59:14+00:00",
+"generated_at": "2026-12-04T23:59:01+00:00",
 "goalies": {
 "2026-12-04": {
 "ANA": {
@@ -11141,7 +11141,7 @@
 "toiMinutes": 97,
 "toiSeconds": 29
 },
-"line": "D2",
+"line": "D1",
 "pk": "PK1",
 "pos": "ld",
 "pp": null
@@ -11175,9 +11175,9 @@
 "toiMinutes": 80,
 "toiSeconds": 42
 },
-"line": "D1",
+"line": "D2",
 "pk": "PK2",
-"pos": "rd",
+"pos": "ld",
 "pp": null
 },
 "Bo Horvat": {
@@ -11243,9 +11243,9 @@
 "toiMinutes": 75,
 "toiSeconds": 6
 },
-"line": "F1",
+"line": "F3",
 "pk": null,
-"pos": "lw",
+"pos": "c",
 "pp": "PP1"
 },
 "Calum Ritchie": {
@@ -11313,7 +11313,7 @@
 },
 "line": "F4",
 "pk": "PK2",
-"pos": "c",
+"pos": "lw",
 "pp": null
 },
 "Emil Heineman": {
@@ -11381,7 +11381,7 @@
 "goalieShutouts": 0,
 "goalieWins": 3
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -11415,7 +11415,7 @@
 "toiMinutes": 76,
 "toiSeconds": 18
 },
-"line": "F3",
+"line": "F4",
 "pk": null,
 "pos": "c",
 "pp": null
@@ -11517,44 +11517,10 @@
 "toiMinutes": 75,
 "toiSeconds": 24
 },
-"line": "F3",
+"line": "F1",
 "pk": null,
 "pos": "lw",
 "pp": "PP1"
-},
-"Matthew Kessel": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 4,
-"blocks": 9,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 4,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 7,
-"toiMinutes": 152,
-"toiSeconds": 21
-},
-"last5": {
-"assists": 2,
-"blocks": 3,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 3,
-"toiMinutes": 79,
-"toiSeconds": 59
-},
-"line": "D3",
-"pk": null,
-"pos": "rd",
-"pp": null
 },
 "Matthew Schaefer": {
 "gtd": false,
@@ -11587,42 +11553,8 @@
 },
 "line": "D1",
 "pk": "PK1",
-"pos": "ld",
+"pos": "rd",
 "pp": "PP1"
-},
-"Mitchell Chaffee": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 1,
-"blocks": 2,
-"gamesPlayed": 10,
-"goals": 2,
-"points": 3,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 12,
-"toiMinutes": 106,
-"toiSeconds": 58
-},
-"last5": {
-"assists": 1,
-"blocks": 2,
-"gamesPlayed": 5,
-"goals": 1,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 6,
-"toiMinutes": 58,
-"toiSeconds": 43
-},
-"line": "F4",
-"pk": null,
-"pos": "rw",
-"pp": null
 },
 "Ondrej Palat": {
 "gtd": false,
@@ -11655,8 +11587,76 @@
 },
 "line": "F4",
 "pk": null,
-"pos": "lw",
+"pos": "rw",
 "pp": "PP2"
+},
+"Pierre Engvall": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 2,
+"blocks": 1,
+"gamesPlayed": 10,
+"goals": 1,
+"points": 3,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 25,
+"toiMinutes": 149,
+"toiSeconds": 24
+},
+"last5": {
+"assists": 0,
+"blocks": 0,
+"gamesPlayed": 5,
+"goals": 1,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 11,
+"toiMinutes": 75,
+"toiSeconds": 6
+},
+"line": "F3",
+"pk": null,
+"pos": "lw",
+"pp": null
+},
+"Scott Mayfield": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 1,
+"blocks": 14,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 6,
+"toiMinutes": 132,
+"toiSeconds": 27
+},
+"last5": {
+"assists": 0,
+"blocks": 7,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 4,
+"toiMinutes": 61,
+"toiSeconds": 29
+},
+"line": "D3",
+"pk": null,
+"pos": "rd",
+"pp": null
 },
 "Semyon Varlamov": {
 "gtd": false,
@@ -11689,7 +11689,7 @@
 "goalieShutouts": 0,
 "goalieWins": 1
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -15978,7 +15978,7 @@
 "toiSeconds": 9
 },
 "line": "F4",
-"pk": null,
+"pk": "PK1",
 "pos": "lw",
 "pp": null
 },
@@ -16083,6 +16083,40 @@
 "pk": "PK1",
 "pos": "rd",
 "pp": null
+},
+"Dalibor Dvorsky": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 1,
+"blocks": 4,
+"gamesPlayed": 10,
+"goals": 2,
+"points": 3,
+"powerplayAssists": 1,
+"powerplayGoals": 0,
+"powerplayPoints": 1,
+"shots": 13,
+"toiMinutes": 115,
+"toiSeconds": 18
+},
+"last5": {
+"assists": 0,
+"blocks": 2,
+"gamesPlayed": 5,
+"goals": 1,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 5,
+"toiMinutes": 58,
+"toiSeconds": 14
+},
+"line": "F3",
+"pk": null,
+"pos": "c",
+"pp": "PP2"
 },
 "Dylan Holloway": {
 "gtd": false,
@@ -16254,7 +16288,7 @@
 "line": "F3",
 "pk": null,
 "pos": "rw",
-"pp": null
+"pp": "PP2"
 },
 "Jordan Binnington": {
 "gtd": false,
@@ -16426,41 +16460,7 @@
 "line": "F2",
 "pk": null,
 "pos": "rw",
-"pp": "PP2"
-},
-"Pavel Buchnevich": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 4,
-"blocks": 6,
-"gamesPlayed": 10,
-"goals": 4,
-"points": 8,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 12,
-"toiMinutes": 167,
-"toiSeconds": 44
-},
-"last5": {
-"assists": 3,
-"blocks": 4,
-"gamesPlayed": 5,
-"goals": 3,
-"points": 6,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 3,
-"toiMinutes": 79,
-"toiSeconds": 59
-},
-"line": "F3",
-"pk": "PK1",
-"pos": "c",
-"pp": "PP2"
+"pp": null
 },
 "Philip Broberg": {
 "gtd": false,
