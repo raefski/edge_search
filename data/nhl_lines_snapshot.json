@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-05T21:47:18+00:00",
+"generated_at": "2026-12-05T21:59:15+00:00",
 "goalies": {
 "2026-12-05": {
 "BOS": {
@@ -55,8 +55,8 @@
 "status": "Confirmed"
 },
 "NYR": {
-"goalie": "Dylan Garand",
-"status": null
+"goalie": "Joonas Korpisalo",
+"status": "Confirmed"
 },
 "OTT": {
 "goalie": "Linus Ullmark",
@@ -2908,9 +2908,9 @@
 "powerplayAssists": 2,
 "powerplayGoals": 1,
 "powerplayPoints": 3,
-"shots": 25,
-"toiMinutes": 181,
-"toiSeconds": 47
+"shots": 26,
+"toiMinutes": 187,
+"toiSeconds": 7
 },
 "last5": {
 "assists": 1,
@@ -2921,9 +2921,9 @@
 "powerplayAssists": 1,
 "powerplayGoals": 0,
 "powerplayPoints": 1,
-"shots": 8,
-"toiMinutes": 86,
-"toiSeconds": 9
+"shots": 9,
+"toiMinutes": 91,
+"toiSeconds": 29
 },
 "line": "F2",
 "pk": null,
@@ -2936,28 +2936,28 @@
 "last10": {
 "gamesPlayed": 10,
 "goalieGoalsAgainst": 24,
-"goalieGoalsAgainstAvg": "2.52",
+"goalieGoalsAgainstAvg": "2.42",
 "goalieLosses": 3,
-"goalieMinutes": 571,
+"goalieMinutes": 595,
 "goalieOvertimeLosses": 1,
-"goalieSavePercentage": "0.911",
-"goalieSaves": 246,
-"goalieSeconds": 46,
-"goalieShotsAgainst": 270,
+"goalieSavePercentage": "0.913",
+"goalieSaves": 253,
+"goalieSeconds": 42,
+"goalieShotsAgainst": 277,
 "goalieShutouts": 0,
 "goalieWins": 5
 },
 "last5": {
 "gamesPlayed": 5,
 "goalieGoalsAgainst": 12,
-"goalieGoalsAgainstAvg": "2.69",
+"goalieGoalsAgainstAvg": "2.47",
 "goalieLosses": 1,
-"goalieMinutes": 267,
+"goalieMinutes": 291,
 "goalieOvertimeLosses": 1,
-"goalieSavePercentage": "0.897",
-"goalieSaves": 104,
-"goalieSeconds": 54,
-"goalieShotsAgainst": 116,
+"goalieSavePercentage": "0.902",
+"goalieSaves": 111,
+"goalieSeconds": 50,
+"goalieShotsAgainst": 123,
 "goalieShutouts": 0,
 "goalieWins": 2
 },
@@ -2979,8 +2979,8 @@
 "powerplayGoals": 0,
 "powerplayPoints": 1,
 "shots": 27,
-"toiMinutes": 197,
-"toiSeconds": 30
+"toiMinutes": 205,
+"toiSeconds": 50
 },
 "last5": {
 "assists": 0,
@@ -2992,8 +2992,8 @@
 "powerplayGoals": 0,
 "powerplayPoints": 0,
 "shots": 11,
-"toiMinutes": 91,
-"toiSeconds": 16
+"toiMinutes": 99,
+"toiSeconds": 36
 },
 "line": "F3",
 "pk": "PK1",
@@ -3005,7 +3005,7 @@
 "injury": null,
 "last10": {
 "assists": 2,
-"blocks": 1,
+"blocks": 2,
 "gamesPlayed": 10,
 "goals": 1,
 "points": 3,
@@ -3013,12 +3013,12 @@
 "powerplayGoals": 0,
 "powerplayPoints": 0,
 "shots": 8,
-"toiMinutes": 145,
-"toiSeconds": 34
+"toiMinutes": 151,
+"toiSeconds": 39
 },
 "last5": {
 "assists": 1,
-"blocks": 1,
+"blocks": 2,
 "gamesPlayed": 5,
 "goals": 1,
 "points": 2,
@@ -3026,8 +3026,8 @@
 "powerplayGoals": 0,
 "powerplayPoints": 0,
 "shots": 4,
-"toiMinutes": 65,
-"toiSeconds": 44
+"toiMinutes": 71,
+"toiSeconds": 49
 },
 "line": "F3",
 "pk": "PK2",
@@ -3047,8 +3047,8 @@
 "powerplayGoals": 0,
 "powerplayPoints": 0,
 "shots": 16,
-"toiMinutes": 208,
-"toiSeconds": 58
+"toiMinutes": 216,
+"toiSeconds": 30
 },
 "last5": {
 "assists": 1,
@@ -3060,8 +3060,8 @@
 "powerplayGoals": 0,
 "powerplayPoints": 0,
 "shots": 8,
-"toiMinutes": 101,
-"toiSeconds": 3
+"toiMinutes": 108,
+"toiSeconds": 35
 },
 "line": "D1",
 "pk": null,
@@ -3073,7 +3073,7 @@
 "injury": null,
 "last10": {
 "assists": 0,
-"blocks": 12,
+"blocks": 14,
 "gamesPlayed": 10,
 "goals": 0,
 "points": 0,
@@ -3081,12 +3081,12 @@
 "powerplayGoals": 0,
 "powerplayPoints": 0,
 "shots": 10,
-"toiMinutes": 150,
-"toiSeconds": 6
+"toiMinutes": 158,
+"toiSeconds": 5
 },
 "last5": {
 "assists": 0,
-"blocks": 8,
+"blocks": 10,
 "gamesPlayed": 5,
 "goals": 0,
 "points": 0,
@@ -3094,8 +3094,8 @@
 "powerplayGoals": 0,
 "powerplayPoints": 0,
 "shots": 3,
-"toiMinutes": 79,
-"toiSeconds": 1
+"toiMinutes": 87,
+"toiSeconds": 0
 },
 "line": "D2",
 "pk": null,
@@ -3115,8 +3115,8 @@
 "powerplayGoals": 0,
 "powerplayPoints": 0,
 "shots": 9,
-"toiMinutes": 168,
-"toiSeconds": 46
+"toiMinutes": 175,
+"toiSeconds": 18
 },
 "last5": {
 "assists": 0,
@@ -3128,8 +3128,8 @@
 "powerplayGoals": 0,
 "powerplayPoints": 0,
 "shots": 4,
-"toiMinutes": 63,
-"toiSeconds": 38
+"toiMinutes": 70,
+"toiSeconds": 10
 },
 "line": "D3",
 "pk": "PK1",
@@ -3140,30 +3140,30 @@
 "gtd": false,
 "injury": null,
 "last10": {
-"assists": 1,
-"blocks": 1,
+"assists": 2,
+"blocks": 2,
 "gamesPlayed": 10,
 "goals": 1,
-"points": 2,
+"points": 3,
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
 "shots": 6,
-"toiMinutes": 94,
-"toiSeconds": 26
+"toiMinutes": 99,
+"toiSeconds": 15
 },
 "last5": {
-"assists": 0,
-"blocks": 0,
+"assists": 1,
+"blocks": 1,
 "gamesPlayed": 5,
 "goals": 0,
-"points": 0,
+"points": 1,
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
 "shots": 3,
-"toiMinutes": 39,
-"toiSeconds": 21
+"toiMinutes": 44,
+"toiSeconds": 10
 },
 "line": "F2",
 "pk": null,
@@ -3182,9 +3182,9 @@
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 5,
-"toiMinutes": 109,
-"toiSeconds": 44
+"shots": 6,
+"toiMinutes": 115,
+"toiSeconds": 41
 },
 "last5": {
 "assists": 0,
@@ -3195,9 +3195,9 @@
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 1,
-"toiMinutes": 50,
-"toiSeconds": 49
+"shots": 2,
+"toiMinutes": 56,
+"toiSeconds": 46
 },
 "line": "D3",
 "pk": "PK2",
@@ -3217,8 +3217,8 @@
 "powerplayGoals": 0,
 "powerplayPoints": 0,
 "shots": 1,
-"toiMinutes": 83,
-"toiSeconds": 17
+"toiMinutes": 84,
+"toiSeconds": 54
 },
 "last5": {
 "assists": 0,
@@ -3230,8 +3230,8 @@
 "powerplayGoals": 0,
 "powerplayPoints": 0,
 "shots": 1,
-"toiMinutes": 34,
-"toiSeconds": 26
+"toiMinutes": 36,
+"toiSeconds": 3
 },
 "line": "F4",
 "pk": null,
@@ -3251,8 +3251,8 @@
 "powerplayGoals": 0,
 "powerplayPoints": 0,
 "shots": 15,
-"toiMinutes": 214,
-"toiSeconds": 38
+"toiMinutes": 222,
+"toiSeconds": 43
 },
 "last5": {
 "assists": 1,
@@ -3264,8 +3264,8 @@
 "powerplayGoals": 0,
 "powerplayPoints": 0,
 "shots": 8,
-"toiMinutes": 104,
-"toiSeconds": 20
+"toiMinutes": 112,
+"toiSeconds": 25
 },
 "line": "D2",
 "pk": "PK1",
@@ -3284,9 +3284,9 @@
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 8,
-"toiMinutes": 118,
-"toiSeconds": 51
+"shots": 9,
+"toiMinutes": 121,
+"toiSeconds": 42
 },
 "last5": {
 "assists": 1,
@@ -3297,9 +3297,9 @@
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 3,
-"toiMinutes": 51,
-"toiSeconds": 48
+"shots": 4,
+"toiMinutes": 54,
+"toiSeconds": 39
 },
 "line": "F4",
 "pk": null,
@@ -3354,9 +3354,9 @@
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 21,
-"toiMinutes": 189,
-"toiSeconds": 24
+"shots": 22,
+"toiMinutes": 197,
+"toiSeconds": 49
 },
 "last5": {
 "assists": 3,
@@ -3367,9 +3367,9 @@
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 8,
-"toiMinutes": 88,
-"toiSeconds": 39
+"shots": 9,
+"toiMinutes": 97,
+"toiSeconds": 4
 },
 "line": "F1",
 "pk": null,
@@ -3381,7 +3381,7 @@
 "injury": null,
 "last10": {
 "assists": 4,
-"blocks": 6,
+"blocks": 7,
 "gamesPlayed": 10,
 "goals": 3,
 "points": 7,
@@ -3389,12 +3389,12 @@
 "powerplayGoals": 0,
 "powerplayPoints": 0,
 "shots": 10,
-"toiMinutes": 143,
-"toiSeconds": 40
+"toiMinutes": 152,
+"toiSeconds": 21
 },
 "last5": {
 "assists": 1,
-"blocks": 2,
+"blocks": 3,
 "gamesPlayed": 5,
 "goals": 3,
 "points": 4,
@@ -3402,8 +3402,8 @@
 "powerplayGoals": 0,
 "powerplayPoints": 0,
 "shots": 6,
-"toiMinutes": 68,
-"toiSeconds": 16
+"toiMinutes": 76,
+"toiSeconds": 57
 },
 "line": "F1",
 "pk": null,
@@ -3422,9 +3422,9 @@
 "powerplayAssists": 1,
 "powerplayGoals": 2,
 "powerplayPoints": 3,
-"shots": 23,
-"toiMinutes": 183,
-"toiSeconds": 35
+"shots": 24,
+"toiMinutes": 191,
+"toiSeconds": 5
 },
 "last5": {
 "assists": 1,
@@ -3435,9 +3435,9 @@
 "powerplayAssists": 0,
 "powerplayGoals": 1,
 "powerplayPoints": 1,
-"shots": 7,
-"toiMinutes": 85,
-"toiSeconds": 2
+"shots": 8,
+"toiMinutes": 92,
+"toiSeconds": 32
 },
 "line": "F1",
 "pk": null,
@@ -3456,9 +3456,9 @@
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 7,
-"toiMinutes": 90,
-"toiSeconds": 5
+"shots": 8,
+"toiMinutes": 92,
+"toiSeconds": 23
 },
 "last5": {
 "assists": 0,
@@ -3469,9 +3469,9 @@
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 3,
-"toiMinutes": 40,
-"toiSeconds": 31
+"shots": 4,
+"toiMinutes": 42,
+"toiSeconds": 49
 },
 "line": "F4",
 "pk": "PK2",
@@ -3490,9 +3490,9 @@
 "powerplayAssists": 1,
 "powerplayGoals": 0,
 "powerplayPoints": 1,
-"shots": 11,
-"toiMinutes": 137,
-"toiSeconds": 31
+"shots": 14,
+"toiMinutes": 143,
+"toiSeconds": 56
 },
 "last5": {
 "assists": 1,
@@ -3503,9 +3503,9 @@
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 6,
-"toiMinutes": 66,
-"toiSeconds": 12
+"shots": 9,
+"toiMinutes": 72,
+"toiSeconds": 37
 },
 "line": "F3",
 "pk": null,
@@ -3519,27 +3519,27 @@
 "assists": 3,
 "blocks": 4,
 "gamesPlayed": 10,
-"goals": 0,
-"points": 3,
+"goals": 1,
+"points": 4,
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 19,
-"toiMinutes": 174,
-"toiSeconds": 51
+"shots": 20,
+"toiMinutes": 182,
+"toiSeconds": 19
 },
 "last5": {
 "assists": 1,
 "blocks": 1,
 "gamesPlayed": 5,
-"goals": 0,
-"points": 1,
+"goals": 1,
+"points": 2,
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 11,
-"toiMinutes": 83,
-"toiSeconds": 28
+"shots": 12,
+"toiMinutes": 90,
+"toiSeconds": 56
 },
 "line": "F2",
 "pk": "PK1",
@@ -3551,7 +3551,7 @@
 "injury": null,
 "last10": {
 "assists": 7,
-"blocks": 13,
+"blocks": 14,
 "gamesPlayed": 10,
 "goals": 4,
 "points": 11,
@@ -3559,12 +3559,12 @@
 "powerplayGoals": 0,
 "powerplayPoints": 2,
 "shots": 32,
-"toiMinutes": 260,
-"toiSeconds": 6
+"toiMinutes": 270,
+"toiSeconds": 30
 },
 "last5": {
 "assists": 3,
-"blocks": 4,
+"blocks": 5,
 "gamesPlayed": 5,
 "goals": 1,
 "points": 4,
@@ -3572,8 +3572,8 @@
 "powerplayGoals": 0,
 "powerplayPoints": 1,
 "shots": 13,
-"toiMinutes": 125,
-"toiSeconds": 59
+"toiMinutes": 136,
+"toiSeconds": 23
 },
 "line": "D1",
 "pk": "PK2",
@@ -6312,9 +6312,9 @@
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 10,
-"toiMinutes": 173,
-"toiSeconds": 56
+"shots": 12,
+"toiMinutes": 178,
+"toiSeconds": 30
 },
 "last5": {
 "assists": 1,
@@ -6325,9 +6325,9 @@
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 6,
-"toiMinutes": 90,
-"toiSeconds": 2
+"shots": 8,
+"toiMinutes": 94,
+"toiSeconds": 36
 },
 "line": "D2",
 "pk": null,
@@ -6347,8 +6347,8 @@
 "powerplayGoals": 0,
 "powerplayPoints": 1,
 "shots": 31,
-"toiMinutes": 186,
-"toiSeconds": 59
+"toiMinutes": 192,
+"toiSeconds": 29
 },
 "last5": {
 "assists": 1,
@@ -6360,8 +6360,8 @@
 "powerplayGoals": 0,
 "powerplayPoints": 1,
 "shots": 13,
-"toiMinutes": 90,
-"toiSeconds": 54
+"toiMinutes": 96,
+"toiSeconds": 24
 },
 "line": "F2",
 "pk": null,
@@ -6372,30 +6372,30 @@
 "gtd": false,
 "injury": null,
 "last10": {
-"assists": 0,
+"assists": 1,
 "blocks": 10,
 "gamesPlayed": 10,
 "goals": 1,
-"points": 1,
+"points": 2,
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
 "shots": 5,
-"toiMinutes": 145,
-"toiSeconds": 48
+"toiMinutes": 151,
+"toiSeconds": 1
 },
 "last5": {
-"assists": 0,
+"assists": 1,
 "blocks": 3,
 "gamesPlayed": 5,
 "goals": 0,
-"points": 0,
+"points": 1,
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
 "shots": 3,
-"toiMinutes": 69,
-"toiSeconds": 41
+"toiMinutes": 74,
+"toiSeconds": 54
 },
 "line": "D3",
 "pk": "PK2",
@@ -6407,29 +6407,29 @@
 "injury": null,
 "last10": {
 "assists": 3,
-"blocks": 1,
+"blocks": 2,
 "gamesPlayed": 10,
-"goals": 2,
-"points": 5,
+"goals": 3,
+"points": 6,
 "powerplayAssists": 0,
 "powerplayGoals": 1,
 "powerplayPoints": 1,
-"shots": 13,
-"toiMinutes": 187,
-"toiSeconds": 34
+"shots": 15,
+"toiMinutes": 193,
+"toiSeconds": 7
 },
 "last5": {
 "assists": 0,
-"blocks": 0,
+"blocks": 1,
 "gamesPlayed": 5,
-"goals": 2,
-"points": 2,
+"goals": 3,
+"points": 3,
 "powerplayAssists": 0,
 "powerplayGoals": 1,
 "powerplayPoints": 1,
-"shots": 10,
-"toiMinutes": 89,
-"toiSeconds": 38
+"shots": 12,
+"toiMinutes": 95,
+"toiSeconds": 11
 },
 "line": "F1",
 "pk": "PK2",
@@ -6441,29 +6441,29 @@
 "injury": null,
 "last10": {
 "assists": 1,
-"blocks": 2,
+"blocks": 3,
 "gamesPlayed": 10,
 "goals": 0,
 "points": 1,
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 12,
-"toiMinutes": 138,
-"toiSeconds": 59
+"shots": 13,
+"toiMinutes": 144,
+"toiSeconds": 31
 },
 "last5": {
 "assists": 0,
-"blocks": 0,
+"blocks": 1,
 "gamesPlayed": 5,
 "goals": 0,
 "points": 0,
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 8,
-"toiMinutes": 65,
-"toiSeconds": 31
+"shots": 9,
+"toiMinutes": 71,
+"toiSeconds": 3
 },
 "line": "D3",
 "pk": null,
@@ -6483,8 +6483,8 @@
 "powerplayGoals": 0,
 "powerplayPoints": 0,
 "shots": 12,
-"toiMinutes": 213,
-"toiSeconds": 3
+"toiMinutes": 218,
+"toiSeconds": 37
 },
 "last5": {
 "assists": 2,
@@ -6496,8 +6496,8 @@
 "powerplayGoals": 0,
 "powerplayPoints": 0,
 "shots": 7,
-"toiMinutes": 106,
-"toiSeconds": 8
+"toiMinutes": 111,
+"toiSeconds": 42
 },
 "line": "D1",
 "pk": "PK1",
@@ -6516,9 +6516,9 @@
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 3,
-"toiMinutes": 100,
-"toiSeconds": 27
+"shots": 4,
+"toiMinutes": 104,
+"toiSeconds": 9
 },
 "last5": {
 "assists": 0,
@@ -6529,9 +6529,9 @@
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 0,
-"toiMinutes": 47,
-"toiSeconds": 2
+"shots": 1,
+"toiMinutes": 50,
+"toiSeconds": 44
 },
 "line": "F4",
 "pk": null,
@@ -6587,8 +6587,8 @@
 "powerplayGoals": 1,
 "powerplayPoints": 1,
 "shots": 20,
-"toiMinutes": 173,
-"toiSeconds": 32
+"toiMinutes": 177,
+"toiSeconds": 3
 },
 "last5": {
 "assists": 0,
@@ -6600,8 +6600,8 @@
 "powerplayGoals": 1,
 "powerplayPoints": 1,
 "shots": 10,
-"toiMinutes": 83,
-"toiSeconds": 14
+"toiMinutes": 86,
+"toiSeconds": 45
 },
 "line": "F1",
 "pk": null,
@@ -6620,9 +6620,9 @@
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 11,
-"toiMinutes": 151,
-"toiSeconds": 26
+"shots": 13,
+"toiMinutes": 156,
+"toiSeconds": 28
 },
 "last5": {
 "assists": 0,
@@ -6633,9 +6633,9 @@
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 5,
-"toiMinutes": 75,
-"toiSeconds": 14
+"shots": 7,
+"toiMinutes": 80,
+"toiSeconds": 16
 },
 "line": "F3",
 "pk": "PK1",
@@ -6648,28 +6648,28 @@
 "last10": {
 "gamesPlayed": 10,
 "goalieGoalsAgainst": 31,
-"goalieGoalsAgainstAvg": "3.51",
-"goalieLosses": 6,
-"goalieMinutes": 529,
+"goalieGoalsAgainstAvg": "3.41",
+"goalieLosses": 7,
+"goalieMinutes": 545,
 "goalieOvertimeLosses": 0,
-"goalieSavePercentage": "0.854",
-"goalieSaves": 181,
-"goalieSeconds": 44,
-"goalieShotsAgainst": 212,
+"goalieSavePercentage": "0.856",
+"goalieSaves": 184,
+"goalieSeconds": 28,
+"goalieShotsAgainst": 215,
 "goalieShutouts": 1,
 "goalieWins": 2
 },
 "last5": {
 "gamesPlayed": 5,
 "goalieGoalsAgainst": 16,
-"goalieGoalsAgainstAvg": "3.48",
-"goalieLosses": 3,
-"goalieMinutes": 275,
+"goalieGoalsAgainstAvg": "3.3",
+"goalieLosses": 4,
+"goalieMinutes": 290,
 "goalieOvertimeLosses": 0,
-"goalieSavePercentage": "0.85",
-"goalieSaves": 91,
-"goalieSeconds": 7,
-"goalieShotsAgainst": 107,
+"goalieSavePercentage": "0.855",
+"goalieSaves": 94,
+"goalieSeconds": 51,
+"goalieShotsAgainst": 110,
 "goalieShutouts": 1,
 "goalieWins": 1
 },
@@ -6691,8 +6691,8 @@
 "powerplayGoals": 0,
 "powerplayPoints": 0,
 "shots": 20,
-"toiMinutes": 216,
-"toiSeconds": 55
+"toiMinutes": 223,
+"toiSeconds": 53
 },
 "last5": {
 "assists": 0,
@@ -6704,8 +6704,8 @@
 "powerplayGoals": 0,
 "powerplayPoints": 0,
 "shots": 12,
-"toiMinutes": 101,
-"toiSeconds": 24
+"toiMinutes": 108,
+"toiSeconds": 22
 },
 "line": "D2",
 "pk": "PK2",
@@ -6719,27 +6719,27 @@
 "assists": 1,
 "blocks": 3,
 "gamesPlayed": 10,
-"goals": 0,
-"points": 1,
+"goals": 1,
+"points": 2,
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 6,
-"toiMinutes": 100,
-"toiSeconds": 18
+"shots": 7,
+"toiMinutes": 104,
+"toiSeconds": 7
 },
 "last5": {
 "assists": 0,
 "blocks": 1,
 "gamesPlayed": 5,
-"goals": 0,
-"points": 0,
+"goals": 1,
+"points": 1,
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 3,
-"toiMinutes": 50,
-"toiSeconds": 7
+"shots": 4,
+"toiMinutes": 53,
+"toiSeconds": 56
 },
 "line": "F4",
 "pk": "PK2",
@@ -6759,8 +6759,8 @@
 "powerplayGoals": 0,
 "powerplayPoints": 1,
 "shots": 4,
-"toiMinutes": 135,
-"toiSeconds": 38
+"toiMinutes": 140,
+"toiSeconds": 3
 },
 "last5": {
 "assists": 0,
@@ -6772,8 +6772,8 @@
 "powerplayGoals": 0,
 "powerplayPoints": 0,
 "shots": 1,
-"toiMinutes": 67,
-"toiSeconds": 2
+"toiMinutes": 71,
+"toiSeconds": 27
 },
 "line": "F3",
 "pk": null,
@@ -6784,30 +6784,30 @@
 "gtd": false,
 "injury": null,
 "last10": {
-"assists": 3,
+"assists": 4,
 "blocks": 1,
 "gamesPlayed": 10,
 "goals": 5,
-"points": 8,
+"points": 9,
 "powerplayAssists": 0,
 "powerplayGoals": 1,
 "powerplayPoints": 1,
 "shots": 17,
-"toiMinutes": 179,
-"toiSeconds": 20
+"toiMinutes": 185,
+"toiSeconds": 14
 },
 "last5": {
-"assists": 2,
+"assists": 3,
 "blocks": 0,
 "gamesPlayed": 5,
 "goals": 1,
-"points": 3,
+"points": 4,
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
 "shots": 8,
-"toiMinutes": 90,
-"toiSeconds": 6
+"toiMinutes": 96,
+"toiSeconds": 0
 },
 "line": "F1",
 "pk": null,
@@ -6818,30 +6818,30 @@
 "gtd": false,
 "injury": null,
 "last10": {
-"assists": 2,
+"assists": 3,
 "blocks": 4,
 "gamesPlayed": 10,
 "goals": 1,
-"points": 3,
+"points": 4,
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 19,
-"toiMinutes": 140,
-"toiSeconds": 28
+"shots": 20,
+"toiMinutes": 144,
+"toiSeconds": 26
 },
 "last5": {
-"assists": 0,
+"assists": 1,
 "blocks": 1,
 "gamesPlayed": 5,
 "goals": 0,
-"points": 0,
+"points": 1,
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 10,
-"toiMinutes": 62,
-"toiSeconds": 1
+"shots": 11,
+"toiMinutes": 65,
+"toiSeconds": 59
 },
 "line": "F4",
 "pk": null,
@@ -6861,8 +6861,8 @@
 "powerplayGoals": 0,
 "powerplayPoints": 0,
 "shots": 14,
-"toiMinutes": 132,
-"toiSeconds": 3
+"toiMinutes": 136,
+"toiSeconds": 43
 },
 "last5": {
 "assists": 0,
@@ -6874,8 +6874,8 @@
 "powerplayGoals": 0,
 "powerplayPoints": 0,
 "shots": 7,
-"toiMinutes": 61,
-"toiSeconds": 23
+"toiMinutes": 66,
+"toiSeconds": 3
 },
 "line": "F3",
 "pk": "PK1",
@@ -6887,7 +6887,7 @@
 "injury": null,
 "last10": {
 "assists": 6,
-"blocks": 18,
+"blocks": 19,
 "gamesPlayed": 10,
 "goals": 0,
 "points": 6,
@@ -6895,12 +6895,12 @@
 "powerplayGoals": 0,
 "powerplayPoints": 2,
 "shots": 16,
-"toiMinutes": 247,
-"toiSeconds": 22
+"toiMinutes": 254,
+"toiSeconds": 50
 },
 "last5": {
 "assists": 2,
-"blocks": 7,
+"blocks": 8,
 "gamesPlayed": 5,
 "goals": 0,
 "points": 2,
@@ -6908,8 +6908,8 @@
 "powerplayGoals": 0,
 "powerplayPoints": 1,
 "shots": 12,
-"toiMinutes": 119,
-"toiSeconds": 17
+"toiMinutes": 126,
+"toiSeconds": 45
 },
 "line": "D1",
 "pk": "PK1",
@@ -6928,9 +6928,9 @@
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 3,
-"toiMinutes": 114,
-"toiSeconds": 56
+"shots": 4,
+"toiMinutes": 117,
+"toiSeconds": 47
 },
 "last5": {
 "assists": 0,
@@ -6941,9 +6941,9 @@
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 1,
-"toiMinutes": 57,
-"toiSeconds": 7
+"shots": 2,
+"toiMinutes": 59,
+"toiSeconds": 58
 },
 "line": "F2",
 "pk": null,
@@ -6963,8 +6963,8 @@
 "powerplayGoals": 0,
 "powerplayPoints": 3,
 "shots": 27,
-"toiMinutes": 159,
-"toiSeconds": 36
+"toiMinutes": 164,
+"toiSeconds": 26
 },
 "last5": {
 "assists": 2,
@@ -6976,8 +6976,8 @@
 "powerplayGoals": 0,
 "powerplayPoints": 2,
 "shots": 16,
-"toiMinutes": 76,
-"toiSeconds": 50
+"toiMinutes": 81,
+"toiSeconds": 40
 },
 "line": "F2",
 "pk": null,
