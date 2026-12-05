@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-05T13:59:14+00:00",
+"generated_at": "2026-12-05T15:59:06+00:00",
 "goalies": {
 "2026-12-05": {
 "BOS": {
@@ -8,7 +8,7 @@
 },
 "CAR": {
 "goalie": "Brandon Bussi",
-"status": null
+"status": "Likely"
 },
 "CBJ": {
 "goalie": "Cam Talbot",
@@ -31,8 +31,8 @@
 "status": "Confirmed"
 },
 "FLA": {
-"goalie": "Jacob Markstrom",
-"status": null
+"goalie": "Akira Schmid",
+"status": "Confirmed"
 },
 "LAK": {
 "goalie": "Darcy Kuemper",
@@ -2448,7 +2448,7 @@
 "line": "F4",
 "pk": null,
 "pos": "c",
-"pp": null
+"pp": "PP2"
 },
 "Jordan Martinook": {
 "gtd": false,
@@ -2618,7 +2618,7 @@
 "line": "F3",
 "pk": "PK2",
 "pos": "lw",
-"pp": "PP2"
+"pp": null
 },
 "Nicolas Deslauriers": {
 "gtd": false,
@@ -5226,6 +5226,16 @@
 "pos": "lw",
 "pp": "PP1"
 },
+"Ilya Nabokov": {
+"gtd": false,
+"injury": null,
+"last10": {},
+"last5": {},
+"line": "G2",
+"pk": null,
+"pos": "g",
+"pp": null
+},
 "Jaden Schwartz": {
 "gtd": false,
 "injury": null,
@@ -5292,42 +5302,6 @@
 "line": "F3",
 "pk": "PK1",
 "pos": "rw",
-"pp": null
-},
-"Mackenzie Blackwood": {
-"gtd": true,
-"injury": null,
-"last10": {
-"gamesPlayed": 10,
-"goalieGoalsAgainst": 21,
-"goalieGoalsAgainstAvg": "2.2",
-"goalieLosses": 1,
-"goalieMinutes": 573,
-"goalieOvertimeLosses": 1,
-"goalieSavePercentage": "0.916",
-"goalieSaves": 228,
-"goalieSeconds": 19,
-"goalieShotsAgainst": 249,
-"goalieShutouts": 2,
-"goalieWins": 7
-},
-"last5": {
-"gamesPlayed": 5,
-"goalieGoalsAgainst": 10,
-"goalieGoalsAgainstAvg": "2.0",
-"goalieLosses": 1,
-"goalieMinutes": 299,
-"goalieOvertimeLosses": 0,
-"goalieSavePercentage": "0.922",
-"goalieSaves": 118,
-"goalieSeconds": 16,
-"goalieShotsAgainst": 128,
-"goalieShutouts": 1,
-"goalieWins": 4
-},
-"line": "G2",
-"pk": null,
-"pos": "g",
 "pp": null
 },
 "Mike Reilly": {
@@ -12500,40 +12474,6 @@
 }
 },
 "OTT": {
-"Andre Burakovsky": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 1,
-"blocks": 3,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 7,
-"toiMinutes": 105,
-"toiSeconds": 29
-},
-"last5": {
-"assists": 1,
-"blocks": 2,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 5,
-"toiMinutes": 49,
-"toiSeconds": 7
-},
-"line": "F4",
-"pk": null,
-"pos": "lw",
-"pp": "PP2"
-},
 "Artem Zub": {
 "gtd": false,
 "injury": null,
@@ -12702,6 +12642,40 @@
 "line": "F1",
 "pk": null,
 "pos": "lw",
+"pp": "PP2"
+},
+"Hayden Hodgson": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 1,
+"blocks": 2,
+"gamesPlayed": 10,
+"goals": 1,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 3,
+"toiMinutes": 50,
+"toiSeconds": 58
+},
+"last5": {
+"assists": 1,
+"blocks": 1,
+"gamesPlayed": 5,
+"goals": 1,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 1,
+"toiMinutes": 25,
+"toiSeconds": 52
+},
+"line": "F4",
+"pk": null,
+"pos": "rw",
 "pp": null
 },
 "Jake Sanderson": {
@@ -12873,7 +12847,7 @@
 },
 "line": "F4",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": null
 },
 "Nikolas Matinpalo": {
