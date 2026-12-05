@@ -19,10 +19,13 @@
             "type": "command",
             "command": "cd \"$CLAUDE_PROJECT_DIR\" && python3 -m harness verify --hook",
             "timeout": 600,
-            "statusMessage": "harness verify: compiling and testing what changed…"
+            "statusMessage": "harness verify: compiling and testing what changed\u2026"
           }
         ]
       }
     ]
-  }
+  },
+  "enabledMcpjsonServers": [
+    "context7"
+  ]
 }

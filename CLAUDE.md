@@ -83,6 +83,24 @@ between ad-hoc lookups.
 | DFS suite | `python3 -m pytest -q tests/test_dfs*.py tests/test_page_cache_isolation.py tests/test_streamlit_api.py` (~2 min) |
 | everything | `python3 -m pytest -q` |
 
+## Tooling (added 2026-12-05, each piece vetted; details in ~/claude_code_tools)
+
+The harness, critics, Stop hook and `dfs-critique` cover the model loop. These cover the
+**product layer** for customer-facing spin-offs:
+
+| What | Use it for |
+|---|---|
+| agent `customer-gui-critic` | A page or spin-off seen by a first-time paying customer: jargon, honest claims (scorecard n + `enough_data`), trust signals. `gui-critic` stays Adam's pre-lock persona. |
+| skill `frontend-design` | Building a spin-off app or landing page (not Adam's Streamlit pages). |
+| skill `web-design-guidelines` | Pre-launch audit of a customer UI: accessibility, focus, forms, dark mode. |
+| skill `systematic-debugging` | Scraper/ingest/timer breakages and wrong numbers: reproduce from a captured response → root cause → one fix. After 3 failed fixes, stop and rethink. |
+| MCP `context7` | Current docs for Streamlit, Playwright, and whatever frontend/auth/payments stack a spin-off uses. Hosted, keyless (rate-limited). |
+| built-in `/security-review`, `/code-review` | Every spin-off branch before it reaches customers (auth, payments, user data). |
+| built-in `dataviz` skill | ROI/calibration charts in a customer app. |
+
+Deferred until a spin-off frontend exists: `impeccable` (critique/polish + `npx impeccable detect`),
+`claude-seo`, Claude-BugHunter (on our own deployed app only).
+
 ## Working in this repo
 
 - **Code on `main`, timer data on `data`.** Timers publish their feeds
