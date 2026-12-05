@@ -588,9 +588,13 @@ GRAVEYARD = [
                  "11/13-11/23 (max mean -13.5% ROI, max p99 -21.5%; LODO picks max p99 25/26, -75.6% vs -66.4%); ref-sim "
                  "mean ranks seeds only weakly (Spearman .14); cycle 38's +74% seed-average lead does not replicate",
      "when": "2026-11-24", "retest": "only if search converges (iters/sims up) and seeds still differ by >10 proj pts"},
-    {"idea": "ownership as an ROI signal at a fixed projection (chalk vs contrarian)", "sports": "mlb, nhl (all but mma)",
-     "evidence": "108 exports / 201,928 entries: no detectable effect on cash rate or ROI (GPP_META.md)",
-     "when": "2026-10", "retest": "a sport where ownership is fitted per contest type and n > 10 slates"},
+    {"idea": "ownership as an ROI signal at a fixed projection (chalk vs contrarian)", "sports": "mlb, nhl, ncaab gpp (all but mma)",
+     "evidence": "108 exports / 201,928 entries: no detectable effect on cash rate or ROI (GPP_META.md). "
+                 "RETESTED NCAAB cycle 15 (12/5, GPP ownership fitted LOSO on 12 GPP slates): own_weight 2-20 "
+                 "in the GPP build loses $ monotonically (w 10: -0.22 per $1 [-0.42, -0.04], 1/8 slates, 11 "
+                 "boxed slates x 40 seeds); even hindsight field %Drafted fading loses (-0.83, 0/3); pulling "
+                 "toward real chalk +4.4 pts but no $",
+     "when": "2026-10; 2026-12-05", "retest": "a pre-lock crowd source (news chalk) the board lacks"},
     {"idea": "fade the public / inverse consensus", "sports": "all",
      "evidence": "the crowd does not overreact; no fade rule beats noise (10/19)", "when": "2026-10-19", "retest": "-"},
     {"idea": "tout picks / consensus as a signal", "sports": "all",

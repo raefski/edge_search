@@ -8,6 +8,7 @@ logged pre-lock board, scored with DK / box-score points against the real contes
     python3 scripts/ncaab_lineup_lab.py gate OUT.jsonl         # rows for harness/critique_gate.py
     python3 scripts/ncaab_lineup_lab.py field [--seeds 0-19,100-119]  # field-aware cash vs shipped (cycle 13)
     python3 scripts/ncaab_lineup_lab.py outside [--seeds 0-19,100-119]  # RotoWire tilt vs shipped (cycle 14)
+    python3 scripts/ncaab_lineup_lab.py gpp-own [--own-only] [--seeds ...] # GPP ownership + own_weight, $ (cycle 15)
 
 Why it exists (NCAAB critique cycle 4, 2026-11-10, target picked by the dfs-target-scout).
 Cycles 1-3 improved player DK-points MAE (scripts/ncaab_lab.py, pooled 6.35 -> 6.09) while
@@ -730,6 +731,234 @@ def outside(seeds: list[int], workers: int = WORKERS) -> int:
     return 0
 
 
+# ---------------------------------------------------------------------------
+# GPP ownership + leverage (NCAAB cycle 15, 2026-12-05, target from the dfs-target-scout): the
+# GPP ownership in edge/dfs_ncaab_theory.py is still the 10/13 prior and the GPP build runs
+# own_weight 0. Two measurements, every GPP slate held out (LOSO), GPP %Drafted only (never
+# pooled with cash):
+#   1. ownership: add_ownership's (value, salary, cap) grid fitted on the OTHER GPP slates,
+#      scored per row (MAE vs the field's mean %Drafted over the slate's GPPs) against the prior;
+#      the board's projection is the one it ran with (as_logged: what production fed
+#      add_ownership that night), so 156656 (no box) still counts here;
+#   2. lineups: GPP lineups built with that LOSO ownership and own_weight w, scored in $ per $1
+#      and field percentile in the slate's real GPPs, w picked on the OTHER slates' $ (nested
+#      LOSO), paired by seed against shipped (prior ownership, w 0). Needs the box (shipped proj).
+# ---------------------------------------------------------------------------
+GPP_OWN_W = (0.0, 2.0, 5.0, 10.0, 20.0)
+
+
+def gpp_own_truth(gid: int) -> dict:
+    """{norm name: mean GPP-field %Drafted over the slate's GPPs} (missing = 0%)."""
+    c = sqlite3.connect(DB)
+    cids = [k for (k,) in c.execute("select contest_id from contest where sport='NCAAB' and type='gpp' "
+                                    "and draft_group=?", (gid,))]
+    tot = defaultdict(float)
+    for k in cids:
+        for pn, pct in c.execute("select player_norm, pct_drafted from player_result where contest_id=?", (k,)):
+            tot[pn] += float(pct or 0.0)
+    return {k: v / len(cids) for k, v in tot.items()} if cids else {}
+
+
+def _own_rows(pool: list[dict], w: tuple | None) -> list[tuple]:
+    """[(norm name, our own %, proj)] under ownership weights w (None = the shipped prior)."""
+    rows = [dict(p, proj=p["target"]) for p in pool]
+    if w is None:
+        theory.add_ownership(rows, key="o")
+    else:
+        theory.add_ownership(rows, weights=w[:2], max_own=w[2], key="o")
+    names = [norm(p["name"]) for p in rows]
+    dup = {n for n in names if names.count(n) > 1}
+    return [(n, p["o"], p["target"]) for p, n in zip(rows, names) if n not in dup]
+
+
+_GPP_OWN: dict = {}
+
+
+def gpp_own_table() -> dict:
+    """{gid: {"truth": {...}, "sse": [(sse, n) per OWN_GRID point], "pool": pool}} on as_logged boards."""
+    if _GPP_OWN:
+        return _GPP_OWN
+    B, F = boards(), fields()
+    for g in sorted(F):
+        if g not in B or not any(t == "gpp" for _, t, _, _ in F[g]):
+            continue
+        truth = gpp_own_truth(g)
+        pool, _ = make_pool(g, B[g], _as_logged(g, B[g], B))
+        sse = []
+        for w in OWN_GRID:
+            e = [(o - truth.get(n, 0.0)) ** 2 for n, o, _ in _own_rows(pool, w)]
+            sse.append((float(sum(e)), len(e)))
+        _GPP_OWN[g] = {"truth": truth, "sse": sse, "pool": pool}
+    return _GPP_OWN
+
+
+def fit_gpp_own(exclude: int | None, train: list[int] | None = None) -> tuple:
+    T = gpp_own_table()
+    others = [g for g in (train if train is not None else T) if g != exclude and g in T]
+    return OWN_GRID[int(np.argmin([sum(T[g]["sse"][k][0] for g in others) for k in range(len(OWN_GRID))]))]
+
+
+def gpp_own_report() -> dict:
+    """Prior vs LOSO-fitted GPP ownership, per row and per slate; returns {gid: fitted w}."""
+    T = gpp_own_table()
+    out, per = {}, []
+    for g in sorted(T):
+        w = fit_gpp_own(g)
+        out[g] = w
+        tr = T[g]["truth"]
+        a = [(abs(o - tr.get(n, 0.0)), tr.get(n, 0.0), o) for n, o, _ in _own_rows(T[g]["pool"], None)]
+        b = [(abs(o - tr.get(n, 0.0)), tr.get(n, 0.0), o) for n, o, _ in _own_rows(T[g]["pool"], w)]
+        top = sorted(range(len(a)), key=lambda i: -a[i][1])[:8]     # the field's 8 most-owned
+        per.append((g, len(a), np.mean([x[0] for x in a]), np.mean([x[0] for x in b]),
+                    sum(a[i][2] for i in top) - sum(a[i][1] for i in top),
+                    sum(b[i][2] for i in top) - sum(b[i][1] for i in top), w))
+    print(f"# NCAAB GPP ownership, prior vs fitted LOSO ({len(per)} GPP slates, GPP %Drafted only)\n")
+    print("| slate | rows | MAE prior | MAE fitted | top-8 own sum err prior | fitted | fitted (value, salary, cap) |")
+    print("|---|---|---|---|---|---|---|")
+    for g, n, ma, mb, ta, tb, w in per:
+        print(f"| {g} | {n} | {ma:.2f} | {mb:.2f} | {ta:+.0f} | {tb:+.0f} | {w} |")
+    d = np.array([p[3] - p[2] for p in per])
+    m, lo, hi = _boot(np.array([p[0] for p in per]), d)
+    print(f"\nrow MAE fitted - prior, mean of slates: {m:+.3f} [{lo:+.3f}, {hi:+.3f}], "
+          f"{int((d < 0).sum())} better / {int((d > 0).sum())} worse; top-8 |err| prior "
+          f"{np.mean([abs(p[4]) for p in per]):.0f} -> fitted {np.mean([abs(p[5]) for p in per]):.0f}\n")
+    return out
+
+
+# Cycle 15 critic's ownership estimate (NOT shipped: it moves no lineup and GPP $ is the target):
+# add DK's own FPPG per $1K (what the lobby sorts by; proj when DK has none) to the softmax,
+# w = exp(a z(proj/sal_k) + b z(sal) + c z(fppg/sal_k)), 400% per G/F group, cap 70 or 95, fit by SSE
+# (Powell) on the other GPP slates. LOSO 12 slates / 2,220 rows: row MAE 4.41 -> 3.75 (12/12
+# better), top-8 summed error -214 -> -160; refitting the prior's 2 weights alone gives 4.25.
+def _own_fppg_data() -> dict:
+    T, B = gpp_own_table(), boards()
+
+    def zs(x):
+        x = np.asarray(x, float)
+        return np.clip((x - x.mean()) / (x.std() or 1.0), -theory.Z_CLIP, theory.Z_CLIP)
+    out = {}
+    for g in sorted(T):
+        rows = {(r["player"], r["team"]): r for r in B[g]}
+        names = [norm(p["name"]) for p in T[g]["pool"]]
+        dup = {n for n in names if names.count(n) > 1}
+        grp = defaultdict(list)
+        for p, n in zip(T[g]["pool"], names):
+            if n in dup:
+                continue
+            sal = p["salary"] / 1000.0
+            fp = _f(rows.get((p["name"], p["team"]), {}).get("dk_fppg"))
+            grp[p["group"]].append((p["target"] / sal, sal, (fp if fp is not None else p["target"]) / sal,
+                                    T[g]["truth"].get(n, 0.0)))
+        out[g] = {k: (np.column_stack([zs([r[0] for r in v]), zs([r[1] for r in v]), zs([r[2] for r in v])]),
+                      np.array([r[3] for r in v])) for k, v in grp.items()}
+    return out
+
+
+def _own_pred(G: dict, beta, cap: float) -> dict:
+    return {k: np.array(theory._normalise(list(np.exp(np.clip(X[:, :len(beta)] @ beta, -30, 30))),
+                                          100.0 * theory.GROUP_SLOTS.get(k, 1.0), cap))
+            for k, (X, _y) in G.items()}
+
+
+def own_fppg_report(cols: int = 3) -> None:
+    from scipy.optimize import minimize
+    D = _own_fppg_data()
+
+    def sse(gs, b, cap):
+        return sum(((P - D[g][k][1]) ** 2).sum() for g in gs for k, P in _own_pred(D[g], b, cap).items())
+
+    def fit(gs):
+        best = None
+        for cap in (70.0, 95.0):
+            x0 = np.array([theory.VALUE_WEIGHT, theory.SALARY_WEIGHT, 0.0][:cols])
+            r = minimize(lambda b: sse(gs, b, cap), x0, method="Powell",
+                         options={"xtol": 1e-2, "ftol": 1e-4, "maxfev": 3000})
+            best = min(best or (np.inf,), (r.fun, r.x, cap), key=lambda t: t[0])
+        return best[1], best[2]
+
+    def mae(g, b, cap):
+        P = _own_pred(D[g], b, cap)
+        return float(np.mean(np.concatenate([np.abs(P[k] - D[g][k][1]) for k in P])))
+    gs = sorted(D)
+    print(f"| slate | MAE prior | MAE +DK FPPG/$1K (LOSO) | betas (value, salary, fppg) | cap |\n|---|---|---|---|---|")
+    d = []
+    for g in gs:
+        b, cap = fit([h for h in gs if h != g])
+        a, x = mae(g, np.array([theory.VALUE_WEIGHT, theory.SALARY_WEIGHT]), theory.MAX_OWN), mae(g, b, cap)
+        d.append(x - a)
+        print(f"| {g} | {a:.2f} | {x:.2f} | {', '.join(f'{v:.2f}' for v in b)} | {cap:g} |")
+    print(f"\n+DK FPPG - prior, mean of slates {np.mean(d):+.3f}, {sum(x < 0 for x in d)} better / "
+          f"{sum(x > 0 for x in d)} worse\n")
+
+
+def lineup_gpp(pool: list[dict], games: dict, seed: int, own_w: tuple | None, w: float) -> list[str]:
+    pool = [dict(p, means=dict(p["means"])) for p in pool]
+    sim = simulate(pool, games, seed)                      # sets the prior "own"
+    if own_w is not None:
+        theory.add_ownership(pool, weights=own_w[:2], max_own=own_w[2])
+    res = dfs_opt_ncaab.optimize(pool, sim, mode="gpp", iters=ITERS, seed=seed, own_weight=w)
+    return [p["name"] for _, p in (res or {}).get("slots") or []]
+
+
+def _gpp_job(a):
+    g, pool, games, seed, own_w, w, tag = a
+    return g, seed, tag, lineup_gpp(pool, games, seed, own_w, w)
+
+
+def gpp_own(seeds: list[int], workers: int = WORKERS) -> int:
+    fitted = gpp_own_report()
+    B, F, lab = boards(), fields(), _lab_rows()
+    gids = sorted(g for g in fitted if g in lab)
+    jobs = []
+    for g in gids:
+        pool, games = make_pool(g, B[g], VARIANTS["shipped"](g, B[g], B))
+        for s in seeds:
+            jobs.append((g, pool, games, s, None, 0.0, "shipped"))
+            jobs += [(g, pool, games, s, fitted[g], w, w) for w in GPP_OWN_W]
+    lus = {}
+    with ProcessPoolExecutor(workers) as ex:
+        for g, s, tag, lu in ex.map(_gpp_job, jobs, chunksize=1):
+            lus[(g, s, tag)] = lu
+    # per (slate, tag): mean over seeds x GPPs of points, pctile, $ per $1, summed own (fitted)
+    res = {}
+    for g in gids:
+        T = gpp_own_table()[g]["truth"]
+        for tag in ["shipped", *GPP_OWN_W]:
+            r = []
+            for s in seeds:
+                lu = lus[(g, s, tag)]
+                x = score(g, lu)
+                if x is None:
+                    continue
+                for cid, typ, field, _line in F[g]:
+                    if typ == "gpp":
+                        r.append((x, (field < x).mean(), payout(cid, field, x),
+                                  sum(T.get(norm(n), 0.0) for n in lu)))
+            res[(g, tag)] = np.array(r).mean(0) if r else None
+    # nested LOSO: own_weight picked on the other slates' mean $ (ties -> smaller w)
+    pick = {}
+    for g in gids:
+        tr = [h for h in gids if h != g]
+        pick[g] = max(GPP_OWN_W, key=lambda w: (np.mean([res[(h, w)][2] for h in tr]), -w))
+    print(f"# GPP lineups: shipped (prior own, w 0) vs fitted own + w, {len(gids)} boxed GPP slates, "
+          f"seeds {seeds[0]}..{seeds[-1]} ({len(seeds)}), paired by slate\n")
+    print("| variant | DK pts | field pctile | $ per $1 | field own of lineup | $ diff vs shipped [90%, by slate] | better / worse |")
+    print("|---|---|---|---|---|---|---|")
+    cl = np.array(gids)
+    sh = np.array([res[(g, "shipped")] for g in gids])
+    rows = [(f"fitted own, w {w:g}", np.array([res[(g, w)] for g in gids])) for w in GPP_OWN_W]
+    rows.append(("fitted own, w picked LOSO", np.array([res[(g, pick[g])] for g in gids])))
+    print(f"| shipped | {sh[:, 0].mean():.1f} | {sh[:, 1].mean():.3f} | {sh[:, 2].mean():.3f} | {sh[:, 3].mean():.0f} | | |")
+    for nm, v in rows:
+        d = v[:, 2] - sh[:, 2]
+        m, lo, hi = _boot(cl, d)
+        print(f"| {nm} | {v[:, 0].mean():.1f} | {v[:, 1].mean():.3f} | {v[:, 2].mean():.3f} | {v[:, 3].mean():.0f} | "
+              f"{m:+.3f} [{lo:+.3f}, {hi:+.3f}] | {int((d > 1e-9).sum())} / {int((d < -1e-9).sum())} |")
+    print("\nper slate ($ per $1; picked w): " + " ".join(
+        f"{g}:{res[(g, 'shipped')][2]:.2f}->{res[(g, pick[g])][2]:.2f}(w{pick[g]:g})" for g in gids))
+    return 0
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -744,9 +973,19 @@ def main() -> int:
     fc.add_argument("--seeds", default="0-19,100-119")
     o = sub.add_parser("outside", help="RotoWire tilt vs shipped, paired lineup points (NCAAB cycle 14)")
     o.add_argument("--seeds", default="0-19,100-119")
+    go = sub.add_parser("gpp-own", help="GPP ownership fit + own_weight vs shipped, $ (NCAAB cycle 15)")
+    go.add_argument("--seeds", default="0-19,100-119")
+    go.add_argument("--own-only", action="store_true", help="the ownership table only (seconds)")
     g = sub.add_parser("gate")
     g.add_argument("out")
     a = ap.parse_args()
+    if a.cmd == "gpp-own":
+        if a.own_only:
+            gpp_own_report()
+            own_fppg_report()
+            return 0
+        return gpp_own([s for part in a.seeds.split(",") for s in range(int(part.split("-")[0]),
+                                                                       int(part.split("-")[-1]) + 1)])
     if a.cmd == "parity":
         return parity()
     if a.cmd == "field":

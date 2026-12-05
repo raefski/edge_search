@@ -1128,3 +1128,79 @@ RotoWire logs no ownership); (2) LineStar's 7-15-player coverage is dead weight:
 (3) RotoWire's minutes as a role signal against our last-game minutes (untested; blank for some teams).
 
 Unattended gate (20261204-0658): **not shipped (log / harness only, verified)**
+
+## Cycle 15 (auto: GPP ownership + leverage -- the unfitted GPP ownership prior, own_weight 0) — 2026-12-05, hand-run
+
+```json
+{"target": "GPP ownership + leverage: fit the unfitted GPP ownership prior on the 12 exported GPP slates, then test own_weight > 0 in the GPP build",
+ "metric": "$ returned per $1 and field percentile per GPP lineup x GPP contest (sets of 20, seeds 0-19 and 100-119), variant - shipped (own_weight 0, prior ownership), paired by slate. Guards: GPP ownership MAE per row and top-8 summed-ownership error (LOSO, GPP %Drafted only); GPP lineup DK points",
+ "harness": "scripts/ncaab_lineup_lab.py gpp-own (new this cycle)",
+ "split": "LOSO over the 12 GPP draft groups with exports (11/2-11/27, 14 GPPs); 11 have ESPN boxes for lineup $. Forward: fit through 11/16, test later",
+ "why": "GPP -11% [-83%,+61%] (13e/11s), -67% in 501-5,000 fields (6e/6s); ownership still the 10/13 prior ('far too flat'); graveyard retest condition met (per contest type, n > 10)",
+ "money_at_stake": "GPP -11% (13 entries / 11 slates, net -$1); leverage-map picks on the phone use this ownership",
+ "runner_ups": ["T40 confirm/close at 20 seeds x 2", "RotoWire tilt rerun at 12 boxed RotoWire boards (8 today)", "cash 5+ game Double Ups: no new exports since 11/27"]}
+```
+
+**Name fix (scout, same night).** Of 4 name suspects only the book's "Taylor Bol Bowen" was DK's "Taylor Bowen"
+(both Oregon, 11/19); the other three (Chase/Caleb Foster, Dedan Thomas Jr. LSU / DJ Thomas TCU, Reese/Robert Miller III)
+are different players. Production's NCAAB join already handled Bol Bowen (cycle 14); the shared
+`edge.dfs.SalaryLookup` (props joins, every sport) did not, so it now drops a middle name only the book carries
+(first + last token, only when nothing fuller matches, still exactly one candidate). Test in tests/test_ncaab_names.py.
+
+**Harness built:** `scripts/ncaab_lineup_lab.py gpp-own [--own-only]`: GPP %Drafted truth (mean over the slate's GPPs),
+the prior vs a LOSO grid fit of add_ownership, the +DK-FPPG estimate below, and GPP lineups built with LOSO ownership and
+own_weight in (0, 2, 5, 10, 20), w picked nested LOSO on the other slates' $, scored in the real GPPs.
+
+**Baseline (shipped: prior ownership, w 0), 11 boxed GPP slates x 40 seeds, 13 GPPs:** 198.9 pts, field pctile .575,
+$1.017 per $1. The LOSO grid over the prior's own form keeps the prior on 11/12 slates; our summed ownership on the
+field's 8 most-owned runs ~213 points low.
+
+| own_weight (grid-fit own) | pts | pctile | $ per $1 | $ diff [90%, by slate] | better / worse |
+|---|---|---|---|---|---|
+| 0 (shipped) | 198.9 | .575 | 1.017 | | |
+| 2 | 198.9 | .572 | 0.947 | -0.070 [-0.148, -0.010] | 1 / 4 |
+| 5 | 198.8 | .566 | 0.878 | -0.140 [-0.286, -0.014] | 1 / 6 |
+| 10 | 198.6 | .557 | 0.802 | -0.215 [-0.416, -0.037] | 1 / 8 |
+| 20 | 195.0 | .508 | 0.715 | -0.302 [-0.790, +0.252] | 2 / 8 |
+| picked LOSO | = shipped (w 0 on every fold) | | | 0 | |
+
+**Critic (dfs-model-critic, independent).** Answer on the target: *nothing beats shipped on GPP $*: fading, pulling
+toward chalk, and even the hindsight field %Drafted. Hole in the estimate (guard metric): add_ownership leaves out DK's
+own FPPG per $1K, which the lobby sorts by. w = exp(a z(proj/sal_k) + b z(sal) + c z(fppg/sal_k)) per G/F group, fppg =
+dk_fppg else proj, 400%/group, cap 70, SSE fit on the other slates:
+
+| GPP ownership, LOSO (12 slates, 2,220 rows, 14 GPPs) | prior | +DK FPPG/$1K |
+|---|---|---|
+| row MAE | 4.41 | **3.75** (12/12 slates better; reproduced in the lab) |
+| top-8 summed error | -214 | -160 |
+| Pearson with the field | .636 | .702 |
+| placebo: prior's 2 weights refit continuously | 4.25 | |
+| placebo: fppg shuffled within group | 4.27 | |
+| forward (fit <= 11/16), 157295 / 156662 / 157545 | 5.56 / 8.17 / 2.41 | 5.04 / 8.26 / 2.43 (17-32 entry GPPs) |
+
+Fold betas stable (~0.72, 0.66, 0.84). GPP lineups with that ownership (11 slates, 20 seeds, critic's run):
+
+| variant | pts | pctile | $ per $1 | $ diff [90%] | better / worse |
+|---|---|---|---|---|---|
+| shipped | 198.4 | .565 | 1.007 | | |
+| +FPPG own, w 5 (fade) | 199.0 | .559 | 0.969 | -0.04 [-0.49, +0.46] | 3 / 6 (seed sets disagree: +0.25 / -0.32) |
+| +FPPG own, w -5 (toward chalk) | 197.6 | .563 | 0.804 | -0.20 [-0.50, +0.07] | 2 / 6 |
+| oracle field own, w -5 | 202.8 | .596 | 0.966 | -0.04 [-0.58, +0.52] | 4 / 5 |
+| oracle field own, w 5 (4 slates) | 197.7 | .467 | 0.393 | -0.83 [-2.28, -0.06] | 0 / 3 |
+
+Mechanism: the field's chalk carries points our board lacks (news chalk: Juzenas 78% owned, our value rank 40), so
+fading it costs ~10 pts a lineup and ownership predicted from our own board + DK FPPG holds none of that information.
+Judgement calls after seeing held-out data (critic): negative w added after the oracle fade lost; the 3-feature model
+chosen over two that scored slightly better LOSO (3.66: + starter/props/z(proj); pooled 800%); 20 seeds not 40; some
+oracle builds stopped after 3-4 slates.
+
+**Decision: NOT SHIPPED.** The target ($) does not move: GPP own_weight stays 0 (now measured, not a default), and the
+graveyard row "ownership as an ROI signal" is retested null for NCAAB GPP (scripts/dfs_transfer.py). The +DK FPPG
+ownership estimate is a clean held-out gain (12/12, placebo-controlled) but changes no lineup; it would move the page's
+leverage map and contest-EV picker, whose $ effect is unmeasured, and the forward check is 1 better / 2 flat on tiny
+GPPs. Left as Adam's call (constants ready: (0.72, 0.66, 0.84), cap 70, all 12 slates; train-only (0.64, 0.81, 0.95)).
+Caveat if shipped: since SEASON_FPPG (11/25) proj already holds 0.357 dk_fppg, so boards before that differ from now.
+
+**Runner-ups:** (1) pre-lock crowd information the board lacks is the only GPP $ lever seen (hindsight chalk-pull +4.4
+pts/lineup); RotoWire is logged on 1 GPP slate only (157545); (2) whole-slate 800% normalisation (3.66 vs 3.75, small);
+(3) 4 of 12 slates' only GPP has 17-59 entries: weight the ownership fit by entries.

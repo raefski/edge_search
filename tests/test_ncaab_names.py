@@ -134,6 +134,18 @@ def test_salary_lookup_shares_the_nickname_table():
     assert lk.get("Kelvin Smith") is None and lk.get("Devin Smith") is None
 
 
+def test_salary_lookup_drops_a_middle_name_only_the_book_has():
+    # 2026-12-05 NCAAB scout: the book's "Taylor Bol Bowen" is DK's "Taylor Bowen" (Oregon)
+    sal = {dfs.norm("Taylor Bowen"): {"name": "Taylor Bowen", "team": "ORE", "position": "F"},
+           dfs.norm("DJ Thomas"): {"name": "DJ Thomas", "team": "TCU", "position": "F"},
+           "josmith|A": {"name": "Jo Smith", "team": "A", "position": "G"},
+           "josmith|B": {"name": "Jo Smith", "team": "B", "position": "G"}}
+    sl = dfs.SalaryLookup(sal)
+    assert sl.get("Taylor Bol Bowen")["name"] == "Taylor Bowen"
+    assert sl.get("Dedan Thomas Jr.") is None        # suffix is not a middle name; other man
+    assert sl.get("Jo Q Smith") is None              # two namesakes: never guessed
+
+
 def test_typo_rule_is_opt_in_and_needs_the_first_letter():
     assert first_names_agree("Antoine", "Antione", typo=True)
     assert not first_names_agree("Antoine", "Antione")

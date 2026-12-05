@@ -252,6 +252,10 @@ _SNAP_DIR = __import__("pathlib").Path(__file__).resolve().parents[1] / "data" /
 #: this is how the Cloud page still lists one whose later games can be swapped.
 SLATE_INDEX_NAME = "slates.json"
 
+# a trailing generational suffix, so "Dedan Thomas Jr." is not read as three names
+_SUFFIX_TOK = re.compile(r"\s+(jr\.?|sr\.?|i{2,3}|iv|v)$", re.IGNORECASE)
+
+
 class SalaryLookup:
     """Find a sportsbook subject in fetch_draftables' salaries, suffix-tolerant.
 
@@ -312,6 +316,14 @@ class SalaryLookup:
         m = re.match(r"^(.*?)\s*\((\w+)\)\s*$", name)
         base, tag = (m.group(1), m.group(2).upper()) if m else (name, None)
         cands = self.by_full.get(self._bare(base)) or self._nick(base)
+        # A middle name only the book carries: the book's "Taylor Bol Bowen" is DK's "Taylor
+        # Bowen" (Oregon, NCAAB 2026-11-19, found by the 12/5 NCAAB scout; props never joined).
+        # First + last token only, and only when no fuller match exists; the caller still
+        # needs exactly one candidate.
+        toks = _SUFFIX_TOK.sub("", base.strip()).split()
+        if not cands and len(toks) >= 3:
+            short = f"{toks[0]} {toks[-1]}"
+            cands = self.by_full.get(self._bare(short)) or self._nick(short)
         if tag in self._POS_TAG:
             cands = [i for i in cands
                      if any(x in self._POS_TAG[tag] for x in str(i.get("position") or "").upper().split("/"))]
