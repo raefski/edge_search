@@ -525,6 +525,50 @@ def gate(path: str) -> int:
     return 0
 
 
+def logged_gids(path: Path = PROJ_LOG) -> list[int]:
+    """Every draft group the NCAAF forward log holds a board for, graded or not."""
+    if not path.exists():
+        return []
+    with path.open(newline="") as fh:
+        return sorted({int(r["gid"]) for r in csv.DictReader(fh) if (r.get("gid") or "").isdigit()})
+
+
+def warm(now: str | None = None, gids: list[int] | None = None, board_at_lock=None) -> dict:
+    """Build the replay_ladders cache for every logged slate that has LOCKED and has none.
+
+    Why (2026-12-04): the unattended loop's NCAAF preflight timed out at 3 h on 12/1.
+    The gate rebuilds each slate from its last pre-lock dfs_ncaaf scan; five slates had no
+    cached ladders and their scans had moved to the F: archive, where a replay is ~100x
+    slower (STATUS §10 trap 2). Cached while the scan is still in the hot store, a slate
+    costs ~seconds-minutes once and the gate runs in ~20 s. So this runs right BEFORE the
+    weekly archive moves scans out (deploy/odds-archive.service ExecStartPre), and on
+    demand (`harness run ncaaf-lab-warm`).
+
+    Only locked slates: before lock, "the last scan before lock" is merely the latest
+    scan, and caching it would freeze an early board. Ungraded slates are warmed too --
+    contests are often imported after their scans archive. A slate with no snapshot or
+    no scan before lock writes nothing and is reported, not cached empty."""
+    import ncaaf_names_lab as NL
+    from datetime import datetime, timezone
+    board_at_lock = board_at_lock or NL.board_at_lock
+    now = now or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    out = {"cached": 0, "built": [], "not_locked": [], "no_board": []}
+    for gid in (gids if gids is not None else logged_gids()):
+        if (REPLAY_DIR / f"ladders_{gid}.json").exists():
+            out["cached"] += 1
+            continue
+        lock, rows = board_at_lock(gid)
+        if not lock or not rows:
+            out["no_board"].append(gid)
+            continue
+        if lock > now:
+            out["not_locked"].append(gid)
+            continue
+        got = replay_ladders(gid)
+        (out["built"] if got else out["no_board"]).append(gid)
+    return out
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -558,9 +602,16 @@ def main() -> int:
     dp.add_argument("out")
     gp = sub.add_parser("gate", help="held-out rows for harness/critique_gate.py")
     gp.add_argument("out")
+    sub.add_parser("warm", help="cache every locked slate's pre-lock ladders while its scan "
+                                "is still in the hot store (runs before the weekly archive)")
     a = ap.parse_args()
     if a.cmd == "gate":
         return gate(a.out)
+    if a.cmd == "warm":
+        res = warm()
+        print(f"ncaaf lab cache: {res['cached']} already cached, built {res['built'] or 'none'}, "
+              f"not locked {res['not_locked'] or 'none'}, no board/scan {res['no_board'] or 'none'}")
+        return 0
     rows, cover = joined()
     if a.cmd == "report":
         if a.dedup:

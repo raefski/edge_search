@@ -13,6 +13,10 @@ After=network-online.target
 [Service]
 Type=oneshot
 WorkingDirectory=%h/edge_search
+# Cache NCAAF critique-gate ladders BEFORE their scans leave the hot store (12/4: a
+# gate replaying archived scans over F: timed out the 12/1 preflight at 3 h). "-" so a
+# failed warm-up never blocks archiving; the runner records it for `harness status`.
+ExecStartPre=-/usr/bin/env python3 -m harness run ncaaf-lab-warm
 ExecStart=/usr/bin/env python3 scripts/odds_collect.py --archive
 Restart=no
 Nice=15

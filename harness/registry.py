@@ -91,6 +91,11 @@ JOBS: dict[str, Job] = {j.name: j for j in [
        tests=("tests/test_dfs_outside.py",),
        doc="whose optimizer do we (and the field) resemble: RotoWire / numberFire / LineStar / DFF "
            "projections captured by the NBA autolog, scored vs DK points and the field's most-copied lineups"),
+    _j("ncaaf-lab-warm", "evaluate", "scripts/ncaaf_lab.py", "warm", sport="ncaaf", timeout=3600,
+       timer="odds-archive.timer", tests=("tests/test_ncaaf_lab_warm.py",),
+       doc="cache each locked NCAAF slate's pre-lock ladders while its scan is still hot, so the "
+           "critique gate never replays over the F: archive (12/1 preflight timed out at 3 h); "
+           "runs before the weekly odds archive"),
     _j("outside-ncaab", "evaluate", "scripts/dfs_outside_report.py", "--sport", "ncaab", sport="ncaab",
        tests=("tests/test_dfs_outside.py",),
        doc="college: RotoWire + LineStar (top 24) projections captured by the NCAAB autolog since "
