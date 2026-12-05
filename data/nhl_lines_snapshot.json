@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-05T17:29:00+00:00",
+"generated_at": "2026-12-05T17:59:02+00:00",
 "goalies": {
 "2026-12-05": {
 "BOS": {
@@ -941,7 +941,7 @@
 "pp": null
 },
 "David Pastrnak": {
-"gtd": true,
+"gtd": false,
 "injury": null,
 "last10": {
 "assists": 10,
@@ -6843,7 +6843,7 @@
 "toiMinutes": 69,
 "toiSeconds": 30
 },
-"line": "F2",
+"line": "F4",
 "pk": null,
 "pos": "c",
 "pp": null
@@ -6916,6 +6916,40 @@
 "pos": "rd",
 "pp": "PP1"
 },
+"Nate Danielson": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 1,
+"blocks": 3,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 4,
+"toiMinutes": 115,
+"toiSeconds": 22
+},
+"last5": {
+"assists": 0,
+"blocks": 1,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 1,
+"toiMinutes": 58,
+"toiSeconds": 3
+},
+"line": "F2",
+"pk": null,
+"pos": "c",
+"pp": null
+},
 "Viktor Arvidsson": {
 "gtd": false,
 "injury": null,
@@ -6949,40 +6983,6 @@
 "pk": null,
 "pos": "rw",
 "pp": "PP1"
-},
-"William Wallinder": {
-"gtd": true,
-"injury": null,
-"last10": {
-"assists": 3,
-"blocks": 21,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 3,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 10,
-"toiMinutes": 185,
-"toiSeconds": 25
-},
-"last5": {
-"assists": 2,
-"blocks": 6,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 7,
-"toiMinutes": 96,
-"toiSeconds": 56
-},
-"line": "D4",
-"pk": null,
-"pos": "ld",
-"pp": null
 }
 },
 "EDM": {
@@ -9793,7 +9793,7 @@
 "toiMinutes": 86,
 "toiSeconds": 4
 },
-"line": "F1",
+"line": "F2",
 "pk": "PK2",
 "pos": "lw",
 "pp": "PP2"
@@ -9929,7 +9929,7 @@
 "toiMinutes": 93,
 "toiSeconds": 18
 },
-"line": "F2",
+"line": "F1",
 "pk": null,
 "pos": "lw",
 "pp": "PP1"
@@ -10002,40 +10002,6 @@
 "pos": "c",
 "pp": "PP1"
 },
-"Florian Xhekaj": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 2,
-"blocks": 3,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 11,
-"toiMinutes": 76,
-"toiSeconds": 14
-},
-"last5": {
-"assists": 0,
-"blocks": 0,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 6,
-"toiMinutes": 36,
-"toiSeconds": 35
-},
-"line": "F4",
-"pk": null,
-"pos": "lw",
-"pp": null
-},
 "Ivan Demidov": {
 "gtd": false,
 "injury": null,
@@ -10065,7 +10031,7 @@
 "toiMinutes": 90,
 "toiSeconds": 15
 },
-"line": "F1",
+"line": "F2",
 "pk": null,
 "pos": "rw",
 "pp": "PP1"
@@ -10239,7 +10205,7 @@
 "toiMinutes": 89,
 "toiSeconds": 46
 },
-"line": "F2",
+"line": "F1",
 "pk": null,
 "pos": "rw",
 "pp": "PP2"
@@ -10380,6 +10346,40 @@
 "pos": "c",
 "pp": "PP2"
 },
+"Owen Beck": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 0,
+"blocks": 6,
+"gamesPlayed": 10,
+"goals": 2,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 9,
+"toiMinutes": 90,
+"toiSeconds": 15
+},
+"last5": {
+"assists": 0,
+"blocks": 1,
+"gamesPlayed": 5,
+"goals": 1,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 8,
+"toiMinutes": 43,
+"toiSeconds": 33
+},
+"line": "F4",
+"pk": null,
+"pos": "lw",
+"pp": null
+},
 "Phillip Danault": {
 "gtd": false,
 "injury": null,
@@ -10416,40 +10416,6 @@
 }
 },
 "NJD": {
-"Amadeus Lombardi": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 3,
-"blocks": 2,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 3,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 4,
-"toiMinutes": 106,
-"toiSeconds": 59
-},
-"last5": {
-"assists": 0,
-"blocks": 1,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 2,
-"toiMinutes": 49,
-"toiSeconds": 23
-},
-"line": "F4",
-"pk": null,
-"pos": "c",
-"pp": null
-},
 "Anton Silayev": {
 "gtd": false,
 "injury": null,
