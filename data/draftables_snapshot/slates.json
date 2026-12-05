@@ -10,16 +10,6 @@
 "StartDateEst": "2026-12-05T12:00:00.0000000",
 "last_start": "2026-12-05T20:15:00.0000000Z"
 },
-"157590": {
-"ContestStartTimeSuffix": " (ARIZ vs STJN)",
-"DraftGroupId": 157590,
-"DraftGroupTag": "",
-"GameCount": 1,
-"GameTypeId": 97,
-"StartDate": "2026-12-05T17:00:00.0000000Z",
-"StartDateEst": "2026-12-05T12:00:00.0000000",
-"last_start": "2026-12-05T17:00:00.0000000Z"
-},
 "157591": {
 "ContestStartTimeSuffix": null,
 "DraftGroupId": 157591,
@@ -39,6 +29,26 @@
 "StartDate": "2026-12-06T04:30:00.0000000Z",
 "StartDateEst": "2026-12-05T23:30:00.0000000",
 "last_start": "2026-12-06T04:30:00.0000000Z"
+},
+"157593": {
+"ContestStartTimeSuffix": null,
+"DraftGroupId": 157593,
+"DraftGroupTag": "Featured",
+"GameCount": 6,
+"GameTypeId": 98,
+"StartDate": "2026-12-06T17:00:00.0000000Z",
+"StartDateEst": "2026-12-06T12:00:00.0000000",
+"last_start": "2026-12-07T01:00:00.0000000Z"
+},
+"157594": {
+"ContestStartTimeSuffix": " (NCST vs TENN)",
+"DraftGroupId": 157594,
+"DraftGroupTag": "",
+"GameCount": 1,
+"GameTypeId": 97,
+"StartDate": "2026-12-07T00:00:00.0000000Z",
+"StartDateEst": "2026-12-06T19:00:00.0000000",
+"last_start": "2026-12-07T00:00:00.0000000Z"
 }
 },
 "CFB": {
@@ -51,16 +61,6 @@
 "StartDate": "2026-12-05T17:00:00.0000000Z",
 "StartDateEst": "2026-12-05T12:00:00.0000000",
 "last_start": "2026-12-06T01:00:00.0000000Z"
-},
-"157662": {
-"ContestStartTimeSuffix": " (WAKE vs MIA)",
-"DraftGroupId": 157662,
-"DraftGroupTag": "",
-"GameCount": 1,
-"GameTypeId": 95,
-"StartDate": "2026-12-05T17:00:00.0000000Z",
-"StartDateEst": "2026-12-05T12:00:00.0000000",
-"last_start": "2026-12-05T17:00:00.0000000Z"
 },
 "157663": {
 "ContestStartTimeSuffix": " (TEX vs UGA)",
@@ -491,6 +491,26 @@
 "StartDate": "2026-12-06T03:00:00.0000000Z",
 "StartDateEst": "2026-12-05T22:00:00.0000000",
 "last_start": "2026-12-06T03:00:00.0000000Z"
+},
+"157695": {
+"ContestStartTimeSuffix": " (SJS @ PIT)",
+"DraftGroupId": 157695,
+"DraftGroupTag": "Featured",
+"GameCount": 1,
+"GameTypeId": 127,
+"StartDate": "2026-12-06T20:00:00.0000000Z",
+"StartDateEst": "2026-12-06T15:00:00.0000000",
+"last_start": "2026-12-06T20:00:00.0000000Z"
+},
+"157696": {
+"ContestStartTimeSuffix": " (NSH @ STL)",
+"DraftGroupId": 157696,
+"DraftGroupTag": "",
+"GameCount": 1,
+"GameTypeId": 127,
+"StartDate": "2026-12-06T22:00:00.0000000Z",
+"StartDateEst": "2026-12-06T17:00:00.0000000",
+"last_start": "2026-12-06T22:00:00.0000000Z"
 }
 }
 }
