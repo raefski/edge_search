@@ -1180,3 +1180,5 @@ out is not shippable; it belongs in the harness only.
    is a player-MAE (gate) target, not tested here.
 5. Harness: any cash comparison at seed 0 / 700 iterations on 11/7 or 11/14 is search luck; use a
    converged search for both arms.
+
+Unattended gate (20261205-0658): **not shipped (log / harness only, verified)**
