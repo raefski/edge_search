@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-05T19:59:10+00:00",
+"generated_at": "2026-12-05T20:28:57+00:00",
 "goalies": {
 "2026-12-05": {
 "BOS": {
@@ -3611,7 +3611,7 @@
 "toiMinutes": 76,
 "toiSeconds": 24
 },
-"line": "F2",
+"line": "F4",
 "pk": null,
 "pos": "rw",
 "pp": "PP2"
@@ -3853,7 +3853,7 @@
 "toiMinutes": 61,
 "toiSeconds": 3
 },
-"line": "F3",
+"line": "F2",
 "pk": null,
 "pos": "c",
 "pp": null
@@ -3921,7 +3921,7 @@
 "toiMinutes": 72,
 "toiSeconds": 47
 },
-"line": "F3",
+"line": "F2",
 "pk": null,
 "pos": "lw",
 "pp": "PP1"
@@ -4023,7 +4023,7 @@
 "toiMinutes": 71,
 "toiSeconds": 22
 },
-"line": "F2",
+"line": "F3",
 "pk": null,
 "pos": "c",
 "pp": "PP1"
@@ -4057,9 +4057,9 @@
 "toiMinutes": 79,
 "toiSeconds": 19
 },
-"line": "F4",
+"line": "F3",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": null
 },
 "Ryan Strome": {
@@ -4091,7 +4091,7 @@
 "toiMinutes": 75,
 "toiSeconds": 18
 },
-"line": "F3",
+"line": "F2",
 "pk": null,
 "pos": "rw",
 "pp": "PP2"
@@ -4193,9 +4193,9 @@
 "toiMinutes": 89,
 "toiSeconds": 54
 },
-"line": "F2",
+"line": "F3",
 "pk": "PK1",
-"pos": "lw",
+"pos": "rw",
 "pp": "PP2"
 },
 "Zach Whitecloud": {
@@ -20701,7 +20701,7 @@
 "toiMinutes": 101,
 "toiSeconds": 5
 },
-"line": "F2",
+"line": "F1",
 "pk": "PK2",
 "pos": "rw",
 "pp": "PP1"
@@ -20912,6 +20912,40 @@
 "pos": "c",
 "pp": "PP2"
 },
+"Ethen Frank": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 0,
+"blocks": 2,
+"gamesPlayed": 10,
+"goals": 1,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 1,
+"powerplayPoints": 1,
+"shots": 11,
+"toiMinutes": 101,
+"toiSeconds": 44
+},
+"last5": {
+"assists": 0,
+"blocks": 1,
+"gamesPlayed": 5,
+"goals": 1,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 1,
+"powerplayPoints": 1,
+"shots": 7,
+"toiMinutes": 58,
+"toiSeconds": 27
+},
+"line": "F4",
+"pk": null,
+"pos": "lw",
+"pp": null
+},
 "Ilya Protas": {
 "gtd": false,
 "injury": null,
@@ -20945,40 +20979,6 @@
 "pk": null,
 "pos": "c",
 "pp": "PP1"
-},
-"Ivan Miroshnichenko": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 2,
-"blocks": 6,
-"gamesPlayed": 10,
-"goals": 2,
-"points": 4,
-"powerplayAssists": 0,
-"powerplayGoals": 1,
-"powerplayPoints": 1,
-"shots": 16,
-"toiMinutes": 105,
-"toiSeconds": 21
-},
-"last5": {
-"assists": 2,
-"blocks": 0,
-"gamesPlayed": 5,
-"goals": 1,
-"points": 3,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 11,
-"toiMinutes": 47,
-"toiSeconds": 34
-},
-"line": "F4",
-"pk": null,
-"pos": "lw",
-"pp": null
 },
 "Jack St. Ivany": {
 "gtd": false,
@@ -21283,7 +21283,7 @@
 "toiMinutes": 92,
 "toiSeconds": 32
 },
-"line": "F1",
+"line": "F2",
 "pk": "PK1",
 "pos": "rw",
 "pp": "PP2"
