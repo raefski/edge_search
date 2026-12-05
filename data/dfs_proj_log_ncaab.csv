@@ -7210,3 +7210,233 @@ date,gid,player,team,opp,dk_pos,salary,proj,sd,floor,ceil,own,proj_source,impute
 2026-12-04,157825,Frankie Mannino,HARV,DUKE,G,3000,0.0,0.0,0.0,0.0,0.5,bench,all,,0,Harvard,8.771,3.7,live,54.25,1.785,
 2026-12-04,157825,Deron Rippey Jr.,DUKE,HARV,G,3000,1.67,1.94,0.0,4.5,0.8,bench,all,,0,,,7.3,live,86.75,3.171,
 2026-12-04,157825,Xavier Nesbitt,HARV,DUKE,G,3000,0.0,0.0,0.0,0.0,0.5,bench,all,,0,Harvard,5.057,1.6,live,54.25,0.606,
+2026-12-05,157589,Paulius Murauskas,ASU,OU,F,10300,39.37,10.58,31.94,53.25,23.3,props,stl|blk|tov,,1,,,44.7,live,73.0,42.27,1
+2026-12-05,157589,Pryce Sandfort,NEB,CRE,F,10000,35.59,10.76,28.0,50.0,18.7,props,stl|blk|tov,,1,Nebraska,33.566,36.2,live,77.5,37.856,1
+2026-12-05,157589,Caleb Holt,ARIZ,STJN,G,9900,30.61,9.43,24.0,43.25,9.5,blend,all,,1,,,36.2,live,82.5,30.53,
+2026-12-05,157589,Ivan Kharchenkov,ARIZ,STJN,F,9800,16.91,6.48,12.25,25.25,4.0,blend,all,Q,1,Arizona,28.349,42.3,live,82.5,20.135,
+2026-12-05,157589,Motiejus Krivas,ARIZ,STJN,F,9600,28.27,8.68,22.0,40.5,11.2,blend,all,,1,Arizona,25.361,41.4,live,82.5,31.603,
+2026-12-05,157589,Mantas Juzenas,STMRY,OKST,G/F,9300,27.99,9.18,21.75,40.28,8.5,blend,all,,0,Saint Mary's,5.754,37.9,live,75.5,16.143,
+2026-12-05,157589,Jayden Reid,MEM,BAY,G,9200,33.67,10.57,25.75,47.78,13.4,props,stl|blk|tov,,1,,,37.7,live,74.0,36.25,1
+2026-12-05,157589,BJ Davis,CRE,NEB,G,9100,32.7,9.6,25.75,45.25,12.5,props,stl|blk|tov,,1,,,35.8,live,79.5,34.996,1
+2026-12-05,157589,Dillan Shaw,ASU,OU,G/F,9000,29.52,9.22,23.0,42.25,9.7,props,stl|blk|tov,,1,,,33.6,live,73.0,30.309,1
+2026-12-05,157589,Joel Foxwell,ASU,OU,G,8800,29.89,9.76,23.0,42.78,10.1,props,stl|blk|tov,,1,Portland,35.588,32.4,live,73.0,31.467,1
+2026-12-05,157589,Brady Koehler,ND,TCU,F,8700,32.56,9.82,25.5,45.25,21.8,props,stl|blk|tov,,1,Notre Dame,15.99,34.1,live,76.5,35.785,1
+2026-12-05,157589,Brock Harding,TCU,ND,G,8600,29.59,9.25,23.0,42.25,9.9,props,stl|blk|tov,,1,TCU,31.763,36.6,live,76.5,31.279,1
+2026-12-05,157589,J.P. Estrella,MICH,UL,F,8500,28.67,8.72,22.5,40.03,15.3,props,fg3|stl|blk|tov,,1,,,29.8,live,79.75,30.711,1
+2026-12-05,157589,Keyshawn Hall,STJN,ARIZ,F,8400,26.91,8.25,21.0,38.25,13.0,blend,all,,1,,,32.3,live,85.0,27.198,
+2026-12-05,157589,Owen Foxwell,WISC,MARQ,G,8300,25.47,8.32,19.75,36.25,7.0,props,ast|fg3|stl|blk|tov,,1,,,28.6,live,68.75,26.431,1
+2026-12-05,157589,Kashie Natt,OKST,STMRY,G,8200,23.5,7.51,18.5,33.5,5.9,blend,all,,1,Sam Houston St.,26.521,30.9,live,83.0,21.928,
+2026-12-05,157589,Xzayvier Brown,OU,ASU,G,8100,29.48,9.08,23.0,41.25,10.2,props,stl|blk|tov,,1,Oklahoma,32.351,30.4,live,71.5,31.938,1
+2026-12-05,157589,Quinn Ellis,STJN,ARIZ,G,8000,25.69,8.43,20.0,36.75,7.3,blend,all,,1,,,32.0,live,85.0,26.491,
+2026-12-05,157589,Braden Frager,NEB,CRE,F,7900,24.94,8.76,18.75,36.75,10.9,props,stl|blk|tov,,1,Nebraska,23.609,26.2,live,77.5,26.026,1
+2026-12-05,157589,Kayden Mingo,BAY,MEM,G,7800,30.09,8.89,23.75,41.75,11.2,props,stl|blk|tov,,1,,,30.4,live,84.0,32.943,1
+2026-12-05,157589,Braeden Smith,ND,TCU,G,7700,27.94,9.22,21.5,39.5,9.2,props,fg3|stl|blk|tov,,1,,,30.5,live,76.5,30.361,1
+2026-12-05,157589,Elliot Cadeau,MICH,UL,G,7600,27.11,9.31,20.25,40.0,8.6,props,stl|blk|tov,,1,Michigan,27.282,28.2,live,79.75,29.541,1
+2026-12-05,157589,De'Shayne Montgomery,UL,MICH,G,7600,3.38,2.78,1.25,7.0,0.9,salary,all,Q,0,,,,live,83.75,11.071,
+2026-12-05,157589,Xavier Edmonds,TCU,ND,F,7500,26.91,8.15,21.19,37.75,14.2,props,fg3|stl|blk|tov,,1,TCU,22.806,31.2,live,76.5,29.049,1
+2026-12-05,157589,Flory Bidunga,UL,MICH,F,7400,25.52,7.87,19.75,36.25,12.3,props,ast|fg3|stl|blk|tov,,1,,,30.3,live,83.75,27.181,1
+2026-12-05,157589,Tounde Yessoufou,STJN,ARIZ,G,7300,23.53,7.97,17.75,34.25,6.2,blend,all,,1,Baylor,32.603,32.7,live,85.0,25.537,
+2026-12-05,157589,Seth Trimble,UL,MICH,G,7300,24.69,8.11,18.75,35.25,7.0,blend,all,,0,,,30.0,live,83.75,24.59,
+2026-12-05,157589,Micah Robinson,TCU,ND,G,7200,26.02,8.59,20.0,37.25,8.1,props,stl|blk|tov,,1,TCU,26.914,31.1,live,76.5,28.385,1
+2026-12-05,157589,Wes Enis,CRE,NEB,G,7100,28.04,9.69,21.0,41.25,10.1,props,stl|blk|tov,,1,South Florida,34.034,27.6,live,79.5,30.957,1
+2026-12-05,157589,Moustapha Thiam,MICH,UL,F,7000,25.13,8.0,19.5,36.03,12.5,props,ast|fg3|stl|blk|tov,,1,,,28.7,live,79.75,26.836,1
+2026-12-05,157589,Adrian Wooley,UL,MICH,G,6700,26.88,8.88,20.5,38.25,9.6,props,ast|stl|blk|tov,,1,Louisville,22.437,26.5,live,83.75,29.98,1
+2026-12-05,157589,Dylan Mingo,BAY,MEM,G,6600,24.45,8.2,18.5,35.0,7.5,props,fg3|stl|blk|tov,,1,,,27.0,live,84.0,26.684,1
+2026-12-05,157589,Roddy Gayle Jr.,MICH,UL,G,6600,10.33,4.84,7.0,16.75,1.6,blend,all,,1,Michigan,21.074,24.1,live,79.75,19.326,
+2026-12-05,157589,B.J. Edwards,OU,ASU,G,6600,24.34,8.22,18.75,35.0,7.4,props,stl|blk|tov,,1,,,25.4,live,71.5,26.542,1
+2026-12-05,157589,Vangelis Zougris,STMRY,OKST,F,6500,24.32,8.04,18.75,34.75,12.4,blend,all,,0,,,27.6,live,75.5,21.648,
+2026-12-05,157589,Karter Knox,UL,MICH,G,6500,28.58,9.06,22.0,40.75,12.2,props,ast|stl|blk|tov,,1,,,27.3,live,83.75,32.051,1
+2026-12-05,157589,Nigel James Jr.,MARQ,WISC,G,6500,23.93,7.94,18.5,34.25,7.2,props,stl|blk|tov,,1,Marquette,29.234,24.9,live,74.75,26.325,1
+2026-12-05,157589,Nolan Winter,WISC,MARQ,F,6400,22.23,7.45,17.0,31.75,9.7,props,fg3|stl|blk|tov,,1,Wisconsin,30.755,23.3,live,68.75,23.924,1
+2026-12-05,157589,Trey McKenney,MICH,UL,G,6400,25.37,8.81,19.0,37.0,8.7,props,stl|blk|tov,,1,Michigan,22.075,26.2,live,79.75,28.017,1
+2026-12-05,157589,Luke Almodovar,MEM,BAY,G,6400,9.35,4.95,5.75,16.0,1.4,blend,all,,1,Southeast Missouri St.,26.997,22.5,live,74.0,16.433,
+2026-12-05,157589,Royce Parham,MARQ,WISC,F,6300,23.28,7.87,17.75,34.0,11.3,props,reb|stl|blk|tov,,1,Marquette,28.806,25.6,live,74.75,25.441,1
+2026-12-05,157589,Joshua Dent,STMRY,OKST,G,6300,25.21,8.6,19.25,36.5,8.7,blend,all,,0,Saint Mary's,36.212,27.5,live,75.5,26.272,
+2026-12-05,157589,Isaac Williams IV,BAY,MEM,G,6200,21.43,7.34,16.5,31.0,5.7,props,fg3|stl|blk|tov,,0,Baylor,25.018,22.3,live,84.0,23.234,1
+2026-12-05,157589,Darius Bivins,STMRY,OKST,G,6100,21.91,7.81,16.5,32.25,6.1,blend,all,,0,,,28.0,live,75.5,21.184,
+2026-12-05,157589,Derrion Reid,OU,ASU,F,6100,21.34,7.38,16.0,31.0,9.1,props,ast|fg3|stl|blk|tov,,1,Oklahoma,27.484,25.6,live,71.5,22.575,1
+2026-12-05,157589,Tylik Weeks,MEM,BAY,F,6100,22.35,7.59,17.0,32.5,10.5,props,fg3|stl|blk|tov,,1,,,22.9,live,74.0,24.506,1
+2026-12-05,157589,Jacob Walker,OKST,STMRY,G,6000,24.68,8.02,19.0,35.25,8.8,blend,all,,1,,,26.5,live,83.0,21.323,
+2026-12-05,157589,Braeden Carrington,WISC,MARQ,G,6000,23.49,8.46,17.5,34.75,7.6,props,reb|ast|stl|blk|tov,,1,Wisconsin,18.073,24.0,live,68.75,25.881,1
+2026-12-05,157589,Sananda Fru,MARQ,WISC,F,6000,20.54,7.05,15.5,29.75,8.3,props,fg3|stl|blk|tov,,1,,,24.2,live,74.75,21.703,1
+2026-12-05,157589,Pop Isaacs,OU,ASU,G,5900,22.33,8.16,16.5,32.75,6.8,props,stl|blk|tov,,1,,,24.9,live,71.5,24.927,1
+2026-12-05,157589,Braeden Shrewsberry,ND,TCU,G,5800,21.51,8.21,15.5,32.25,6.2,props,ast|stl|blk|tov,,1,Notre Dame,32.697,26.9,live,76.5,23.915,1
+2026-12-05,157589,Logan Duncomb,ND,TCU,F,5800,20.49,7.09,15.5,29.75,8.7,props,fg3|stl|blk|tov,,1,,,20.9,live,76.5,22.206,1
+2026-12-05,157589,Brett Decker Jr.,BAY,MEM,G,5700,18.73,7.55,13.5,28.53,4.5,props,stl|blk|tov,,1,,,20.2,live,84.0,20.119,1
+2026-12-05,157589,Jackson Shelstad,UL,MICH,G,5700,22.76,8.26,16.75,33.53,7.5,props,stl|blk|tov,,1,,,23.4,live,83.75,25.197,1
+2026-12-05,157589,Ben Defty,ASU,OU,F,5600,14.66,5.6,10.75,21.78,3.8,blend,all,,1,,,12.3,live,73.0,14.954,
+2026-12-05,157589,Anthony Felesi,OKST,STMRY,G,5600,19.94,7.48,14.5,30.0,5.3,blend,all,,1,,,21.0,live,83.0,18.782,
+2026-12-05,157589,Austin Rapp,WISC,MARQ,F,5500,16.98,6.54,12.25,25.78,5.5,blend,all,,1,Wisconsin,23.153,19.3,live,68.75,19.082,
+2026-12-05,157589,Ian Jackson,STJN,ARIZ,G,5500,18.25,7.19,13.25,27.75,4.4,blend,all,,1,St. John's,18.294,25.3,live,85.0,18.461,
+2026-12-05,157589,Julius Halaifonua,OKST,STMRY,F,5400,15.76,5.74,11.5,23.5,4.7,blend,all,,1,Georgetown,19.756,19.9,live,83.0,17.605,
+2026-12-05,157589,Jeremy Dent-Smith,STMRY,OKST,G,5400,20.63,7.45,15.5,30.5,6.2,blend,all,,0,,,21.7,live,75.5,18.013,
+2026-12-05,157589,Austin Swartz,CRE,NEB,G,5400,18.09,7.29,12.75,28.0,4.4,props,stl|blk|tov,,1,Creighton,21.55,19.0,live,79.5,19.657,1
+2026-12-05,157589,Tyler Hendricks,OU,ASU,G,5400,1.03,1.44,0.0,3.25,0.4,blend,all,Q,0,,,3.7,live,71.5,8.203,
+2026-12-05,157589,Rihards Vavers,MEM,BAY,F,5300,18.97,6.95,14.0,28.0,7.9,blend,all,,1,,,22.7,live,74.0,18.05,
+2026-12-05,157589,Eian Elmer,WISC,MARQ,G,5300,15.56,6.24,11.0,24.0,3.1,blend,all,,1,,,17.4,live,68.75,15.806,
+2026-12-05,157589,Ruben Prey,STJN,ARIZ,F,5200,16.04,6.24,11.5,24.25,5.1,blend,all,,1,St. John's,10.746,19.4,live,85.0,14.204,
+2026-12-05,157589,Cale Jacobsen,NEB,CRE,G,5200,18.6,6.77,13.75,27.25,4.9,props,fg3|stl|blk|tov,,1,Nebraska,19.7,20.4,live,77.5,20.261,1
+2026-12-05,157589,Jordan Burks,OKST,STMRY,F,5100,16.11,5.93,12.0,23.75,5.3,blend,all,,1,,,20.3,live,83.0,17.786,
+2026-12-05,157589,Adrien Stevens,MARQ,WISC,G,5100,21.21,7.69,15.75,31.25,7.4,props,stl|blk|tov,,1,Marquette,26.131,20.9,live,74.75,24.013,1
+2026-12-05,157589,Damon Wilkinson,NEB,CRE,F,5000,15.04,5.82,11.0,22.75,4.5,blend,all,,0,,,22.4,live,77.5,17.847,
+2026-12-05,157589,Isaac Celiscar,BAY,MEM,F,5000,15.74,5.82,11.75,23.25,5.1,blend,all,,0,,,19.3,live,84.0,17.371,
+2026-12-05,157589,JJ Mandaquit,ARIZ,STJN,G,4900,19.33,7.1,14.5,28.75,6.0,blend,all,,1,,,19.3,live,82.5,17.089,
+2026-12-05,157589,Ethan Roberts,ND,TCU,G/F,4900,17.6,6.85,12.5,27.0,4.6,props,ast|fg3|stl|blk|tov,,1,,,19.3,live,76.5,19.329,1
+2026-12-05,157589,DJ Thomas,TCU,ND,F,4900,16.26,6.08,12.0,24.25,5.7,blend,all,,0,,,20.8,live,76.5,17.057,
+2026-12-05,157589,Tanner Toolson,TCU,ND,G,4800,18.0,6.93,13.0,27.25,5.1,props,stl|blk|tov,,1,TCU,21.029,19.6,live,76.5,19.996,1
+2026-12-05,157589,Boden Kapke,NEB,CRE,F,4800,19.54,6.88,14.75,28.28,10.5,props,fg3|stl|blk|tov,,1,,,17.8,live,77.5,21.952,1
+2026-12-05,157589,Nemanja Popovic,MEM,BAY,F,4800,16.63,6.17,12.25,24.53,6.3,blend,all,,1,,,19.6,live,74.0,16.267,
+2026-12-05,157589,Robbie Avila,TCU,ND,F,4800,10.3,4.74,6.75,16.5,2.1,blend,all,Q,1,,,15.3,live,76.5,10.53,
+2026-12-05,157589,Trevan Leonhardt,NEB,CRE,G,4700,12.17,5.57,8.25,19.5,2.1,blend,all,,1,,,13.1,live,77.5,14.225,
+2026-12-05,157589,Khani Rooths,OU,ASU,F,4700,11.24,4.83,7.75,17.75,2.5,blend,all,,0,Louisville,15.913,14.2,live,71.5,14.016,
+2026-12-05,157589,Alvaro Folgueiras,UL,MICH,F,4700,16.42,6.66,11.75,25.28,6.3,blend,all,,1,Iowa,20.724,17.9,live,83.75,16.539,
+2026-12-05,157589,Gavin Sykes,TCU,ND,G,4600,15.7,6.49,11.0,24.25,3.8,blend,all,,0,,,20.1,live,76.5,16.37,
+2026-12-05,157589,Derek Dixon,ARIZ,STJN,G,4600,15.88,6.28,11.25,24.25,3.9,blend,all,,1,,,18.5,live,82.5,16.358,
+2026-12-05,157589,Caden Powell,BAY,MEM,F,4600,15.3,5.95,11.0,23.25,5.3,blend,all,,0,Baylor,24.379,14.8,live,84.0,19.138,
+2026-12-05,157589,Elijah Williams,BAY,MEM,F,4500,15.81,6.3,11.25,24.25,6.1,props,fg3|stl|blk|tov,,1,,,18.2,live,84.0,17.273,1
+2026-12-05,157589,Jasen Green,CRE,NEB,F,4500,13.8,5.59,9.94,21.0,4.2,blend,all,,0,Creighton,28.379,14.5,live,79.5,22.352,
+2026-12-05,157589,Joshua Clark,MARQ,WISC,F,4500,13.43,5.51,9.5,20.75,3.9,blend,all,,0,,,15.3,live,74.75,14.447,
+2026-12-05,157589,Kanye Clary,OKST,STMRY,G,4400,4.55,3.26,2.0,8.75,0.6,blend,all,Q,0,Oklahoma St.,28.188,9.9,live,83.0,15.002,
+2026-12-05,157589,Hudson Greer,CRE,NEB,G,4400,12.9,5.81,8.75,20.5,2.5,blend,all,,0,Creighton,13.709,17.6,live,79.5,12.046,
+2026-12-05,157589,Sam Orme,NEB,CRE,F,4400,14.0,5.69,9.75,21.5,4.5,blend,all,,0,,,11.1,live,77.5,13.093,
+2026-12-05,157589,Fredrick King,CRE,NEB,F,4400,9.9,4.71,6.75,16.25,2.1,blend,all,,0,,,12.8,live,79.5,13.826,
+2026-12-05,157589,Nolan Minessale,MARQ,WISC,G,4400,10.9,5.32,7.25,18.0,1.8,blend,all,,0,,,13.5,live,74.75,13.694,
+2026-12-05,157589,Quinn Costello,MICH,UL,F,4300,13.36,5.55,9.25,20.53,4.1,blend,all,,0,,,15.1,live,79.75,14.491,
+2026-12-05,157589,Latrell Allmond,OKST,STMRY,F,4300,10.9,5.16,7.25,17.75,2.5,blend,all,,0,,,12.8,live,83.0,13.94,
+2026-12-05,157589,Katrelle Harmon,CRE,NEB,G,4300,14.1,5.96,10.0,22.25,3.2,blend,all,,0,,,15.8,live,79.5,14.713,
+2026-12-05,157589,Will Garlock,WISC,MARQ,F,4300,10.25,4.7,7.0,16.25,2.2,blend,all,,0,Wisconsin,6.747,14.5,live,68.75,7.778,
+2026-12-05,157589,Evan Chatman,BAY,MEM,F,4200,12.07,5.32,8.25,19.0,3.3,blend,all,,0,,,13.6,live,84.0,14.148,
+2026-12-05,157589,Taj DeGourville,NEB,CRE,G,4200,8.98,4.69,5.5,15.25,1.4,blend,all,,0,,,11.3,live,77.5,12.862,
+2026-12-05,157589,Emmanuel Innocenti,ASU,OU,G/F,4200,14.24,6.01,10.0,22.0,3.4,blend,all,,1,,,11.3,live,73.0,12.526,
+2026-12-05,157589,Kai Rogers,OU,ASU,F,4200,10.75,4.94,7.25,17.25,2.5,blend,all,,1,Oklahoma,7.97,9.0,live,71.5,8.827,
+2026-12-05,157589,Andrija Grbovic,OKST,STMRY,F,4100,9.13,4.92,5.5,15.5,1.9,blend,all,,0,Arizona St.,19.852,13.4,live,83.0,13.536,
+2026-12-05,157589,JRob Croy,ASU,OU,G,4100,9.26,4.78,5.75,15.75,1.4,blend,all,,0,,,11.5,live,73.0,12.442,
+2026-12-05,157589,Jonathan Griman,ASU,OU,F,4100,9.21,4.46,6.0,15.25,1.9,blend,all,,0,,,12.0,live,73.0,12.607,
+2026-12-05,157589,Victory Onuetu,WISC,MARQ,F,4100,5.69,3.38,3.25,10.25,0.9,blend,all,,0,,,14.3,live,68.75,13.012,
+2026-12-05,157589,Julius Thedford,MEM,BAY,G,4000,12.63,5.32,8.75,19.53,2.7,blend,all,,0,Memphis,20.385,15.0,live,74.0,16.579,
+2026-12-05,157589,Logan Imes,ND,TCU,G,4000,12.11,5.46,8.25,19.5,2.5,blend,all,,0,Notre Dame,21.136,11.4,live,76.5,13.264,
+2026-12-05,157589,Babacar Sane,STJN,ARIZ,F,4000,11.19,4.89,7.75,17.28,2.9,blend,all,,0,,,10.3,live,85.0,12.745,
+2026-12-05,157589,Jackson McAndrew,CRE,NEB,F,4000,13.86,6.11,9.25,22.0,5.1,props,stl|blk|tov,,1,Creighton,20.55,12.4,live,79.5,15.442,1
+2026-12-05,157589,Hayden Jones,WISC,MARQ,G,3900,10.98,5.26,7.25,18.0,2.1,bench,all,,0,Wisconsin,7.237,9.0,live,68.75,1.514,
+2026-12-05,157589,Lefteris Liotopoulos,STJN,ARIZ,G,3900,10.39,5.07,6.5,17.25,1.9,bench,all,,0,St. John's,7.747,13.4,live,85.0,5.096,
+2026-12-05,157589,Corneilous Williams,MEM,BAY,F,3900,7.95,4.01,5.0,13.0,1.5,bench,all,,0,,,11.7,live,74.0,3.334,
+2026-12-05,157589,Oscar Goodman,MICH,UL,F,3900,8.67,4.23,5.5,14.5,1.8,bench,all,,0,Michigan,5.312,12.0,live,79.75,1.383,
+2026-12-05,157589,Ricky Liburd,MICH,UL,G,3900,10.97,5.2,7.25,17.75,2.1,bench,all,,0,,,8.1,live,79.75,3.131,
+2026-12-05,157589,Marcus Vaughns,ASU,OU,F,3900,0.23,0.68,0.0,1.25,0.3,bench,all,Q,0,,,,live,73.0,0.735,
+2026-12-05,157589,Joseph Hartman,MICH,UL,G,3800,9.51,4.83,6.0,16.0,1.6,bench,all,,0,,,10.8,live,79.75,3.364,
+2026-12-05,157589,Oswin Erhunmwunse,CRE,NEB,F,3800,8.09,4.08,5.0,13.5,1.6,blend,all,,1,,,11.2,live,79.5,12.374,
+2026-12-05,157589,William Whorton,MEM,BAY,F,3800,7.28,3.9,4.5,12.5,1.3,bench,all,,0,Memphis,9.032,10.5,live,74.0,1.9,
+2026-12-05,157589,Kenny Noland,MICH,UL,G,3800,9.15,4.69,5.75,15.5,1.5,bench,all,,0,,,9.8,live,79.75,3.277,
+2026-12-05,157589,Colin Porter,MARQ,WISC,G,3800,6.99,4.05,4.0,12.5,1.0,bench,all,,0,,,12.2,live,74.75,3.39,
+2026-12-05,157589,Benjamin Ahmed,OKST,STMRY,F,3700,10.6,4.74,7.25,16.75,2.9,bench,all,,0,Oklahoma St.,12.591,9.5,live,83.0,4.727,
+2026-12-05,157589,Ryan Hunt,TCU,ND,F,3700,3.89,2.86,2.0,7.75,0.6,bench,all,,0,,,10.0,live,76.5,3.238,
+2026-12-05,157589,Maxim Logue,MEM,BAY,F,3700,1.44,1.61,0.0,3.5,0.4,bench,all,,0,,,7.5,live,74.0,2.986,
+2026-12-05,157589,Brandin Cummings,MEM,BAY,G,3700,7.75,4.25,4.5,13.75,1.2,bench,all,,0,,,7.5,live,74.0,2.986,
+2026-12-05,157589,Trent Lincoln,TCU,ND,G,3700,2.9,2.55,1.0,6.25,0.4,bench,all,,0,,,8.0,live,76.5,3.069,
+2026-12-05,157589,Michael Phillips II,MARQ,WISC,F,3600,7.58,4.03,4.75,13.0,1.5,bench,all,,0,Marquette,7.971,9.8,live,74.75,1.828,
+2026-12-05,157589,Maksim Brnovic,ARIZ,STJN,F,3600,12.21,5.24,8.5,19.25,4.4,bench,all,,0,,,7.5,live,82.5,7.852,
+2026-12-05,157589,Jonathan Sanderson,ND,TCU,G,3600,7.12,4.08,4.25,12.75,1.0,bench,all,,0,,,11.6,live,76.5,3.373,
+2026-12-05,157589,Quincy Wadley,OU,ASU,G,3600,6.31,3.91,3.5,11.5,0.9,bench,all,,0,,,8.6,live,71.5,3.033,
+2026-12-05,157589,Obinna Ekezie Jr.,UL,MICH,F,3600,6.08,3.51,3.5,10.75,1.0,bench,all,,0,,,11.3,live,83.75,3.478,
+2026-12-05,157589,Salih Altuntas,STMRY,OKST,F,3500,6.5,3.61,3.75,11.28,1.2,blend,all,,0,,,7.4,live,75.5,10.352,
+2026-12-05,157589,Filip Malesevic,ASU,OU,F,3500,2.75,2.38,1.25,6.0,0.5,bench,all,,0,,,9.8,live,73.0,3.158,
+2026-12-05,157589,Bryce Ford,ASU,OU,G,3500,5.49,3.71,3.0,10.5,0.8,bench,all,,0,Arizona St.,22.407,9.4,live,73.0,3.299,
+2026-12-05,157589,Dayton Forsythe,OU,ASU,G,3500,2.96,2.47,1.25,6.25,0.4,bench,all,,0,Oklahoma,17.264,10.4,live,71.5,3.149,
+2026-12-05,157589,Kyle Cuffe Jr.,STJN,ARIZ,G,3500,3.56,2.96,1.25,7.5,0.5,bench,all,,0,,,2.9,live,85.0,7.867,
+2026-12-05,157589,Evan Otten,ARIZ,STJN,F,3500,5.99,3.45,3.5,10.75,1.0,bench,all,,0,,,5.6,live,82.5,7.433,
+2026-12-05,157589,Isaac Ellis,UL,MICH,G,3500,1.82,1.96,0.0,4.53,0.3,bench,all,Q,0,,,9.0,live,83.75,2.293,
+2026-12-05,157589,Juslin Bodo Bodo,BAY,MEM,F,3400,8.06,4.02,5.0,13.5,1.8,props,ast|fg3|stl|blk|tov,,1,,,7.6,live,84.0,8.332,1
+2026-12-05,157589,Damarius Owens,MARQ,WISC,F,3400,9.26,4.63,5.75,15.25,2.4,blend,all,,1,Marquette,15.73,11.1,live,74.75,10.958,
+2026-12-05,157589,Jazz Gardner,STMRY,OKST,F,3400,6.07,3.54,3.5,10.75,1.1,blend,all,,0,,,10.9,live,75.5,11.38,
+2026-12-05,157589,Connor Essegian,NEB,CRE,G,3400,2.34,2.47,0.0,6.0,0.4,bench,all,,0,Nebraska,14.043,8.0,live,77.5,3.155,
+2026-12-05,157589,Cello Jackson Jr.,MEM,BAY,G,3400,3.89,2.88,1.5,7.75,0.5,bench,all,,0,,,3.4,live,74.0,2.646,
+2026-12-05,157589,Cameron Holmes,ARIZ,STJN,G,3400,12.64,5.7,8.5,20.0,3.6,bench,all,,0,,,8.5,live,82.5,8.072,
+2026-12-05,157589,Theo Edema,STJN,ARIZ,F,3400,4.51,3.03,2.25,8.75,0.7,bench,all,,0,,,4.0,live,85.0,8.146,
+2026-12-05,157589,Jerry Deng,MEM,BAY,F,3300,4.75,3.06,2.5,8.78,0.8,bench,all,,0,,,4.7,live,74.0,2.753,
+2026-12-05,157589,Alex Egbuonu,MARQ,WISC,F,3300,6.16,3.59,3.5,11.0,1.1,bench,all,,0,,,9.3,live,74.75,3.148,
+2026-12-05,157589,LJ Wells,UL,MICH,F,3300,7.39,3.89,4.5,12.5,1.5,bench,all,,0,,,4.6,live,83.75,2.887,
+2026-12-05,157589,Kevin Gad,STMRY,OKST,F,3300,3.42,2.62,1.25,7.0,0.6,bench,all,,0,Saint Mary's,10.086,5.9,live,75.5,1.564,
+2026-12-05,157589,Avery Brown,STJN,ARIZ,G,3300,4.97,3.9,2.0,10.25,0.7,bench,all,,0,Columbia,14.867,5.8,live,85.0,6.891,
+2026-12-05,157589,Trey Autry,WISC,MARQ,G,3300,0.08,0.4,0.0,0.0,0.2,bench,all,,0,,,3.8,live,68.75,2.929,
+2026-12-05,157589,Luka Bogavac,OKST,STMRY,G,3300,9.25,4.9,5.5,15.75,1.8,bench,all,,0,,,11.6,live,83.0,4.927,
+2026-12-05,157589,Bryce Dortch,ND,TCU,F,3300,3.85,2.78,2.0,7.5,0.6,bench,all,,0,,,5.7,live,76.5,2.875,
+2026-12-05,157589,Caedin Hamilton,MARQ,WISC,F,3200,4.32,3.03,2.0,8.5,0.7,bench,all,,0,Marquette,12.931,7.3,live,74.75,3.02,
+2026-12-05,157589,Lazar Stojkovic,STJN,ARIZ,F,3200,2.98,2.38,1.25,6.25,0.5,bench,all,,0,,,4.3,live,85.0,8.222,
+2026-12-05,157589,Ugnius Jarusevicius,ARIZ,STJN,F,3200,4.13,2.88,2.0,8.0,0.7,bench,all,,0,,,5.1,live,82.5,7.323,
+2026-12-05,157589,Jalen Reed,MICH,UL,F,3200,2.34,2.18,0.75,5.25,0.4,bench,all,,0,,,8.2,live,79.75,3.14,
+2026-12-05,157589,Thomas Ndong,STMRY,OKST,F,3200,3.81,2.7,2.0,7.5,0.6,blend,all,,0,,,8.9,live,75.5,10.407,
+2026-12-05,157589,Bryce James,ARIZ,STJN,G,3200,7.77,4.32,4.75,13.5,1.3,bench,all,,0,,,6.7,live,82.5,7.675,
+2026-12-05,157589,Zach Kinziger,WISC,MARQ,G,3200,4.61,3.12,2.25,8.75,0.6,bench,all,,0,Wisconsin,4.906,7.4,live,68.75,1.253,
+2026-12-05,157589,Parker Robinson,OKST,STMRY,G,3200,5.4,3.67,2.75,10.0,0.8,bench,all,,0,,,9.3,live,83.0,4.642,
+2026-12-05,157589,Milos Sojic,TCU,ND,F,3200,2.47,2.17,1.0,5.5,0.4,bench,all,,0,,,6.8,live,76.5,2.968,
+2026-12-05,157589,Marcus Moller,MICH,UL,F,3100,1.28,1.55,0.0,3.5,0.3,bench,all,,0,,,3.6,live,79.75,2.744,
+2026-12-05,157589,Mayo Soyoye,BAY,MEM,F,3100,2.01,1.95,0.0,4.75,0.4,bench,all,,0,,,5.5,live,84.0,2.97,
+2026-12-05,157589,Isaac Traudt,CRE,NEB,F,3100,2.33,2.51,0.0,5.75,0.4,bench,all,,0,Creighton,18.853,1.9,live,79.5,3.403,
+2026-12-05,157589,Ajak Nyuon,ASU,OU,F,3100,1.46,1.67,0.0,4.0,0.3,bench,all,,0,,,5.2,live,73.0,2.78,
+2026-12-05,157589,Gage Mayfield,OU,ASU,F,3100,3.15,2.52,1.25,6.5,0.5,bench,all,,0,,,4.4,live,71.5,2.691,
+2026-12-05,157589,Reed Bailey,STJN,ARIZ,F,3100,2.31,2.2,0.75,5.5,0.4,bench,all,,0,,,5.6,live,85.0,8.552,
+2026-12-05,157589,Addison Arnold,ARIZ,STJN,G,3100,2.67,2.43,1.0,6.0,0.4,bench,all,,0,Arizona,2.185,2.6,live,82.5,1.143,
+2026-12-05,157589,Ethan Johnston,MARQ,WISC,G,3100,3.22,2.76,1.25,7.0,0.5,bench,all,,0,,,7.3,live,74.75,2.981,
+2026-12-05,157589,Luke Fennell,STMRY,OKST,G,3100,3.63,2.88,1.5,7.5,0.5,blend,all,,0,,,5.4,live,75.5,9.079,
+2026-12-05,157589,Josh Holloway,MEM,BAY,G,3100,5.12,3.51,2.5,9.75,0.7,bench,all,,0,,,7.1,live,74.0,2.952,
+2026-12-05,157589,Parsa Fallah,OKST,STMRY,F,3000,1.81,1.86,0.0,4.25,0.4,bench,all,Q,0,Oklahoma St.,26.346,,live,83.0,5.857,
+2026-12-05,157589,Mekhi Ragland,OKST,STMRY,F,3000,1.76,1.85,0.0,4.25,0.4,bench,all,,0,Oklahoma St.,5.693,0.0,live,83.0,2.422,
+2026-12-05,157589,Sam Fleming,TCU,ND,F,3000,1.06,1.41,0.0,3.25,0.3,bench,all,,0,,,,live,76.5,1.05,
+2026-12-05,157589,Mabil Mawut,ARIZ,STJN,F,3000,1.88,1.88,0.0,4.5,0.4,bench,all,,0,,,3.3,live,82.5,6.927,
+2026-12-05,157589,Jalen Lewis,STMRY,OKST,F,3000,0.34,0.81,0.0,1.5,0.2,bench,all,,0,,,,live,75.5,1.05,
+2026-12-05,157589,Luke Devine,ND,TCU,F,3000,0.0,0.0,0.0,0.0,0.2,bench,all,,0,,,2.4,live,76.5,2.597,
+2026-12-05,157589,Harrison Hochberg,MICH,UL,F,3000,0.28,0.72,0.0,1.25,0.2,bench,all,,0,,,4.3,live,79.75,2.804,
+2026-12-05,157589,Tegra Makabu,BAY,MEM,F,3000,1.07,1.44,0.0,3.25,0.3,bench,all,,0,,,0.0,live,84.0,1.05,
+2026-12-05,157589,Finley Keeffe,OU,ASU,F,3000,0.39,0.88,0.0,2.0,0.2,bench,all,,0,,,0.0,live,71.5,1.05,
+2026-12-05,157589,Endurance Aiyamenkhue,ARIZ,STJN,F,3000,3.4,2.53,1.5,7.0,0.6,bench,all,,0,,,0.0,live,82.5,2.64,
+2026-12-05,157589,Isaac Riddle,WISC,MARQ,F,3000,0.0,0.0,0.0,0.0,0.2,bench,all,,0,,,0.6,live,68.75,2.641,
+2026-12-05,157589,Braeden Brenn,MARQ,WISC,F,3000,0.0,0.0,0.0,0.0,0.2,bench,all,,0,Marquette,0.767,1.6,live,74.75,0.35,
+2026-12-05,157589,Maikcol Perez,BAY,MEM,F,3000,1.51,1.72,0.0,4.0,0.3,bench,all,,0,,,4.3,live,84.0,2.864,
+2026-12-05,157589,Wesly Rosa,CRE,NEB,F,3000,0.0,0.0,0.0,0.0,0.2,bench,all,,0,,,1.1,live,79.5,2.525,
+2026-12-05,157589,Henry Burt,NEB,CRE,F,3000,0.0,0.0,0.0,0.0,0.2,bench,all,,0,,,0.7,live,77.5,2.466,
+2026-12-05,157589,Will Cooper,NEB,CRE,F,3000,0.0,0.0,0.0,0.0,0.2,bench,all,,0,,,1.3,live,77.5,2.517,
+2026-12-05,157589,Ian Miletic,MARQ,WISC,F,3000,1.02,1.36,0.0,3.25,0.3,bench,all,,0,,,4.9,live,74.75,2.781,
+2026-12-05,157589,Yaak Yaak,OU,ASU,F,3000,0.0,0.0,0.0,0.0,0.2,bench,all,,0,,,1.6,live,71.5,2.463,
+2026-12-05,157589,Trent MacLean,STMRY,OKST,F,3000,0.98,1.39,0.0,3.0,0.3,blend,all,,0,,,3.5,live,75.5,8.289,
+2026-12-05,157589,Flynn Pavely,STMRY,OKST,F,3000,0.38,0.84,0.0,2.0,0.2,blend,all,,0,,,2.1,live,75.5,7.818,
+2026-12-05,157589,Gan-Erdene Solongo,ND,TCU,F,3000,0.0,0.0,0.0,0.0,0.2,bench,all,,0,,,1.7,live,76.5,2.538,
+2026-12-05,157589,Boyuan Zhang,UL,MICH,F,3000,0.0,0.0,0.0,0.0,0.2,bench,all,,0,,,1.9,live,83.75,2.649,
+2026-12-05,157589,Leo Curtis,NEB,CRE,F,3000,0.3,0.75,0.0,1.25,0.2,bench,all,,0,Nebraska,3.947,5.4,live,77.5,1.019,
+2026-12-05,157589,Kadyn Betts,NEB,CRE,F,3000,0.0,0.0,0.0,0.0,0.2,bench,all,,0,,,2.4,live,77.5,2.61,
+2026-12-05,157589,Nate Garcia,ASU,OU,F,3000,0.0,0.04,0.0,0.0,0.2,bench,all,,0,Cal Baptist,6.112,4.0,live,73.0,2.097,
+2026-12-05,157589,Trevon Carter-Givens,CRE,NEB,F,3000,2.7,2.37,1.0,6.0,0.5,bench,all,,0,,,7.8,live,79.5,3.101,
+2026-12-05,157589,Yoro Diallo,ND,TCU,F,3000,1.59,1.8,0.0,4.03,0.3,bench,all,,0,,,2.7,live,76.5,2.622,
+2026-12-05,157589,Fred Smith Jr.,MEM,BAY,F,3000,0.35,0.78,0.0,1.5,0.2,bench,all,,0,,,,live,74.0,1.05,
+2026-12-05,157589,Howard Eisley Jr.,MICH,UL,G,3000,0.12,0.52,0.0,0.0,0.2,bench,all,,0,Michigan,1.267,,live,79.75,0.35,
+2026-12-05,157589,Jackson Cook,ARIZ,STJN,G,3000,0.27,0.75,0.0,1.25,0.2,bench,all,,0,Arizona,1.34,0.0,live,82.5,0.88,
+2026-12-05,157589,Jake Burow,ND,TCU,G,3000,0.0,0.0,0.0,0.0,0.2,bench,all,,0,,,0.6,live,76.5,2.445,
+2026-12-05,157589,Shane Thomas,CRE,NEB,G,3000,0.28,0.8,0.0,1.25,0.2,bench,all,,0,Creighton,3.65,0.0,live,79.5,0.815,
+2026-12-05,157589,Jack Wegman,TCU,ND,G,3000,0.0,0.0,0.0,0.0,0.2,bench,all,,0,,,0.6,live,76.5,2.445,
+2026-12-05,157589,Drew McElroy,TCU,ND,G,3000,0.43,0.95,0.0,2.0,0.2,bench,all,,0,TCU,1.067,0.0,live,76.5,0.467,
+2026-12-05,157589,Joaquin Rigdon,ARIZ,STJN,G,3000,0.8,1.35,0.0,2.5,0.3,bench,all,,0,,,0.0,live,82.5,2.64,
+2026-12-05,157589,Parker Pounds,MEM,BAY,G,3000,0.72,1.27,0.0,2.0,0.3,bench,all,,0,,,1.8,live,74.0,2.513,
+2026-12-05,157589,Brady Stevens,ND,TCU,G,3000,0.0,0.0,0.0,0.0,0.2,bench,all,,0,Notre Dame,2.62,1.0,live,76.5,0.449,
+2026-12-05,157589,Nash Walker,MARQ,WISC,G,3000,0.0,0.0,0.0,0.0,0.2,bench,all,,0,,,1.0,live,74.75,2.456,
+2026-12-05,157589,Colton Crowdis,MARQ,WISC,G,3000,0.0,0.0,0.0,0.0,0.2,bench,all,,0,,,1.6,live,74.75,2.506,
+2026-12-05,157589,James Goodis,BAY,MEM,G,3000,1.02,1.47,0.0,3.5,0.3,bench,all,,0,Baylor,2.7,0.0,live,84.0,1.05,
+2026-12-05,157589,Ben Moser,OU,ASU,G,3000,0.0,0.0,0.0,0.0,0.2,bench,all,,0,,,0.4,live,71.5,2.365,
+2026-12-05,157589,Ricards Aizpurs,TCU,ND,G,3000,3.28,2.71,1.25,7.0,0.5,bench,all,,0,,,8.8,live,76.5,3.136,
+2026-12-05,157589,Gavin Murphy,TCU,ND,G,3000,0.79,1.3,0.0,2.5,0.3,bench,all,,0,,,2.8,live,76.5,2.631,
+2026-12-05,157589,Will Hanke,UL,MICH,G,3000,0.0,0.0,0.0,0.0,0.2,bench,all,,0,Louisville,1.02,1.6,live,83.75,0.35,
+2026-12-05,157589,Cooper Lewis,STMRY,OKST,G,3000,1.13,1.55,0.0,3.5,0.3,blend,all,,0,,,3.8,live,75.5,8.39,
+2026-12-05,157589,Sam Curvy,STMRY,OKST,G,3000,0.32,0.84,0.0,1.5,0.2,bench,all,,0,,,0.0,live,75.5,1.05,
+2026-12-05,157589,Jokubas Rudaitis,ASU,OU,G,3000,0.0,0.0,0.0,0.0,0.2,bench,all,,0,,,1.6,live,73.0,2.483,
+2026-12-05,157589,Fotis Konstantinidis,STJN,ARIZ,G,3000,0.0,0.0,0.0,0.0,0.2,bench,all,,0,St. John's,1.2,0.3,live,85.0,1.0,
+2026-12-05,157589,Malachi Brown,MICH,UL,G,3000,0.0,0.0,0.0,0.0,0.2,bench,all,,0,,,2.4,live,79.75,2.64,
+2026-12-05,157589,Drew Perry,BAY,MEM,G,3000,0.45,0.97,0.0,2.0,0.2,bench,all,,0,Baylor,2.911,-0.1,live,84.0,0.461,
+2026-12-05,157589,Brody Robinson,CRE,NEB,G,3000,2.77,2.52,1.0,6.25,0.4,bench,all,,0,,,5.8,live,79.5,2.929,
+2026-12-05,157589,Nick Shrewsberry,ND,TCU,G,3000,0.0,0.0,0.0,0.0,0.2,bench,all,,0,,,1.3,live,76.5,2.504,
+2026-12-05,157589,Kayden Edwards,CRE,NEB,G,3000,1.44,1.8,0.0,3.5,0.3,bench,all,,0,,,2.6,live,79.5,2.654,
+2026-12-05,157589,Casper Pohto,STJN,ARIZ,G,3000,0.0,0.0,0.0,0.0,0.2,bench,all,,0,St. John's,4.55,1.3,live,85.0,1.229,
+2026-12-05,157589,Vijay Wallace,ASU,OU,G,3000,0.0,0.0,0.0,0.0,0.2,bench,all,,0,,,0.4,live,73.0,2.384,
+2026-12-05,157589,Jalen Montonati,OKST,STMRY,G,3000,2.14,2.19,0.0,5.0,0.4,bench,all,,0,,,5.3,live,83.0,4.146,
+2026-12-05,157589,Devin Brown,ND,TCU,G,3000,0.0,0.0,0.0,0.0,0.2,bench,all,,0,,,3.3,live,76.5,2.673,
+2026-12-05,157589,Rory Hawke,STMRY,OKST,G,3000,0.96,1.43,0.0,3.25,0.3,bench,all,,0,Saint Mary's,10.7,6.8,live,75.5,1.609,
+2026-12-05,157589,Ryan Crotty,OKST,STMRY,G,3000,1.19,1.6,0.0,3.5,0.3,bench,all,,0,Oklahoma St.,10.014,5.1,live,83.0,2.697,
+2026-12-05,157589,Andre Iguodala II,BAY,MEM,G/F,3000,0.0,0.0,0.0,0.0,0.2,bench,all,,0,,,0.4,live,84.0,2.519,
+2026-12-05,157589,Colin Rice,NEB,CRE,G/F,3000,0.0,0.0,0.0,0.0,0.2,bench,all,,0,,,2.1,live,77.5,2.585,
