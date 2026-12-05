@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-05T16:29:08+00:00",
+"generated_at": "2026-12-05T16:59:29+00:00",
 "goalies": {
 "2026-12-05": {
 "BOS": {
@@ -76,7 +76,7 @@
 },
 "TOR": {
 "goalie": "Anthony Stolarz",
-"status": null
+"status": "Confirmed"
 },
 "UTA": {
 "goalie": "Karel Vejmelka",
@@ -16864,7 +16864,7 @@
 "line": "F2",
 "pk": "PK1",
 "pos": "lw",
-"pp": null
+"pp": "PP2"
 },
 "J.J. Moser": {
 "gtd": false,
@@ -17070,40 +17070,6 @@
 "pos": "rd",
 "pp": null
 },
-"Nick Abruzzese": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 2,
-"blocks": 1,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 2,
-"powerplayAssists": 1,
-"powerplayGoals": 0,
-"powerplayPoints": 1,
-"shots": 5,
-"toiMinutes": 71,
-"toiSeconds": 24
-},
-"last5": {
-"assists": 2,
-"blocks": 1,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 2,
-"powerplayAssists": 1,
-"powerplayGoals": 0,
-"powerplayPoints": 1,
-"shots": 5,
-"toiMinutes": 62,
-"toiSeconds": 21
-},
-"line": "F3",
-"pk": null,
-"pos": "lw",
-"pp": "PP2"
-},
 "Ryan McDonagh": {
 "gtd": false,
 "injury": null,
@@ -17139,7 +17105,7 @@
 "pp": null
 },
 "Sam O'Reilly": {
-"gtd": false,
+"gtd": true,
 "injury": null,
 "last10": {
 "assists": 1,
