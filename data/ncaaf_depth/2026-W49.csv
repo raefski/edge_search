@@ -1448,3 +1448,643 @@ captured_at,team_id,team,slug,conference,updated,version,section,slot,pos,depth,
 2026-12-05T03:08:21+00:00,92292,Utah,utah,BIG12,12/04/2026 6:58PM ET,730384ebad70,special,6,KR,1,5,Daniel Bray,danielbray,"Bray, Daniel",SO,0,0,174811
 2026-12-05T03:08:21+00:00,92292,Utah,utah,BIG12,12/04/2026 6:58PM ET,730384ebad70,special,6,KR,2,12,Larry Simmons,larrysimmons,"Simmons, Larry",RS SR/TR,0,0,80192
 2026-12-05T03:08:21+00:00,92292,Utah,utah,BIG12,12/04/2026 6:58PM ET,730384ebad70,reserve,0,RES,1,55,Kelvin Obot,kelvinobot,"Obot, Kelvin",FR,0,1,180419
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,offense,0,WR-X,1,6,Chance Morrow,chancemorrow,"Morrow, Chance",RS SR/TR,0,0,165414
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,offense,0,WR-X,2,8,Jasaiah Gathings,jasaiahgathings,"Gathings, Jasaiah",GR/TR,0,0,79295
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,offense,1,WR-Z,1,11,Dwayne Early Jr.,dwayneearly,"Early Jr., Dwayne",RS FR,0,0,176028
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,offense,1,WR-Z,2,2,Jaylen Andrews,jaylenandrews,"Andrews, Jaylen",JR/TR,1,0,182174
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,offense,2,WR-SL,1,3,Patrick Clacks III,patrickclacks,"Clacks III, Patrick",RS SO,0,0,173090
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,offense,2,WR-SL,2,1,Phillip Folmar,phillipfolmar,"Folmar, Phillip",RS FR,0,0,178479
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,offense,2,WR-SL,3,88,Aaron Clark,aaronclark,"Clark, Aaron",FR,0,1,182210
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,offense,3,LT,1,59,Gabriel Arena,gabrielarena,"Arena, Gabriel",RS JR/TR,0,0,173087
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,offense,3,LT,2,71,Caleb Watts,calebwatts,"Watts, Caleb",RS FR,0,0,178488
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,offense,4,LG,1,76,Nathan Natoli,nathannatoli,"Natoli, Nathan",RS SR/TR,1,0,182194
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,offense,4,LG,2,60,Val Kondratenko,valkondratenko,"Kondratenko, Val",RS SO,0,0,173098
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,offense,5,C,1,55,Thomas Barr,thomasbarr,"Barr, Thomas",RS FR,0,0,178476
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,offense,5,C,2,56,Marco Cate,marcocate,"Cate, Marco",FR,0,1,182176
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,offense,6,RG,1,78,Joe Crocker,joecrocker,"Crocker, Joe",RS JR/TR,1,0,164521
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,offense,6,RG,2,69,Jackson Bellamy,jacksonbellamy,"Bellamy, Jackson",RS SO,0,0,170362
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,offense,6,RG,3,62,Paul Clark,paulclark,"Clark, Paul",RS SO,0,0,173117
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,offense,7,RT,1,51,Tyrone Davis,tyronedavis,"Davis, Tyrone",RS SO,0,0,173094
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,offense,7,RT,2,77,Jackson Davenport,jacksondavenport,"Davenport, Jackson",RS FR,0,0,178478
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,offense,8,TE,1,5,Clint Walker,clintwalker,"Walker, Clint",RS SR/TR,1,0,182206
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,offense,8,TE,2,87,Trevor Wilson,trevorwilson,"Wilson, Trevor",GR/TR,1,0,182218
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,offense,8,TE,3,81,TJ Sabatucci,tjsabatucci,"Sabatucci, TJ",FR,0,1,182200
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,offense,8,TE,4,86,Michael Gelatko,michaelgelatko,"Gelatko, Michael",RS FR,0,0,178480
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,offense,9,QB,1,7,Jason Wright,jasonwright,"Wright, Jason",RS FR,0,0,176036
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,offense,9,QB,2,15,Mason Cumbie,masoncumbie,"Cumbie, Mason",RS JR,0,0,161507
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,offense,9,QB,3,12,Qur'an McNeill,quranmcneill,"McNeill, Qur'an",FR,0,1,182192
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,offense,10,RB,1,4,Messiah Burch,messiahburch,"Burch, Messiah",RS JR,0,0,165415
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,offense,10,RB,2,25,Terrance Shelton Jr.,terranceshelton,"Shelton Jr., Terrance",JR,0,0,173109
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,offense,10,RB,3,0,Nino Hill,ninohill,"Hill, Nino",RS FR,0,0,176031
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,offense,10,RB,4,24,James McNeil Jr.,jamesmcneil,"McNeil Jr., James",RS SO,0,0,173102
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,defense,0,LDE,1,17,Logan Goodwin,logangoodwin,"Goodwin, Logan",JR/TR,1,0,182186
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,defense,0,LDE,2,11,Will Clark,willclark,"Clark, Will",RS SO,0,0,173118
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,defense,1,LDT,1,99,Cornell Evans,cornellevans,"Evans, Cornell",GR,0,0,155349
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,defense,1,LDT,2,55,Mason Nickel,masonnickel,"Nickel, Mason",RS SO/TR,1,0,172025
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,defense,1,LDT,3,59,Royce Rogers,roycerogers,"Rogers, Royce",FR,0,1,182198
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,defense,2,RDT,1,97,Christopher Climes,christopherclimes,"Climes, Christopher",RS FR,0,0,178477
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,defense,2,RDT,2,88,Rex Stinchcomb,rexstinchcomb,"Stinchcomb, Rex",RS FR,0,0,178487
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,defense,3,RDE,1,15,Sedrick Vessah,sedrickvessah,"Vessah, Sedrick",JR/TR,1,0,182205
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,defense,3,RDE,2,16,Caleb Oliver,caleboliver,"Oliver, Caleb",JR/TR,1,0,182195
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,defense,3,RDE,3,34,Preston Lunsford,prestonlunsford,"Lunsford, Preston",FR,0,1,182189
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,defense,4,WLB,1,44,Zach Bergmann,zachbergmann,"Bergmann, Zach",GR/TR,1,0,182175
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,defense,4,WLB,2,33,Jordan Owens,jordanowens,"Owens, Jordan",RS JR/TR,0,0,164789
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,defense,4,WLB,3,13,Joey Cheshire,joeycheshire,"Cheshire, Joey",GR/TR,1,0,182177
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,defense,5,MLB,1,1,SaVeon Brown,saveonbrown,"Brown, SaVeon",RS SR/TR,0,0,80153
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,defense,5,MLB,2,2,Stevie Bracey,steviebracey,"Bracey, Stevie",GR/TR,1,0,153861
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,defense,5,MLB,3,21,Bradley Ilunga-Bisselele,bradleyilungabisselele,"Ilunga-Bisselele, Bradley",RS FR,0,0,178482
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,defense,6,LCB,1,0,Kobi Blackwell,kobiblackwell,"Blackwell, Kobi",RS SO,0,0,173089
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,defense,6,LCB,2,9,Keontez Bradley,keontezbradley,"Bradley, Keontez",RS JR/TR,0,0,159774
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,defense,7,SS,1,7,John Keough,johnkeough,"Keough, John",JR,0,0,173097
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,defense,8,FS,1,4,Ronnell Davis,ronnelldavis,"Davis, Ronnell",RS SO,0,0,173093
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,defense,9,RCB,1,5,Mikey Crawford,mikeycrawford,"Crawford, Mikey",RS SO,0,0,173092
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,defense,9,RCB,2,3,Oliver Bridges,oliverbridges,"Bridges, Oliver",RS SR/TR,0,0,79518
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,defense,10,NB,1,6,Miles Greer,milesgreer,"Greer, Miles",SR/TR,0,0,176030
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,defense,10,NB,2,23,Xavier Leonard,xavierleonard,"Leonard, Xavier",RS SO,0,0,170372
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,special,0,PT,1,90,Ethan Stumpf,ethanstumpf,"Stumpf, Ethan",RS SO/TR,0,0,173481
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,special,0,PT,2,93,Andrew VanSlyke,andrewvanslyke,"VanSlyke, Andrew",RS JR/TR,1,0,171682
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,special,1,PK,1,31,Oliver Hautanen,oliverhautanen,"Hautanen, Oliver",RS FR,0,0,178481
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,special,1,PK,2,96,Zach McGowan,zachmcgowan,"McGowan, Zach",RS SR/TR,1,0,182191
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,special,1,PK,3,39,Blake Sholder,blakesholder,"Sholder, Blake",FR,0,1,182201
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,special,2,KO,1,31,Oliver Hautanen,oliverhautanen,"Hautanen, Oliver",RS FR,0,0,178481
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,special,2,KO,2,96,Zach McGowan,zachmcgowan,"McGowan, Zach",RS SR/TR,1,0,182191
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,special,2,KO,3,39,Blake Sholder,blakesholder,"Sholder, Blake",FR,0,1,182201
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,special,3,LS,1,48,Joseph Stoever,josephstoever,"Stoever, Joseph",RS JR/TR,1,0,165640
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,special,3,LS,2,2,Stevie Bracey,steviebracey,"Bracey, Stevie",GR/TR,1,0,153861
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,special,4,H,1,90,Ethan Stumpf,ethanstumpf,"Stumpf, Ethan",RS SO/TR,0,0,173481
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,special,4,H,2,93,Andrew VanSlyke,andrewvanslyke,"VanSlyke, Andrew",RS JR/TR,1,0,171682
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,special,5,PR,1,6,Miles Greer,milesgreer,"Greer, Miles",SR/TR,0,0,176030
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,special,5,PR,2,1,Phillip Folmar,phillipfolmar,"Folmar, Phillip",RS FR,0,0,178479
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,special,5,PR,3,4,Ronnell Davis,ronnelldavis,"Davis, Ronnell",RS SO,0,0,173093
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,special,6,KR,1,1,Phillip Folmar,phillipfolmar,"Folmar, Phillip",RS FR,0,0,178479
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,special,6,KR,2,25,Terrance Shelton Jr.,terranceshelton,"Shelton Jr., Terrance",JR,0,0,173109
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,special,6,KR,3,24,James McNeil Jr.,jamesmcneil,"McNeil Jr., James",RS SO,0,0,173102
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,special,6,KR,4,5,Clint Walker,clintwalker,"Walker, Clint",RS SR/TR,1,0,182206
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,reserve,0,RES,1,16,Elijah Holmes,elijahholmes,"Holmes, Elijah",RS JR/TR,1,0,182212
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,reserve,0,RES,2,74,Nino Francavilla,ninofrancavilla,"Francavilla, Nino",RS SO/TR,1,0,169238
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,reserve,0,RES,3,8,Ramari Taylor,ramaritaylor,"Taylor, Ramari",RS SO,0,0,170373
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,reserve,0,RES,4,26,Chase Enlow,chaseenlow,"Enlow, Chase",FR,0,1,182180
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,reserve,0,RES,5,38,Dylan Cleary,dylancleary,"Cleary, Dylan",FR,0,1,182178
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,reserve,1,RES,1,52,Jack Garbolino,jackgarbolino,"Garbolino, Jack",FR,0,1,182185
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,reserve,1,RES,2,96,Charlton Goodell,charltongoodell,"Goodell, Charlton",RS SR/TR,0,0,170369
+2026-12-05T19:08:28+00:00,90199,Buffalo,buffalo,MAC,12/05/2026 11:16AM ET,bbd43072ee35,reserve,1,RES,3,75,Ahmaan Thomas,ahmaanthomas,"Thomas, Ahmaan",RS SO,0,0,173111
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,0,WR-X,1,6,Isiah Canion,isiahcanion,"Canion, Isiah",JR/TR,1,0,168725
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,0,WR-X,2,1,Talyn Taylor,talyntaylor,"Taylor, Talyn",RS FR,0,0,174107
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,0,WR-X,3,47,Will Taylor,willtaylor,"Taylor, Will",RS JR,0,0,166927
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,0,WR-X,4,84,Dallas Dickerson,dallasdickerson,"Dickerson, Dallas",FR,0,1,178972
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,1,WR-Z,1,16,London Humphreys,londonhumphreys,"Humphreys, London",SR/TR,0,0,167890
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,1,WR-Z,2,2,Thomas Blackshear,thomasblackshear,"Blackshear, Thomas",RS FR,0,0,176349
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,1,WR-Z,3,4,CJ Wiley,cjwiley,"Wiley, CJ",SO,0,0,174106
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,1,WR-Z,4,85,Ryan Mosley,ryanmosley,"Mosley, Ryan",FR,0,1,178987
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,2,WR-SL,1,0,Sacovie White-Helton,sacoviewhitehelton,"White-Helton, Sacovie",RS SO,0,0,167918
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,2,WR-SL,2,81,Craig Dandridge,craigdandridge,"Dandridge, Craig",FR,0,1,178969
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,2,WR-SL,3,11,Jeremy Bell,jeremybell,"Bell, Jeremy",RS SO,0,0,171043
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,2,WR-SL,4,13,Tyler J. Williams,tylerjwilliams,"Williams, Tyler J.",RS FR,0,0,175632
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,3,LT,1,71,Earnest Greene III,earnestgreene,"Greene III, Earnest",RS SR,0,0,153084
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,3,LT,2,64,Jahzare Jackson,jahzarejackson,"Jackson, Jahzare",JR,0,0,171049
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,3,LT,3,66,Tyreek Jemison,tyreekjemison,"Jemison, Tyreek",FR,0,1,178980
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,3,LT,4,65,Dennis Uzochukwu,dennisuzochukwu,"Uzochukwu, Dennis",RS FR,0,0,175645
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,4,LG,1,63,Dontrell Glover,dontrellglover,"Glover, Dontrell",SO,0,0,176350
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,4,LG,2,52,Michael Uini,michaeluini,"Uini, Michael",RS SO,0,0,167916
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,4,LG,3,76,Marcus Harrison,marcusharrison,"Harrison, Marcus",RS SO,0,0,170090
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,4,LG,4,69,Graham Houston,grahamhouston,"Houston, Graham",FR,0,1,178979
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,4,LG,5,78,Tate Nelms,tatenelms,"Nelms, Tate",RS SO,0,0,171050
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,5,C,1,50,Cortez Smith,cortezsmith,"Smith, Cortez",RS FR,0,0,175644
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,5,C,2,60,Henry Peagler,henrypeagler,"Peagler, Henry",RS JR,0,0,166923
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,5,C,3,54,Waltclaire Flynn Jr.,waltclaireflynn,"Flynn Jr., Waltclaire",RS SO/TR,0,0,169356
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,6,RG,1,55,Zykie Helton,zykiehelton,"Helton, Zykie",FR,0,1,178978
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,6,RG,2,70,Daniel Calhoun,danielcalhoun,"Calhoun, Daniel",RS SO,0,0,167896
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,6,RG,3,51,Malachi Toliver,malachitoliver,"Toliver, Malachi",RS SO,0,0,167913
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,6,RG,4,75,Mason Short,masonshort,"Short, Mason",RS FR,0,0,175643
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,7,RT,1,73,Juan Gaston,juangaston,"Gaston, Juan",SO,0,0,175633
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,7,RT,2,72,Ekene Ogboko,ekeneogboko,"Ogboko, Ekene",FR,0,1,178988
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,7,RT,3,79,TyQuez Richardson,tyquezrichardson,"Richardson, TyQuez",RS SO/TR,1,0,178964
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,8,TE,1,7,Lawson Luckie,lawsonluckie,"Luckie, Lawson",SR,0,0,160004
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,8,TE,2,10,Elyiss Williams,elyisswilliams,"Williams, Elyiss",SO,0,0,175631
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,8,TE,3,9,Ethan Barbour,ethanbarbour,"Barbour, Ethan",RS FR,0,0,175627
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,8,TE,4,23,Jaden Reddell,jadenreddell,"Reddell, Jaden",RS SO,0,0,167910
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,8,TE,5,80,Kaiden Prothro,kaidenprothro,"Prothro, Kaiden",FR,0,1,178990
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,9,QB,1,14,Gunner Stockton,gunnerstockton,"Stockton, Gunner",RS SR,0,0,153100
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,9,QB,2,12,Ryan Puglisi,ryanpuglisi,"Puglisi, Ryan",RS SO,0,0,167909
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,9,QB,3,15,Ryan Montgomery,ryanmontgomery,"Montgomery, Ryan",RS FR,0,0,175646
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,9,QB,4,19,Hezekiah Millender,hezekiahmillender,"Millender, Hezekiah",RS FR,0,0,175639
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,9,QB,5,18,Bryson Beaver,brysonbeaver,"Beaver, Bryson",FR,0,1,178963
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,10,RB,1,20,Dwight Phillips Jr.,dwightphillips,"Phillips Jr., Dwight",JR,0,0,171052
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,10,RB,2,24,Bo Walker,bowalker,"Walker, Bo",RS FR,0,0,175647
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,10,RB,3,5,Chauncey Bowens,chaunceybowens,"Bowens, Chauncey",RS SO,0,0,167895
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,10,RB,4,30,Nick Peal,nickpeal,"Peal, Nick",FR,0,1,182752
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,offense,10,RB,5,27,Jae Lamar,jaelamar,"Lamar, Jae",FR,0,1,178982
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,0,DE,1,0,Gabe Harris Jr.,gabeharris,"Harris Jr., Gabe",SR,0,0,159999
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,0,DE,2,99,Joseph Jonah-Ajonye,josephjonahajonye,"Jonah-Ajonye, Joseph",RS SO,0,0,167904
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,0,DE,3,41,Carter Luckie,carterluckie,"Luckie, Carter",FR,0,1,178986
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,0,DE,4,91,Justin Greene,justingreene,"Greene, Justin",RS SO,0,0,170092
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,0,DE,5,29,Isaiah Gibson,isaiahgibson,"Gibson, Isaiah",RS FR,0,0,175649
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,1,NT,1,44,Jordan Hall,jordanhall,"Hall, Jordan",RS JR,0,0,160016
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,1,NT,2,95,Nnamdi Ogboko,nnamdiogboko,"Ogboko, Nnamdi",RS SO,0,0,167908
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,1,NT,3,52,Valdin Sone,valdinsone,"Sone, Valdin",FR,0,1,178993
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,1,NT,4,56,Nasir Johnson,nasirjohnson,"Johnson, Nasir",RS SO,0,0,170091
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,1,NT,5,92,Preston Carey,prestoncarey,"Carey, Preston",FR,0,1,178968
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,2,DT,1,90,Elijah Griffin,elijahgriffin,"Griffin, Elijah",SO,0,0,175635
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,2,DT,2,96,JJ Hanne,jjhanne,"Hanne, JJ",SO,0,0,175636
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,2,DT,3,81,Josh Horton,joshhorton,"Horton, Josh",RS JR/TR,0,0,165974
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,2,DT,4,55,London Seymour,londonseymour,"Seymour, London",RS FR,0,0,176351
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,2,DT,5,38,Anthony Lonon Jr.,anthonylonon,"Lonon Jr., Anthony",FR,0,1,178985
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,3,JACK,1,3,Quintavius Johnson,quintaviusjohnson,"Johnson, Quintavius",JR,0,0,167903
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,3,JACK,2,15,Khamari Brooks,khamaribrooks,"Brooks, Khamari",FR,0,1,178966
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,3,JACK,3,33,PJ Dean,pjdean,"Dean, PJ",FR,0,1,178970
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,3,JACK,4,85,Chase Linton,chaselinton,"Linton, Chase",RS FR,0,0,175638
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,4,MAC,1,5,Raylen Wilson,raylenwilson,"Wilson, Raylen",SR,0,0,160013
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,4,MAC,2,19,Justin Williams,justinwilliams,"Williams, Justin",JR,0,0,167920
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,4,MAC,3,45,Terrence Penick Jr.,terrencepenick,"Penick Jr., Terrence",FR,0,1,178989
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,4,MAC,4,42,Nick Abrams II,nickabrams,"Abrams II, Nick",FR,0,1,178965
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,5,MONEY,1,9,Chris Cole,chriscole,"Cole, Chris",JR,0,0,167921
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,5,MONEY,2,10,Zayden Walker,zaydenwalker,"Walker, Zayden",SO,0,0,175630
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,5,MONEY,3,30,Terrell Foster,terrellfoster,"Foster, Terrell",RS SR,0,0,155567
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,5,MONEY,4,35,Elijah Littlejohn,elijahlittlejohn,"Littlejohn, Elijah",FR,0,1,178984
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,6,LCB,1,8,Demello Jones,demellojones,"Jones, Demello",RS SO,0,0,167905
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,6,LCB,2,26,Gentry Williams,gentrywilliams,"Williams, Gentry",RS SR/TR,1,0,153016
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,6,LCB,3,25,Jontae Gilbert,jontaegilbert,"Gilbert, Jontae",RS FR,0,0,175634
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,6,LCB,4,6,Justice Fitzpatrick,justicefitzpatrick,"Fitzpatrick, Justice",FR,0,1,178973
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,6,LCB,5,28,Jordan Smith,jordansmith,"Smith, Jordan",FR,0,1,178992
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,7,SS,1,4,KJ Bolden,kjbolden,"Bolden, KJ",JR,0,0,167894
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,7,SS,2,2,Zion Branch,zionbranch,"Branch, Zion",RS SR/TR,0,0,153227
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,7,SS,3,23,Tyriq Green,tyriqgreen,"Green, Tyriq",FR,0,1,178976
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,7,SS,4,36,Daniel Okonkwo,danielokonkwo,"Okonkwo, Daniel",RS FR,0,0,176353
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,8,FS,1,14,Rasean Dinkins,raseandinkins,"Dinkins, Rasean",SO,0,0,176352
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,8,FS,2,12,Ja'Marley Riddle,jamarleyriddle,"Riddle, Ja'Marley",JR/TR,1,0,173476
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,8,FS,3,22,Todd Robinson,toddrobinson,"Robinson, Todd",RS FR,0,0,175641
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,8,FS,4,32,Jaylan Morgan,jaylanmorgan,"Morgan, Jaylan",RS FR,0,0,175640
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,9,RCB,1,1,Ellis Robinson IV,ellisrobinson,"Robinson IV, Ellis",RS SO,0,0,167912
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,9,RCB,2,24,Braylon Conley,braylonconley,"Conley, Braylon",RS SO/TR,1,0,172694
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,9,RCB,3,18,Caden Harris,cadenharris,"Harris, Caden",FR,0,1,178977
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,9,RCB,4,16,Maurice Hayes,mauricehayes,"Hayes, Maurice",RS SO,0,0,171047
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,10,NB,1,7,Khalil Barnes,khalilbarnes,"Barnes, Khalil",SR/TR,1,0,160288
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,10,NB,2,27,Blake Stewart,blakestewart,"Stewart, Blake",FR,0,1,178994
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,defense,10,NB,3,20,Zech Fort,zechfort,"Fort, Zech",FR,0,1,178975
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,special,0,PT,1,90,Drew Miller,drewmiller,"Miller, Drew",RS SO,0,0,171054
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,special,0,PT,2,97,Wade Register,waderegister,"Register, Wade",FR,0,1,178991
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,special,1,PK,1,91,Peyton Woodring,peytonwoodring,"Woodring, Peyton",SR,0,0,166915
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,special,1,PK,2,99,Harran Zureikat,harranzureikat,"Zureikat, Harran",FR,0,1,178995
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,special,2,KO,1,91,Peyton Woodring,peytonwoodring,"Woodring, Peyton",SR,0,0,166915
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,special,2,KO,2,99,Harran Zureikat,harranzureikat,"Zureikat, Harran",FR,0,1,178995
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,special,3,LS,1,51,Will Snellings,willsnellings,"Snellings, Will",RS JR,0,0,162455
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,special,3,LS,2,50,Colton Dermer,coltondermer,"Dermer, Colton",FR,0,1,178971
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,special,4,H,1,14,Gunner Stockton,gunnerstockton,"Stockton, Gunner",RS SR,0,0,153100
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,special,4,H,2,12,Ryan Puglisi,ryanpuglisi,"Puglisi, Ryan",RS SO,0,0,167909
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,special,5,PR,1,0,Sacovie White-Helton,sacoviewhitehelton,"White-Helton, Sacovie",RS SO,0,0,167918
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,special,5,PR,2,23,Tyriq Green,tyriqgreen,"Green, Tyriq",FR,0,1,178976
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,special,5,PR,3,81,Craig Dandridge,craigdandridge,"Dandridge, Craig",FR,0,1,178969
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,special,6,KR,1,23,Tyriq Green,tyriqgreen,"Green, Tyriq",FR,0,1,178976
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,special,6,KR,2,0,Sacovie White-Helton,sacoviewhitehelton,"White-Helton, Sacovie",RS SO,0,0,167918
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,reserve,0,RES,1,22,Dante Dowdell,dantedowdell,"Dowdell, Dante",SR/TR,1,0,167736
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,reserve,0,RES,2,17,Amaris Williams,amariswilliams,"Williams, Amaris",JR/TR,1,0,168103
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,reserve,0,RES,3,11,Darren Ikinnagbon,darrenikinnagbon,"Ikinnagbon, Darren",SO,0,0,175628
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,reserve,0,RES,4,74,Drew Bobo,drewbobo,"Bobo, Drew",RS SR,0,0,153081
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,reserve,0,RES,5,8,Landon Roldan,landonroldan,"Roldan, Landon",SO,0,0,175642
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,reserve,1,RES,1,3,Nate Frazier,natefrazier,"Frazier, Nate",JR,0,0,171045
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,reserve,1,RES,2,31,Kyron Jones,kyronjones,"Jones, Kyron",RS JR,0,0,166910
+2026-12-05T19:08:28+00:00,90590,Georgia,georgia,SEC,12/05/2026 11:32AM ET,9a87933fed65,reserve,1,RES,3,13,AJ Kruah,ajkruah,"Kruah, AJ",RS FR,0,0,175629
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,offense,0,WR-X,1,11,Nick Marsh,nickmarsh,"Marsh, Nick",JR/TR,1,0,168980
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,offense,0,WR-X,2,7,Shazz Preston,shazzpreston,"Preston, Shazz",RS SR/TR,1,0,168606
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,offense,0,WR-X,3,83,Hunter Stroud,hunterstroud,"Stroud, Hunter",RS FR,0,0,176400
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,offense,1,WR-Z,1,80,Charlie Becker,charliebecker,"Becker, Charlie",JR,0,0,171023
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,offense,1,WR-Z,2,17,Jackson Wasserstrom,jacksonwasserstrom,"Wasserstrom, Jackson",RS JR,0,0,159544
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,offense,1,WR-Z,3,26,Cade Kaiser,cadekaiser,"Kaiser, Cade",RS FR,0,0,176398
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,offense,2,WR-SL,1,8,Tyler Morris,tylermorris,"Morris, Tyler",RS SR/TR,0,0,152755
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,offense,2,WR-SL,2,4,Davion Chandler,davionchandler,"Chandler, Davion",SO,0,0,175037
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,offense,2,WR-SL,3,6,Lebron Bond,lebronbond,"Bond, Lebron",SO,0,0,174121
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,offense,2,WR-SL,4,9,Lavar Keys,lavarkeys,"Keys, Lavar",FR,0,1,178890
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,offense,3,LT,1,65,Carter Smith,cartersmith,"Smith, Carter",RS SR,0,0,152914
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,offense,3,LT,2,76,Kenton Mondeau,kentonmondeau,"Mondeau, Kenton",FR,0,1,178891
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,offense,4,LG,1,62,Drew Evans,drewevans,"Evans, Drew",RS SR/TR,0,0,167547
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,offense,4,LG,2,77,Matt Marek,mattmarek,"Marek, Matt",RS FR,0,0,175046
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,offense,4,LG,3,66,Evan Parker,evanparker,"Parker, Evan",RS FR,0,0,175054
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,offense,5,C,1,70,Austin Leibfried,austinleibfried,"Leibfried, Austin",RS SO,0,0,171034
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,offense,6,RG,1,61,Baylor Wilkin,baylorwilkin,"Wilkin, Baylor",RS FR,0,0,175051
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,offense,6,RG,2,75,Sam Simpson,samsimpson,"Simpson, Sam",FR,0,1,178882
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,offense,7,RT,1,72,Adedamola Ajani,adedamolaajani,"Ajani, Adedamola",RS SO,0,0,171022
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,offense,7,RT,2,71,Ben Novak,bennovak,"Novak, Ben",FR,0,1,178883
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,offense,8,TE,1,39,Trevor Gibbs,trevorgibbs,"Gibbs, Trevor",FR,0,1,178875
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,offense,8,TE,2,85,Andrew Barker,andrewbarker,"Barker, Andrew",RS FR,0,0,175033
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,offense,8,TE,3,88,Brock Schott,brockschott,"Schott, Brock",RS FR/TR,1,0,174194
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,offense,8,TE,4,84,Blake Thiry,blakethiry,"Thiry, Blake",RS FR,0,0,175050
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,offense,8,TE,5,18,Parker Elmore,parkerelmore,"Elmore, Parker",FR,0,1,178874
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,offense,9,QB,1,10,Josh Hoover,joshhoover,"Hoover, Josh",RS SR/TR,1,0,154018
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,offense,9,QB,2,2,Grant Wilson,grantwilson,"Wilson, Grant",RS SR/TR,0,0,160352
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,offense,9,QB,3,15,Tyler Cherry,tylercherry,"Cherry, Tyler",RS FR,0,0,167876
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,offense,10,RB,1,29,Lee Beebe Jr.,leebeebe,"Beebe Jr., Lee",RS SR/TR,0,0,157725
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,offense,10,RB,2,1,Turbo Richard,turborichard,"Richard, Turbo",JR/TR,1,0,172898
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,offense,10,RB,3,28,Khobie Martin,khobiemartin,"Martin, Khobie",RS SO,0,0,171035
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,offense,10,RB,4,20,Sean Cuono,seancuono,"Cuono, Sean",RS FR,0,0,175038
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,offense,10,RB,5,22,Jayreon Campbell,jayreoncampbell,"Campbell, Jayreon",FR,0,1,178885
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,defense,0,DE,1,9,Stephen Daley,stephendaley,"Daley, Stephen",GR/TR,0,0,158796
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,defense,0,DE,2,8,Josh Burnham,joshburnham,"Burnham, Josh",RS SR/TR,1,0,152981
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,defense,0,DE,3,7,Chiddi Obiazor,chiddiobiazor,"Obiazor, Chiddi",RS JR/TR,1,0,161861
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,defense,1,NT,1,95,Tyrique Tucker,tyriquetucker,"Tucker, Tyrique",RS SR/TR,0,0,158967
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,defense,1,NT,2,90,Joe Hjelle,joehjelle,"Hjelle, Joe",RS SR/TR,1,0,169774
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,defense,1,NT,3,98,Cam McHaney,cammchaney,"McHaney, Cam",FR,0,1,178873
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,defense,2,DT,1,97,Mario Landino,mariolandino,"Landino, Mario",JR,0,0,167880
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,defense,2,DT,2,91,Blake Smythe,blakesmythe,"Smythe, Blake",FR,0,1,178884
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,defense,2,DT,3,41,Keishaun Calhoun,keishauncalhoun,"Calhoun, Keishaun",RS FR,0,0,175036
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,defense,3,STUD,1,12,Tobi Osunsanmi,tobiosunsanmi,"Osunsanmi, Tobi",RS SR/TR,1,0,155860
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,defense,3,STUD,2,18,Kellan Wyatt,kellanwyatt,"Wyatt, Kellan",GR/TR,0,0,152945
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,defense,3,STUD,3,17,Daniel Ndukwe,danielndukwe,"Ndukwe, Daniel",JR,0,0,167881
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,defense,4,WLB,1,5,Rolijah Hardy,rolijahhardy,"Hardy, Rolijah",JR,0,0,171029
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,defense,4,WLB,2,21,Jacob Savage,jacobsavage,"Savage, Jacob",FR,0,1,178880
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,defense,4,WLB,3,34,Jeff Utzinger,jeffutzinger,"Utzinger, Jeff",RS SR,0,0,159349
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,defense,5,MLB,1,46,Isaiah Jones,isaiahjones,"Jones, Isaiah",RS SR,0,0,152920
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,defense,5,MLB,2,14,Kaiden Turner,kaidenturner,"Turner, Kaiden",RS SR,0,0,152918
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,defense,6,LCB,1,22,Jamari Sharpe,jamarisharpe,"Sharpe, Jamari",RS SR,0,0,152913
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,defense,6,LCB,2,45,Lincoln Murff,lincolnmurff,"Murff, Lincoln",RS JR,0,0,167550
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,defense,6,LCB,3,0,Carson Williams,carsonwilliams,"Williams, Carson",RS SO/TR,1,0,178869
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,defense,7,SS,1,1,Amare Ferrell,amareferrell,"Ferrell, Amare",SR,0,0,160086
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,defense,7,SS,2,13,Quan Sanks,quansanks,"Sanks, Quan",JR/TR,1,0,169433
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,defense,8,FS,1,6,Preston Zachman,prestonzachman,"Zachman, Preston",GR/TR,1,0,140017
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,defense,8,FS,2,16,Jamar Owens,jamarowens,"Owens, Jamar",FR,0,1,178881
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,defense,9,RCB,1,3,Jaylen Bell,jaylenbell,"Bell, Jaylen",SO,0,0,175034
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,defense,9,RCB,2,10,Ryland Gandy,rylandgandy,"Gandy, Ryland",RS SR/TR,0,0,154225
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,defense,10,NB,1,2,Byron Baldwin Jr.,byronbaldwin,"Baldwin Jr., Byron",SO,0,0,174122
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,defense,10,NB,2,31,Anthony Chung,anthonychung,"Chung, Anthony",RS JR,0,0,165790
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,special,0,PT,1,19,Billy Gowers,billygowers,"Gowers, Billy",SO/TR,1,0,177309
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,special,1,PK,1,15,Nico Radicic,nicoradicic,"Radicic, Nico",RS JR,0,0,163535
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,special,1,PK,2,35,Paddy McAteer,paddymcateer,"McAteer, Paddy",RS SR/TR,1,0,173039
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,special,2,KO,1,35,Paddy McAteer,paddymcateer,"McAteer, Paddy",RS SR/TR,1,0,173039
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,special,2,KO,2,93,Quinn Warren,quinnwarren,"Warren, Quinn",JR,0,0,171042
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,special,3,LS,1,57,Sam Lindsey,samlindsey,"Lindsey, Sam",RS JR/TR,0,0,167350
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,special,4,H,1,93,Quinn Warren,quinnwarren,"Warren, Quinn",JR,0,0,171042
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,special,5,PR,1,8,Tyler Morris,tylermorris,"Morris, Tyler",RS SR/TR,0,0,152755
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,special,5,PR,2,80,Charlie Becker,charliebecker,"Becker, Charlie",JR,0,0,171023
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,special,6,KR,1,29,Lee Beebe Jr.,leebeebe,"Beebe Jr., Lee",RS SR/TR,0,0,157725
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,special,6,KR,2,8,Tyler Morris,tylermorris,"Morris, Tyler",RS SR/TR,0,0,152755
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,reserve,0,RES,1,4,A.J. Harris,ajharris,"Harris, A.J.",SR/TR,1,0,167672
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,reserve,0,RES,2,55,Drew Clausen,drewclausen,"Clausen, Drew",RS SR/TR,1,0,168656
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,reserve,0,RES,3,56,Joe Brunner,joebrunner,"Brunner, Joe",RS SR/TR,1,0,155648
+2026-12-05T19:08:28+00:00,90728,Indiana,indiana,BIG10,12/05/2026 11:43AM ET,dd5b47ce8047,reserve,0,RES,4,74,Bray Lynch,braylynch,"Lynch, Bray",RS SR,0,0,152905
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,offense,0,WR-X,1,13,Justin Stevenson,justinstevenson,"Stevenson, Justin",RS JR/TR,1,0,163159
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,offense,0,WR-X,2,19,Grayson O'Bara,graysonobara,"O'Bara, Grayson",RS SR/TR,1,0,180998
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,offense,1,WR-Z,1,80,Baron Tipton,barontipton,"Tipton, Baron",RS SO,0,0,170601
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,offense,1,WR-Z,2,14,Kyle Koch,kylekoch,"Koch, Kyle",RS SO,0,0,170587
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,offense,1,WR-Z,3,3,TJ Chukwurah,tjchukwurah,"Chukwurah, TJ",RS SR/TR,1,0,180994
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,offense,2,WR-H,1,11,Dalton Carnes,daltoncarnes,"Carnes, Dalton",RS SR/TR,0,0,78964
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,offense,2,WR-H,2,6,Josiah Martin,josiahmartin,"Martin, Josiah",RS SO/TR,1,0,168703
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,offense,2,WR-H,3,16,James Tyre,jamestyre,"Tyre, James",RS JR/TR,1,0,181002
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,offense,3,LT,1,71,Johnny Williams IV,johnnywilliams,"Williams IV, Johnny",RS JR/TR,1,0,160188
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,offense,3,LT,2,77,Caden Voltaire,cadenvoltaire,"Voltaire, Caden",FR,0,1,181003
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,offense,4,LG,1,64,Roberto Rodriguez,robertorodriguez,"Rodriguez, Roberto",RS FR,0,0,177748
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,offense,4,LG,2,66,Willie Goodacre,williegoodacre,"Goodacre, Willie",RS SO/TR,0,0,172451
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,offense,4,LG,3,54,Henry Fenuku,henryfenuku,"Fenuku, Henry",RS FR/TR,1,0,175238
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,offense,5,C,1,57,Chandler Strong,chandlerstrong,"Strong, Chandler",RS SR/TR,1,0,154988
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,offense,5,C,2,61,Drew Cunningham,drewcunningham,"Cunningham, Drew",RS SO/TR,1,0,173448
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,offense,6,RG,1,68,Keon Johnson,keonjohnson,"Johnson, Keon",RS JR,0,0,166284
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,offense,6,RG,2,50,Jahzari Priester,jahzaripriester,"Priester, Jahzari",RS JR/TR,1,0,174470
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,offense,6,RG,3,53,Dylan Shaw,dylanshaw,"Shaw, Dylan",RS JR/TR,0,0,161366
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,offense,7,RT,1,73,Julio Madero IV,juliomadero,"Madero IV, Julio",RS SO/TR,0,0,175140
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,offense,8,TE,1,7,Max Reese,maxreese,"Reese, Max",RS SR/TR,1,0,155789
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,offense,8,TE,2,88,Victor Aderungboye,victoraderungboye,"Aderungboye, Victor",RS SO,0,0,170571
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,offense,8,TE,3,89,Jerious Singletary,jerioussingletary,"Singletary, Jerious",FR,0,1,182857
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,offense,8,TE,4,82,Connor Vaughn,connorvaughn,"Vaughn, Connor",RS SR/TR,0,0,158866
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,offense,9,QB,1,2,Tayven Jackson,tayvenjackson,"Jackson, Tayven",RS SR/TR,1,0,160075
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,offense,9,QB,2,10,Ziondre Williams,ziondrewilliams,"Williams, Ziondre",FR,0,1,182859
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,offense,10,RB,1,1,Jahiem White,jahiemwhite,"White, Jahiem",RS JR/TR,1,0,160187
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,offense,10,RB,2,29,Brendon Haygood,brendonhaygood,"Haygood, Brendon",RS FR/TR,1,0,176202
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,offense,10,RB,3,4,Nick Osho,nickosho,"Osho, Nick",RS SR/TR,1,0,181000
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,offense,10,RB,4,36,Keenan Jackson Jr.,keenanjackson,"Jackson Jr., Keenan",RS FR,0,0,178627
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,offense,10,RB,5,20,Adarion Nettles,adarionnettles,"Nettles, Adarion",FR,0,1,182853
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,defense,0,DE,1,91,Davion Rhodes,davionrhodes,"Rhodes, Davion",RS SR/TR,1,0,149904
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,defense,0,DE,2,98,Curlee Thomas IV,curleethomas,"Thomas IV, Curlee",RS SR/TR,1,0,157504
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,defense,0,DE,3,11,Steven Curtis,stevencurtis,"Curtis, Steven",RS JR/TR,1,0,174354
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,defense,1,NT,1,58,Nolan Clark,nolanclark,"Clark, Nolan",RS SR/TR,1,0,182845
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,defense,1,NT,2,93,Terrell Washington,terrellwashington,"Washington, Terrell",JR/TR,0,0,177753
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,defense,1,NT,3,23,Christian Lorenzo,christianlorenzo,"Lorenzo, Christian",RS SR/TR,1,0,153745
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,defense,2,DT,1,15,Justin Benton,justinbenton,"Benton, Justin",RS JR/TR,1,0,161807
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,defense,2,DT,2,44,Dylan Williams,dylanwilliams,"Williams, Dylan",FR,0,1,182860
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,defense,2,DT,3,88,Wesley Hudson,wesleyhudson,"Hudson, Wesley",RS JR/TR,1,0,180997
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,defense,2,DT,4,96,AJ Brown,ajbrown,"Brown, AJ",RS FR,0,0,177751
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,defense,3,JACK,1,10,David Onuoha,davidonuoha,"Onuoha, David",RS SR/TR,1,0,157947
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,defense,3,JACK,2,42,Brayden Knox,braydenknox,"Knox, Brayden",SO,0,0,177743
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,defense,3,JACK,3,6,Udoka Ezeani,udokaezeani,"Ezeani, Udoka",RS SR/TR,1,0,169521
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,defense,3,JACK,4,51,Keelene Bradley,keelenebradley,"Bradley, Keelene",RS SR/TR,0,0,177737
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,defense,3,JACK,5,41,Cason Applewhite,casonapplewhite,"Applewhite, Cason",FR,0,1,182844
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,defense,4,WLB,1,7,Aaron Alexander,aaronalexander,"Alexander, Aaron",RS SR/TR,1,0,161094
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,defense,4,WLB,2,17,Cedric Roberts,cedricroberts,"Roberts, Cedric",JR/TR,1,0,181006
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,defense,4,WLB,3,36,Jaden Manning,jadenmanning,"Manning, Jaden",SO,0,0,175141
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,defense,5,MLB,1,3,Zakye Barker,zakyebarker,"Barker, Zakye",RS SR/TR,1,0,155517
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,defense,5,MLB,2,34,Brenden Reese,brendenreese,"Reese, Brenden",SO,0,0,177747
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,defense,5,MLB,3,30,Chantz Johnson,chantzjohnson,"Johnson, Chantz",RS JR/TR,1,0,160827
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,defense,6,LCB,1,5,Chase Canada,chasecanada,"Canada, Chase",SR/TR,0,0,168935
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,defense,6,LCB,2,1,Keshawn Davila,keshawndavila,"Davila, Keshawn",SR/TR,1,0,173983
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,defense,6,LCB,3,20,Taylor Starling,taylorstarling,"Starling, Taylor",RS JR,0,0,163471
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,defense,7,SS,1,0,Brandon Jones,brandonjones,"Jones, Brandon",SO/TR,1,0,181005
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,defense,7,SS,2,14,Bryce Garza,brycegarza,"Garza, Bryce",RS FR,0,0,177738
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,defense,8,FS,1,4,CJ Coombes,cjcoombes,"Coombes, CJ",RS JR/TR,1,0,181008
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,defense,8,FS,2,21,Jason Cross Jr.,jasoncross,"Cross Jr., Jason",RS SO/TR,1,0,168464
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,defense,9,RCB,1,24,Peyton Taylor,peytontaylor,"Taylor, Peyton",RS JR/TR,1,0,181001
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,defense,9,RCB,2,19,Jaden Allen,jadenallen,"Allen, Jaden",RS SO/TR,1,0,168073
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,defense,9,RCB,3,25,Ja'Bree Bickham,jabreebickham,"Bickham, Ja'Bree",RS FR/TR,1,0,176671
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,defense,10,NB,1,16,BJ Allen Jr.,bjallen,"Allen Jr., BJ",SR/TR,0,0,169574
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,defense,10,NB,2,12,Tyson Wilson,tysonwilson,"Wilson, Tyson",JR/TR,1,0,181007
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,defense,10,NB,3,9,Cameren Jenkins,camerenjenkins,"Jenkins, Cameren",RS JR/TR,1,0,79257
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,defense,10,NB,4,32,Anthony Benford II,anthonybenford,"Benford II, Anthony",RS JR/TR,0,0,177736
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,special,0,PT,1,37,Ian Ratliff,ianratliff,"Ratliff, Ian",RS JR/TR,1,0,165051
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,special,0,PT,2,46,Luke Crudgington,lukecrudgington,"Crudgington, Luke",FR,0,1,182846
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,special,1,PK,1,90,Dominic De Freitas,dominicdefreitas,"De Freitas, Dominic",SO/TR,1,0,175415
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,special,1,PK,2,48,Michael Taylor II,michaeltaylor,"Taylor II, Michael",FR,0,1,182861
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,special,2,KO,1,48,Michael Taylor II,michaeltaylor,"Taylor II, Michael",FR,0,1,182861
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,special,2,KO,2,90,Dominic De Freitas,dominicdefreitas,"De Freitas, Dominic",SO/TR,1,0,175415
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,special,3,LS,1,52,Jacob Poff,jacobpoff,"Poff, Jacob",SO/TR,1,0,178121
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,special,3,LS,2,51,Brodie Scoggins,brodiescoggins,"Scoggins, Brodie",RS FR,0,0,177749
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,special,4,H,1,37,Ian Ratliff,ianratliff,"Ratliff, Ian",RS JR/TR,1,0,165051
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,special,5,PR,1,18,Lathon Latiolais,lathonlatiolais,"Latiolais, Lathon",FR,0,1,182851
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,special,5,PR,2,11,Dalton Carnes,daltoncarnes,"Carnes, Dalton",RS SR/TR,0,0,78964
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,special,6,KR,1,36,Keenan Jackson Jr.,keenanjackson,"Jackson Jr., Keenan",RS FR,0,0,178627
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,special,6,KR,2,20,Adarion Nettles,adarionnettles,"Nettles, Adarion",FR,0,1,182853
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,reserve,0,RES,1,8,Caden Jenkins,cadenjenkins,"Jenkins, Caden",SR/TR,1,0,162401
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,reserve,0,RES,2,0,Corri Milliner,corrimilliner,"Milliner, Corri",RS JR/TR,1,0,164599
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,reserve,0,RES,3,99,Avion Carter,avioncarter,"Carter, Avion",RS JR/TR,0,0,160632
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,reserve,0,RES,4,62,Amarion Berry,amarionberry,"Berry, Amarion",RS SO,0,0,170605
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,reserve,0,RES,5,85,Drew Clemens,drewclemens,"Clemens, Drew",RS FR/TR,1,0,174814
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,reserve,1,RES,1,72,Neto Umeozulu,netoumeozulu,"Umeozulu, Neto",RS SR/TR,1,0,157458
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,reserve,1,RES,2,40,Kailer Pettijohn,kailerpettijohn,"Pettijohn, Kailer",FR,0,1,182856
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,reserve,1,RES,3,31,Aaden Little,aadenlittle,"Little, Aaden",FR,0,1,182852
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,reserve,1,RES,4,27,Zach Johnson,zachjohnson,"Johnson, Zach",SR/TR,1,0,181004
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,reserve,1,RES,5,22,Julian Knox Sr.,julianknox,"Knox Sr., Julian",RS SO/TR,0,0,169404
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,reserve,2,RES,1,17,Brec Long,breclong,"Long, Brec",SR/TR,1,0,175431
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,reserve,2,RES,2,12,Chris Jimerson Jr.,chrisjimerson,"Jimerson Jr., Chris",RS FR,0,0,175138
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,reserve,2,RES,3,9,Chaston Ditta,chastonditta,"Ditta, Chaston",RS FR/TR,1,0,174947
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,reserve,2,RES,4,2,Taye Seymore,tayeseymore,"Seymore, Taye",RS JR/TR,1,0,160904
+2026-12-05T19:08:28+00:00,92660,North Texas,north-texas,AAC,12/05/2026 12:25PM ET,aea7d937baf4,reserve,2,RES,5,8,Shandon King,shandonking,"King, Shandon",RS JR/TR,0,0,177742
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,offense,0,WR-X,1,3,Adjatay Dabbs,adjataydabbs,"Dabbs, Adjatay",RS JR/TR,1,0,182224
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,offense,0,WR-X,2,5,Terrell Crosby Jr.,terrellcrosby,"Crosby Jr., Terrell",RS SR/TR,0,0,78635
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,offense,0,WR-X,3,14,Tashi Braceful,tashibraceful,"Braceful, Tashi",RS SO,0,0,170400
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,offense,0,WR-X,4,83,Omar Mims Jr.,omarmims,"Mims Jr., Omar",RS FR,0,0,178042
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,offense,1,WR-Z,1,19,Daryl Barnett Jr.,darylbarnett,"Barnett Jr., Daryl",RS SO,0,0,173120
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,offense,1,WR-Z,2,85,Anthony Simpson,anthonysimpson,"Simpson, Anthony",RS SR/TR,1,0,163082
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,offense,1,WR-Z,3,10,Seth Elchert,sethelchert,"Elchert, Seth",FR,0,1,182225
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,offense,1,WR-Z,4,9,Kalvin Gilbert Jr.,kalvingilbert,"Gilbert Jr., Kalvin",JR/TR,1,0,182227
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,offense,2,WR-SL,1,12,Bryson Hammer,brysonhammer,"Hammer, Bryson",RS JR,0,0,166995
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,offense,2,WR-SL,2,1,Rico Bond,ricobond,"Bond, Rico",RS SO/TR,1,0,182220
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,offense,2,WR-SL,3,13,Cooper Rusk,cooperrusk,"Rusk, Cooper",RS SR,0,0,159280
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,offense,3,LT,1,62,Christian Medlock,christianmedlock,"Medlock, Christian",RS JR/TR,0,0,167327
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,offense,3,LT,2,65,Stephen Gales,stephengales,"Gales, Stephen",RS SR,0,0,159274
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,offense,4,LG,1,78,Dylan Senda,dylansenda,"Senda, Dylan",RS JR/TR,1,0,165624
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,offense,4,LG,2,73,Jonathan Harder,jonathanharder,"Harder, Jonathan",RS SR/TR,0,0,153629
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,offense,4,LG,3,60,Jake Grimm,jakegrimm,"Grimm, Jake",RS SO,0,0,173124
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,offense,5,C,1,50,Luke Rector,lukerector,"Rector, Luke",RS JR/TR,1,0,182239
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,offense,5,C,2,56,Jacob Kropchak,jacobkropchak,"Kropchak, Jacob",RS SO,0,0,173128
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,offense,6,RG,1,74,Ahmad Carwise,ahmadcarwise,"Carwise, Ahmad",RS SO/TR,1,0,182222
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,offense,6,RG,2,69,Dominic Johnson,dominicjohnson,"Johnson, Dominic",RS SO/TR,1,0,172444
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,offense,7,RT,1,71,Matt Hofer,matthofer,"Hofer, Matt",RS SO,0,0,170404
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,offense,7,RT,2,67,Cade Wilhelmi,cadewilhelmi,"Wilhelmi, Cade",RS FR,0,0,178051
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,offense,8,TE,1,43,Sam Lee,samlee,"Lee, Sam",RS SR/TR,0,0,170414
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,offense,8,TE,2,88,Jacob Newell,jacobnewell,"Newell, Jacob",RS SR/TR,1,0,164706
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,offense,8,TE,3,81,Ethan Malafa,ethanmalafa,"Malafa, Ethan",RS SR/TR,1,0,182231
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,offense,8,TE,4,80,Peyton Strickland,peytonstrickland,"Strickland, Peyton",SR/TR,1,0,182244
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,offense,8,TE,5,29,Tanner Rubinstein,tannerrubinstein,"Rubinstein, Tanner",RS SR/TR,0,0,178044
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,offense,9,QB,1,6,John Alan Richter,johnalanrichter,"Richter, John Alan",RS SR,0,0,155373
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,offense,9,QB,2,7,Khamoni Robinson,khamonirobinson,"Robinson, Khamoni",RS JR/TR,1,0,182240
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,offense,9,QB,3,11,Walter Moses,waltermoses,"Moses, Walter",RS FR,0,0,174921
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,offense,9,QB,4,13,Jake DeHaan,jakedehaan,"DeHaan, Jake",RS JR,0,0,166992
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,offense,10,RB,1,22,CJ Miller,cjmiller,"Miller, CJ",RS SR/TR,1,0,182250
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,offense,10,RB,2,8,Connor Walendzak,connorwalendzak,"Walendzak, Connor",SR,0,0,162690
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,offense,10,RB,3,4,Autavius Ison,autaviusison,"Ison, Autavius",RS JR/TR,1,0,182229
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,offense,10,RB,4,23,Noah Sanders,noahsanders,"Sanders, Noah",RS FR,0,0,178047
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,offense,10,RB,5,26,Kadale Williams,kadalewilliams,"Williams, Kadale",RS FR,0,0,178564
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,defense,0,LDE,1,0,Andrew Zock,andrewzock,"Zock, Andrew",JR/TR,1,0,182248
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,defense,0,LDE,2,2,Ezra Odinjor,ezraodinjor,"Odinjor, Ezra",RS JR/TR,1,0,79308
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,defense,0,LDE,3,85,Josh Lee,joshlee,"Lee, Josh",RS SR/TR,0,0,170413
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,defense,1,LDT,1,96,Nathaniel Chandler,nathanielchandler,"Chandler, Nathaniel",RS JR/TR,0,0,178038
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,defense,1,LDT,2,95,Wayne Peart II,waynepeart,"Peart II, Wayne",RS SO,0,0,170410
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,defense,1,LDT,3,94,Adrian Love Jr.,adrianlove,"Love Jr., Adrian",FR,0,1,184248
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,defense,2,RDT,1,52,Lucas Lambert-Pipkin,lucaslambertpipkin,"Lambert-Pipkin, Lucas",JR/TR,0,0,178041
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,defense,2,RDT,2,99,Caden Camese,cadencamese,"Camese, Caden",RS SR/TR,1,0,182221
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,defense,2,RDT,3,98,Micah Fils-Aime,micahfilsaime,"Fils-Aime, Micah",FR,0,1,184245
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,defense,3,RDE,1,90,Zach Johnson,zachjohnson,"Johnson, Zach",SO/TR,1,0,175155
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,defense,3,RDE,2,92,Tommy Huss,tommyhuss,"Huss, Tommy",RS JR,0,0,166997
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,defense,3,RDE,3,21,Ben Sahakian,bensahakian,"Sahakian, Ben",RS SR/TR,1,0,182251
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,defense,4,WLB,1,44,Isaac Zay,isaaczay,"Zay, Isaac",RS SO,0,0,173132
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,defense,4,WLB,2,5,Damon Ollison II,damonollison,"Ollison II, Damon",RS SR,0,0,151748
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,defense,4,WLB,3,30,Hayden Roy,haydenroy,"Roy, Hayden",FR,0,1,182241
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,defense,5,MLB,1,10,Julian Fox,julianfox,"Fox, Julian",RS JR/TR,1,0,182226
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,defense,5,MLB,2,19,Isaac Prince,isaacprince,"Prince, Isaac",RS SR/TR,1,0,182237
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,defense,5,MLB,3,31,Maddox Arnold,maddoxarnold,"Arnold, Maddox",RS FR,0,0,178037
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,defense,6,LCB,1,23,Israel Petite,israelpetite,"Petite, Israel",RS SO/TR,1,0,182236
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,defense,6,LCB,2,11,Hyajah Miller,hyajahmiller,"Miller, Hyajah",RS SO,0,0,170408
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,defense,7,SS,1,17,Kaleb Hutchinson,kalebhutchinson,"Hutchinson, Kaleb",RS SR/TR,1,0,79200
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,defense,7,SS,2,12,Mo Conteh,moconteh,"Conteh, Mo",RS SR/TR,1,0,182223
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,defense,7,SS,3,39,Dylan Hohler,dylanhohler,"Hohler, Dylan",RS JR,0,0,166996
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,defense,8,FS,1,22,Nicholas Thompson,nicholasthompson,"Thompson, Nicholas",RS JR,0,0,164339
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,defense,8,FS,2,7,Armorion Smith,armorionsmith,"Smith, Armorion",RS SR/TR,1,0,165546
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,defense,9,RCB,1,25,Tyrell Russell,tyrellrussell,"Russell, Tyrell",RS FR,0,0,178046
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,defense,9,RCB,2,8,KJ Thomas,kjthomas,"Thomas, KJ",SO/TR,1,0,182245
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,defense,10,NB,1,4,Donovan Watkins,donovanwatkins,"Watkins, Donovan",JR/TR,1,0,182247
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,defense,10,NB,2,1,Cam Jones,camjones,"Jones, Cam",JR/TR,1,0,182249
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,special,0,PT,1,47,Markus Meincke,markusmeincke,"Meincke, Markus",RS SO/TR,1,0,182232
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,special,1,PK,1,93,Reice Griffith,reicegriffith,"Griffith, Reice",SR/TR,1,0,182228
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,special,1,PK,2,39,Anthony Ruggles,anthonyruggles,"Ruggles, Anthony",RS FR,0,0,178045
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,special,2,KO,1,93,Reice Griffith,reicegriffith,"Griffith, Reice",SR/TR,1,0,182228
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,special,2,KO,2,47,Markus Meincke,markusmeincke,"Meincke, Markus",RS SO/TR,1,0,182232
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,special,3,LS,1,59,Max Allen,maxallen,"Allen, Max",RS FR/TR,1,0,182219
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,special,3,LS,2,57,Reece Strittmatter,reecestrittmatter,"Strittmatter, Reece",FR,0,1,184254
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,special,4,H,1,39,Anthony Ruggles,anthonyruggles,"Ruggles, Anthony",RS FR,0,0,178045
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,special,5,PR,1,12,Bryson Hammer,brysonhammer,"Hammer, Bryson",RS JR,0,0,166995
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,special,5,PR,2,13,Cooper Rusk,cooperrusk,"Rusk, Cooper",RS SR,0,0,159280
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,special,5,PR,3,4,Autavius Ison,autaviusison,"Ison, Autavius",RS JR/TR,1,0,182229
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,special,6,KR,1,12,Bryson Hammer,brysonhammer,"Hammer, Bryson",RS JR,0,0,166995
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,special,6,KR,2,3,Adjatay Dabbs,adjataydabbs,"Dabbs, Adjatay",RS JR/TR,1,0,182224
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,special,6,KR,3,19,Daryl Barnett Jr.,darylbarnett,"Barnett Jr., Daryl",RS SO,0,0,173120
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,reserve,0,RES,1,2,Trenton Jones,trentonjones,"Jones, Trenton",RS FR/TR,1,0,182230
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,reserve,0,RES,2,6,Langston Long,langstonlong,"Long, Langston",RS SR/TR,0,0,79569
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,reserve,0,RES,3,20,Corey Smith,coreysmith,"Smith, Corey",RS SO/TR,1,0,170648
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,reserve,0,RES,4,27,Dane Nauman,danenauman,"Nauman, Dane",RS SO,0,0,173129
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,reserve,0,RES,5,36,Emilio Duran,emilioduran,"Duran, Emilio",SR,0,0,164333
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,reserve,1,RES,1,36,Nathan Gersh,nathangersh,"Gersh, Nathan",FR,0,1,184246
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,reserve,1,RES,2,41,Cam Gwinn,camgwinn,"Gwinn, Cam",RS FR,0,0,170420
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,reserve,1,RES,3,63,Grant Zimmerly,grantzimmerly,"Zimmerly, Grant",RS JR,0,0,164341
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,reserve,1,RES,4,28,Sam Smith Jr.,samsmith,"Smith Jr., Sam",RS JR,0,0,162689
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,reserve,1,RES,5,70,Nick Thomas,nickthomas,"Thomas, Nick",RS SR/TR,1,0,150832
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,reserve,2,RES,1,72,Brian Mahoney III,brianmahoney,"Mahoney III, Brian",JR/TR,1,0,184249
+2026-12-05T19:08:28+00:00,92085,Toledo,toledo,MAC,12/05/2026 11:21AM ET,16eaf9f5698a,reserve,2,RES,2,55,Ibrahim Traore,ibrahimtraore,"Traore, Ibrahim",RS SR/TR,0,0,79732
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,offense,0,WR-X,1,1,Aidan Mizell,aidanmizell,"Mizell, Aidan",RS JR/TR,1,0,161190
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,offense,0,WR-X,2,11,Landon Ellis,landonellis,"Ellis, Landon",SR/TR,1,0,173841
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,offense,1,WR-Z,1,2,Brian Rowe Jr.,brianrowe,"Rowe Jr., Brian",SO/TR,1,0,174547
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,offense,1,WR-Z,2,0,Leland Smith,lelandsmith,"Smith, Leland",SR/TR,1,0,77505
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,offense,2,WR-SL,1,4,Semaj Morgan,semajmorgan,"Morgan, Semaj",SR/TR,1,0,159985
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,offense,2,WR-SL,2,81,Kenneth Moore III,kennethmoore,"Moore III, Kenneth",FR,0,1,179573
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,offense,3,LT,1,68,Jordan Davis,jordandavis,"Davis, Jordan",RS SR/TR,1,0,162531
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,offense,3,LT,2,76,Mack Indestad,mackindestad,"Indestad, Mack",RS SR/TR,1,0,155779
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,offense,3,LT,3,72,K.D. Arnold,kdarnold,"Arnold, K.D.",RS JR/TR,0,0,164936
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,offense,4,LG,1,55,Eugene Brooks,eugenebrooks,"Brooks, Eugene",RS SO/TR,0,0,169302
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,offense,4,LG,2,71,Sean Na'a,seannaa,"Na'a, Sean",RS JR/TR,1,0,161430
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,offense,4,LG,3,73,Quinn Buckey,quinnbuckey,"Buckey, Quinn",FR,0,1,179563
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,offense,5,C,1,51,Riley Robell,rileyrobell,"Robell, Riley",RS JR/TR,1,0,165727
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,offense,5,C,2,54,Derek Osman,derekosman,"Osman, Derek",RS SR/TR,1,0,179559
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,offense,5,C,3,69,Cooper Javorsky,cooperjavorsky,"Javorsky, Cooper",FR,0,1,179567
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,offense,5,C,4,64,Sam Yoon,samyoon,"Yoon, Sam",RS SR,0,0,153547
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,offense,6,RG,1,52,Carter Sweazie,cartersweazie,"Sweazie, Carter",RS SR/TR,1,0,158962
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,offense,6,RG,2,74,Julian Armella,julianarmella,"Armella, Julian",RS SR/TR,0,0,155815
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,offense,6,RG,3,77,JD Dean,jddean,"Dean, JD",SO/TR,1,0,183855
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,offense,7,RT,1,66,Jensen Somerville,jensensomerville,"Somerville, Jensen",RS SO,0,0,169656
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,offense,7,RT,2,58,Jaylan Jeffers,jaylanjeffers,"Jeffers, Jaylan",RS SR/TR,0,0,157803
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,offense,8,TE,1,89,Josh Phifer,joshphifer,"Phifer, Josh",RS JR/TR,1,0,165725
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,offense,8,TE,2,85,Brayden Loftin,braydenloftin,"Loftin, Brayden",RS SR/TR,1,0,155857
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,offense,8,TE,3,19,Harry Lodge,harrylodge,"Lodge, Harry",RS SR/TR,1,0,156659
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,offense,8,TE,4,82,Noah Fox-Flores,noahfoxflores,"Fox-Flores, Noah",SO,0,0,176385
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,offense,8,TE,5,88,Stevie Amar Jr.,stevieamar,"Amar Jr., Stevie",RS FR/TR,1,0,177485
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,offense,9,QB,1,14,Ty Dieffenbach,tydieffenbach,"Dieffenbach, Ty",RS JR/TR,1,0,162035
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,offense,9,QB,2,10,Madden Iamaleava,maddeniamaleava,"Iamaleava, Madden",RS FR,0,0,175304
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,offense,9,QB,3,17,Colton Gumino,coltongumino,"Gumino, Colton",RS FR,0,0,176380
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,offense,10,RB,1,3,Wayne Knight,wayneknight,"Knight, Wayne",RS SR/TR,1,0,78536
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,offense,10,RB,2,6,Anthony Woods,anthonywoods,"Woods, Anthony",RS SR/TR,0,0,169509
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,offense,10,RB,3,21,Jaivian Thomas,jaivianthomas,"Thomas, Jaivian",SR/TR,0,0,163773
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,offense,10,RB,4,32,Troy Leigber,troyleigber,"Leigber, Troy",RS JR,0,0,165675
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,offense,10,RB,5,22,Dylan Lee,dylanlee,"Lee, Dylan",RS SO/TR,1,0,168664
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,defense,0,DE,1,15,Sahir West,sahirwest,"West, Sahir",RS SO/TR,1,0,171683
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,defense,0,DE,2,97,Aiden Gobaira,aidengobaira,"Gobaira, Aiden",RS SR/TR,1,0,152983
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,defense,0,DE,3,24,Cole Cogshell,colecogshell,"Cogshell, Cole",SO,0,0,176378
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,defense,0,DE,4,11,Nico Davillier,nicodavillier,"Davillier, Nico",RS SR/TR,0,0,156753
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,defense,1,NT,1,95,Tyson Ford,tysonford,"Ford, Tyson",RS JR/TR,1,0,152982
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,defense,1,NT,2,92,Darold DeNgohe,darolddengohe,"DeNgohe, Darold",RS JR/TR,1,0,165714
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,defense,1,NT,3,99,Maxwell Roy,maxwellroy,"Roy, Maxwell",RS FR/TR,1,0,173922
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,defense,2,DT,1,90,Amier Washington,amierwashington,"Washington, Amier",RS JR/TR,1,0,161363
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,defense,2,DT,2,55,A.J. Fuimaono,ajfuimaono,"Fuimaono, A.J.",RS JR,0,0,159897
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,defense,2,DT,3,94,Marcus Almada,marcusalmada,"Almada, Marcus",FR,0,1,179560
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,defense,3,EDGE,1,20,Scott Taylor,scotttaylor,"Taylor, Scott",SO,0,0,176387
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,defense,3,EDGE,2,39,Anthony Sacca,anthonysacca,"Sacca, Anthony",RS FR/TR,1,0,177933
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,defense,3,EDGE,3,33,Dallin Havea,dallinhavea,"Havea, Dallin",RS SO/TR,1,0,169122
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,defense,4,WLB,1,0,Donavyn Pellot,donavynpellot,"Pellot, Donavyn",RS JR,0,0,159905
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,defense,4,WLB,2,25,Trent Hendrick,trenthendrick,"Hendrick, Trent",SR/TR,1,0,158923
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,defense,4,WLB,3,57,Matt Muasau,mattmuasau,"Muasau, Matt",FR,0,1,179574
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,defense,5,MLB,1,10,Sammy Omosigho,sammyomosigho,"Omosigho, Sammy",SR/TR,1,0,160265
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,defense,5,MLB,2,56,Drew Spinogatti,drewspinogatti,"Spinogatti, Drew",SR/TR,1,0,176599
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,defense,6,LCB,1,2,Rodrick Pleasant,rodrickpleasant,"Pleasant, Rodrick",RS JR/TR,0,0,163375
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,defense,6,LCB,2,21,Dante Lovett,dantelovett,"Lovett, Dante",RS JR/TR,1,0,160161
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,defense,6,LCB,3,23,Jhase McMillan,jhasemcmillan,"McMillan, Jhase",RS SO/TR,1,0,179558
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,defense,6,LCB,4,45,Jamier Johnson,jamierjohnson,"Johnson, Jamier",RS SR/TR,0,0,160076
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,defense,7,SS,1,12,Malik Hartford,malikhartford,"Hartford, Malik",RS JR/TR,1,0,161017
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,defense,7,SS,2,6,Tao Johnson,taojohnson,"Johnson, Tao",RS SR/TR,1,0,156619
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,defense,7,SS,3,35,Logan Hirou,loganhirou,"Hirou, Logan",FR,0,1,179566
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,defense,8,FS,1,27,Ta'Shawn James,tashawnjames,"James, Ta'Shawn",RS JR/TR,1,0,164567
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,defense,8,FS,2,28,Mason Rivera,masonrivera,"Rivera, Mason",RS SR/TR,1,0,183857
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,defense,8,FS,3,22,Ty Lee,tylee,"Lee, Ty",RS JR,0,0,159903
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,defense,9,RCB,1,1,Scooter Jackson,scooterjackson,"Jackson, Scooter",SR/TR,0,0,174372
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,defense,9,RCB,2,18,Osiris Gilbert,osirisgilbert,"Gilbert, Osiris",SO/TR,1,0,175689
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,defense,9,RCB,3,3,Robert Stafford III,robertstafford,"Stafford III, Robert",RS JR/TR,0,0,162149
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,defense,10,NB,1,32,Derrick Barksdale,derrickbarksdale,"Barksdale, Derrick",SR/TR,1,0,160984
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,defense,10,NB,2,4,Cole Martin,colemartin,"Martin, Cole",RS JR/TR,0,0,79695
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,defense,10,NB,3,26,CJ Lavender,cjlavender,"Lavender, CJ",FR,0,1,179570
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,defense,10,NB,4,7,Aaron Williams,aaronwilliams,"Williams, Aaron",RS JR/TR,0,0,160739
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,special,0,PT,1,35,Curtis Gerrand,curtisgerrand,"Gerrand, Curtis",SO/TR,1,0,177947
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,special,0,PT,2,45,Chase Barry,chasebarry,"Barry, Chase",RS SR/TR,1,0,153558
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,special,1,PK,1,15,Mateen Bhaghani,mateenbhaghani,"Bhaghani, Mateen",SR/TR,0,0,78980
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,special,1,PK,2,31,Mateo Orosco,mateoorosco,"Orosco, Mateo",FR,0,1,181023
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,special,2,KO,1,15,Mateen Bhaghani,mateenbhaghani,"Bhaghani, Mateen",SR/TR,0,0,78980
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,special,2,KO,2,31,Mateo Orosco,mateoorosco,"Orosco, Mateo",FR,0,1,181023
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,special,3,LS,1,44,Giancarlo Cereghino,giancarlocereghino,"Cereghino, Giancarlo",FR,0,1,179564
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,special,3,LS,2,50,Salem Abdul-Wahab,salemabdulwahab,"Abdul-Wahab, Salem",RS SR/TR,0,0,165682
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,special,4,H,1,45,Chase Barry,chasebarry,"Barry, Chase",RS SR/TR,1,0,153558
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,special,5,PR,1,4,Semaj Morgan,semajmorgan,"Morgan, Semaj",SR/TR,1,0,159985
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,special,6,KR,1,4,Cole Martin,colemartin,"Martin, Cole",RS JR/TR,0,0,79695
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,special,6,KR,2,3,Wayne Knight,wayneknight,"Knight, Wayne",RS SR/TR,1,0,78536
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,special,6,KR,3,32,Troy Leigber,troyleigber,"Leigber, Troy",RS JR,0,0,165675
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,reserve,0,RES,1,65,Hall Schmidt,hallschmidt,"Schmidt, Hall",RS SR/TR,1,0,158318
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,reserve,0,RES,2,7,Mikey Matthews,mikeymatthews,"Matthews, Mikey",SR/TR,0,0,168695
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,reserve,0,RES,3,86,Jalen Saint Paul,jalensaintpaul,"Saint Paul, Jalen",RS SO/TR,0,0,172301
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,reserve,0,RES,4,9,Jalen Woods,jalenwoods,"Woods, Jalen",RS SR,0,0,153552
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,reserve,0,RES,5,24,Jonah Smith,jonahsmith,"Smith, Jonah",RS FR,0,0,178801
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,reserve,1,RES,1,9,Nico Iamaleava,nicoiamaleava,"Iamaleava, Nico",RS JR/TR,0,0,160801
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,reserve,1,RES,2,19,Ryan McCulloch,ryanmcculloch,"McCulloch, Ryan",RS JR/TR,1,0,163785
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,reserve,1,RES,3,44,Ashton Sanders,ashtonsanders,"Sanders, Ashton",RS JR/TR,0,0,160269
+2026-12-05T19:08:28+00:00,92223,UCLA,ucla,BIG10,12/05/2026 12:05PM ET,5aa869d30db3,reserve,1,RES,4,20,Shane Rosenthal,shanerosenthal,"Rosenthal, Shane",RS FR,0,0,177327
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,offense,0,WR-X,1,84,AJ Wilson,ajwilson,"Wilson, AJ",RS SR/TR,0,0,175165
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,offense,0,WR-X,2,19,TJ West,tjwest,"West, TJ",RS JR/TR,1,0,161364
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,offense,0,WR-X,3,17,James Madison II,jamesmadison,"Madison II, James",RS SO/TR,1,0,171094
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,offense,1,WR-Z,1,13,Jamel Hardy Jr.,jamelhardy,"Hardy Jr., Jamel",RS JR,0,0,166555
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,offense,1,WR-Z,2,14,Mekhi Anderson,mekhianderson,"Anderson, Mekhi",RS SO,0,0,173209
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,offense,1,WR-Z,3,87,Chris Dupree,chrisdupree,"Dupree, Chris",FR,0,1,182763
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,offense,2,WR-H,1,0,David Amador II,davidamador,"Amador II, David",RS JR,0,0,161830
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,offense,2,WR-H,2,82,Prince Hall,princehall,"Hall, Prince",FR,0,1,180976
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,offense,3,LT,1,73,A'marion Breland,amarionbreland,"Breland, A'marion",RS FR,0,0,177707
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,offense,3,LT,2,75,Jonah Miller,jonahmiller,"Miller, Jonah",RS SR/TR,0,0,69573
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,offense,3,LT,3,59,Joseph Ugwu Jr.,josephugwu,"Ugwu Jr., Joseph",RS SO,0,0,173221
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,offense,4,LG,1,57,Ben Rios,benrios,"Rios, Ben",RS SR,0,0,156646
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,offense,4,LG,2,55,MJ Senegal,mjsenegal,"Senegal, MJ",RS JR/TR,1,0,176124
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,offense,4,LG,3,65,Jarrett Henry,jarretthenry,"Henry, Jarrett",RS SR/TR,1,0,165087
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,offense,5,C,1,76,Luke Lapeze,lukelapeze,"Lapeze, Luke",RS SR,0,0,149779
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,offense,5,C,2,52,Preston Huneycutt,prestonhuneycutt,"Huneycutt, Preston",RS SO,0,0,173212
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,offense,6,RG,1,66,Davion Hurth,davionhurth,"Hurth, Davion",RS SO,0,0,173213
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,offense,6,RG,2,74,Darrell Jones,darrelljones,"Jones, Darrell",RS SR/TR,0,0,175158
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,offense,6,RG,3,77,Devron Williams Jr.,devronwilliams,"Williams Jr., Devron",RS SO/TR,0,0,170236
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,offense,7,RT,1,70,Deandre Marshall,deandremarshall,"Marshall, Deandre",RS SR,0,0,156644
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,offense,7,RT,2,71,Jaylen Garth,jaylengarth,"Garth, Jaylen",RS SR/TR,0,0,72201
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,offense,7,RT,3,53,Sekope Wallace,sekopewallace,"Wallace, Sekope",JR/TR,1,0,182773
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,offense,8,TE,1,86,Isaiah Butler-Tanner,isaiahbutlertanner,"Butler-Tanner, Isaiah",RS FR,0,0,177709
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,offense,8,TE,2,89,Brandon Young Jr.,brandonyoung,"Young Jr., Brandon",JR/TR,1,0,169596
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,offense,8,TE,3,81,Miles Campbell,milescampbell,"Campbell, Miles",RS SR/TR,1,0,72878
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,offense,8,TE,4,85,Ty Rupe,tyrupe,"Rupe, Ty",RS FR,0,0,176317
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,offense,9,QB,1,2,Owen McCown,owenmccown,"McCown, Owen",RS SR/TR,0,0,161826
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,offense,9,QB,2,11,Brandon Tennison,brandontennison,"Tennison, Brandon",RS JR,0,0,162876
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,offense,9,QB,3,18,Mark Wiepert,markwiepert,"Wiepert, Mark",RS FR/TR,1,0,178434
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,offense,10,RB,1,1,Will Henderson III,willhenderson,"Henderson III, Will",RS SO,0,0,173211
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,offense,10,RB,2,28,A'Marion Peterson,amarionpeterson,"Peterson, A'Marion",RS JR/TR,0,0,160459
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,offense,10,RB,3,10,Brandon High Jr.,brandonhigh,"High Jr., Brandon",RS JR/TR,1,0,162885
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,offense,10,RB,4,25,Frankie Arthur Jr.,frankiearthur,"Arthur Jr., Frankie",RS SO,0,0,169351
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,0,LDE,1,99,Tai Leonard,taileonard,"Leonard, Tai",RS SR,0,0,156643
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,0,LDE,2,95,Drenon Fite III,drenonfite,"Fite III, Drenon",RS SR/TR,1,0,178586
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,0,LDE,3,48,Jacob Lopez-Veasey,jacoblopezveasey,"Lopez-Veasey, Jacob",FR,0,1,180978
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,0,LDE,4,96,Corey Walls,coreywalls,"Walls, Corey",RS FR,0,0,176319
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,1,NT,1,91,Jusiah Sampleton,jusiahsampleton,"Sampleton, Jusiah",SR/TR,1,0,180985
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,1,NT,2,98,Jameian Buxton,jameianbuxton,"Buxton, Jameian",SR,0,0,166552
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,1,NT,3,97,King Justice,kingjustice,"Justice, King",RS FR,0,0,177712
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,1,NT,4,90,Donald Quaite Jr.,donaldquaite,"Quaite Jr., Donald",RS JR,0,0,166562
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,1,NT,5,92,Jaylan Jones,jaylanjones,"Jones, Jaylan",RS SO,0,0,176314
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,2,RDE,1,0,Jeremiah Bailey,jeremiahbailey,"Bailey, Jeremiah",RS SR/TR,1,0,180968
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,2,RDE,2,94,Eddy Smith,eddysmith,"Smith, Eddy",RS SO/TR,1,0,171494
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,2,RDE,3,44,Collins Acheampong,collinsacheampong,"Acheampong, Collins",RS SO/TR,1,0,79654
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,3,EDGE,1,1,Camron Cooper,camroncooper,"Cooper, Camron",RS SR,0,0,156642
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,3,EDGE,2,32,Elijah Baldwin,elijahbaldwin,"Baldwin, Elijah",RS SO/TR,1,0,172086
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,3,EDGE,3,31,Dylan Spencer,dylanspencer,"Spencer, Dylan",RS JR/TR,1,0,161368
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,3,EDGE,4,36,TJ Laurent,tjlaurent,"Laurent, TJ",JR/TR,1,0,184085
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,4,JACK,1,15,Darion White,darionwhite,"White, Darion",RS SR/TR,0,0,175163
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,4,JACK,2,2,Owen Pewee,owenpewee,"Pewee, Owen",RS SR,0,0,156645
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,4,JACK,3,58,Braeden Lott,braedenlott,"Lott, Braeden",FR,0,1,180979
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,4,JACK,4,55,Amare Johnson,amarejohnson,"Johnson, Amare",RS JR,0,0,166556
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,5,MLB,1,23,Brandon Tucker,brandontucker,"Tucker, Brandon",RS SR/TR,0,0,175161
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,5,MLB,2,53,Eze Osondu,ezeosondu,"Osondu, Eze",RS SO/TR,1,0,168704
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,5,MLB,3,34,James Walley Jr.,jameswalley,"Walley Jr., James",RS JR,0,0,166567
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,6,MONEY,1,26,Bryce Grays,brycegrays,"Grays, Bryce",RS SR/TR,0,0,166548
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,6,MONEY,2,24,Willie Nelson III,willienelson,"Nelson III, Willie",RS SO/TR,1,0,182768
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,7,LCB,1,13,RJ Lester Jr.,rjlester,"Lester Jr., RJ",RS JR/TR,0,0,165090
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,7,LCB,2,20,Zach Morris,zachmorris,"Morris, Zach",RS SR/TR,0,0,79792
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,7,LCB,3,27,Jakevian Rodgers,jakevianrodgers,"Rodgers, Jakevian",RS JR,0,0,162891
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,7,LCB,4,28,Louie Hogan,louiehogan,"Hogan, Louie",RS SR/TR,0,0,176312
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,8,SS,1,22,Elijah Newell,elijahnewell,"Newell, Elijah",RS SO,0,0,173217
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,8,SS,2,25,Nate Robinson Jr.,naterobinson,"Robinson Jr., Nate",JR/TR,1,0,180983
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,8,SS,3,29,Xavier Walton,xavierwalton,"Walton, Xavier",RS SR/TR,1,0,180989
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,9,FS,1,14,Joel Rogers,joelrogers,"Rogers, Joel",RS SO/TR,1,0,169010
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,9,FS,2,11,Cameron Upshaw Jr.,cameronupshaw,"Upshaw Jr., Cameron",RS JR/TR,0,0,175162
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,9,FS,3,21,Jarvse Dickerson,jarvsedickerson,"Dickerson, Jarvse",FR,0,1,180974
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,10,RCB,1,18,Ahamad Chapman,ahamadchapman,"Chapman, Ahamad",RS SO/TR,0,0,178562
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,10,RCB,2,17,Asaad Chapman,asaadchapman,"Chapman, Asaad",RS SO/TR,1,0,180973
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,defense,10,RCB,3,10,Lawrence Brown Jr.,lawrencebrown,"Brown Jr., Lawrence",RS JR/TR,0,0,177708
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,special,0,PT,1,30,Caile Hogan,cailehogan,"Hogan, Caile",RS JR,0,0,169607
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,special,0,PT,2,32,Jason Cardenas,jasoncardenas,"Cardenas, Jason",FR,0,1,182761
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,special,1,PK,1,92,Michael Petro,michaelpetro,"Petro, Michael",RS JR,0,0,166561
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,special,1,PK,2,46,Braydon Doane,braydondoane,"Doane, Braydon",FR,0,1,182762
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,special,2,KO,1,46,Braydon Doane,braydondoane,"Doane, Braydon",FR,0,1,182762
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,special,2,KO,2,92,Michael Petro,michaelpetro,"Petro, Michael",RS JR,0,0,166561
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,special,3,LS,1,67,Jon Stephens III,jonstephens,"Stephens III, Jon",RS FR,0,0,177717
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,special,3,LS,2,60,William Hodges,williamhodges,"Hodges, William",JR/TR,1,0,180977
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,special,4,H,1,30,Caile Hogan,cailehogan,"Hogan, Caile",RS JR,0,0,169607
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,special,4,H,2,32,Jason Cardenas,jasoncardenas,"Cardenas, Jason",FR,0,1,182761
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,special,5,PR,1,0,David Amador II,davidamador,"Amador II, David",RS JR,0,0,161830
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,special,5,PR,2,18,Mark Wiepert,markwiepert,"Wiepert, Mark",RS FR/TR,1,0,178434
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,special,5,PR,3,14,Mekhi Anderson,mekhianderson,"Anderson, Mekhi",RS SO,0,0,173209
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,special,6,KR,1,14,Mekhi Anderson,mekhianderson,"Anderson, Mekhi",RS SO,0,0,173209
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,special,6,KR,2,10,Brandon High Jr.,brandonhigh,"High Jr., Brandon",RS JR/TR,1,0,162885
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,special,6,KR,3,21,Jarvse Dickerson,jarvsedickerson,"Dickerson, Jarvse",FR,0,1,180974
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,reserve,0,RES,1,16,Chris Bryson II,chrisbryson,"Bryson II, Chris",RS JR,0,0,166551
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,reserve,0,RES,2,19,Johnny Bowens III,johnnybowens,"Bowens III, Johnny",RS JR/TR,0,0,159913
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,reserve,0,RES,3,22,Bryson Donnell,brysondonnell,"Donnell, Bryson",RS SR/TR,0,0,156509
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,reserve,0,RES,4,12,Marcellus Wilkerson,marcelluswilkerson,"Wilkerson, Marcellus",RS SR/TR,0,0,166568
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,reserve,0,RES,5,23,Mykha Green,mykhagreen,"Green, Mykha",FR,0,1,182765
+2026-12-05T19:08:28+00:00,92683,UTSA,utsa,AAC,12/05/2026 12:28PM ET,46fc7fede9a7,reserve,1,RES,1,15,DJ Allen Jr.,djallen,"Allen Jr., DJ",RS SR/TR,0,0,79314
