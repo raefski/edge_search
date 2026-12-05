@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-05T00:13:59+00:00",
+"generated_at": "2026-12-05T00:44:00+00:00",
 "goalies": {
 "2026-12-04": {
 "ANA": {
@@ -12,7 +12,7 @@
 },
 "CHI": {
 "goalie": "Drew Commesso",
-"status": "Likely"
+"status": "Confirmed"
 },
 "NYI": {
 "goalie": "Semyon Varlamov",
@@ -4315,9 +4315,9 @@
 "toiMinutes": 67,
 "toiSeconds": 19
 },
-"line": "F4",
+"line": "F1",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": "PP2"
 },
 "Anton Frondell": {
@@ -4349,9 +4349,9 @@
 "toiMinutes": 82,
 "toiSeconds": 56
 },
-"line": "F1",
+"line": "F3",
 "pk": null,
-"pos": "rw",
+"pos": "c",
 "pp": "PP1"
 },
 "Artyom Levshunov": {
@@ -4383,9 +4383,9 @@
 "toiMinutes": 83,
 "toiSeconds": 49
 },
-"line": "D2",
+"line": "D3",
 "pk": "PK2",
-"pos": "ld",
+"pos": "rd",
 "pp": "PP2"
 },
 "Cole Smith": {
@@ -4422,6 +4422,40 @@
 "pos": "lw",
 "pp": null
 },
+"Dillon Boucher": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 0,
+"blocks": 2,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 2,
+"toiMinutes": 79,
+"toiSeconds": 53
+},
+"last5": {
+"assists": 0,
+"blocks": 1,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 0,
+"toiMinutes": 38,
+"toiSeconds": 18
+},
+"line": "F4",
+"pk": null,
+"pos": "rw",
+"pp": null
+},
 "Drew Commesso": {
 "gtd": false,
 "injury": null,
@@ -4453,43 +4487,9 @@
 "goalieShutouts": 1,
 "goalieWins": 4
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
-"pp": null
-},
-"Ethan Del Mastro": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 1,
-"blocks": 9,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 4,
-"toiMinutes": 146,
-"toiSeconds": 48
-},
-"last5": {
-"assists": 1,
-"blocks": 4,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 1,
-"toiMinutes": 77,
-"toiSeconds": 10
-},
-"line": "D3",
-"pk": "PK2",
-"pos": "ld",
 "pp": null
 },
 "Frank Nazar": {
@@ -4556,8 +4556,8 @@
 "toiSeconds": 44
 },
 "line": "D2",
-"pk": "PK1",
-"pos": "rd",
+"pk": "PK2",
+"pos": "ld",
 "pp": null
 },
 "Jordan Greenway": {
@@ -4594,6 +4594,40 @@
 "pos": "lw",
 "pp": null
 },
+"Kevin Korchinski": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 2,
+"blocks": 3,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 10,
+"toiMinutes": 122,
+"toiSeconds": 22
+},
+"last5": {
+"assists": 0,
+"blocks": 2,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 6,
+"toiMinutes": 48,
+"toiSeconds": 48
+},
+"line": "D3",
+"pk": null,
+"pos": "ld",
+"pp": "PP2"
+},
 "Luke Glendening": {
 "gtd": false,
 "injury": null,
@@ -4624,7 +4658,7 @@
 "toiSeconds": 14
 },
 "line": "F4",
-"pk": null,
+"pk": "PK2",
 "pos": "c",
 "pp": null
 },
@@ -4730,40 +4764,6 @@
 "pos": "rw",
 "pp": "PP2"
 },
-"Ryan Greene": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 1,
-"blocks": 5,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 1,
-"powerplayGoals": 0,
-"powerplayPoints": 1,
-"shots": 9,
-"toiMinutes": 145,
-"toiSeconds": 42
-},
-"last5": {
-"assists": 1,
-"blocks": 3,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 1,
-"powerplayGoals": 0,
-"powerplayPoints": 1,
-"shots": 4,
-"toiMinutes": 66,
-"toiSeconds": 47
-},
-"line": "F3",
-"pk": "PK2",
-"pos": "c",
-"pp": "PP2"
-},
 "Sam Rinzel": {
 "gtd": false,
 "injury": null,
@@ -4793,7 +4793,7 @@
 "toiMinutes": 108,
 "toiSeconds": 42
 },
-"line": "D3",
+"line": "D2",
 "pk": null,
 "pos": "rd",
 "pp": "PP1"
@@ -4829,7 +4829,7 @@
 "goalieShutouts": 0,
 "goalieWins": 4
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -4899,7 +4899,7 @@
 },
 "line": "F1",
 "pk": null,
-"pos": "lw",
+"pos": "rw",
 "pp": "PP1"
 },
 "Wyatt Kaiser": {
@@ -4932,7 +4932,7 @@
 "toiSeconds": 38
 },
 "line": "D1",
-"pk": null,
+"pk": "PK1",
 "pos": "rd",
 "pp": null
 }
