@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-05T15:59:06+00:00",
+"generated_at": "2026-12-05T16:29:08+00:00",
 "goalies": {
 "2026-12-05": {
 "BOS": {
@@ -60,7 +60,7 @@
 },
 "OTT": {
 "goalie": "Linus Ullmark",
-"status": null
+"status": "Confirmed"
 },
 "PHI": {
 "goalie": "Dan Vladar",
@@ -12642,7 +12642,7 @@
 "line": "F1",
 "pk": null,
 "pos": "lw",
-"pp": "PP2"
+"pp": null
 },
 "Hayden Hodgson": {
 "gtd": false,
@@ -12814,7 +12814,7 @@
 "line": "F3",
 "pk": "PK2",
 "pos": "lw",
-"pp": null
+"pp": "PP2"
 },
 "Nick Cousins": {
 "gtd": false,
