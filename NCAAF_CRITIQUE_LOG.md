@@ -1090,3 +1090,93 @@ Scout runner-ups:
 1. **Late scratch left on the board:** 10/17 Austin Simmons (MIZZ QB, $5.6k, proj 18.2) sat in both shipped cash lineups, nobody drafted him, and he scored 0. Check DK's status at build time. This is an availability cycle.
 2. **Cash restarts:** still one slate (11/6).
 3. **Unladdered field chalk:** still loses (cycle 8).
+
+## Cycle 11 (queued: FanDuel O/U props as a second source for unladdered players, cash) — 2026-12-05 (unattended) — NOT SHIPPED, not enough data
+
+Queued by Adam (`harness critique-loop --queue ncaaf ...`, 12/4): project players DK does not
+ladder from FanDuel's two-sided O/U props (edge/dfs_project, NFL-style, TD imputation), only when
+there is no DK ladder; metric = replayed cash lineup vs real Double Up fields (ncaaf_lineup_lab:
+field pctile, cashed, $/$1), every slate held out; ncaaf_lab gate must not worsen on laddered rows.
+No transfer row matches. The scout was not run (queued target).
+
+**Harness (this cycle's work):** `scripts/critique_aux/ncaaf_fd_props.py`.
+- `extract`: per board, the last `dfs_ncaaf` scan before the board's last build
+  (`dfs_proj_history_ncaaf.csv` built_at), DK draftables at that moment (data-branch snapshot
+  history, DK OUT dropped), FanDuel's main two-sided rung per (player, market), joined through
+  production `join_ladders` (own game, alias tier), projected by `dfs_project.project`. Cached in
+  `data/harness/ncaaf_lab/fd_<gid>.json`.
+- `coverage`: field cash ownership visible with and without the FD players; FD-only accuracy.
+- `report [--gpp] [--scale]`: FD-only players (not on the logged board by (name, team)) appended
+  to each repaired logged board, production cash build replayed (shipped salary blend).
+
+**Data limit:** FanDuel college props enter the store at **2026-11-07 16:34 UTC** (scan 20470;
+338a4da61 raised the profile's event cap). 9/26–11/6 have no FanDuel rows at all (checked in the
+Sep/Oct archives). So: **4 cash slates / 6 contests** (11/7 ×3, 11/14, 11/20, 11/27).
+
+**Coverage (largest cash contest per slate):**
+
+| slate | logged pool | FD-only added | field cash own visible | + FD | heaviest missed (own %, * = FD has him) |
+|---|---|---|---|---|---|
+| 11/7 | 129 | 13 | 95% | 100% | Jasen Lopez 26*, Cole Tabb 11* |
+| 11/14 | 103 | 20 | 83% | 96% | Elija Lofton 66*, Malachi Henry 13* |
+| 11/20 | 19 | 24 | 41% | 73% | Kemper Hodges 73, Raymond Moore 70*, JuJu Preston 55 |
+| 11/27 | 34 | 72 | 34% | 97% | Jaylin Carter 83*, Messiah Burch 74*, Marcus Stokes 65*, Jimmy Calloway 65* |
+
+FD-only players with a DK score: n = 86. QB 17.1 proj / 11.8 actual (MAE 6.10, n 13), RB 12.8 /
+13.3 (7.30, n 23), WR 8.0 / 10.8 (5.65, n 50).
+
+**Seed-0 replay (production search):**
+
+| cash, 6 contests / 4 slates | cashed | mean pctile | ROI | Δ pctile [90% by slate] |
+|---|---|---|---|---|
+| shipped | 33% | 0.356 | −14% | |
+| + FD-only, unscaled | 17% | 0.296 | −43% | −0.060 [−0.170, −0.003] |
+| + FD-only × k_pos fitted on earlier dates | 33% | 0.381 | −14% | +0.025 [−0.100, +0.192] |
+
+GPP (secondary, 9 contests / 5 slates, 0% cashed both ways): +0.136 [+0.019, +0.231] unscaled,
++0.174 scaled — four of the nine contests are one 11/14 lineup.
+
+**Critic (dfs-model-critic):** the comparison mostly measures optimizer search noise, not FanDuel.
+Seed 0 at 700 iterations stops at near-tie lineups on 11/7 and 11/14 (seeds 0–9 on 11/7: 5
+lineups scoring 120.8–152.6 on objectives 108.07–109.42; on 11/14 seed 0 scores 167.3 on 111.35,
+the real optimum 112.53 scores 151.1). On 11/7 no FD player enters any lineup, yet the "+FD"
+lineup scores differently. With a converged search (best of 4 seeds × 6000 iterations; verified by
+me, same numbers):
+
+| cash, converged search, 6 contests / 4 slates | cashed | mean pctile | ROI | Δ pctile [90% by slate] |
+|---|---|---|---|---|
+| shipped | 17% | 0.231 | −71% | |
+| + FD-only, unscaled | 0% | 0.222 | −100% | −0.009 [−0.114, +0.087] |
+| + FD-only × k_pos, earlier dates | 33% | 0.304 | −14% | +0.073 [−0.022, +0.262] |
+| + FD-only × same-slate DK/FD ratio (no outcomes) | 17% | 0.216 | −43% | −0.015 [−0.114, +0.069] |
+
+Per slate (points, converged): 0 (11/7), +1.5 (11/14), −12.2 (11/20: Raymond Moore III 1.8 at
+70% field-owned, rushing-only RB Scottre Humphrey 2.6), 0 / +7.8 (11/27; Dwayne Early Jr. is in no
+export and scores 0 — 40 of 72 FD-only players there have no truth, and the play-by-play file stops
+at week 13).
+
+FanDuel's main line is not the weak part: on 244 graded players with both, FD MAE vs DK ladder MAE
+is QB 7.65 / 7.79, RB 7.70 / 8.07, WR 4.75 / 5.11 (WR bias +0.2 vs −0.9).
+
+**Decision: NOT SHIPPED (conservative, unattended).** 4 slates is under the 5-slate bar; every
+interval on the converged search includes zero; the pre-registered primary (unscaled) is −0.009.
+Production, the board, the forward log and the ncaaf_lab gate (laddered rows) are untouched.
+
+**Not adopted: the critic's production fix** (cash build = best of seeds 0–3 at 6000 iterations).
+It is cycles 8–9's restarts again, and on these 4 slates converging *lowers* the shipped cash replay
+(0.356 → 0.231, 33% → 17% cashed): the lucky 11/14 cash goes away. A search change that loses held
+out is not shippable; it belongs in the harness only.
+
+**For the next cycle:**
+1. Re-run `ncaaf_fd_props.py extract` + the converged comparison when the 12/5+ cash exports land
+   (bowl season adds slates); judge at 5+ cash slates with FD lines, pre-registered: unscaled FD-only
+   players, cash only, converged search for both arms. New boards' scans are hot for 14 days —
+   extract them before they archive.
+2. Runner-up (hypothesis, picked after seeing 11/20): admit FD-only players only with 2+ markets
+   (no rushing-only RBs / receiving-yards-only WRs): +0.122 [+0.034, +0.298] converged, 50% cashed,
+   rests on 2 slates.
+3. FD-only QBs run high (17.1 vs 11.8, n 13): no DK ladder for a QB may mean an uncertain start.
+4. FD lines beat the DK ladder on MAE for players with both: a FD/DK blend for laddered players
+   is a player-MAE (gate) target, not tested here.
+5. Harness: any cash comparison at seed 0 / 700 iterations on 11/7 or 11/14 is search luck; use a
+   converged search for both arms.

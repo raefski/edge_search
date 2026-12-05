@@ -391,7 +391,10 @@ Kamario Taylor, a $9,100 QB at 35 FPPG, 22% owned on 9/26), and late news on
 cheap receivers. FanDuel posts two-sided college props DK sometimes lacks, but
 only 24–48 h out and it is never stored (`scripts/ncaaf_overround_fit.py`
 fetches it ad hoc). Adding it as a second projection source for unladdered
-players is the next coverage lever and is not measured yet.
+players is the next coverage lever and is not measured yet. *(Update 12/5,
+critique cycle 11: FanDuel college props have been stored in the `dfs_ncaaf`
+scans since 2026-11-07 16:34 UTC; the second source was measured on the 4 cash
+slates that have them and is a null so far -- see "FanDuel second source" below.)*
 
 ## 11. The name join: DK's salary list vs DK's sportsbook (2026-10-31)
 
@@ -513,3 +516,21 @@ Why: the ladder overrates cheap players relative to DK's price. The cash build s
 - **Parity:** boards before `CASH_BLEND_SINCE` (11/27) are replayed with w = 0, and parity is 42 of 42 boards.
 
 **Kill rule:** after 5 more cash slates, rerun the retest script and revert (set `CASH_SALARY_W = 0`) if the average gain is below zero. Never refit w; k can be refit forward.
+
+## FanDuel O/U props as a second source for unladdered players (2026-12-05, critique cycle 11): NOT SHIPPED
+
+FanDuel's two-sided college props (main line per market, `dfs_project.project` with the NCAAF
+Sport, imputation as for a ladder) cover most of the cash chalk DK never laddered: field cash
+ownership our pool could see goes 95→100% (11/7), 83→96% (11/14), 41→73% (11/20), 34→97% (11/27).
+FanDuel college props exist in the store only from **2026-11-07 16:34 UTC** (profile change
+338a4da61), so only 4 cash slates / 6 contests can be replayed.
+
+Replayed cash lineup vs the real fields (`scripts/critique_aux/ncaaf_fd_props.py`, caches
+`data/harness/ncaaf_lab/fd_<gid>.json`): adding FD-only players is −0.060 field pctile at production's
+seed-0 search, but most of that is search noise (11/7 and 11/14 stop at near-tie lineups whose real
+scores span 110–167). With a converged search (best of 4 seeds × 6000 iterations) the FD effect is
+−0.009 [−0.114, +0.087] unscaled and +0.073 [−0.022, +0.262] scaled forward by position. **Not enough
+data**; re-judge at 5+ converged cash slates with FD lines. FD's main line itself is not the problem:
+on 244 graded players with both, FD MAE beats the DK ladder at QB 7.65/7.79, RB 7.70/8.07,
+WR 4.75/5.11. FD-only QBs ran high (17.1 projected vs 11.8 scored, n = 13): a QB DK will not
+ladder is often one whose start is in doubt.
