@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-06T14:58:48+00:00",
+"generated_at": "2026-12-06T15:29:01+00:00",
 "goalies": {
 "2026-12-06": {
 "ANA": {
@@ -12,7 +12,7 @@
 },
 "CHI": {
 "goalie": "Spencer Knight",
-"status": null
+"status": "Likely"
 },
 "EDM": {
 "goalie": "Devon Levi",
@@ -2864,7 +2864,7 @@
 "line": "F3",
 "pk": null,
 "pos": "rw",
-"pp": "PP1"
+"pp": null
 },
 "Artturi Lehkonen": {
 "gtd": false,
@@ -3214,7 +3214,7 @@
 "line": "F2",
 "pk": null,
 "pos": "rw",
-"pp": null
+"pp": "PP1"
 },
 "Nazem Kadri": {
 "gtd": false,
@@ -7055,10 +7055,10 @@
 "toiMinutes": 67,
 "toiSeconds": 6
 },
-"line": "F2",
+"line": "F3",
 "pk": null,
 "pos": "lw",
-"pp": "PP2"
+"pp": null
 },
 "Glenn Gawdin": {
 "gtd": false,
@@ -7536,7 +7536,7 @@
 "line": "F1",
 "pk": "PK1",
 "pos": "lw",
-"pp": null
+"pp": "PP2"
 },
 "Vladislav Gavrikov": {
 "gtd": false,
@@ -7601,7 +7601,7 @@
 "toiMinutes": 89,
 "toiSeconds": 36
 },
-"line": "F3",
+"line": "F2",
 "pk": "PK2",
 "pos": "lw",
 "pp": "PP1"
