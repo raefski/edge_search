@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-06T18:58:50+00:00",
+"generated_at": "2026-12-06T19:59:01+00:00",
 "goalies": {
 "2026-12-06": {
 "ANA": {
@@ -8371,7 +8371,7 @@
 },
 "line": "F3",
 "pk": null,
-"pos": "c",
+"pos": "rw",
 "pp": null
 },
 "Ben Kindel": {
@@ -8510,6 +8510,40 @@
 "pos": "lw",
 "pp": null
 },
+"Declan Carlile": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 2,
+"blocks": 14,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 13,
+"toiMinutes": 170,
+"toiSeconds": 6
+},
+"last5": {
+"assists": 1,
+"blocks": 8,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 9,
+"toiMinutes": 86,
+"toiSeconds": 10
+},
+"line": "D2",
+"pk": null,
+"pos": "ld",
+"pp": null
+},
 "Erik Karlsson": {
 "gtd": false,
 "injury": null,
@@ -8642,7 +8676,7 @@
 "toiSeconds": 13
 },
 "line": "D2",
-"pk": null,
+"pk": "PK2",
 "pos": "rd",
 "pp": "PP2"
 },
@@ -8709,7 +8743,7 @@
 "toiMinutes": 61,
 "toiSeconds": 29
 },
-"line": "F3",
+"line": "F2",
 "pk": null,
 "pos": "lw",
 "pp": "PP2"
@@ -8818,40 +8852,6 @@
 "pos": "c",
 "pp": "PP1"
 },
-"Spencer Stastney": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 0,
-"blocks": 10,
-"gamesPlayed": 10,
-"goals": 1,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 6,
-"toiMinutes": 178,
-"toiSeconds": 36
-},
-"last5": {
-"assists": 0,
-"blocks": 6,
-"gamesPlayed": 5,
-"goals": 1,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 4,
-"toiMinutes": 85,
-"toiSeconds": 38
-},
-"line": "D2",
-"pk": "PK2",
-"pos": "ld",
-"pp": null
-},
 "Tommy Novak": {
 "gtd": false,
 "injury": null,
@@ -8881,9 +8881,9 @@
 "toiMinutes": 81,
 "toiSeconds": 13
 },
-"line": "F2",
+"line": "F3",
 "pk": null,
-"pos": "lw",
+"pos": "c",
 "pp": "PP2"
 },
 "Trevor van Riemsdyk": {
@@ -8951,7 +8951,7 @@
 },
 "line": "F3",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": "PP2"
 }
 },
