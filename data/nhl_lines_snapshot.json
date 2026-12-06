@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-06T23:14:04+00:00",
+"generated_at": "2026-12-06T23:28:56+00:00",
 "goalies": {
 "2026-12-06": {
 "ANA": {
@@ -28,7 +28,7 @@
 },
 "OTT": {
 "goalie": "Samuel Ersson",
-"status": "Likely"
+"status": "Confirmed"
 },
 "PIT": {
 "goalie": "Sergei Murashov",
@@ -4285,7 +4285,7 @@
 "toiMinutes": 62,
 "toiSeconds": 39
 },
-"line": "F4",
+"line": "F2",
 "pk": null,
 "pos": "rw",
 "pp": "PP2"
@@ -4426,39 +4426,39 @@
 "pos": "c",
 "pp": "PP1"
 },
-"Ivan Demidov": {
+"Florian Xhekaj": {
 "gtd": false,
 "injury": null,
 "last10": {
 "assists": 2,
-"blocks": 2,
+"blocks": 3,
 "gamesPlayed": 10,
-"goals": 2,
-"points": 4,
-"powerplayAssists": 0,
-"powerplayGoals": 1,
-"powerplayPoints": 1,
-"shots": 18,
-"toiMinutes": 179,
-"toiSeconds": 1
-},
-"last5": {
-"assists": 1,
-"blocks": 1,
-"gamesPlayed": 5,
-"goals": 1,
+"goals": 0,
 "points": 2,
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 12,
-"toiMinutes": 84,
-"toiSeconds": 46
+"shots": 11,
+"toiMinutes": 76,
+"toiSeconds": 14
 },
-"line": "F2",
+"last5": {
+"assists": 0,
+"blocks": 0,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 6,
+"toiMinutes": 36,
+"toiSeconds": 35
+},
+"line": "F4",
 "pk": null,
-"pos": "rw",
-"pp": "PP1"
+"pos": "lw",
+"pp": null
 },
 "Jacob Fowler": {
 "gtd": false,
@@ -4632,7 +4632,7 @@
 "line": "F1",
 "pk": null,
 "pos": "rw",
-"pp": "PP2"
+"pp": "PP1"
 },
 "Lane Hutson": {
 "gtd": false,
@@ -4801,7 +4801,7 @@
 },
 "line": "F4",
 "pk": null,
-"pos": "lw",
+"pos": "rw",
 "pp": null
 },
 "Phillip Danault": {
@@ -4836,7 +4836,7 @@
 "line": "F3",
 "pk": "PK1",
 "pos": "c",
-"pp": null
+"pp": "PP2"
 }
 },
 "NJD": {
@@ -7994,6 +7994,40 @@
 "pos": "rd",
 "pp": null
 },
+"Philip Tomasino": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 1,
+"blocks": 1,
+"gamesPlayed": 10,
+"goals": 3,
+"points": 4,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 9,
+"toiMinutes": 92,
+"toiSeconds": 20
+},
+"last5": {
+"assists": 1,
+"blocks": 0,
+"gamesPlayed": 5,
+"goals": 2,
+"points": 3,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 4,
+"toiMinutes": 42,
+"toiSeconds": 33
+},
+"line": "F2",
+"pk": null,
+"pos": "lw",
+"pp": null
+},
 "Ridly Greig": {
 "gtd": false,
 "injury": null,
@@ -8232,40 +8266,6 @@
 "line": "D3",
 "pk": "PK2",
 "pos": "ld",
-"pp": null
-},
-"Warren Foegele": {
-"gtd": true,
-"injury": null,
-"last10": {
-"assists": 3,
-"blocks": 4,
-"gamesPlayed": 10,
-"goals": 1,
-"points": 4,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 15,
-"toiMinutes": 115,
-"toiSeconds": 56
-},
-"last5": {
-"assists": 2,
-"blocks": 1,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 4,
-"toiMinutes": 51,
-"toiSeconds": 3
-},
-"line": "F2",
-"pk": null,
-"pos": "lw",
 "pp": null
 }
 },
