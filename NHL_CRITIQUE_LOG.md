@@ -954,3 +954,12 @@ a bad stretch (as-run +.19 over random across 24 test slates).
 Cash with q=50 was worse (set20 .594 -> .574), not shipped. Risk: dollars on test are within noise and train
 disagrees; re-gate on forward slates (>=10) and revert if GPP pctile falls back. Runner-ups: goalie projections
 carry ~no signal (R2 .007); (3,3) stack constraint never fitted (-.017); cash set20 .04 under max projection.
+
+
+Unattended gate (20261206-0658): **fail**
+
+| split | state | n | clusters | main RMSE | candidate RMSE | loss diff [90%] | verdict |
+|---|---|---|---|---|---|---|---|
+| primary | early | 12,150 | 48 | 6.0904 | 6.0903 | -0.0014 [-0.0109, +0.0077] | noise |
+| primary | lock | 12,312 | 48 | 6.0607 | 6.0605 | -0.0028 [-0.0109, +0.0060] | noise |
+- no primary state better beyond noise
