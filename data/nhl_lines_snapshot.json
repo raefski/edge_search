@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-06T15:29:01+00:00",
+"generated_at": "2026-12-06T15:58:54+00:00",
 "goalies": {
 "2026-12-06": {
 "ANA": {
@@ -28,7 +28,7 @@
 },
 "OTT": {
 "goalie": "Samuel Ersson",
-"status": null
+"status": "Likely"
 },
 "PIT": {
 "goalie": "Sergei Murashov",
@@ -2209,9 +2209,9 @@
 "toiMinutes": 76,
 "toiSeconds": 16
 },
-"line": "F1",
+"line": "F4",
 "pk": null,
-"pos": "lw",
+"pos": "rw",
 "pp": "PP2"
 },
 "Anton Frondell": {
@@ -2243,9 +2243,9 @@
 "toiMinutes": 82,
 "toiSeconds": 42
 },
-"line": "F3",
+"line": "F1",
 "pk": null,
-"pos": "c",
+"pos": "lw",
 "pp": "PP1"
 },
 "Artyom Levshunov": {
@@ -2316,40 +2316,6 @@
 "pos": "lw",
 "pp": null
 },
-"Dillon Boucher": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 0,
-"blocks": 2,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 3,
-"toiMinutes": 78,
-"toiSeconds": 45
-},
-"last5": {
-"assists": 0,
-"blocks": 1,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 1,
-"toiMinutes": 36,
-"toiSeconds": 41
-},
-"line": "F4",
-"pk": null,
-"pos": "rw",
-"pp": null
-},
 "Drew Commesso": {
 "gtd": false,
 "injury": null,
@@ -2384,6 +2350,40 @@
 "line": "G2",
 "pk": null,
 "pos": "g",
+"pp": null
+},
+"Ethan Del Mastro": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 1,
+"blocks": 9,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 4,
+"toiMinutes": 146,
+"toiSeconds": 48
+},
+"last5": {
+"assists": 1,
+"blocks": 4,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 1,
+"toiMinutes": 77,
+"toiSeconds": 10
+},
+"line": "D3",
+"pk": null,
+"pos": "ld",
 "pp": null
 },
 "Frank Nazar": {
@@ -2488,39 +2488,15 @@
 "pos": "lw",
 "pp": null
 },
-"Kevin Korchinski": {
-"gtd": true,
+"Landon Slaggert": {
+"gtd": false,
 "injury": null,
-"last10": {
-"assists": 1,
-"blocks": 3,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 9,
-"toiMinutes": 101,
-"toiSeconds": 0
-},
-"last5": {
-"assists": 0,
-"blocks": 1,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 5,
-"toiMinutes": 39,
-"toiSeconds": 47
-},
-"line": "D3",
+"last10": {},
+"last5": {},
+"line": "F3",
 "pk": null,
-"pos": "ld",
-"pp": "PP2"
+"pos": "c",
+"pp": null
 },
 "Luke Glendening": {
 "gtd": false,
@@ -2828,7 +2804,7 @@
 "line": "D1",
 "pk": "PK1",
 "pos": "rd",
-"pp": null
+"pp": "PP2"
 }
 },
 "COL": {
@@ -12202,7 +12178,7 @@
 "line": "F2",
 "pk": null,
 "pos": "lw",
-"pp": null
+"pp": "PP1"
 },
 "Linus Karlsson": {
 "gtd": false,
@@ -12338,7 +12314,7 @@
 "line": "F3",
 "pk": null,
 "pos": "lw",
-"pp": "PP1"
+"pp": null
 },
 "Tom Willander": {
 "gtd": false,
