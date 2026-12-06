@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-06T18:28:53+00:00",
+"generated_at": "2026-12-06T18:58:50+00:00",
 "goalies": {
 "2026-12-06": {
 "ANA": {
@@ -8340,6 +8340,40 @@
 "pos": "rw",
 "pp": null
 },
+"Avery Hayes": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 0,
+"blocks": 4,
+"gamesPlayed": 10,
+"goals": 3,
+"points": 3,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 21,
+"toiMinutes": 136,
+"toiSeconds": 31
+},
+"last5": {
+"assists": 0,
+"blocks": 3,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 7,
+"toiMinutes": 64,
+"toiSeconds": 4
+},
+"line": "F3",
+"pk": null,
+"pos": "c",
+"pp": null
+},
 "Ben Kindel": {
 "gtd": false,
 "injury": null,
@@ -8544,40 +8578,6 @@
 "pos": "rw",
 "pp": "PP1"
 },
-"Hendrix Lapierre": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 1,
-"blocks": 6,
-"gamesPlayed": 10,
-"goals": 2,
-"points": 3,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 15,
-"toiMinutes": 133,
-"toiSeconds": 16
-},
-"last5": {
-"assists": 1,
-"blocks": 3,
-"gamesPlayed": 5,
-"goals": 1,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 7,
-"toiMinutes": 65,
-"toiSeconds": 54
-},
-"line": "F3",
-"pk": null,
-"pos": "c",
-"pp": "PP2"
-},
 "Kaedan Korczak": {
 "gtd": false,
 "injury": null,
@@ -8712,7 +8712,7 @@
 "line": "F3",
 "pk": null,
 "pos": "lw",
-"pp": null
+"pp": "PP2"
 },
 "Samuel Girard": {
 "gtd": false,
