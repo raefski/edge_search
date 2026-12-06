@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-06T15:58:54+00:00",
+"generated_at": "2026-12-06T16:29:11+00:00",
 "goalies": {
 "2026-12-06": {
 "ANA": {
@@ -20,7 +20,7 @@
 },
 "MTL": {
 "goalie": "Jakub Dobes",
-"status": null
+"status": "Confirmed"
 },
 "NSH": {
 "goalie": "Justus Annunen",
@@ -65,7 +65,7 @@
 "status": null
 },
 "NYI": {
-"goalie": "Semyon Varlamov",
+"goalie": "Ilya Sorokin",
 "status": null
 },
 "NYR": {
@@ -6481,7 +6481,7 @@
 "goalieShutouts": 0,
 "goalieWins": 3
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -6789,7 +6789,7 @@
 "goalieShutouts": 0,
 "goalieWins": 1
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
