@@ -1271,3 +1271,5 @@ leak risk -- Adam's call, as in cycle 14.
 minutes run -1.1 to -1.7 under 15 proj, 7-9/10 slates, 4/4 forward: test alone as an availability signal
 (`/dfs-critique ncaab availability`). (3) Top-value-quintile props rows -2.89 (92 rows after 11/26): rung-weighted
 shrink toward salary.
+
+Unattended gate (20261207-0658): **not shipped (log / harness only, verified)**
