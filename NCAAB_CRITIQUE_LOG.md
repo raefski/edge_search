@@ -1204,3 +1204,70 @@ Caveat if shipped: since SEASON_FPPG (11/25) proj already holds 0.357 dk_fppg, s
 **Runner-ups:** (1) pre-lock crowd information the board lacks is the only GPP $ lever seen (hindsight chalk-pull +4.4
 pts/lineup); RotoWire is logged on 1 GPP slate only (157545); (2) whole-slate 800% normalisation (3.66 vs 3.75, small);
 (3) 4 of 12 slates' only GPP has 17-59 entries: weight the ownership fit by entries.
+
+## Cycle 16 (auto: RotoWire minutes unused -- role changes the last-game minutes term misses) — 2026-12-07, unattended
+
+```json
+{"target": "RotoWire minutes unused: role changes that the last-game minutes term misses (blend/bench rows), scored on cash lineups",
+ "metric": "Actual DK points per set20 cash lineup, variant minus shipped, paired by board, 2 seed sets (0-19, 100-119), bootstrap by slate. Guards: set20 GPP points; player MAE LOSO on rows with a RotoWire minutes value and on all gate rows; Double Up pctile/$ where an export exists (157547, 157825)",
+ "harness": "scripts/ncaab_lab.py rows / gate; scripts/ncaab_lineup_lab.py outside --seeds 0-19,100-119 extended with an rw_min variant (scratch)",
+ "split": "LOSO over the 10 boxed boards with a RotoWire log (11/27-12/5); forward: fit 11/27-12/1, test 12/2-12/5",
+ "why": "404 blend rows: RotoWire minutes 8+ above last game ran +4.42 pts under shipped (n 82), reverse -1.81 (n 48); no cycle has used the minutes column",
+ "money_at_stake": "cash +32% [-47%, +111%] (19e/14s); 5-7 game Double Ups -69% (7e/5s), 8+ game -60% (6e/6s); GPP -11% (13e/11s)",
+ "runner_ups": ["RotoWire tilt rerun (12+ boxed boards bar, 10 now)", "T40 cash salary blend at 20 seeds x 2", "top-value-quintile props rows -2.89 (92 rows): rung-weighted shrink to salary"]}
+```
+
+**Name suspects (scout):** all four are different players (Chase/Caleb Foster, Dedan Thomas Jr. LSU / DJ Thomas TCU,
+Reese/Robert Miller III, Dontrez/Dylan Williams -- new, different first names). No fix.
+
+**Baseline (lab rerun tonight, `outside --seeds 0-19,100-119`, 10 boxed RotoWire boards):**
+
+| mode | shipped pts | rw_tilt pts | diff [90%, by slate] | slates better / worse | per slate |
+|---|---|---|---|---|---|
+| cash | 185.1 | 192.3 | +7.16 [-0.68, +15.80] | 6 / 4 | 157384:+10.0 157386:-10.9 157388:+11.6 157545:+44.1 157547:+18.9 157555:-13.0 157583:-7.7 157589:-1.0 157591:+12.8 157825:+6.7 |
+| gpp | 184.9 | 190.9 | +6.06 [-1.32, +13.14] | 7 / 3 | 157384:+12.1 157386:-10.5 157388:+24.4 157545:+21.0 157547:+20.0 157555:-10.7 157583:+0.9 157589:+8.9 157591:+9.1 157825:-14.7 |
+
+**Critic (dfs-model-critic, independent; 1,930 rows / 10 boards; scratch /tmp/claude-scratch/critic-ncaab-16).**
+*The minutes value is not the hole.* Regressed with the cycle-14 tilt, the RotoWire-minus-last-game minutes gap
+gets 0.008 (slate-clustered SE 0.027); alone 0.108: RotoWire's projection already carries it. `min_dm` LOSO: rows
+with minutes 7.288 -> 7.291 (920 rows); cash -0.73 [-8.1, +6.0] (set A -1.75 / B +0.30), GPP +0.46.
+
+What does carry role information is whether RotoWire lists minutes at all. Non-bench rows, actual - shipped by
+shipped band (0-5 / 5-10 / 10-15 / 15-20 / 20+): minutes listed +1.7 / +1.4 / +1.1 / -0.5 / -0.1; 0 minutes
+-1.1 / -1.7 / -1.2 / -1.0 / -0.4. Variant `rw_role` (non-bench): listed -> shipped + a1 + b1 (rw - shipped);
+0 minutes -> shipped + a2; floored 0. Pooled (-0.285, 0.483, -1.135); folds a1 -0.41..0, b1 0.38..0.55,
+a2 -1.19..-1.13; forward (fit <= 12/1) (-0.697, 0.539, -0.783).
+
+| player MAE | RW-minutes rows (920) | all board rows (1,930) | gate rows (41 slates, 7,460) | forward, minutes rows (396) |
+|---|---|---|---|---|
+| shipped | 7.288 | 5.251 | 5.3320 | 7.020 |
+| rw_role | 7.218 (8/10 slates) | 5.153 | 5.3065 | 6.869 (4/4) |
+| rw_tilt (cycle 14) | 7.206 | 5.238 | 5.3286 | 6.905 |
+| placebo: intercept only | 7.292 | 5.242 | 5.3297 | 7.019 |
+| placebo: flag shuffled in slate | 7.255 | 5.252 | 5.3322 | 6.969 |
+
+| lineup pts, variant - shipped (shipped 183.3 cash / 182.9 GPP) | cash [90%, by slate] | better / worse | A / B | GPP |
+|---|---|---|---|---|
+| rw_role, LOSO | +8.94 [+1.8, +16.7] | 6 / 4 | +8.5 / +9.3 | +8.52 [-3.5, +21.0] |
+| rw_tilt, LOSO | +8.01 [-0.3, +16.9] | 6 / 4 | +7.9 / +8.1 | +7.91 [-0.6, +16.3] |
+| placebo intercept, LOSO | -1.21 [-4.5, +1.6] | 6 / 4 | | +0.29 |
+| **rw_role, forward (4 boards 12/2-12/5)** | **-2.01 [-8.0, +4.0]** | 2 / 2 | | **-8.88 [-17.8, 0.0]** (1 / 3) |
+| placebo, forward | -1.61 | 3 / 1 | | +0.63 |
+
+rw_role vs rw_tilt head to head: cash +0.93 (5/5), GPP +0.61 = noise. rw_role's cash gain sits on 157545 (+41),
+157547 (+28), 157388 (+19) -- the nights that carried cycle 14; on the 12/2-12/5 boards LOSO it averages +0.2 cash,
+-5.6 GPP. Double Up $ (2 exports): 157547 $0.25 vs $0.00 shipped; 157825 $0.30 vs $0.25 (rw_tilt $0.85).
+Judgment calls after seeing data (critic): the two-arm design and the intercept-only zero-minutes arm were chosen on
+player rows of all 10 slates (before any lineup); the shuffled-flag placebo's lineup run was dropped for time.
+
+**Decision: NOT SHIPPED** (unattended, conservative). The literal target (minutes value) is null. The presence-flag
+variant is a clean player-MAE gain (8/10 slates, 4/4 forward, both placebos flat; gate rows 5.3320 -> 5.3065) but
+not a lineup gain beyond cycle 14's tilt, it was designed on all slates, and its forward lineups lose (cash -2.0,
+GPP -8.9, 1/3). It would also need RotoWire on the phone build (today CLI/autolog only) with a scratch-after-capture
+leak risk -- Adam's call, as in cycle 14.
+
+**Runner-ups:** (1) rw_tilt at 10 boards: cash +7.2 [-0.7, +15.8] (lab), both seed sets positive, still carried by
+11/27; re-judge at 12-15 boxed RotoWire boards (157585 12/3 needs its box). (2) Non-bench players RotoWire gives 0
+minutes run -1.1 to -1.7 under 15 proj, 7-9/10 slates, 4/4 forward: test alone as an availability signal
+(`/dfs-critique ncaab availability`). (3) Top-value-quintile props rows -2.89 (92 rows after 11/26): rung-weighted
+shrink toward salary.
