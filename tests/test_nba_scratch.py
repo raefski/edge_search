@@ -95,6 +95,18 @@ def test_a_star_ruled_out_after_the_first_look_fires_and_names_the_cheap_benefic
     assert "red_circle" in a["tags"] and a["players"] == ["1"]
 
 
+def test_a_game_on_no_classic_slate_says_so_instead_of_no_dk_salary():
+    # 12/08: SAS @ MEM was Showdown-only; every MEM player pushed "no DK salary", which
+    # reads like a name-match bug. A team on tonight's Classic slates keeps that warning.
+    _, seen = S.assess(_night(), HIST, {}, {}, {}, prime=True)
+    a = S.assess(_night(out_star=True), HIST, {}, {}, seen)[0][0]
+    assert "not on a DK Classic slate" in a["body"] and "no DK salary" not in a["body"]
+    dk = {("jalenbrunson", "NYK"): {"salary": 9800, "status": None}}   # team on, bench missing
+    _, seen = S.assess(_night(), HIST, {}, dk, {}, prime=True)
+    a = S.assess(_night(out_star=True), HIST, {}, dk, seen)[0][0]
+    assert "no DK salary" in a["body"]
+
+
 def test_who_is_already_out_at_the_first_look_is_old_news():
     alerts, _ = S.assess(_night(out_star=True), HIST, {}, DK, {}, prime=True)
     assert not any("OUT" in a["title"] for a in alerts)

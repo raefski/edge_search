@@ -212,6 +212,7 @@ def assess(games: list[dict], hist: dict, pos: dict, dk: dict, seen: dict,
     logged_lineups(): {(norm name, team): [(gid, mode)]}. `late` = late_context(): with it,
     a promoted starter also gets a LATE SWAP alert per locked GPP slate (late_swaps)."""
     alerts, now_seen = [], {}
+    dk_teams = {team for _, team in dk}         # teams some Classic slate carries tonight
     # Each team's tip while its game is still to start; a game under way is locked in.
     team_tip: dict = {}
     if late and day:
@@ -299,7 +300,12 @@ def assess(games: list[dict], hist: dict, pos: dict, dk: dict, seen: dict,
                 if tonight - usual < MIN_GAIN_PTS and not pj["promoted"]:
                     continue
                 sal = row["dk"].get("salary")
+                # A missing salary means two different things: the player's team is on
+                # tonight's Classic slates and he is not (a name mismatch -- money), or
+                # no Classic slate carries his game at all (12/08: SAS @ MEM was
+                # Showdown-only and every MEM player read "no DK salary").
                 gains.append({"name": row["name"], "team": row["team"], "salary": sal, "min0": row["base"],
+                              "on_classic": row["team"] in dk_teams,
                               "min1": pj["minutes"], "pts0": usual, "pts1": tonight,
                               "value": tonight / sal * 1000 if sal else None,
                               "promoted": pj["promoted"]})
@@ -423,7 +429,8 @@ def _alert(game: dict, team: str, events: list, gains: list, swap: list | None =
             heads.append(f"🟢 {last} STARTS ({'confirmed' if p['confirmed'] else 'expected'})")
     lines = []
     for x in gains:
-        sal = f"${x['salary']:,}" if x["salary"] else "no DK salary"
+        sal = (f"${x['salary']:,}" if x["salary"]
+               else "no DK salary" if x.get("on_classic", True) else "not on a DK Classic slate")
         val = f" · {x['value']:.1f}x" if x["value"] else ""
         mark = "🟢 " if x["promoted"] or (x["value"] or 0) >= URGENT_VALUE else "   "
         lines.append(f"{mark}{x['name']} [{x['team']}] {sal} · {x['min0']:.0f}→{x['min1']:.0f} min · "
