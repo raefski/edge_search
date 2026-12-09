@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-09T18:59:27+00:00",
+"generated_at": "2026-12-09T19:29:10+00:00",
 "goalies": {
 "2026-12-09": {
 "DAL": {
@@ -12,7 +12,7 @@
 },
 "LAK": {
 "goalie": "Darcy Kuemper",
-"status": null
+"status": "Likely"
 },
 "NJD": {
 "goalie": "Connor Hellebuyck",
@@ -15884,40 +15884,6 @@
 "pos": "rd",
 "pp": null
 },
-"Artem Duda": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 0,
-"blocks": 5,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 7,
-"toiMinutes": 146,
-"toiSeconds": 13
-},
-"last5": {
-"assists": 0,
-"blocks": 3,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 0,
-"toiMinutes": 72,
-"toiSeconds": 29
-},
-"line": "D3",
-"pk": "PK2",
-"pos": "ld",
-"pp": null
-},
 "Barrett Hayton": {
 "gtd": false,
 "injury": null,
@@ -15986,40 +15952,6 @@
 "pos": "lw",
 "pp": "PP1"
 },
-"Daniil But": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 3,
-"blocks": 3,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 3,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 15,
-"toiMinutes": 99,
-"toiSeconds": 43
-},
-"last5": {
-"assists": 1,
-"blocks": 3,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 9,
-"toiMinutes": 52,
-"toiSeconds": 4
-},
-"line": "F3",
-"pk": null,
-"pos": "rw",
-"pp": "PP2"
-},
 "Dmitri Simashev": {
 "gtd": false,
 "injury": null,
@@ -16049,9 +15981,9 @@
 "toiMinutes": 117,
 "toiSeconds": 5
 },
-"line": "D2",
+"line": "D1",
 "pk": "PK1",
-"pos": "rd",
+"pos": "ld",
 "pp": "PP1"
 },
 "Dylan Guenther": {
@@ -16117,9 +16049,43 @@
 "toiMinutes": 68,
 "toiSeconds": 22
 },
-"line": "F4",
+"line": "F3",
 "pk": "PK2",
-"pos": "lw",
+"pos": "rw",
+"pp": null
+},
+"John Marino": {
+"gtd": true,
+"injury": null,
+"last10": {
+"assists": 3,
+"blocks": 4,
+"gamesPlayed": 10,
+"goals": 2,
+"points": 5,
+"powerplayAssists": 1,
+"powerplayGoals": 1,
+"powerplayPoints": 2,
+"shots": 10,
+"toiMinutes": 204,
+"toiSeconds": 2
+},
+"last5": {
+"assists": 2,
+"blocks": 2,
+"gamesPlayed": 5,
+"goals": 2,
+"points": 4,
+"powerplayAssists": 1,
+"powerplayGoals": 1,
+"powerplayPoints": 2,
+"shots": 6,
+"toiMinutes": 101,
+"toiSeconds": 14
+},
+"line": "D2",
+"pk": null,
+"pos": "rd",
 "pp": null
 },
 "Karel Vejmelka": {
@@ -16221,9 +16187,9 @@
 "toiMinutes": 80,
 "toiSeconds": 13
 },
-"line": "F1",
+"line": "F3",
 "pk": "PK1",
-"pos": "rw",
+"pos": "lw",
 "pp": "PP2"
 },
 "Liam O'Brien": {
@@ -16257,7 +16223,7 @@
 },
 "line": "F4",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": null
 },
 "Logan Cooley": {
@@ -16325,42 +16291,76 @@
 },
 "line": "D1",
 "pk": "PK1",
-"pos": "ld",
+"pos": "rd",
 "pp": "PP2"
 },
-"Nick DeSimone": {
-"gtd": false,
+"Nate Schmidt": {
+"gtd": true,
 "injury": null,
 "last10": {
-"assists": 0,
-"blocks": 9,
+"assists": 2,
+"blocks": 8,
 "gamesPlayed": 10,
-"goals": 0,
-"points": 0,
+"goals": 1,
+"points": 3,
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 6,
-"toiMinutes": 134,
-"toiSeconds": 39
+"shots": 8,
+"toiMinutes": 178,
+"toiSeconds": 54
 },
 "last5": {
-"assists": 0,
-"blocks": 2,
+"assists": 1,
+"blocks": 5,
 "gamesPlayed": 5,
 "goals": 0,
-"points": 0,
+"points": 1,
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
 "shots": 4,
-"toiMinutes": 61,
-"toiSeconds": 11
+"toiMinutes": 81,
+"toiSeconds": 55
 },
 "line": "D2",
-"pk": null,
+"pk": "PK2",
 "pos": "ld",
 "pp": null
+},
+"Nick Schmaltz": {
+"gtd": true,
+"injury": null,
+"last10": {
+"assists": 6,
+"blocks": 5,
+"gamesPlayed": 10,
+"goals": 3,
+"points": 9,
+"powerplayAssists": 4,
+"powerplayGoals": 3,
+"powerplayPoints": 7,
+"shots": 19,
+"toiMinutes": 160,
+"toiSeconds": 6
+},
+"last5": {
+"assists": 4,
+"blocks": 4,
+"gamesPlayed": 5,
+"goals": 2,
+"points": 6,
+"powerplayAssists": 4,
+"powerplayGoals": 2,
+"powerplayPoints": 6,
+"shots": 10,
+"toiMinutes": 75,
+"toiSeconds": 48
+},
+"line": "F1",
+"pk": null,
+"pos": "c",
+"pp": "PP1"
 },
 "Sebastian Cossa": {
 "gtd": false,
@@ -16429,8 +16429,8 @@
 },
 "line": "F1",
 "pk": null,
-"pos": "c",
-"pp": "PP1"
+"pos": "rw",
+"pp": "PP2"
 },
 "Yegor Borikov": {
 "gtd": false,
@@ -16461,9 +16461,9 @@
 "toiMinutes": 63,
 "toiSeconds": 36
 },
-"line": "F3",
+"line": "F4",
 "pk": null,
-"pos": "lw",
+"pos": "rw",
 "pp": null
 },
 "Zac Jones": {
@@ -16495,9 +16495,9 @@
 "toiMinutes": 101,
 "toiSeconds": 6
 },
-"line": "D1",
+"line": "D3",
 "pk": null,
-"pos": "rd",
+"pos": "ld",
 "pp": null
 }
 },
