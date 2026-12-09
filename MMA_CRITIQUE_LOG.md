@@ -328,3 +328,5 @@ it to `harness/critique_gate.py`. The existing MMA gate (mma_own_lab) is untouch
 - (2) The projection lab now has 9 cards (UFCStats mirror to 11/21): regrade it.
 - (3) The GPP objective, scored with this harness, at 5+ GPP slates with a log. Report it in
   dollars once payout tables are stored; contests.db has prize_pool but not the ladder.
+
+Unattended gate (20261209-0658): **not shipped (log / harness only, verified)**
