@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-09T17:29:29+00:00",
+"generated_at": "2026-12-09T17:59:15+00:00",
 "goalies": {
 "2026-12-09": {
 "DAL": {
@@ -9387,7 +9387,7 @@
 "toiMinutes": 61,
 "toiSeconds": 43
 },
-"line": "F3",
+"line": "F4",
 "pk": "PK2",
 "pos": "c",
 "pp": "PP2"
@@ -9557,7 +9557,7 @@
 "toiMinutes": 54,
 "toiSeconds": 40
 },
-"line": "F4",
+"line": "F3",
 "pk": null,
 "pos": "c",
 "pp": null
@@ -14514,40 +14514,6 @@
 "pos": "g",
 "pp": null
 },
-"Brandon Hagel": {
-"gtd": true,
-"injury": null,
-"last10": {
-"assists": 4,
-"blocks": 5,
-"gamesPlayed": 10,
-"goals": 5,
-"points": 9,
-"powerplayAssists": 1,
-"powerplayGoals": 0,
-"powerplayPoints": 1,
-"shots": 29,
-"toiMinutes": 190,
-"toiSeconds": 54
-},
-"last5": {
-"assists": 3,
-"blocks": 5,
-"gamesPlayed": 5,
-"goals": 4,
-"points": 7,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 19,
-"toiMinutes": 95,
-"toiSeconds": 42
-},
-"line": "F2",
-"pk": null,
-"pos": "lw",
-"pp": "PP1"
-},
 "Brayden Point": {
 "gtd": false,
 "injury": null,
@@ -14718,10 +14684,10 @@
 "line": "F1",
 "pk": null,
 "pos": "rw",
-"pp": "PP2"
+"pp": "PP1"
 },
 "Ilya Mikheyev": {
-"gtd": false,
+"gtd": true,
 "injury": null,
 "last10": {
 "assists": 0,
@@ -14749,10 +14715,10 @@
 "toiMinutes": 85,
 "toiSeconds": 44
 },
-"line": "F3",
+"line": "F2",
 "pk": "PK1",
 "pos": "rw",
-"pp": null
+"pp": "PP2"
 },
 "J.J. Moser": {
 "gtd": false,
@@ -14817,7 +14783,7 @@
 "toiMinutes": 103,
 "toiSeconds": 14
 },
-"line": "F3",
+"line": "F2",
 "pk": "PK2",
 "pos": "lw",
 "pp": "PP1"
@@ -14922,7 +14888,7 @@
 "line": "D1",
 "pk": null,
 "pos": "rd",
-"pp": "PP2"
+"pp": "PP1"
 },
 "Lucas Mercuri": {
 "gtd": false,
@@ -14992,40 +14958,6 @@
 "pos": "rd",
 "pp": null
 },
-"Nikita Kucherov": {
-"gtd": true,
-"injury": null,
-"last10": {
-"assists": 6,
-"blocks": 3,
-"gamesPlayed": 10,
-"goals": 5,
-"points": 11,
-"powerplayAssists": 1,
-"powerplayGoals": 2,
-"powerplayPoints": 3,
-"shots": 26,
-"toiMinutes": 195,
-"toiSeconds": 1
-},
-"last5": {
-"assists": 1,
-"blocks": 2,
-"gamesPlayed": 5,
-"goals": 2,
-"points": 3,
-"powerplayAssists": 1,
-"powerplayGoals": 1,
-"powerplayPoints": 2,
-"shots": 9,
-"toiMinutes": 93,
-"toiSeconds": 23
-},
-"line": "F2",
-"pk": null,
-"pos": "rw",
-"pp": "PP1"
-},
 "Ryan McDonagh": {
 "gtd": false,
 "injury": null,
@@ -15060,6 +14992,40 @@
 "pos": "ld",
 "pp": null
 },
+"Scott Sabourin": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 1,
+"blocks": 2,
+"gamesPlayed": 10,
+"goals": 1,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 7,
+"toiMinutes": 91,
+"toiSeconds": 48
+},
+"last5": {
+"assists": 1,
+"blocks": 1,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 5,
+"toiMinutes": 45,
+"toiSeconds": 22
+},
+"line": "F4",
+"pk": null,
+"pos": "rw",
+"pp": null
+},
 "Victor Hedman": {
 "gtd": false,
 "injury": null,
@@ -15092,7 +15058,7 @@
 "line": "D3",
 "pk": "PK2",
 "pos": "ld",
-"pp": null
+"pp": "PP2"
 },
 "Yanni Gourde": {
 "gtd": false,
@@ -15123,7 +15089,7 @@
 "toiMinutes": 80,
 "toiSeconds": 40
 },
-"line": "F2",
+"line": "F3",
 "pk": "PK2",
 "pos": "c",
 "pp": "PP2"
@@ -15157,7 +15123,7 @@
 "toiMinutes": 86,
 "toiSeconds": 8
 },
-"line": "F3",
+"line": "F2",
 "pk": "PK1",
 "pos": "c",
 "pp": null
