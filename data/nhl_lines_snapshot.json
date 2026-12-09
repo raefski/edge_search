@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-09T16:29:29+00:00",
+"generated_at": "2026-12-09T16:59:34+00:00",
 "goalies": {
 "2026-12-09": {
 "DAL": {
@@ -24,7 +24,7 @@
 },
 "TOR": {
 "goalie": "Sergei Bobrovsky",
-"status": null
+"status": "Likely"
 }
 },
 "2026-12-10": {
@@ -9082,6 +9082,40 @@
 "pos": "lw",
 "pp": "PP2"
 },
+"Ben Steeves": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 3,
+"blocks": 2,
+"gamesPlayed": 4,
+"goals": 0,
+"points": 3,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 4,
+"toiMinutes": 59,
+"toiSeconds": 44
+},
+"last5": {
+"assists": 3,
+"blocks": 2,
+"gamesPlayed": 4,
+"goals": 0,
+"points": 3,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 4,
+"toiMinutes": 59,
+"toiSeconds": 44
+},
+"line": "F4",
+"pk": null,
+"pos": "lw",
+"pp": null
+},
 "Brenden Dillon": {
 "gtd": false,
 "injury": null,
@@ -9114,40 +9148,6 @@
 "line": "D3",
 "pk": "PK2",
 "pos": "rd",
-"pp": null
-},
-"Cody Glass": {
-"gtd": true,
-"injury": null,
-"last10": {
-"assists": 2,
-"blocks": 5,
-"gamesPlayed": 10,
-"goals": 1,
-"points": 3,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 10,
-"toiMinutes": 114,
-"toiSeconds": 45
-},
-"last5": {
-"assists": 1,
-"blocks": 4,
-"gamesPlayed": 5,
-"goals": 1,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 3,
-"toiMinutes": 53,
-"toiSeconds": 52
-},
-"line": "F4",
-"pk": "PK1",
-"pos": "c",
 "pp": null
 },
 "Connor Brown": {
@@ -9289,7 +9289,7 @@
 "pp": "PP2"
 },
 "Evan Rodrigues": {
-"gtd": false,
+"gtd": true,
 "injury": null,
 "last10": {
 "assists": 1,
@@ -9422,8 +9422,8 @@
 "toiSeconds": 43
 },
 "line": "F4",
-"pk": null,
-"pos": "lw",
+"pk": "PK2",
+"pos": "c",
 "pp": null
 },
 "Jonas Siegenthaler": {
@@ -9592,7 +9592,7 @@
 "toiSeconds": 4
 },
 "line": "F2",
-"pk": "PK2",
+"pk": "PK1",
 "pos": "c",
 "pp": "PP1"
 },
