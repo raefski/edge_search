@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-09T16:59:34+00:00",
+"generated_at": "2026-12-09T17:29:29+00:00",
 "goalies": {
 "2026-12-09": {
 "DAL": {
@@ -24,7 +24,7 @@
 },
 "TOR": {
 "goalie": "Sergei Bobrovsky",
-"status": "Likely"
+"status": "Confirmed"
 }
 },
 "2026-12-10": {
@@ -9288,40 +9288,6 @@
 "pos": "rd",
 "pp": "PP2"
 },
-"Evan Rodrigues": {
-"gtd": true,
-"injury": null,
-"last10": {
-"assists": 1,
-"blocks": 2,
-"gamesPlayed": 10,
-"goals": 2,
-"points": 3,
-"powerplayAssists": 0,
-"powerplayGoals": 1,
-"powerplayPoints": 1,
-"shots": 16,
-"toiMinutes": 164,
-"toiSeconds": 12
-},
-"last5": {
-"assists": 0,
-"blocks": 1,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 11,
-"toiMinutes": 84,
-"toiSeconds": 9
-},
-"line": "F3",
-"pk": "PK2",
-"pos": "c",
-"pp": "PP2"
-},
 "Jack Hughes": {
 "gtd": false,
 "injury": null,
@@ -9421,10 +9387,10 @@
 "toiMinutes": 61,
 "toiSeconds": 43
 },
-"line": "F4",
+"line": "F3",
 "pk": "PK2",
 "pos": "c",
-"pp": null
+"pp": "PP2"
 },
 "Jonas Siegenthaler": {
 "gtd": false,
@@ -9490,7 +9456,7 @@
 "toiSeconds": 7
 },
 "line": "F4",
-"pk": null,
+"pk": "PK2",
 "pos": "rw",
 "pp": null
 },
@@ -9561,6 +9527,40 @@
 "pk": null,
 "pos": "rd",
 "pp": "PP1"
+},
+"Marc McLaughlin": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 0,
+"blocks": 4,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 0,
+"toiMinutes": 85,
+"toiSeconds": 57
+},
+"last5": {
+"assists": 0,
+"blocks": 3,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 0,
+"toiMinutes": 54,
+"toiSeconds": 40
+},
+"line": "F4",
+"pk": null,
+"pos": "c",
+"pp": null
 },
 "Nico Hischier": {
 "gtd": false,
