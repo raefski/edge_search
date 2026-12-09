@@ -240,3 +240,91 @@ Unattended gate (20261116-0658): **fail**
 | primary | cash | 152 | 4 | 10.4385 | 10.4385 | +0.0000 [+0.0000, +0.0000] | unchanged |
 | primary | gpp | 96 | 4 | 7.2280 | 7.2280 | +0.0000 [+0.0000, +0.0000] | unchanged |
 - no primary state better beyond noise
+
+## Cycle 4 (auto target: lineup replay harness + the cycle-3 cash line, in dollars), 2026-12-09, unattended
+
+Scout JSON:
+```json
+{"sport": "mma",
+ "target": "build lineup harness: replay production's cash and GPP lineups against the 5 real fields, then judge the cycle-3 cash line (k-th best of n, line tau 6) in dollars",
+ "metric": "per held-out slate and real contest (cash/GPP separate): replayed cash lineup's DK FPTS minus the real cash line (k-th best entry, k = places_paid), cashed yes/no; secondary GPP field percentile / ITM. Production now vs cash_line taking (n, k) from the target contest + FIELD_TAU_CASH_LINE.",
+ "harness": "build: scripts/mma_replay_lab.py (archived book -> edge/mma_sim -> production field model + dfs_opt_mma.optimize; lineups scored on player_result.fpts, ranked among entry.points); re-create cycle 3's order-stat line (mma_line_lab.py was never merged)",
+ "split": "leave one slate out over 5 slates (154126 9/26 Captain, 154125, 154571, 156055, 156474): 7 cash / 5 GPP contests; tau fitted on 4 slates; ship only if better on 4 of 5 slates and no cash lost that production cashes",
+ "why": "cycle 3's condition 'rerun at a 5th cash slate' is met (11/14, 161 entries, the only cash night lost: 299.5 vs a 370.1 line); no harness scores what MMA enters",
+ "money_at_stake": "cash +78% [+34%, +121%], 7 entries / 5 slates, +$7; GPP -100%, 4 entries / 4 slates (thin)",
+ "runner_ups": ["projection lab: UFCStats mirror now to 11/21 (9 cards), regrade + the +3.05 stat bias", "T17 entered vs logged audit (11/14 log holds two gids)", "GPP objective on its own (beat 33%, 0/4), rides on the replay harness"]}
+```
+
+**The cycle's work was building the harness** the scout specified (section 1 of the skill):
+`scripts/mma_replay_lab.py` (`report`, `parity`, `gate OUT`) + `tests/test_mma_replay_lab.py`.
+No critic was spawned: the target was a harness plus one pre-registered candidate
+(cycle 3's), tested directly, as in cycles 1-3.
+
+**The replay, per slate.** DK's board from contests.db slate_player (bouts = DK
+competition ids; Captain FLEX = CPT/1.5); the book = each event's last archived DK
+Sportsbook capture before the slate's lock; production's `build_board` pieces (book
+match at BOUT_MATCH, `fight_markets_table`, salary fallback with the board's own slope,
+style indices before the card), `msim.simulate` 20,000 cards, then production's field
+model, `cash_line` / `gpp_line` and the exhaustive optimizer. Scored on DK's own FPTS:
+the lineup's total ranked among the contest's real entries.
+
+**Checks.** Scoring reproduces all 12 of Adam's entry scores to 0.1 pt. Projection vs the
+logged live board: corr 0.999 / 1.000 / 0.999, MAE 0.93 / 0.47 / 0.48 pts on the three
+logged slates (9/26, 11/07, 11/14). The replayed lineup equals the logged one on 11/14
+cash and 11/07 GPP; elsewhere it differs by 1-2 fighters (later book, sim noise). Two runs
+give identical output.
+
+**Result: the cycle-3 line changes lineups, never dollars (5 slates, 7 cash contests).**
+
+| cash line variant | cashed | net $ | mean margin over the real line | slates better / worse in $ |
+|---|---|---|---|---|
+| shipped (56th pct, tau 8) | 7/7 | +9.00 | **+127.0** | - |
+| ordstat (k-th of n-1, tau 8) | 7/7 | +9.00 | +101.5 | 0 / 0 |
+| ordstat6 (tau 6, cycle 3's pick) | 7/7 | +9.00 | +50.0 | 0 / 0 |
+| ordstat_fit (tau LOSO from {8,6,4} by line error) | 7/7 | +9.00 | +63.4 | 0 / 0 |
+
+Every variant cashes every contest; no cash is lost or gained. Where the lineups differ
+(10/10, the three 11/07 contests, 11/14), the order-stat lineup clears the real line by
+less: +236.6 → +55.4, +199.5 → +24.2, +218.2 → +95.5, +95.4 → +35.8. The tau fit picks 4 on
+most folds. **The premise also fails on the replay board.** Production's line scored on
+realised points misses the real line by +10.3, 0.0, +108.9 (the 11-entry contest that pays
+10), +33.5, +46.0, -25.2 and -16.4 pts. That has no consistent sign, so cycles 2-3's
+"25 pts low on 4/4" does not hold on this board. The order-stat line at tau 8 misses by
+-9.6, -12.1, -57.4, +22.2, +5.1, -53.8 and -55.3.
+
+**Decision: NOT SHIPPED; the cycle-3 lead is closed.** No dollars move, the margins
+shrink, and the bias it was meant to fix does not reproduce. Production is unchanged.
+
+**What the harness found instead: entered vs logged (T17).**
+
+| contest | replay | logged (production's last pre-lock build) | entered (Adam) |
+|---|---|---|---|
+| 9/26 cash (20/10) | 561.7 r6 $ | 492.9 r12 (misses) | 561.7 r5 $ |
+| 9/26 GPP (118) | 513.5 r16 ITM | 302.4 r106 | = logged |
+| 11/07 cash x3 | 577.4 / 577.4 / 459.7, all $ | 402.1 ($, $, misses by rank) | = logged |
+| 11/07 GPP (594) | 461.8 r73 ITM | 461.8 r73 ITM | 346.1 r355 |
+| 11/14 cash (161/100) | 465.5 r25 $ | 465.5 r25 $ | **299.5 r136, the only MMA cash loss** |
+| 11/14 GPP (1189) | 422.1 r292 | 550.6 r22 ITM | 324.3 r821 |
+| 10/03 cash / GPP | 442.7 $ / 493.4 r198 ITM | (no log) | 442.7 $ / 415.8 r585 |
+| 10/10 cash / GPP | 525.5 $ / 397.7 r49 | (no log) | 452.6 $ / 397.7 r49 |
+
+Replayed GPP lineups beat 83 / 86 / 68 / 88 / 76% of their fields (ITM 3/5); Adam's GPP
+entries beat 51 / 10 / 68 / 40 / 31% (ITM 0/5). Where the entered lineup differs from
+the logged one (4 entries), the logged one did better 3 times. That includes the 11/14 cash
+loss: production's logged lineup would have cashed 25th of 161. This is 3 logged slates, so
+not enough data, and the replay uses a book from closer to lock than a phone build does.
+Recorded on T17 in scripts/dfs_transfer.py. **Adam's call, not a model change:** were the
+11/14 and 11/07 GPP entries hand-edited or built from an earlier board? If earlier, the
+lead is "rebuild close to the first bell" (no late swap in MMA).
+
+**Gate.** `python3 scripts/mma_replay_lab.py gate OUT` writes 12 rows (key = contest,
+cluster = draft group, state cash / gpp). pred = production's modelled line on the realised
+fighter points, read through `theory.contest_cash_line` / `FIELD_TAU_CASH_LINE` if
+production ever defines them; actual = the contest's real line. Adam has to approve adding
+it to `harness/critique_gate.py`. The existing MMA gate (mma_own_lab) is untouched.
+
+**Next:**
+- (1) T17 for MMA: build close to lock and enter the logged lineup; grade at 5+ logged slates.
+- (2) The projection lab now has 9 cards (UFCStats mirror to 11/21): regrade it.
+- (3) The GPP objective, scored with this harness, at 5+ GPP slates with a log. Report it in
+  dollars once payout tables are stored; contests.db has prize_pool but not the ladder.

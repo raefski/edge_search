@@ -249,8 +249,8 @@ the bar as lower than it is.
 
 | thing | status |
 |---|---|
-| **Ownership / the field** | fitted on **one** slate (a 118-entry GPP and a 20-entry cash game, Captain Mode). **Held out on 4 slates (10 contests) 2026-11-10: the fitted constants are not beaten** (`scripts/mma_own_lab.py report`, §8). The cash field's score line runs 25 pts above the model's (4/4 slates). That is unaddressed |
-| **Lineup head-to-head** | the objectives are argued from a calibrated simulation, not from a backtest against real contest results. No historical DK MMA salaries were found. |
+| **Ownership / the field** | fitted on **one** slate (a 118-entry GPP and a 20-entry cash game, Captain Mode). **Held out on 4 slates (10 contests) 2026-11-10: the fitted constants are not beaten** (`scripts/mma_own_lab.py report`, §8). The cash field's line running 25 pts above the model's (4/4 slates) does **not** reproduce on the replay board (12/9, 5 slates: +10, 0, +109, +34, +46, -25, -16 pts, no consistent sign), and changing the line never changed a cash (MMA_CRITIQUE_LOG.md cycle 4) |
+| **Lineup head-to-head** | **Replayed 2026-12-09** (`scripts/mma_replay_lab.py report`, MMA critique cycle 4): production's lineups, rebuilt from the archived book at lock, scored against the real DK fields. 5 slates: cash 7/7 contests cashed, mean margin +127 pts over the real line; GPP beat 68-88% of the field, 3/5 ITM. Cycle 3's order-stat cash line (k-th of n, tau 6) changes lineups but not one cash, and it shrinks the margin, so it is closed. Adam's entered lineups did worse than the logged ones on 3 of the 4 where they differ (T17), including the 11/14 cash loss. Not enough data (3 logged slates). |
 | **Market constants on DK's own lines** | fitted on `ufc-master.csv` prices (a consensus source), applied to DraftKings'. DK's own pre-lock lines are now archived every capture for a refit. |
 | **Salary-implied fallback** | one card, eleven bouts |
 | **Sig-strike / takedown props** | captured, **measured 2026-11-09 and NOT used**: `scripts/mma_lab.py report` (6 cards, 90 fighters, leave one card out). Blending them in adds +0.16 DK MAE; prop stat points correlate 0.50 with actual vs the model's 0.57, and the sig lines run ~19% above actual sig strikes (MMA_CRITIQUE_LOG.md cycle 1) |
@@ -296,6 +296,7 @@ python3 scripts/mma_fit.py --what timing --train-from 2019-01-01 --test-from 210
 | `scripts/mma_odds_capture.py` | DK Sportsbook capture + push |
 | `scripts/mma_fit.py` | every constant, plus the end-to-end backtest |
 | `scripts/mma_calibration.py` | forward-log grading and ownership fitting |
+| `scripts/mma_lab.py`, `mma_own_lab.py`, `mma_replay_lab.py` | held-out labs: projection per fighter, field ownership, lineups replayed against the real contests |
 | `tests/test_dfs_mma.py` | scoring, names, market, simulator invariants, field, optimiser |
 | `deploy/mma-odds-publish.{service,timer}` | the capture schedule |
 

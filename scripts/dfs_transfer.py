@@ -348,7 +348,13 @@ TRANSFERS = [
                   "note": "NBA (target scout 11/12): 15 of 66 entries match a logged lineup exactly; the entered "
                           "ones did as well or better (GPP field percentile .524 vs .402 logged, cash .275 vs "
                           ".232), so grading logged lineups understates NBA a little and is not where money goes. "
-                          "Other sports not yet audited."}},
+                          "MMA (critique cycle 4, 12/9, scripts/mma_replay_lab.py report): the OPPOSITE. 8 entries "
+                          "on 3 logged slates; 4 match the logged lineup (11/07 cash x3, 9/26 GPP). Of the 4 that "
+                          "differ, the logged one beat the entered one 3 times: 11/14 cash logged 465.5 (rank "
+                          "25/161, cashes) vs entered 299.5 (136, the only MMA cash loss); 11/14 GPP 550.6 (98th "
+                          "pct) vs 324.3 (31st); 11/07 GPP 461.8 (88th) vs 346.1 (40th). 9/26 cash went the other "
+                          "way (entered 561.7 cashed, logged 492.9 would not). 3 slates, not enough data. Other "
+                          "sports not yet audited."}},
     {"id": "T18", "lesson": "L09", "sport": "nfl", "kind": "ownership", "status": "measure",
      "idea": "a backup RB / WR promoted by an Out tag becomes heavy GPP chalk; vacated() already measures the volume",
      "where": "edge/nfl_intel.py vacated() -> ownership?", "data": "15 GPP slates with field ownership",
