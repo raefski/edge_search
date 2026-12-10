@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-10T18:59:05+00:00",
+"generated_at": "2026-12-10T19:29:12+00:00",
 "goalies": {
 "2026-12-10": {
 "ANA": {
@@ -59,12 +59,12 @@
 "status": "Confirmed"
 },
 "SEA": {
-"goalie": "Nikke Kokko",
+"goalie": "Joey Daccord",
 "status": null
 },
 "STL": {
 "goalie": "Joel Hofer",
-"status": null
+"status": "Confirmed"
 },
 "TBL": {
 "goalie": "Andrei Vasilevskiy",
@@ -674,6 +674,40 @@
 "pos": "c",
 "pp": "PP2"
 },
+"Sam Colangelo": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 1,
+"blocks": 3,
+"gamesPlayed": 10,
+"goals": 1,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 11,
+"toiMinutes": 93,
+"toiSeconds": 2
+},
+"last5": {
+"assists": 1,
+"blocks": 2,
+"gamesPlayed": 5,
+"goals": 1,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 7,
+"toiMinutes": 52,
+"toiSeconds": 33
+},
+"line": "F4",
+"pk": null,
+"pos": "rw",
+"pp": null
+},
 "Stian Solberg": {
 "gtd": false,
 "injury": null,
@@ -740,40 +774,6 @@
 "line": "D2",
 "pk": null,
 "pos": "rd",
-"pp": null
-},
-"Troy Terry": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 1,
-"blocks": 3,
-"gamesPlayed": 10,
-"goals": 1,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 15,
-"toiMinutes": 143,
-"toiSeconds": 29
-},
-"last5": {
-"assists": 1,
-"blocks": 1,
-"gamesPlayed": 5,
-"goals": 1,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 6,
-"toiMinutes": 60,
-"toiSeconds": 46
-},
-"line": "F4",
-"pk": null,
-"pos": "rw",
 "pp": "PP2"
 },
 "Ville Husso": {
@@ -13417,7 +13417,7 @@
 "goalieShutouts": 0,
 "goalieWins": 1
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -13623,7 +13623,7 @@
 "goalieShutouts": 0,
 "goalieWins": 4
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
