@@ -1,10 +1,10 @@
 {
-"generated_at": "2026-12-10T23:44:25+00:00",
+"generated_at": "2026-12-10T23:59:27+00:00",
 "goalies": {
 "2026-12-10": {
 "ANA": {
 "goalie": "Ville Husso",
-"status": null
+"status": "Confirmed"
 },
 "BOS": {
 "goalie": "Michael DiPietro",
@@ -5999,7 +5999,7 @@
 },
 "line": "F4",
 "pk": null,
-"pos": "rw",
+"pos": "c",
 "pp": null
 },
 "Ryan Nugent-Hopkins": {
@@ -6135,7 +6135,7 @@
 },
 "line": "F4",
 "pk": null,
-"pos": "lw",
+"pos": "rw",
 "pp": "PP2"
 },
 "Tristan Jarry": {
@@ -6273,7 +6273,7 @@
 },
 "line": "F4",
 "pk": null,
-"pos": "c",
+"pos": "lw",
 "pp": "PP2"
 }
 },
