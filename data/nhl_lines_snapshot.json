@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-10T15:29:22+00:00",
+"generated_at": "2026-12-10T15:59:05+00:00",
 "goalies": {
 "2026-12-10": {
 "ANA": {
@@ -12,7 +12,7 @@
 },
 "BUF": {
 "goalie": "Colten Ellis",
-"status": null
+"status": "Likely"
 },
 "CBJ": {
 "goalie": "Cam Talbot",
@@ -32,7 +32,7 @@
 },
 "FLA": {
 "goalie": "Jacob Markstrom",
-"status": "Likely"
+"status": "Confirmed"
 },
 "MIN": {
 "goalie": "Filip Gustavsson",
@@ -48,11 +48,11 @@
 },
 "NYI": {
 "goalie": "Ilya Sorokin",
-"status": null
+"status": "Confirmed"
 },
 "OTT": {
 "goalie": "Linus Ullmark",
-"status": null
+"status": "Likely"
 },
 "PIT": {
 "goalie": "Sergei Murashov",
@@ -84,7 +84,7 @@
 },
 "WPG": {
 "goalie": "Nico Daws",
-"status": null
+"status": "Confirmed"
 },
 "WSH": {
 "goalie": "Logan Thompson",
@@ -109,8 +109,8 @@
 "status": null
 },
 "NYI": {
-"goalie": "Ilya Sorokin",
-"status": null
+"goalie": "Semyon Varlamov",
+"status": "Likely"
 },
 "NYR": {
 "goalie": "Dylan Garand",
@@ -6690,40 +6690,6 @@
 "pos": "g",
 "pp": null
 },
-"Lars Eller": {
-"gtd": true,
-"injury": null,
-"last10": {
-"assists": 0,
-"blocks": 3,
-"gamesPlayed": 10,
-"goals": 1,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 9,
-"toiMinutes": 119,
-"toiSeconds": 29
-},
-"last5": {
-"assists": 0,
-"blocks": 1,
-"gamesPlayed": 5,
-"goals": 1,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 4,
-"toiMinutes": 48,
-"toiSeconds": 12
-},
-"line": "F4",
-"pk": null,
-"pos": "c",
-"pp": null
-},
 "Matthew Tkachuk": {
 "gtd": false,
 "injury": null,
@@ -6790,6 +6756,40 @@
 "line": "D2",
 "pk": "PK1",
 "pos": "ld",
+"pp": null
+},
+"Radko Gudas": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 1,
+"blocks": 13,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 16,
+"toiMinutes": 132,
+"toiSeconds": 41
+},
+"last5": {
+"assists": 0,
+"blocks": 6,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 6,
+"toiMinutes": 58,
+"toiSeconds": 50
+},
+"line": "D4",
+"pk": null,
+"pos": "rd",
 "pp": null
 },
 "Sam Bennett": {
