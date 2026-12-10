@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-10T14:59:07+00:00",
+"generated_at": "2026-12-10T15:29:22+00:00",
 "goalies": {
 "2026-12-10": {
 "ANA": {
@@ -32,7 +32,7 @@
 },
 "FLA": {
 "goalie": "Jacob Markstrom",
-"status": null
+"status": "Likely"
 },
 "MIN": {
 "goalie": "Filip Gustavsson",
@@ -6691,7 +6691,7 @@
 "pp": null
 },
 "Lars Eller": {
-"gtd": false,
+"gtd": true,
 "injury": null,
 "last10": {
 "assists": 0,
@@ -15515,6 +15515,40 @@
 "pk": null,
 "pos": "lw",
 "pp": "PP2"
+},
+"Jansen Harkins": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 0,
+"blocks": 1,
+"gamesPlayed": 10,
+"goals": 3,
+"points": 3,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 15,
+"toiMinutes": 95,
+"toiSeconds": 40
+},
+"last5": {
+"assists": 0,
+"blocks": 0,
+"gamesPlayed": 5,
+"goals": 2,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 8,
+"toiMinutes": 57,
+"toiSeconds": 23
+},
+"line": "F3",
+"pk": null,
+"pos": "lw",
+"pp": null
 },
 "Jeffrey Viel": {
 "gtd": false,
