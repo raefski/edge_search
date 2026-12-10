@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-10T19:29:12+00:00",
+"generated_at": "2026-12-10T19:59:17+00:00",
 "goalies": {
 "2026-12-10": {
 "ANA": {
@@ -157,7 +157,7 @@
 "toiMinutes": 61,
 "toiSeconds": 44
 },
-"line": "F3",
+"line": "F4",
 "pk": null,
 "pos": "lw",
 "pp": null
@@ -193,6 +193,40 @@
 },
 "line": "F2",
 "pk": "PK2",
+"pos": "lw",
+"pp": "PP2"
+},
+"Anton Wahlberg": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 1,
+"blocks": 4,
+"gamesPlayed": 8,
+"goals": 1,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 1,
+"powerplayPoints": 1,
+"shots": 6,
+"toiMinutes": 116,
+"toiSeconds": 51
+},
+"last5": {
+"assists": 1,
+"blocks": 2,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 3,
+"toiMinutes": 72,
+"toiSeconds": 59
+},
+"line": "F1",
+"pk": null,
 "pos": "lw",
 "pp": "PP2"
 },
@@ -261,7 +295,7 @@
 },
 "line": "F1",
 "pk": null,
-"pos": "lw",
+"pos": "rw",
 "pp": "PP1"
 },
 "Drew Helleson": {
@@ -296,40 +330,6 @@
 "line": "D3",
 "pk": "PK1",
 "pos": "rd",
-"pp": null
-},
-"Frank Vatrano": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 4,
-"blocks": 1,
-"gamesPlayed": 10,
-"goals": 1,
-"points": 5,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 11,
-"toiMinutes": 107,
-"toiSeconds": 51
-},
-"last5": {
-"assists": 3,
-"blocks": 0,
-"gamesPlayed": 5,
-"goals": 1,
-"points": 4,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 8,
-"toiMinutes": 54,
-"toiSeconds": 22
-},
-"line": "F4",
-"pk": null,
-"pos": "lw",
 "pp": null
 },
 "Ian Moore": {
@@ -431,7 +431,7 @@
 },
 "line": "F3",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": null
 },
 "Judd Caulfield": {
@@ -463,7 +463,7 @@
 "toiMinutes": 73,
 "toiSeconds": 15
 },
-"line": "F1",
+"line": "F3",
 "pk": "PK1",
 "pos": "rw",
 "pp": "PP2"
@@ -774,7 +774,7 @@
 "line": "D2",
 "pk": null,
 "pos": "rd",
-"pp": "PP2"
+"pp": null
 },
 "Ville Husso": {
 "gtd": false,
@@ -9366,6 +9366,40 @@
 "pos": "g",
 "pp": null
 },
+"Mavrik Bourque": {
+"gtd": true,
+"injury": null,
+"last10": {
+"assists": 4,
+"blocks": 4,
+"gamesPlayed": 10,
+"goals": 2,
+"points": 6,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 24,
+"toiMinutes": 150,
+"toiSeconds": 11
+},
+"last5": {
+"assists": 4,
+"blocks": 3,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 4,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 12,
+"toiMinutes": 79,
+"toiSeconds": 15
+},
+"line": "F1",
+"pk": null,
+"pos": "rw",
+"pp": "PP2"
+},
 "Nick Perbix": {
 "gtd": false,
 "injury": null,
@@ -9497,7 +9531,7 @@
 "toiMinutes": 55,
 "toiSeconds": 34
 },
-"line": "F4",
+"line": "F3",
 "pk": null,
 "pos": "lw",
 "pp": null
@@ -9565,9 +9599,9 @@
 "toiMinutes": 59,
 "toiSeconds": 26
 },
-"line": "F1",
+"line": "F4",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": null
 },
 "Ryan O'Reilly": {
@@ -9671,40 +9705,6 @@
 "pk": null,
 "pos": "lw",
 "pp": "PP1"
-},
-"Vitali Pinchuk": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 0,
-"blocks": 1,
-"gamesPlayed": 10,
-"goals": 1,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 10,
-"toiMinutes": 92,
-"toiSeconds": 35
-},
-"last5": {
-"assists": 0,
-"blocks": 1,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 3,
-"toiMinutes": 47,
-"toiSeconds": 16
-},
-"line": "F3",
-"pk": null,
-"pos": "lw",
-"pp": "PP2"
 }
 },
 "NYI": {
