@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-10T17:29:09+00:00",
+"generated_at": "2026-12-10T17:59:09+00:00",
 "goalies": {
 "2026-12-10": {
 "ANA": {
@@ -55,8 +55,8 @@
 "status": "Confirmed"
 },
 "PIT": {
-"goalie": "Sergei Murashov",
-"status": null
+"goalie": "Arturs Silovs",
+"status": "Confirmed"
 },
 "SEA": {
 "goalie": "Nikke Kokko",
@@ -71,12 +71,12 @@
 "status": null
 },
 "UTA": {
-"goalie": "Sebastian Cossa",
-"status": null
+"goalie": "Karel Vejmelka",
+"status": "Likely"
 },
 "VAN": {
 "goalie": "Leevi Merilainen",
-"status": null
+"status": "Likely"
 },
 "VGK": {
 "goalie": "Carter Hart",
@@ -2913,7 +2913,7 @@
 "goalieShutouts": 0,
 "goalieWins": 3
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -2981,9 +2981,9 @@
 "toiMinutes": 76,
 "toiSeconds": 30
 },
-"line": "F3",
+"line": "F2",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": null
 },
 "Conor Garland": {
@@ -3083,9 +3083,9 @@
 "toiMinutes": 87,
 "toiSeconds": 58
 },
-"line": "D2",
+"line": "D3",
 "pk": "PK2",
-"pos": "rd",
+"pos": "ld",
 "pp": null
 },
 "Denton Mateychuk": {
@@ -3117,9 +3117,9 @@
 "toiMinutes": 72,
 "toiSeconds": 25
 },
-"line": "D3",
+"line": "D2",
 "pk": null,
-"pos": "ld",
+"pos": "rd",
 "pp": null
 },
 "Erik Gudbranson": {
@@ -3289,7 +3289,7 @@
 "goalieShutouts": 0,
 "goalieWins": 2
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -3493,9 +3493,9 @@
 "toiMinutes": 92,
 "toiSeconds": 13
 },
-"line": "F2",
+"line": "F3",
 "pk": null,
-"pos": "lw",
+"pos": "rw",
 "pp": "PP2"
 },
 "Zach Werenski": {
@@ -10605,7 +10605,7 @@
 "toiMinutes": 96,
 "toiSeconds": 58
 },
-"line": "F1",
+"line": "F2",
 "pk": "PK1",
 "pos": "c",
 "pp": "PP1"
@@ -10642,7 +10642,7 @@
 "line": "F3",
 "pk": null,
 "pos": "rw",
-"pp": "PP2"
+"pp": null
 },
 "Joonas Korpisalo": {
 "gtd": false,
@@ -10813,8 +10813,42 @@
 },
 "line": "F3",
 "pk": null,
-"pos": "c",
+"pos": "lw",
 "pp": null
+},
+"Mika Zibanejad": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 4,
+"blocks": 6,
+"gamesPlayed": 10,
+"goals": 4,
+"points": 8,
+"powerplayAssists": 3,
+"powerplayGoals": 3,
+"powerplayPoints": 6,
+"shots": 19,
+"toiMinutes": 200,
+"toiSeconds": 23
+},
+"last5": {
+"assists": 3,
+"blocks": 3,
+"gamesPlayed": 5,
+"goals": 2,
+"points": 5,
+"powerplayAssists": 3,
+"powerplayGoals": 1,
+"powerplayPoints": 4,
+"shots": 5,
+"toiMinutes": 101,
+"toiSeconds": 12
+},
+"line": "F1",
+"pk": "PK2",
+"pos": "c",
+"pp": "PP1"
 },
 "Noah Laba": {
 "gtd": false,
@@ -10845,8 +10879,8 @@
 "toiMinutes": 75,
 "toiSeconds": 26
 },
-"line": "F2",
-"pk": "PK2",
+"line": "F3",
+"pk": null,
 "pos": "c",
 "pp": null
 },
@@ -10883,40 +10917,6 @@
 "pk": "PK1",
 "pos": "rd",
 "pp": "PP2"
-},
-"Taylor Raddysh": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 2,
-"blocks": 3,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 2,
-"toiMinutes": 102,
-"toiSeconds": 16
-},
-"last5": {
-"assists": 1,
-"blocks": 2,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 2,
-"toiMinutes": 53,
-"toiSeconds": 33
-},
-"line": "F3",
-"pk": null,
-"pos": "lw",
-"pp": null
 },
 "Tye Kartye": {
 "gtd": false,
@@ -11052,7 +11052,7 @@
 "line": "F2",
 "pk": "PK2",
 "pos": "lw",
-"pp": "PP1"
+"pp": "PP2"
 }
 },
 "OTT": {
@@ -13179,7 +13179,7 @@
 },
 "line": "F4",
 "pk": "PK2",
-"pos": "c",
+"pos": "lw",
 "pp": null
 },
 "Bobby McMann": {
@@ -13211,9 +13211,9 @@
 "toiMinutes": 77,
 "toiSeconds": 13
 },
-"line": "F1",
+"line": "F3",
 "pk": null,
-"pos": "lw",
+"pos": "rw",
 "pp": "PP2"
 },
 "Brandon Montour": {
@@ -13381,7 +13381,7 @@
 "toiMinutes": 61,
 "toiSeconds": 42
 },
-"line": "F3",
+"line": "F1",
 "pk": null,
 "pos": "rw",
 "pp": "PP1"
@@ -13521,7 +13521,7 @@
 },
 "line": "F1",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": "PP1"
 },
 "Matthew Wood": {
@@ -13635,7 +13635,7 @@
 "last5": {},
 "line": "F4",
 "pk": null,
-"pos": "lw",
+"pos": "c",
 "pp": null
 },
 "Ryan Lindgren": {
