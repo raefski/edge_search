@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-10T14:30:13+00:00",
+"generated_at": "2026-12-10T14:59:07+00:00",
 "goalies": {
 "2026-12-10": {
 "ANA": {
@@ -101,7 +101,7 @@
 "status": null
 },
 "DET": {
-"goalie": "Daniil Tarasov",
+"goalie": "John Gibson",
 "status": null
 },
 "LAK": {
@@ -7096,7 +7096,7 @@
 "toiSeconds": 34
 },
 "line": "F4",
-"pk": null,
+"pk": "PK1",
 "pos": "lw",
 "pp": null
 },
@@ -7200,7 +7200,7 @@
 "toiSeconds": 10
 },
 "line": "D2",
-"pk": null,
+"pk": "PK2",
 "pos": "rd",
 "pp": "PP1"
 },
@@ -7234,7 +7234,7 @@
 "toiSeconds": 31
 },
 "line": "D2",
-"pk": "PK2",
+"pk": null,
 "pos": "ld",
 "pp": null
 },
@@ -7268,7 +7268,7 @@
 "toiSeconds": 46
 },
 "line": "D3",
-"pk": null,
+"pk": "PK2",
 "pos": "rd",
 "pp": null
 },
@@ -7372,7 +7372,7 @@
 "toiSeconds": 18
 },
 "line": "F3",
-"pk": "PK1",
+"pk": null,
 "pos": "c",
 "pp": "PP2"
 },
@@ -7406,7 +7406,7 @@
 "toiSeconds": 51
 },
 "line": "F3",
-"pk": "PK1",
+"pk": "PK2",
 "pos": "rw",
 "pp": "PP2"
 },
@@ -7440,7 +7440,7 @@
 "toiSeconds": 48
 },
 "line": "D3",
-"pk": "PK2",
+"pk": null,
 "pos": "ld",
 "pp": null
 },
@@ -7576,7 +7576,7 @@
 "toiSeconds": 12
 },
 "line": "F2",
-"pk": "PK2",
+"pk": "PK1",
 "pos": "c",
 "pp": "PP1"
 },
