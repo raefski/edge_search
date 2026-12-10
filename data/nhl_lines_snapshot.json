@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-10T23:14:18+00:00",
+"generated_at": "2026-12-10T23:44:25+00:00",
 "goalies": {
 "2026-12-10": {
 "ANA": {
@@ -68,7 +68,7 @@
 },
 "TBL": {
 "goalie": "Andrei Vasilevskiy",
-"status": null
+"status": "Confirmed"
 },
 "UTA": {
 "goalie": "Karel Vejmelka",
@@ -1510,40 +1510,6 @@
 "pos": "lw",
 "pp": null
 },
-"Caleb Jones": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 1,
-"blocks": 20,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 11,
-"toiMinutes": 181,
-"toiSeconds": 27
-},
-"last5": {
-"assists": 0,
-"blocks": 12,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 3,
-"toiMinutes": 92,
-"toiSeconds": 37
-},
-"line": "D3",
-"pk": null,
-"pos": "ld",
-"pp": null
-},
 "Colten Ellis": {
 "gtd": false,
 "injury": null,
@@ -2159,6 +2125,40 @@
 "pk": "PK2",
 "pos": "lw",
 "pp": "PP1"
+},
+"Zach Metsa": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 2,
+"blocks": 9,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 10,
+"toiMinutes": 138,
+"toiSeconds": 33
+},
+"last5": {
+"assists": 2,
+"blocks": 9,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 4,
+"toiMinutes": 80,
+"toiSeconds": 26
+},
+"line": "D3",
+"pk": null,
+"pos": "ld",
+"pp": null
 }
 },
 "CAR": {
@@ -3083,9 +3083,9 @@
 "toiMinutes": 87,
 "toiSeconds": 58
 },
-"line": "D3",
+"line": "D2",
 "pk": "PK2",
-"pos": "ld",
+"pos": "rd",
 "pp": null
 },
 "Denton Mateychuk": {
@@ -3117,9 +3117,9 @@
 "toiMinutes": 72,
 "toiSeconds": 25
 },
-"line": "D2",
+"line": "D3",
 "pk": null,
-"pos": "rd",
+"pos": "ld",
 "pp": null
 },
 "Erik Gudbranson": {
@@ -12736,40 +12736,6 @@
 "pos": "rw",
 "pp": "PP1"
 },
-"Hendrix Lapierre": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 1,
-"blocks": 7,
-"gamesPlayed": 10,
-"goals": 3,
-"points": 4,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 14,
-"toiMinutes": 134,
-"toiSeconds": 17
-},
-"last5": {
-"assists": 1,
-"blocks": 4,
-"gamesPlayed": 5,
-"goals": 2,
-"points": 3,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 7,
-"toiMinutes": 65,
-"toiSeconds": 22
-},
-"line": "F3",
-"pk": null,
-"pos": "c",
-"pp": "PP2"
-},
 "Kaedan Korczak": {
 "gtd": false,
 "injury": null,
@@ -12836,6 +12802,40 @@
 "line": "D2",
 "pk": "PK2",
 "pos": "rd",
+"pp": "PP2"
+},
+"Nicholas Robertson": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 0,
+"blocks": 12,
+"gamesPlayed": 10,
+"goals": 3,
+"points": 3,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 15,
+"toiMinutes": 138,
+"toiSeconds": 4
+},
+"last5": {
+"assists": 0,
+"blocks": 7,
+"gamesPlayed": 5,
+"goals": 1,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 3,
+"toiMinutes": 68,
+"toiSeconds": 11
+},
+"line": "F2",
+"pk": null,
+"pos": "lw",
 "pp": "PP2"
 },
 "Rickard Rakell": {
@@ -13039,9 +13039,9 @@
 "toiMinutes": 72,
 "toiSeconds": 51
 },
-"line": "F2",
+"line": "F3",
 "pk": null,
-"pos": "lw",
+"pos": "c",
 "pp": "PP2"
 },
 "Trevor van Riemsdyk": {
@@ -15419,9 +15419,9 @@
 "toiMinutes": 107,
 "toiSeconds": 42
 },
-"line": "D4",
+"line": "D3",
 "pk": "PK2",
-"pos": "ld",
+"pos": "rd",
 "pp": null
 },
 "Jake Guentzel": {
@@ -15657,7 +15657,7 @@
 "toiMinutes": 105,
 "toiSeconds": 22
 },
-"line": "D3",
+"line": "D4",
 "pk": null,
 "pos": "rd",
 "pp": null
