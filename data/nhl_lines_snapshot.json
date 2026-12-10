@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-10T13:59:07+00:00",
+"generated_at": "2026-12-10T14:30:13+00:00",
 "goalies": {
 "2026-12-10": {
 "ANA": {
@@ -4935,7 +4935,7 @@
 "toiMinutes": 90,
 "toiSeconds": 50
 },
-"line": "D3",
+"line": "D1",
 "pk": null,
 "pos": "ld",
 "pp": null
@@ -5037,9 +5037,9 @@
 "toiMinutes": 67,
 "toiSeconds": 25
 },
-"line": "D2",
+"line": "D3",
 "pk": null,
-"pos": "rd",
+"pos": "ld",
 "pp": null
 },
 "Ben Chiarot": {
@@ -5071,9 +5071,9 @@
 "toiMinutes": 100,
 "toiSeconds": 2
 },
-"line": "D1",
+"line": "D3",
 "pk": "PK1",
-"pos": "ld",
+"pos": "rd",
 "pp": null
 },
 "Daniil Tarasov": {
@@ -5107,7 +5107,7 @@
 "goalieShutouts": 0,
 "goalieWins": 1
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -5142,7 +5142,7 @@
 "toiSeconds": 22
 },
 "line": "F1",
-"pk": null,
+"pk": "PK2",
 "pos": "lw",
 "pp": "PP1"
 },
@@ -5176,7 +5176,7 @@
 "toiSeconds": 24
 },
 "line": "F3",
-"pk": "PK1",
+"pk": null,
 "pos": "c",
 "pp": "PP2"
 },
@@ -5211,7 +5211,7 @@
 "goalieShutouts": 1,
 "goalieWins": 1
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -5245,7 +5245,7 @@
 "toiMinutes": 108,
 "toiSeconds": 18
 },
-"line": "D3",
+"line": "D2",
 "pk": "PK2",
 "pos": "rd",
 "pp": "PP2"
@@ -5280,7 +5280,7 @@
 "toiSeconds": 37
 },
 "line": "F4",
-"pk": "PK2",
+"pk": "PK1",
 "pos": "rw",
 "pp": null
 },
@@ -5316,7 +5316,7 @@
 "line": "F4",
 "pk": null,
 "pos": "c",
-"pp": "PP2"
+"pp": null
 },
 "Lucas Raymond": {
 "gtd": false,
@@ -5382,7 +5382,7 @@
 "toiSeconds": 6
 },
 "line": "F3",
-"pk": null,
+"pk": "PK1",
 "pos": "lw",
 "pp": "PP2"
 },
@@ -5416,9 +5416,9 @@
 "toiSeconds": 16
 },
 "line": "F3",
-"pk": "PK1",
+"pk": null,
 "pos": "rw",
-"pp": null
+"pp": "PP2"
 },
 "Moritz Seider": {
 "gtd": false,
