@@ -270,16 +270,6 @@
 "StartDateEst": "2026-12-13T20:20:00.0000000",
 "last_start": "2026-12-15T01:15:00.0000000Z"
 },
-"157854": {
-"ContestStartTimeSuffix": " (MIN @ NE)",
-"DraftGroupId": 157854,
-"DraftGroupTag": "Featured",
-"GameCount": 1,
-"GameTypeId": 96,
-"StartDate": "2026-12-11T01:15:00.0000000Z",
-"StartDateEst": "2026-12-10T20:15:00.0000000",
-"last_start": "2026-12-11T01:15:00.0000000Z"
-},
 "157855": {
 "ContestStartTimeSuffix": " (DEN @ NYJ)",
 "DraftGroupId": 157855,
@@ -406,9 +396,19 @@
 "DraftGroupTag": "",
 "GameCount": 1,
 "GameTypeId": 108,
-"StartDate": "2026-12-11T02:15:00.0000000Z",
-"StartDateEst": "2026-12-10T21:15:00.0000000",
+"StartDate": "2026-12-11T02:39:00.0000000Z",
+"StartDateEst": "2026-12-10T21:39:00.0000000",
 "last_start": "2026-12-11T02:15:00.0000000Z"
+},
+"157985": {
+"ContestStartTimeSuffix": " (BUF @ GB)",
+"DraftGroupId": 157985,
+"DraftGroupTag": "",
+"GameCount": 1,
+"GameTypeId": 385,
+"StartDate": "2026-12-14T01:20:00.0000000Z",
+"StartDateEst": "2026-12-13T20:20:00.0000000",
+"last_start": "2026-12-14T01:20:00.0000000Z"
 }
 },
 "NHL": {
