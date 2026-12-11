@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-11T23:44:28+00:00",
+"generated_at": "2026-12-11T23:59:19+00:00",
 "goalies": {
 "2026-12-11": {
 "CAR": {
@@ -3608,6 +3608,74 @@
 "pos": "rw",
 "pp": "PP2"
 },
+"Alex Nylander": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 1,
+"blocks": 3,
+"gamesPlayed": 10,
+"goals": 1,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 5,
+"toiMinutes": 86,
+"toiSeconds": 52
+},
+"last5": {
+"assists": 1,
+"blocks": 3,
+"gamesPlayed": 5,
+"goals": 1,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 5,
+"toiMinutes": 58,
+"toiSeconds": 59
+},
+"line": "F4",
+"pk": null,
+"pos": "lw",
+"pp": null
+},
+"Andreas Englund": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 1,
+"blocks": 10,
+"gamesPlayed": 10,
+"goals": 1,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 5,
+"toiMinutes": 151,
+"toiSeconds": 1
+},
+"last5": {
+"assists": 1,
+"blocks": 3,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 3,
+"toiMinutes": 74,
+"toiSeconds": 54
+},
+"line": "D2",
+"pk": null,
+"pos": "ld",
+"pp": null
+},
 "Devin Cooley": {
 "gtd": false,
 "injury": null,
@@ -3748,40 +3816,6 @@
 "pos": "lw",
 "pp": "PP1"
 },
-"Joel Hanley": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 1,
-"blocks": 16,
-"gamesPlayed": 10,
-"goals": 1,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 3,
-"toiMinutes": 164,
-"toiSeconds": 48
-},
-"last5": {
-"assists": 0,
-"blocks": 7,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 2,
-"toiMinutes": 82,
-"toiSeconds": 30
-},
-"line": "D2",
-"pk": null,
-"pos": "ld",
-"pp": null
-},
 "Jonathan Castagna": {
 "gtd": false,
 "injury": null,
@@ -3917,40 +3951,6 @@
 "pk": null,
 "pos": "lw",
 "pp": "PP1"
-},
-"Maxim Tsyplakov": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 2,
-"blocks": 8,
-"gamesPlayed": 10,
-"goals": 2,
-"points": 4,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 13,
-"toiMinutes": 105,
-"toiSeconds": 36
-},
-"last5": {
-"assists": 0,
-"blocks": 3,
-"gamesPlayed": 5,
-"goals": 1,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 6,
-"toiMinutes": 54,
-"toiSeconds": 7
-},
-"line": "F4",
-"pk": null,
-"pos": "lw",
-"pp": null
 },
 "Mikael Backlund": {
 "gtd": false,
@@ -11937,9 +11937,9 @@
 "toiMinutes": 75,
 "toiSeconds": 3
 },
-"line": "F3",
+"line": "F2",
 "pk": null,
-"pos": "lw",
+"pos": "c",
 "pp": "PP2"
 },
 "Casey Cizikas": {
@@ -12008,7 +12008,7 @@
 "line": "F2",
 "pk": "PK2",
 "pos": "lw",
-"pp": null
+"pp": "PP2"
 },
 "Ilya Sorokin": {
 "gtd": false,
@@ -12143,9 +12143,9 @@
 "toiMinutes": 85,
 "toiSeconds": 53
 },
-"line": "F2",
+"line": "F1",
 "pk": null,
-"pos": "c",
+"pos": "rw",
 "pp": "PP1"
 },
 "Matias Maccelli": {
@@ -12177,7 +12177,7 @@
 "toiMinutes": 81,
 "toiSeconds": 1
 },
-"line": "F2",
+"line": "F3",
 "pk": null,
 "pos": "rw",
 "pp": "PP1"
@@ -12279,44 +12279,44 @@
 "toiMinutes": 62,
 "toiSeconds": 19
 },
-"line": "F4",
+"line": "F3",
 "pk": null,
 "pos": "lw",
 "pp": "PP2"
 },
-"Quinn Finley": {
+"Pierre Engvall": {
 "gtd": false,
 "injury": null,
 "last10": {
-"assists": 0,
+"assists": 1,
 "blocks": 1,
 "gamesPlayed": 10,
-"goals": 0,
-"points": 0,
+"goals": 1,
+"points": 2,
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 2,
-"toiMinutes": 13,
-"toiSeconds": 5
+"shots": 22,
+"toiMinutes": 145,
+"toiSeconds": 59
 },
 "last5": {
 "assists": 0,
-"blocks": 1,
+"blocks": 0,
 "gamesPlayed": 5,
-"goals": 0,
-"points": 0,
+"goals": 1,
+"points": 1,
 "powerplayAssists": 0,
 "powerplayGoals": 0,
 "powerplayPoints": 0,
-"shots": 2,
-"toiMinutes": 13,
-"toiSeconds": 5
+"shots": 9,
+"toiMinutes": 72,
+"toiSeconds": 16
 },
-"line": "F1",
+"line": "F4",
 "pk": null,
-"pos": "rw",
-"pp": "PP2"
+"pos": "lw",
+"pp": null
 },
 "Scott Mayfield": {
 "gtd": false,
@@ -12485,7 +12485,7 @@
 "toiMinutes": 76,
 "toiSeconds": 45
 },
-"line": "F3",
+"line": "F2",
 "pk": null,
 "pos": "rw",
 "pp": "PP1"
@@ -13929,7 +13929,7 @@
 "toiMinutes": 100,
 "toiSeconds": 50
 },
-"line": "D2",
+"line": "D3",
 "pk": "PK1",
 "pos": "ld",
 "pp": null
@@ -14407,7 +14407,7 @@
 "toiMinutes": 59,
 "toiSeconds": 29
 },
-"line": "D3",
+"line": "D2",
 "pk": "PK2",
 "pos": "ld",
 "pp": null
