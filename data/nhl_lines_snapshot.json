@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-11T18:30:14+00:00",
+"generated_at": "2026-12-11T19:29:36+00:00",
 "goalies": {
 "2026-12-11": {
 "CAR": {
@@ -32,7 +32,7 @@
 },
 "SJS": {
 "goalie": "Alex Nedeljkovic",
-"status": null
+"status": "Likely"
 }
 },
 "2026-12-12": {
@@ -82,7 +82,7 @@
 },
 "MIN": {
 "goalie": "Jesper Wallstedt",
-"status": null
+"status": "Confirmed"
 },
 "MTL": {
 "goalie": "Jakub Dobes",
@@ -9164,6 +9164,40 @@
 "pos": "rd",
 "pp": "PP2"
 },
+"Danila Yurov": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 2,
+"blocks": 13,
+"gamesPlayed": 10,
+"goals": 3,
+"points": 5,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 17,
+"toiMinutes": 163,
+"toiSeconds": 24
+},
+"last5": {
+"assists": 1,
+"blocks": 6,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 9,
+"toiMinutes": 80,
+"toiSeconds": 54
+},
+"line": "F2",
+"pk": null,
+"pos": "c",
+"pp": "PP2"
+},
 "David Spacek": {
 "gtd": false,
 "injury": null,
@@ -9300,7 +9334,7 @@
 "line": "D2",
 "pk": "PK1",
 "pos": "rd",
-"pp": "PP2"
+"pp": null
 },
 "Jesper Wallstedt": {
 "gtd": false,
@@ -9576,40 +9610,6 @@
 "pos": "c",
 "pp": null
 },
-"Nick Foligno": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 1,
-"blocks": 6,
-"gamesPlayed": 10,
-"goals": 1,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 5,
-"toiMinutes": 106,
-"toiSeconds": 14
-},
-"last5": {
-"assists": 1,
-"blocks": 1,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 2,
-"toiMinutes": 53,
-"toiSeconds": 56
-},
-"line": "F4",
-"pk": null,
-"pos": "lw",
-"pp": null
-},
 "Nico Sturm": {
 "gtd": false,
 "injury": null,
@@ -9641,7 +9641,7 @@
 },
 "line": "F4",
 "pk": "PK1",
-"pos": "c",
+"pos": "lw",
 "pp": null
 },
 "Quinn Hughes": {
@@ -9707,7 +9707,7 @@
 "toiMinutes": 79,
 "toiSeconds": 28
 },
-"line": "F2",
+"line": "F4",
 "pk": null,
 "pos": "c",
 "pp": "PP2"
