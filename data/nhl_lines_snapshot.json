@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-11T19:59:11+00:00",
+"generated_at": "2026-12-11T20:29:16+00:00",
 "goalies": {
 "2026-12-11": {
 "CAR": {
@@ -105,7 +105,7 @@
 "status": null
 },
 "SEA": {
-"goalie": "Joey Daccord",
+"goalie": "Nikke Kokko",
 "status": null
 },
 "STL": {
@@ -15265,7 +15265,7 @@
 "toiMinutes": 103,
 "toiSeconds": 13
 },
-"line": "D1",
+"line": "D3",
 "pk": "PK1",
 "pos": "rd",
 "pp": null
@@ -15301,7 +15301,7 @@
 },
 "line": "F4",
 "pk": "PK2",
-"pos": "lw",
+"pos": "rw",
 "pp": null
 },
 "Bobby McMann": {
@@ -15333,7 +15333,7 @@
 "toiMinutes": 72,
 "toiSeconds": 7
 },
-"line": "F3",
+"line": "F2",
 "pk": null,
 "pos": "rw",
 "pp": "PP2"
@@ -15471,7 +15471,7 @@
 },
 "line": "F4",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": null
 },
 "Jagger Firkus": {
@@ -15503,9 +15503,9 @@
 "toiMinutes": 65,
 "toiSeconds": 17
 },
-"line": "F1",
+"line": "F3",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": "PP1"
 },
 "Joey Daccord": {
@@ -15539,7 +15539,7 @@
 "goalieShutouts": 0,
 "goalieWins": 0
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -15573,7 +15573,7 @@
 "toiMinutes": 86,
 "toiSeconds": 3
 },
-"line": "F2",
+"line": "F1",
 "pk": null,
 "pos": "rw",
 "pp": "PP2"
@@ -15607,9 +15607,9 @@
 "toiMinutes": 61,
 "toiSeconds": 53
 },
-"line": "D3",
+"line": "D2",
 "pk": null,
-"pos": "rd",
+"pos": "ld",
 "pp": null
 },
 "Kaapo Kakko": {
@@ -15745,7 +15745,7 @@
 "goalieShutouts": 0,
 "goalieWins": 3
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -15849,7 +15849,7 @@
 },
 "line": "F3",
 "pk": "PK1",
-"pos": "lw",
+"pos": "rw",
 "pp": null
 },
 "Ryker Evans": {
@@ -15881,9 +15881,9 @@
 "toiMinutes": 112,
 "toiSeconds": 46
 },
-"line": "D2",
+"line": "D1",
 "pk": "PK2",
-"pos": "ld",
+"pos": "rd",
 "pp": null
 },
 "Vince Dunn": {
