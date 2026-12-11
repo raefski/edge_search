@@ -531,6 +531,56 @@
 "StartDate": "2026-12-12T03:00:00.0000000Z",
 "StartDateEst": "2026-12-11T22:00:00.0000000",
 "last_start": "2026-12-12T03:00:00.0000000Z"
+},
+"158120": {
+"ContestStartTimeSuffix": " (Early)",
+"DraftGroupId": 158120,
+"DraftGroupTag": "",
+"GameCount": 4,
+"GameTypeId": 125,
+"StartDate": "2026-12-12T18:00:00.0000000Z",
+"StartDateEst": "2026-12-12T13:00:00.0000000",
+"last_start": "2026-12-12T20:30:00.0000000Z"
+},
+"158121": {
+"ContestStartTimeSuffix": " (WPG @ MIN)",
+"DraftGroupId": 158121,
+"DraftGroupTag": "Featured",
+"GameCount": 1,
+"GameTypeId": 127,
+"StartDate": "2026-12-12T20:30:00.0000000Z",
+"StartDateEst": "2026-12-12T15:30:00.0000000",
+"last_start": "2026-12-12T20:30:00.0000000Z"
+},
+"158122": {
+"ContestStartTimeSuffix": null,
+"DraftGroupId": 158122,
+"DraftGroupTag": "Featured",
+"GameCount": 9,
+"GameTypeId": 125,
+"StartDate": "2026-12-13T00:00:00.0000000Z",
+"StartDateEst": "2026-12-12T19:00:00.0000000",
+"last_start": "2026-12-13T03:00:00.0000000Z"
+},
+"158127": {
+"ContestStartTimeSuffix": " (WSH @ COL)",
+"DraftGroupId": 158127,
+"DraftGroupTag": "Featured",
+"GameCount": 1,
+"GameTypeId": 127,
+"StartDate": "2026-12-13T02:00:00.0000000Z",
+"StartDateEst": "2026-12-12T21:00:00.0000000",
+"last_start": "2026-12-13T02:00:00.0000000Z"
+},
+"158129": {
+"ContestStartTimeSuffix": " (Late)",
+"DraftGroupId": 158129,
+"DraftGroupTag": "",
+"GameCount": 2,
+"GameTypeId": 125,
+"StartDate": "2026-12-13T03:00:00.0000000Z",
+"StartDateEst": "2026-12-12T22:00:00.0000000",
+"last_start": "2026-12-13T03:00:00.0000000Z"
 }
 }
 }
