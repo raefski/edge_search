@@ -88,16 +88,6 @@
 },
 "NAS": {},
 "NBA": {
-"158104": {
-"ContestStartTimeSuffix": " (2H HOU @ LAC)",
-"DraftGroupId": 158104,
-"DraftGroupTag": "",
-"GameCount": 1,
-"GameTypeId": 112,
-"StartDate": "2026-12-11T04:44:00.0000000Z",
-"StartDateEst": "2026-12-10T23:44:00.0000000",
-"last_start": "2026-12-11T04:30:00.0000000Z"
-},
 "158173": {
 "ContestStartTimeSuffix": " (SAS vs BOS)",
 "DraftGroupId": 158173,
@@ -349,6 +339,16 @@
 "StartDate": "2026-12-13T21:25:00.0000000Z",
 "StartDateEst": "2026-12-13T16:25:00.0000000",
 "last_start": "2026-12-13T21:25:00.0000000Z"
+},
+"157867": {
+"ContestStartTimeSuffix": " (BUF @ GB)",
+"DraftGroupId": 157867,
+"DraftGroupTag": "Featured",
+"GameCount": 1,
+"GameTypeId": 96,
+"StartDate": "2026-12-14T01:20:00.0000000Z",
+"StartDateEst": "2026-12-13T20:20:00.0000000",
+"last_start": "2026-12-14T01:20:00.0000000Z"
 },
 "157985": {
 "ContestStartTimeSuffix": " (BUF @ GB)",
