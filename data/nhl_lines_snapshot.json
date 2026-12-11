@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-11T14:59:12+00:00",
+"generated_at": "2026-12-11T15:29:14+00:00",
 "goalies": {
 "2026-12-11": {
 "CAR": {
@@ -41,7 +41,7 @@
 "status": null
 },
 "BOS": {
-"goalie": "Michael DiPietro",
+"goalie": "Jeremy Swayman",
 "status": null
 },
 "BUF": {
@@ -1201,7 +1201,7 @@
 "goalieShutouts": 0,
 "goalieWins": 1
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -1373,7 +1373,7 @@
 "goalieShutouts": 0,
 "goalieWins": 3
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -14958,7 +14958,7 @@
 "line": "F2",
 "pk": null,
 "pos": "lw",
-"pp": "PP2"
+"pp": null
 },
 "Rickard Rakell": {
 "gtd": false,
@@ -15026,7 +15026,7 @@
 "line": "F3",
 "pk": null,
 "pos": "lw",
-"pp": null
+"pp": "PP2"
 },
 "Samuel Girard": {
 "gtd": false,
@@ -17803,9 +17803,9 @@
 "toiMinutes": 107,
 "toiSeconds": 34
 },
-"line": "D4",
+"line": "D3",
 "pk": null,
-"pos": "rd",
+"pos": "ld",
 "pp": null
 },
 "Ryan McDonagh": {
@@ -17837,9 +17837,9 @@
 "toiMinutes": 97,
 "toiSeconds": 1
 },
-"line": "D2",
+"line": "D4",
 "pk": "PK1",
-"pos": "ld",
+"pos": "rd",
 "pp": null
 },
 "Scott Sabourin": {
@@ -17905,7 +17905,7 @@
 "toiMinutes": 76,
 "toiSeconds": 13
 },
-"line": "D3",
+"line": "D2",
 "pk": "PK2",
 "pos": "ld",
 "pp": "PP2"
@@ -20106,7 +20106,7 @@
 "line": "F4",
 "pk": null,
 "pos": "rw",
-"pp": null
+"pp": "PP2"
 },
 "Brayden McNabb": {
 "gtd": false,
@@ -20618,7 +20618,7 @@
 "line": "F3",
 "pk": null,
 "pos": "c",
-"pp": "PP1"
+"pp": null
 },
 "Trevor Connelly": {
 "gtd": false,
@@ -20652,7 +20652,7 @@
 "line": "F2",
 "pk": null,
 "pos": "lw",
-"pp": "PP2"
+"pp": "PP1"
 },
 "Victor Olofsson": {
 "gtd": false,
