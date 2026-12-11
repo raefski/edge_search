@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-11T15:59:08+00:00",
+"generated_at": "2026-12-11T16:29:25+00:00",
 "goalies": {
 "2026-12-11": {
 "CAR": {
@@ -13968,6 +13968,74 @@
 "pos": "c",
 "pp": "PP2"
 },
+"Cole Knuble": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 1,
+"blocks": 6,
+"gamesPlayed": 10,
+"goals": 3,
+"points": 4,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 11,
+"toiMinutes": 116,
+"toiSeconds": 51
+},
+"last5": {
+"assists": 0,
+"blocks": 3,
+"gamesPlayed": 5,
+"goals": 2,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 7,
+"toiMinutes": 60,
+"toiSeconds": 46
+},
+"line": "F2",
+"pk": null,
+"pos": "lw",
+"pp": null
+},
+"David Jiricek": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 2,
+"blocks": 13,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 2,
+"powerplayAssists": 2,
+"powerplayGoals": 0,
+"powerplayPoints": 2,
+"shots": 9,
+"toiMinutes": 143,
+"toiSeconds": 8
+},
+"last5": {
+"assists": 1,
+"blocks": 4,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 1,
+"powerplayAssists": 1,
+"powerplayGoals": 0,
+"powerplayPoints": 1,
+"shots": 4,
+"toiMinutes": 61,
+"toiSeconds": 59
+},
+"line": "D3",
+"pk": null,
+"pos": "rd",
+"pp": "PP2"
+},
 "Denver Barkey": {
 "gtd": false,
 "injury": null,
@@ -14138,41 +14206,7 @@
 "line": "F4",
 "pk": null,
 "pos": "lw",
-"pp": null
-},
-"Nick Seeler": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 2,
-"blocks": 15,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 6,
-"toiMinutes": 143,
-"toiSeconds": 19
-},
-"last5": {
-"assists": 0,
-"blocks": 7,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 2,
-"toiMinutes": 65,
-"toiSeconds": 17
-},
-"line": "D3",
-"pk": "PK2",
-"pos": "ld",
-"pp": null
+"pp": "PP2"
 },
 "Noah Cates": {
 "gtd": false,
@@ -14242,40 +14276,6 @@
 "pos": "rw",
 "pp": null
 },
-"Oliver Bonk": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 1,
-"blocks": 7,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 1,
-"powerplayGoals": 0,
-"powerplayPoints": 1,
-"shots": 8,
-"toiMinutes": 149,
-"toiSeconds": 46
-},
-"last5": {
-"assists": 1,
-"blocks": 3,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 1,
-"powerplayGoals": 0,
-"powerplayPoints": 1,
-"shots": 2,
-"toiMinutes": 72,
-"toiSeconds": 29
-},
-"line": "D3",
-"pk": null,
-"pos": "rd",
-"pp": "PP2"
-},
 "Owen Tippett": {
 "gtd": false,
 "injury": null,
@@ -14308,40 +14308,6 @@
 "line": "F3",
 "pk": null,
 "pos": "rw",
-"pp": "PP2"
-},
-"Porter Martone": {
-"gtd": true,
-"injury": null,
-"last10": {
-"assists": 1,
-"blocks": 1,
-"gamesPlayed": 10,
-"goals": 1,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 1,
-"powerplayPoints": 1,
-"shots": 21,
-"toiMinutes": 142,
-"toiSeconds": 40
-},
-"last5": {
-"assists": 0,
-"blocks": 1,
-"gamesPlayed": 5,
-"goals": 1,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 1,
-"powerplayPoints": 1,
-"shots": 14,
-"toiMinutes": 69,
-"toiSeconds": 9
-},
-"line": "F2",
-"pk": null,
-"pos": "lw",
 "pp": "PP2"
 },
 "Rasmus Ristolainen": {
@@ -14410,6 +14376,40 @@
 "line": "F4",
 "pk": "PK1",
 "pos": "c",
+"pp": null
+},
+"Simon Benoit": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 1,
+"blocks": 10,
+"gamesPlayed": 10,
+"goals": 1,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 7,
+"toiMinutes": 130,
+"toiSeconds": 46
+},
+"last5": {
+"assists": 1,
+"blocks": 6,
+"gamesPlayed": 5,
+"goals": 1,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 2,
+"toiMinutes": 59,
+"toiSeconds": 29
+},
+"line": "D3",
+"pk": "PK2",
+"pos": "ld",
 "pp": null
 },
 "Travis Konecny": {
