@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-11T13:59:40+00:00",
+"generated_at": "2026-12-11T14:59:12+00:00",
 "goalies": {
 "2026-12-11": {
 "CAR": {
@@ -69,7 +69,7 @@
 "status": null
 },
 "EDM": {
-"goalie": "Tristan Jarry",
+"goalie": "Devon Levi",
 "status": null
 },
 "FLA": {
@@ -244,7 +244,7 @@
 "line": "F1",
 "pk": null,
 "pos": "lw",
-"pp": "PP2"
+"pp": null
 },
 "Beckett Sennecke": {
 "gtd": false,
@@ -790,7 +790,7 @@
 "line": "D2",
 "pk": null,
 "pos": "rd",
-"pp": null
+"pp": "PP2"
 },
 "Ville Husso": {
 "gtd": false,
@@ -7171,7 +7171,7 @@
 "goalieShutouts": 0,
 "goalieWins": 5
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -7581,7 +7581,7 @@
 "goalieShutouts": 0,
 "goalieWins": 3
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
