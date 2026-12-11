@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-11T15:30:14+00:00",
+"generated_at": "2026-12-11T15:59:08+00:00",
 "goalies": {
 "2026-12-11": {
 "CAR": {
@@ -28,7 +28,7 @@
 },
 "PHI": {
 "goalie": "Joseph Woll",
-"status": null
+"status": "Confirmed"
 },
 "SJS": {
 "goalie": "Alex Nedeljkovic",
@@ -53,7 +53,7 @@
 "status": null
 },
 "CHI": {
-"goalie": "Drew Commesso",
+"goalie": "Spencer Knight",
 "status": null
 },
 "COL": {
@@ -81,7 +81,7 @@
 "status": null
 },
 "MIN": {
-"goalie": "Filip Gustavsson",
+"goalie": "Jesper Wallstedt",
 "status": null
 },
 "MTL": {
@@ -2267,7 +2267,7 @@
 },
 "line": "F1",
 "pk": null,
-"pos": "lw",
+"pos": "rw",
 "pp": "PP1"
 },
 "Brandon Bussi": {
@@ -2442,6 +2442,40 @@
 "pos": "rd",
 "pp": null
 },
+"Jesperi Kotkaniemi": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 4,
+"blocks": 2,
+"gamesPlayed": 10,
+"goals": 1,
+"points": 5,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 7,
+"toiMinutes": 110,
+"toiSeconds": 37
+},
+"last5": {
+"assists": 1,
+"blocks": 1,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 1,
+"toiMinutes": 54,
+"toiSeconds": 11
+},
+"line": "F4",
+"pk": null,
+"pos": "rw",
+"pp": null
+},
 "Jordan Martinook": {
 "gtd": false,
 "injury": null,
@@ -2611,40 +2645,6 @@
 "pk": "PK2",
 "pos": "c",
 "pp": "PP2"
-},
-"Nicolas Deslauriers": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 0,
-"blocks": 4,
-"gamesPlayed": 10,
-"goals": 1,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 9,
-"toiMinutes": 87,
-"toiSeconds": 11
-},
-"last5": {
-"assists": 0,
-"blocks": 2,
-"gamesPlayed": 5,
-"goals": 1,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 4,
-"toiMinutes": 40,
-"toiSeconds": 38
-},
-"line": "F4",
-"pk": null,
-"pos": "rw",
-"pp": null
 },
 "Pyotr Kochetkov": {
 "gtd": false,
@@ -2883,7 +2883,7 @@
 },
 "line": "F1",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": null
 }
 },
@@ -4292,7 +4292,7 @@
 "line": "D1",
 "pk": "PK1",
 "pos": "ld",
-"pp": "PP2"
+"pp": null
 },
 "Andrew Mangiapane": {
 "gtd": false,
@@ -4495,7 +4495,7 @@
 "goalieShutouts": 0,
 "goalieWins": 1
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -4634,7 +4634,7 @@
 "line": "F3",
 "pk": null,
 "pos": "lw",
-"pp": null
+"pp": "PP2"
 },
 "Luke Glendening": {
 "gtd": false,
@@ -4770,7 +4770,7 @@
 "line": "F3",
 "pk": null,
 "pos": "c",
-"pp": "PP2"
+"pp": null
 },
 "Sam Rinzel": {
 "gtd": false,
@@ -4837,7 +4837,7 @@
 "goalieShutouts": 0,
 "goalieWins": 2
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -4942,7 +4942,7 @@
 "line": "D2",
 "pk": "PK1",
 "pos": "ld",
-"pp": null
+"pp": "PP2"
 }
 },
 "COL": {
@@ -9263,7 +9263,7 @@
 "goalieShutouts": 0,
 "goalieWins": 2
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -9333,7 +9333,7 @@
 "goalieShutouts": 0,
 "goalieWins": 2
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -18970,7 +18970,7 @@
 "line": "F4",
 "pk": null,
 "pos": "rw",
-"pp": null
+"pp": "PP2"
 },
 "Karel Vejmelka": {
 "gtd": false,
@@ -19074,7 +19074,7 @@
 "line": "F3",
 "pk": "PK1",
 "pos": "rw",
-"pp": "PP2"
+"pp": null
 },
 "Logan Cooley": {
 "gtd": false,
@@ -19142,7 +19142,7 @@
 "line": "D1",
 "pk": "PK1",
 "pos": "rd",
-"pp": "PP2"
+"pp": null
 },
 "Nate Schmidt": {
 "gtd": false,
@@ -19348,7 +19348,7 @@
 "line": "D3",
 "pk": null,
 "pos": "ld",
-"pp": null
+"pp": "PP2"
 }
 },
 "VAN": {
@@ -19381,9 +19381,9 @@
 "toiMinutes": 65,
 "toiSeconds": 49
 },
-"line": "F1",
+"line": "F4",
 "pk": null,
-"pos": "lw",
+"pos": "rw",
 "pp": null
 },
 "Braeden Cootes": {
@@ -19963,9 +19963,9 @@
 "toiMinutes": 63,
 "toiSeconds": 56
 },
-"line": "F4",
+"line": "F1",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": "PP2"
 },
 "Tom Willander": {
@@ -21888,7 +21888,7 @@
 "line": "D1",
 "pk": "PK1",
 "pos": "rd",
-"pp": "PP2"
+"pp": null
 },
 "Pierre-Luc Dubois": {
 "gtd": false,
@@ -21956,7 +21956,7 @@
 "line": "D1",
 "pk": "PK2",
 "pos": "ld",
-"pp": null
+"pp": "PP2"
 },
 "Ryan Leonard": {
 "gtd": false,
