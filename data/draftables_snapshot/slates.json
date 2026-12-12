@@ -39,6 +39,26 @@
 "StartDate": "2026-12-13T01:00:00.0000000Z",
 "StartDateEst": "2026-12-12T20:00:00.0000000",
 "last_start": "2026-12-13T01:00:00.0000000Z"
+},
+"157999": {
+"ContestStartTimeSuffix": null,
+"DraftGroupId": 157999,
+"DraftGroupTag": "Featured",
+"GameCount": 3,
+"GameTypeId": 98,
+"StartDate": "2026-12-13T19:00:00.0000000Z",
+"StartDateEst": "2026-12-13T14:00:00.0000000",
+"last_start": "2026-12-14T01:00:00.0000000Z"
+},
+"158000": {
+"ContestStartTimeSuffix": " (LSU vs UH)",
+"DraftGroupId": 158000,
+"DraftGroupTag": "",
+"GameCount": 1,
+"GameTypeId": 97,
+"StartDate": "2026-12-13T20:30:00.0000000Z",
+"StartDateEst": "2026-12-13T15:30:00.0000000",
+"last_start": "2026-12-13T20:30:00.0000000Z"
 }
 },
 "CFB": {
@@ -541,6 +561,36 @@
 "StartDate": "2026-12-13T03:00:00.0000000Z",
 "StartDateEst": "2026-12-12T22:00:00.0000000",
 "last_start": "2026-12-13T03:00:00.0000000Z"
+},
+"158130": {
+"ContestStartTimeSuffix": " (BOS @ CAR)",
+"DraftGroupId": 158130,
+"DraftGroupTag": "",
+"GameCount": 1,
+"GameTypeId": 127,
+"StartDate": "2026-12-13T18:00:00.0000000Z",
+"StartDateEst": "2026-12-13T13:00:00.0000000",
+"last_start": "2026-12-13T18:00:00.0000000Z"
+},
+"158131": {
+"ContestStartTimeSuffix": null,
+"DraftGroupId": 158131,
+"DraftGroupTag": "Featured",
+"GameCount": 3,
+"GameTypeId": 125,
+"StartDate": "2026-12-13T23:00:00.0000000Z",
+"StartDateEst": "2026-12-13T18:00:00.0000000",
+"last_start": "2026-12-14T01:00:00.0000000Z"
+},
+"158135": {
+"ContestStartTimeSuffix": " (TBL @ STL)",
+"DraftGroupId": 158135,
+"DraftGroupTag": "Featured",
+"GameCount": 1,
+"GameTypeId": 127,
+"StartDate": "2026-12-14T01:00:00.0000000Z",
+"StartDateEst": "2026-12-13T20:00:00.0000000",
+"last_start": "2026-12-14T01:00:00.0000000Z"
 }
 }
 }
