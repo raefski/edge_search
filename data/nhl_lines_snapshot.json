@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-12T13:59:15+00:00",
+"generated_at": "2026-12-12T15:29:06+00:00",
 "goalies": {
 "2026-12-12": {
 "ANA": {
@@ -20,7 +20,7 @@
 },
 "CHI": {
 "goalie": "Spencer Knight",
-"status": null
+"status": "Likely"
 },
 "COL": {
 "goalie": "Ilya Nabokov",
@@ -1413,7 +1413,7 @@
 "pp": "PP1"
 },
 "Nikita Zadorov": {
-"gtd": false,
+"gtd": true,
 "injury": null,
 "last10": {
 "assists": 2,
@@ -5763,9 +5763,9 @@
 "toiMinutes": 60,
 "toiSeconds": 57
 },
-"line": "D3",
+"line": "D4",
 "pk": null,
-"pos": "rd",
+"pos": "ld",
 "pp": null
 },
 "Ben Chiarot": {
@@ -6311,9 +6311,9 @@
 "toiMinutes": 73,
 "toiSeconds": 0
 },
-"line": "D4",
+"line": "D3",
 "pk": null,
-"pos": "ld",
+"pos": "rd",
 "pp": null
 }
 },
@@ -8202,7 +8202,7 @@
 "line": "F2",
 "pk": null,
 "pos": "lw",
-"pp": "PP2"
+"pp": "PP1"
 },
 "Mats Zuccarello": {
 "gtd": false,
@@ -8236,7 +8236,7 @@
 "line": "F2",
 "pk": null,
 "pos": "rw",
-"pp": "PP1"
+"pp": "PP2"
 },
 "Mikey Anderson": {
 "gtd": false,
@@ -14034,6 +14034,40 @@
 "pos": "rd",
 "pp": null
 },
+"Connor McMichael": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 1,
+"blocks": 8,
+"gamesPlayed": 10,
+"goals": 1,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 13,
+"toiMinutes": 141,
+"toiSeconds": 53
+},
+"last5": {
+"assists": 0,
+"blocks": 5,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 6,
+"toiMinutes": 65,
+"toiSeconds": 17
+},
+"line": "F2",
+"pk": null,
+"pos": "c",
+"pp": "PP2"
+},
 "Dylan Holloway": {
 "gtd": false,
 "injury": null,
@@ -14339,7 +14373,7 @@
 "toiMinutes": 82,
 "toiSeconds": 15
 },
-"line": "F2",
+"line": "F1",
 "pk": null,
 "pos": "c",
 "pp": "PP1"
@@ -14408,9 +14442,9 @@
 "toiSeconds": 58
 },
 "line": "F3",
-"pk": "PK2",
+"pk": "PK1",
 "pos": "c",
-"pp": "PP2"
+"pp": "PP1"
 },
 "Philip Broberg": {
 "gtd": false,
@@ -14476,43 +14510,9 @@
 "toiSeconds": 4
 },
 "line": "F4",
-"pk": null,
+"pk": "PK2",
 "pos": "c",
 "pp": "PP2"
-},
-"Robert Thomas": {
-"gtd": true,
-"injury": null,
-"last10": {
-"assists": 13,
-"blocks": 7,
-"gamesPlayed": 10,
-"goals": 2,
-"points": 15,
-"powerplayAssists": 2,
-"powerplayGoals": 0,
-"powerplayPoints": 2,
-"shots": 13,
-"toiMinutes": 190,
-"toiSeconds": 37
-},
-"last5": {
-"assists": 7,
-"blocks": 4,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 7,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 5,
-"toiMinutes": 89,
-"toiSeconds": 46
-},
-"line": "F1",
-"pk": "PK1",
-"pos": "c",
-"pp": "PP1"
 },
 "Ross Johnston": {
 "gtd": false,
@@ -17359,7 +17359,7 @@
 "toiMinutes": 64,
 "toiSeconds": 15
 },
-"line": "F4",
+"line": "F3",
 "pk": null,
 "pos": "rw",
 "pp": "PP2"
@@ -17429,7 +17429,7 @@
 },
 "line": "F3",
 "pk": null,
-"pos": "lw",
+"pos": "c",
 "pp": null
 },
 "Carter Hart": {
@@ -17568,6 +17568,40 @@
 "line": "D3",
 "pk": "PK2",
 "pos": "ld",
+"pp": null
+},
+"Marc Gatcomb": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 3,
+"blocks": 0,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 3,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 13,
+"toiMinutes": 96,
+"toiSeconds": 1
+},
+"last5": {
+"assists": 2,
+"blocks": 0,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 8,
+"toiMinutes": 51,
+"toiSeconds": 40
+},
+"line": "F4",
+"pk": null,
+"pos": "rw",
 "pp": null
 },
 "Mark Stone": {
@@ -17842,40 +17876,6 @@
 "pos": "rd",
 "pp": "PP2"
 },
-"Tomas Hertl": {
-"gtd": true,
-"injury": null,
-"last10": {
-"assists": 5,
-"blocks": 2,
-"gamesPlayed": 10,
-"goals": 3,
-"points": 8,
-"powerplayAssists": 2,
-"powerplayGoals": 3,
-"powerplayPoints": 5,
-"shots": 20,
-"toiMinutes": 152,
-"toiSeconds": 53
-},
-"last5": {
-"assists": 2,
-"blocks": 1,
-"gamesPlayed": 5,
-"goals": 1,
-"points": 3,
-"powerplayAssists": 1,
-"powerplayGoals": 1,
-"powerplayPoints": 2,
-"shots": 7,
-"toiMinutes": 76,
-"toiSeconds": 39
-},
-"line": "F3",
-"pk": null,
-"pos": "c",
-"pp": null
-},
 "Trevor Connelly": {
 "gtd": false,
 "injury": null,
@@ -17941,7 +17941,7 @@
 },
 "line": "F3",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": "PP1"
 },
 "William Karlsson": {
