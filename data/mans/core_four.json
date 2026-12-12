@@ -1,0 +1,342 @@
+{
+ "_about": "Jeff Mans' DFS core four, one record per slate. Site = FanDuel unless noted (his radio core four is FD-priced). Source says where each was heard. Grade only after the slate settles, against that week's DK draft group for our board.",
+ "slates": [
+  {
+   "week": 8,
+   "date": "2026-10-25",
+   "slate": "Sun main",
+   "site": "unknown (cash)",
+   "source": "One MANS Opinion ep 326 (2026-10-28) recap",
+   "QB": "Jordan Love",
+   "RB": "Jahmyr Gibbs",
+   "WR": "Matthew Golden",
+   "TE": "George Kittle",
+   "his_notes": "Love 18, Gibbs 18, Golden 6.9, Kittle 10; all 75%+ owned in cash",
+   "graded_dk": {
+    "gid": 155198,
+    "dk_actual": {
+     "Jordan Love": 18.0,
+     "Jahmyr Gibbs": 21.3,
+     "Matthew Golden": 9.9,
+     "George Kittle": 15.8
+    },
+    "our_proj_sum": 77.7,
+    "actual_sum": 65.0,
+    "field_own": "all chalk (27-78%)"
+   }
+  },
+  {
+   "week": 12,
+   "date": "2026-11-26",
+   "slate": "Thanksgiving 3-game",
+   "site": "FanDuel",
+   "source": "One MANS Opinion ep 330 (2026-11-25)",
+   "QB": "Jared Goff",
+   "RB": [
+    "Javonte Williams",
+    "Kyle Monangai"
+   ],
+   "WR": "Amon-Ra St. Brown",
+   "TE": "Travis Kelce",
+   "fd_salary": {
+    "Kyle Monangai": 5900,
+    "Amon-Ra St. Brown": 8900,
+    "Travis Kelce": 5700
+   },
+   "his_notes": "Elite Sports 11/27: Monangai 2 TD, Javonte 3 TD, min-cashed; missing piece was Joe Milton over Goff",
+   "graded_dk": {
+    "gid": 156932,
+    "dk_actual": {
+     "Jared Goff": 19.8,
+     "Amon-Ra St. Brown": 24.6,
+     "Javonte Williams": 36.3,
+     "Kyle Monangai": 15.9,
+     "Travis Kelce": 11.1
+    },
+    "our_proj_sum": 71.4,
+    "actual_sum": 107.7,
+    "note": "Joe Milton (his miss) 34.7"
+   }
+  },
+  {
+   "week": 12,
+   "date": "2026-11-29",
+   "slate": "Sun main (11 games)",
+   "site": "FanDuel",
+   "source": "Elite Sports SiriusXM 2026-11-27 (data/mans/elite_sports/2026-11-27.txt)",
+   "QB": "Anthony Richardson",
+   "RB": "Omarion Hampton",
+   "WR": "Malik Nabers",
+   "TE": "Trey McBride",
+   "fd_salary": {
+    "Malik Nabers": 7700,
+    "Trey McBride": 6900
+   },
+   "also_liked": [
+    "Rhamondre Stevenson (FD 6300, says <5% owned)",
+    "Ollie Gordon",
+    "Jacory Croskey-Merritt",
+    "Garrett Wilson",
+    "Breece Hall"
+   ],
+   "fades": [
+    "Cam Skattebo (calls him 80%+ chalk)",
+    "Chris Rodriguez (chalk)",
+    "Jakobi Meyers (chalk)",
+    "Joe Burrow / Ja'Marr Chase (rain in CIN)"
+   ],
+   "bets": [
+    "NE-LAC under 35.5",
+    "Rhamondre Stevenson o48.5 rush yds",
+    "Kyle Pitts o24.5 rec yds",
+    "Kenyon Sadiq 25+ rec yds +120"
+   ],
+   "graded_dk": {
+    "gid": 157066,
+    "dk_actual": {
+     "Anthony Richardson": 18.4,
+     "Omarion Hampton": 22.9,
+     "Malik Nabers": 11.7,
+     "Trey McBride": 18.7
+    },
+    "our_proj_sum": 58.8,
+    "actual_sum": 71.7,
+    "field_own_gpp_12254": {
+     "Anthony Richardson": 5.5,
+     "Omarion Hampton": 5.0,
+     "Malik Nabers": 13.2,
+     "Trey McBride": 20.0
+    },
+    "note": "also-liked Rhamondre Stevenson 45.0 at 6.7% GPP own; fades Skattebo 7.3, Chase 2.5 busted, Rodriguez 21.8 hit; GPP top-1% 173.4, cash line 116.5"
+   }
+  },
+  {
+   "week": 13,
+   "date": "2026-12-06",
+   "slate": "Sun main",
+   "site": "FanDuel",
+   "source": "Elite Sports SiriusXM 2026-12-04 Friday (data/mans/elite_sports/2026-12-04.txt); Thursday leans from 2026-12-03.txt",
+   "core_four": null,
+   "leans": {
+    "RB": [
+     "Jonah Coleman (expects ~all the field on him, will use in cash)",
+     "Jacory Croskey-Merritt (sleeper, WAS +25.33 trenches vs TEN)",
+     "Jahmyr Gibbs (DET +47.85 trenches, but FD $11,700 too pricey)"
+    ],
+    "WR": [
+     "Jaylen Waddle (probably using, +52.74 coverage)",
+     "Stefon Diggs (#1 coverage matchup vs TEN)",
+     "Carnell Tate (+62.71 vs Trey Amos)",
+     "Drake London (+55.08)"
+    ],
+    "avoid": [
+     "Emmett Johnson (Walker back; ~8-9 touches)",
+     "Kyle Monangai (no burst since return)"
+    ]
+   },
+   "smash_trenches": {
+    "DET v ATL": 47.85,
+    "BUF v NE": 42.56,
+    "TB v LAC": 41.15,
+    "DEN v MIA": 37.26,
+    "WAS v TEN": 25.33,
+    "LAR v KC": 23.56,
+    "MIN v CAR": 15.55
+   },
+   "smash_wr_coverage": {
+    "Stefon Diggs": "#1",
+    "Carnell Tate": 62.71,
+    "Jaxon Smith-Njigba": 56.47,
+    "Drake London": 55.08,
+    "Jaylen Waddle": 52.74,
+    "Mack Hollins": 46.03
+   },
+   "QB": "Jared Goff",
+   "RB": "Bucky Irving",
+   "WR": "Jaylen Waddle",
+   "TE": "Harold Fannin Jr.",
+   "fd_salary": {
+    "Jaylen Waddle": 5900,
+    "Harold Fannin Jr.": 5700,
+    "Jahmyr Gibbs": 11700
+   },
+   "his_caveat": "says ~5% chance it stays the same; if Penix sits and optimizers move to Goff he pivots to Andy Dalton and may pay up for Gibbs",
+   "his_chalk_read": {
+    "QB": [
+     "Michael Penix (if he plays)",
+     "Jared Goff",
+     "Joe Milton (DK)"
+    ],
+    "WR": [
+     "Drake London",
+     "Jakobi Meyers",
+     "Luther Burden",
+     "Stefon Diggs",
+     "Matthew Golden",
+     "Amon-Ra St. Brown",
+     "DeVonta Smith"
+    ],
+    "RB": [
+     "Tyler Allgeier"
+    ]
+   },
+   "also_liked": [
+    "Bijan Robinson over James Cook",
+    "Jacory Croskey-Merritt (DK 5600)",
+    "Rhamondre Stevenson (says <8% owned)",
+    "Ollie Gordon",
+    "DJ Moore (says nobody plays him)",
+    "Carnell Tate (if no rain)",
+    "Josh Allen",
+    "Jayden Daniels",
+    "Tucker Kraft (close 2nd at TE)"
+   ],
+   "fades": [
+    "Jahmyr Gibbs at price",
+    "Drake London",
+    "Jonah Coleman at DK 7500",
+    "Tyler Allgeier",
+    "Justin Jefferson (overpriced)",
+    "Isaiah Likely"
+   ],
+   "our_board_12_05": {
+    "gid": 157298,
+    "Jared Goff": [
+     6100,
+     19.6,
+     20.7
+    ],
+    "Bucky Irving": [
+     7600,
+     19.8,
+     27.9
+    ],
+    "Jaylen Waddle": [
+     5300,
+     8.6,
+     3.0
+    ],
+    "Harold Fannin Jr.": [
+     5200,
+     9.4,
+     2.2
+    ],
+    "_cols": "dk salary, proj, our own%",
+    "note": "no ATL QB in our pool (Penix/Dalton unpriced or no props yet); our cash has Goff, GPP has Irving"
+   },
+   "graded_dk": {
+    "gid": 157298,
+    "gpp_contest": 198394743,
+    "dk_actual": {
+     "Jared Goff": 15.3,
+     "Bucky Irving": 20.8,
+     "Jaylen Waddle": 10.6,
+     "Harold Fannin Jr.": 11.1
+    },
+    "our_proj_sum": 58.4,
+    "actual_sum": 57.8,
+    "field_own_gpp_11446": {
+     "Jared Goff": 18.4,
+     "Bucky Irving": 42.6,
+     "Jaylen Waddle": 3.7,
+     "Harold Fannin Jr.": 3.8
+    },
+    "chalk_read_check": "WRONG on Meyers 5.1% / Burden 4.2% / Diggs 10.8% GPP (our 5.6/9.9/12.4 closer); RIGHT on London 26.8% GPP, 74% DU",
+    "note": "Carnell Tate (his Thursday lean, not picked) 33.7 at 5.3%; Penix 0.0; GPP top-1% 170.2, cash line 130.4"
+   }
+  },
+  {
+   "week": 14,
+   "date": "2026-12-13",
+   "slate": "Sun main (12 games)",
+   "site": "FanDuel",
+   "source": "Elite Sports SiriusXM 2026-12-11 Friday (data/mans/elite_sports/2026-12-11.txt)",
+   "QB": "Jared Goff",
+   "RB": "Dylan Sampson",
+   "WR": "Carnell Tate",
+   "TE": "Travis Kelce",
+   "fd_salary": {
+    "Jared Goff": 7700,
+    "Dylan Sampson": 5300,
+    "Carnell Tate": 6700,
+    "Jahmyr Gibbs": 11500
+   },
+   "his_caveat": "QB is Goff if Gibbs is OUT, Cam Ward if Gibbs plays; cash core four (single-entry 50/50s); GPP core four posted Sunday morning on fantasyguru.com",
+   "his_chalk_read": {
+    "QB": [
+     "Jared Goff (~29%)",
+     "Cam Ward (~20%)"
+    ],
+    "RB": [
+     "Bucky Irving",
+     "Zach Charbonnet",
+     "Jahmyr Gibbs",
+     "Chuba Hubbard",
+     "Woody Marks",
+     "Tony Pollard"
+    ],
+    "WR": [
+     "Carnell Tate",
+     "Jaxon Smith-Njigba",
+     "Jameson Williams",
+     "Amon-Ra St. Brown",
+     "Ja'Marr Chase",
+     "Caleb Douglas"
+    ],
+    "TE": [
+     "Chig Okonkwo (~30%)"
+    ]
+   },
+   "also_liked": [
+    "Chuba Hubbard",
+    "Bucky Irving",
+    "Ashton Jeanty over Omarion Hampton",
+    "Tony Pollard (not with Ward)",
+    "Luther Burden",
+    "Zay Flowers",
+    "Mike Evans",
+    "George Kittle (GPP)",
+    "Caleb Williams",
+    "Anthony Richardson",
+    "Shedeur Sanders",
+    "Sam Roush (cheap)"
+   ],
+   "fades": [
+    "Christian McCaffrey",
+    "Brock Bowers",
+    "Chig Okonkwo",
+    "Caleb Douglas"
+   ],
+   "our_board_12_12": {
+    "gid": 157848,
+    "Jared Goff": [
+     6600,
+     21.9,
+     23.9
+    ],
+    "Cam Ward": [
+     6000,
+     18.3,
+     6.8
+    ],
+    "Dylan Sampson": [
+     4900,
+     12.1,
+     10.6
+    ],
+    "Carnell Tate": [
+     6500,
+     17.0,
+     37.5
+    ],
+    "Travis Kelce": [
+     5200,
+     10.4,
+     13.3
+    ],
+    "_cols": "dk salary, proj, our own%",
+    "note": "Saturday 10:30 build from a 67-min-old price snapshot; our cash has Goff + Tate, GPP has Ward + Tate"
+   }
+  }
+ ]
+}
