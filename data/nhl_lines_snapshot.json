@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-12T19:59:00+00:00",
+"generated_at": "2026-12-12T20:29:35+00:00",
 "goalies": {
 "2026-12-12": {
 "ANA": {
@@ -60,7 +60,7 @@
 },
 "NSH": {
 "goalie": "Juuse Saros",
-"status": null
+"status": "Confirmed"
 },
 "OTT": {
 "goalie": "Linus Ullmark",
@@ -80,7 +80,7 @@
 },
 "TBL": {
 "goalie": "Andrei Vasilevskiy",
-"status": null
+"status": "Confirmed"
 },
 "TOR": {
 "goalie": "Anthony Stolarz",
@@ -100,7 +100,7 @@
 },
 "WPG": {
 "goalie": "Nico Daws",
-"status": "Likely"
+"status": "Confirmed"
 },
 "WSH": {
 "goalie": "Logan Thompson",
@@ -8405,7 +8405,7 @@
 "toiMinutes": 80,
 "toiSeconds": 0
 },
-"line": "F2",
+"line": "F1",
 "pk": null,
 "pos": "lw",
 "pp": "PP2"
@@ -8439,9 +8439,9 @@
 "toiMinutes": 67,
 "toiSeconds": 55
 },
-"line": "F1",
+"line": "F2",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": "PP1"
 },
 "Brock Faber": {
@@ -8507,43 +8507,9 @@
 "toiMinutes": 80,
 "toiSeconds": 54
 },
-"line": "F2",
+"line": "F3",
 "pk": null,
 "pos": "c",
-"pp": "PP2"
-},
-"David Spacek": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 2,
-"blocks": 10,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 6,
-"toiMinutes": 121,
-"toiSeconds": 19
-},
-"last5": {
-"assists": 1,
-"blocks": 6,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 3,
-"toiMinutes": 58,
-"toiSeconds": 58
-},
-"line": "D3",
-"pk": null,
-"pos": "rd",
 "pp": "PP2"
 },
 "Dylan Gambrell": {
@@ -8648,7 +8614,7 @@
 "line": "D2",
 "pk": "PK1",
 "pos": "rd",
-"pp": null
+"pp": "PP2"
 },
 "Jesper Wallstedt": {
 "gtd": false,
@@ -8785,7 +8751,7 @@
 },
 "line": "F1",
 "pk": "PK2",
-"pos": "lw",
+"pos": "rw",
 "pp": "PP1"
 },
 "Matt Kiersted": {
@@ -8887,7 +8853,7 @@
 },
 "line": "F3",
 "pk": "PK1",
-"pos": "c",
+"pos": "rw",
 "pp": null
 },
 "Nico Sturm": {
@@ -8922,6 +8888,40 @@
 "line": "F4",
 "pk": "PK1",
 "pos": "lw",
+"pp": null
+},
+"Olli Maatta": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 3,
+"blocks": 20,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 3,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 6,
+"toiMinutes": 184,
+"toiSeconds": 2
+},
+"last5": {
+"assists": 2,
+"blocks": 9,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 1,
+"toiMinutes": 86,
+"toiSeconds": 47
+},
+"line": "D3",
+"pk": null,
+"pos": "rd",
 "pp": null
 },
 "Quinn Hughes": {
@@ -8987,9 +8987,9 @@
 "toiMinutes": 79,
 "toiSeconds": 28
 },
-"line": "F3",
+"line": "F2",
 "pk": null,
-"pos": "rw",
+"pos": "c",
 "pp": "PP2"
 },
 "Tyler Pitlick": {
@@ -14719,7 +14719,7 @@
 "toiMinutes": 86,
 "toiSeconds": 25
 },
-"line": "D2",
+"line": "D3",
 "pk": "PK1",
 "pos": "rd",
 "pp": null
@@ -14821,7 +14821,7 @@
 "toiMinutes": 104,
 "toiSeconds": 14
 },
-"line": "D3",
+"line": "D2",
 "pk": "PK2",
 "pos": "rd",
 "pp": null
@@ -14855,7 +14855,7 @@
 "toiMinutes": 108,
 "toiSeconds": 11
 },
-"line": "F2",
+"line": "F1",
 "pk": "PK2",
 "pos": "lw",
 "pp": "PP1"
@@ -14889,9 +14889,9 @@
 "toiMinutes": 70,
 "toiSeconds": 32
 },
-"line": "F1",
+"line": "F3",
 "pk": null,
-"pos": "lw",
+"pos": "rw",
 "pp": "PP2"
 },
 "Jansen Harkins": {
@@ -14923,7 +14923,7 @@
 "toiMinutes": 54,
 "toiSeconds": 0
 },
-"line": "F3",
+"line": "F4",
 "pk": null,
 "pos": "lw",
 "pp": null
@@ -14957,7 +14957,7 @@
 "toiMinutes": 58,
 "toiSeconds": 46
 },
-"line": "F4",
+"line": "F3",
 "pk": null,
 "pos": "lw",
 "pp": "PP2"
@@ -15059,9 +15059,9 @@
 "toiMinutes": 107,
 "toiSeconds": 34
 },
-"line": "D3",
+"line": "D4",
 "pk": null,
-"pos": "ld",
+"pos": "rd",
 "pp": null
 },
 "Ryan McDonagh": {
@@ -15093,9 +15093,9 @@
 "toiMinutes": 97,
 "toiSeconds": 1
 },
-"line": "D4",
+"line": "D3",
 "pk": "PK1",
-"pos": "rd",
+"pos": "ld",
 "pp": null
 },
 "Scott Sabourin": {
