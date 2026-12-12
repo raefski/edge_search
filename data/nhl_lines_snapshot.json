@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-12T16:29:20+00:00",
+"generated_at": "2026-12-12T16:59:12+00:00",
 "goalies": {
 "2026-12-12": {
 "ANA": {
@@ -28,7 +28,7 @@
 },
 "DAL": {
 "goalie": "Jake Oettinger",
-"status": null
+"status": "Confirmed"
 },
 "DET": {
 "goalie": "John Gibson",
@@ -6694,6 +6694,40 @@
 "pos": "ld",
 "pp": null
 },
+"Max Jones": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 0,
+"blocks": 3,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 4,
+"toiMinutes": 71,
+"toiSeconds": 10
+},
+"last5": {
+"assists": 0,
+"blocks": 0,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 2,
+"toiMinutes": 28,
+"toiSeconds": 50
+},
+"line": "F4",
+"pk": null,
+"pos": "lw",
+"pp": null
+},
 "Owen Michaels": {
 "gtd": false,
 "injury": null,
@@ -6726,7 +6760,7 @@
 "line": "F4",
 "pk": null,
 "pos": "c",
-"pp": null
+"pp": "PP2"
 },
 "Ryan Nugent-Hopkins": {
 "gtd": false,
@@ -6967,40 +7001,6 @@
 "pk": null,
 "pos": "lw",
 "pp": "PP2"
-},
-"Viljami Marjala": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 2,
-"blocks": 3,
-"gamesPlayed": 10,
-"goals": 2,
-"points": 4,
-"powerplayAssists": 0,
-"powerplayGoals": 1,
-"powerplayPoints": 1,
-"shots": 11,
-"toiMinutes": 110,
-"toiSeconds": 6
-},
-"last5": {
-"assists": 1,
-"blocks": 1,
-"gamesPlayed": 5,
-"goals": 2,
-"points": 3,
-"powerplayAssists": 0,
-"powerplayGoals": 1,
-"powerplayPoints": 1,
-"shots": 7,
-"toiMinutes": 55,
-"toiSeconds": 58
-},
-"line": "F4",
-"pk": null,
-"pos": "lw",
-"pp": "PP2"
 }
 },
 "FLA": {
@@ -7142,40 +7142,6 @@
 "pos": "c",
 "pp": "PP2"
 },
-"Bokondji Imama": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 0,
-"blocks": 4,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 5,
-"toiMinutes": 74,
-"toiSeconds": 20
-},
-"last5": {
-"assists": 0,
-"blocks": 3,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 1,
-"toiMinutes": 33,
-"toiSeconds": 7
-},
-"line": "F4",
-"pk": null,
-"pos": "lw",
-"pp": null
-},
 "Brad Marchand": {
 "gtd": false,
 "injury": null,
@@ -7239,7 +7205,7 @@
 "toiMinutes": 83,
 "toiSeconds": 54
 },
-"line": "F1",
+"line": "F2",
 "pk": null,
 "pos": "lw",
 "pp": "PP1"
@@ -7273,7 +7239,7 @@
 "toiMinutes": 86,
 "toiSeconds": 46
 },
-"line": "F2",
+"line": "F1",
 "pk": null,
 "pos": "lw",
 "pp": "PP2"
@@ -7343,6 +7309,40 @@
 },
 "line": "F3",
 "pk": "PK1",
+"pos": "lw",
+"pp": null
+},
+"Garnet Hathaway": {
+"gtd": true,
+"injury": null,
+"last10": {
+"assists": 0,
+"blocks": 8,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 3,
+"toiMinutes": 99,
+"toiSeconds": 2
+},
+"last5": {
+"assists": 0,
+"blocks": 4,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 1,
+"toiMinutes": 43,
+"toiSeconds": 51
+},
+"line": "F4",
+"pk": null,
 "pos": "lw",
 "pp": null
 },
@@ -7416,6 +7416,40 @@
 "pos": "g",
 "pp": null
 },
+"Lars Eller": {
+"gtd": true,
+"injury": null,
+"last10": {
+"assists": 0,
+"blocks": 3,
+"gamesPlayed": 10,
+"goals": 1,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 9,
+"toiMinutes": 119,
+"toiSeconds": 29
+},
+"last5": {
+"assists": 0,
+"blocks": 1,
+"gamesPlayed": 5,
+"goals": 1,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 4,
+"toiMinutes": 48,
+"toiSeconds": 12
+},
+"line": "F4",
+"pk": null,
+"pos": "c",
+"pp": null
+},
 "Matthew Tkachuk": {
 "gtd": false,
 "injury": null,
@@ -7482,40 +7516,6 @@
 "line": "D2",
 "pk": "PK1",
 "pos": "ld",
-"pp": null
-},
-"Radko Gudas": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 1,
-"blocks": 13,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 16,
-"toiMinutes": 123,
-"toiSeconds": 27
-},
-"last5": {
-"assists": 0,
-"blocks": 6,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 6,
-"toiMinutes": 49,
-"toiSeconds": 17
-},
-"line": "D4",
-"pk": null,
-"pos": "rd",
 "pp": null
 },
 "Sam Bennett": {
