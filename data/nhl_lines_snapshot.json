@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-11T23:59:19+00:00",
+"generated_at": "2026-12-12T00:14:18+00:00",
 "goalies": {
 "2026-12-11": {
 "CAR": {
@@ -6451,7 +6451,7 @@
 },
 "line": "D3",
 "pk": null,
-"pos": "ld",
+"pos": "rd",
 "pp": null
 },
 "Ben Chiarot": {
@@ -6485,7 +6485,7 @@
 },
 "line": "D3",
 "pk": "PK1",
-"pos": "rd",
+"pos": "ld",
 "pp": null
 },
 "Daniil Tarasov": {
@@ -6553,9 +6553,9 @@
 "toiMinutes": 88,
 "toiSeconds": 22
 },
-"line": "F1",
+"line": "F2",
 "pk": "PK2",
-"pos": "lw",
+"pos": "c",
 "pp": "PP1"
 },
 "J.T. Compher": {
@@ -6589,7 +6589,7 @@
 },
 "line": "F3",
 "pk": null,
-"pos": "c",
+"pos": "rw",
 "pp": "PP2"
 },
 "John Gibson": {
@@ -6827,7 +6827,7 @@
 "toiMinutes": 71,
 "toiSeconds": 16
 },
-"line": "F3",
+"line": "F2",
 "pk": null,
 "pos": "rw",
 "pp": "PP2"
@@ -6895,7 +6895,7 @@
 "toiMinutes": 67,
 "toiSeconds": 35
 },
-"line": "F2",
+"line": "F3",
 "pk": null,
 "pos": "c",
 "pp": null
@@ -6963,9 +6963,9 @@
 "toiMinutes": 82,
 "toiSeconds": 21
 },
-"line": "F2",
+"line": "F1",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": "PP1"
 },
 "William Wallinder": {
