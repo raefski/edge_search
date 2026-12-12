@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-12T16:59:12+00:00",
+"generated_at": "2026-12-12T17:29:11+00:00",
 "goalies": {
 "2026-12-12": {
 "ANA": {
@@ -8,7 +8,7 @@
 },
 "BOS": {
 "goalie": "Jeremy Swayman",
-"status": null
+"status": "Confirmed"
 },
 "BUF": {
 "goalie": "Ukko-Pekka Luukkonen",
@@ -40,7 +40,7 @@
 },
 "FLA": {
 "goalie": "Jacob Markstrom",
-"status": null
+"status": "Confirmed"
 },
 "LAK": {
 "goalie": "Anton Forsberg",
@@ -100,7 +100,7 @@
 },
 "WPG": {
 "goalie": "Nico Daws",
-"status": null
+"status": "Likely"
 },
 "WSH": {
 "goalie": "Logan Thompson",
@@ -117,7 +117,7 @@
 "status": null
 },
 "CAR": {
-"goalie": "Brandon Bussi",
+"goalie": "Pyotr Kochetkov",
 "status": null
 },
 "CBJ": {
@@ -2301,7 +2301,7 @@
 "goalieShutouts": 1,
 "goalieWins": 5
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -2442,40 +2442,6 @@
 "pos": "rd",
 "pp": null
 },
-"Jesperi Kotkaniemi": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 4,
-"blocks": 2,
-"gamesPlayed": 10,
-"goals": 1,
-"points": 5,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 8,
-"toiMinutes": 110,
-"toiSeconds": 9
-},
-"last5": {
-"assists": 1,
-"blocks": 1,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 2,
-"toiMinutes": 54,
-"toiSeconds": 24
-},
-"line": "F4",
-"pk": null,
-"pos": "rw",
-"pp": null
-},
 "Jordan Martinook": {
 "gtd": false,
 "injury": null,
@@ -2505,9 +2471,9 @@
 "toiMinutes": 67,
 "toiSeconds": 39
 },
-"line": "F3",
+"line": "F4",
 "pk": "PK1",
-"pos": "lw",
+"pos": "rw",
 "pp": null
 },
 "Jordan Staal": {
@@ -2646,6 +2612,40 @@
 "pos": "c",
 "pp": "PP2"
 },
+"Nikolaj Ehlers": {
+"gtd": true,
+"injury": null,
+"last10": {
+"assists": 10,
+"blocks": 2,
+"gamesPlayed": 10,
+"goals": 2,
+"points": 12,
+"powerplayAssists": 6,
+"powerplayGoals": 0,
+"powerplayPoints": 6,
+"shots": 27,
+"toiMinutes": 158,
+"toiSeconds": 28
+},
+"last5": {
+"assists": 6,
+"blocks": 0,
+"gamesPlayed": 5,
+"goals": 2,
+"points": 8,
+"powerplayAssists": 5,
+"powerplayGoals": 0,
+"powerplayPoints": 5,
+"shots": 11,
+"toiMinutes": 78,
+"toiSeconds": 11
+},
+"line": "F3",
+"pk": null,
+"pos": "lw",
+"pp": null
+},
 "Pyotr Kochetkov": {
 "gtd": false,
 "injury": null,
@@ -2677,7 +2677,7 @@
 "goalieShutouts": 1,
 "goalieWins": 3
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -7142,6 +7142,40 @@
 "pos": "c",
 "pp": "PP2"
 },
+"Bokondji Imama": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 0,
+"blocks": 4,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 5,
+"toiMinutes": 74,
+"toiSeconds": 20
+},
+"last5": {
+"assists": 0,
+"blocks": 3,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 1,
+"toiMinutes": 33,
+"toiSeconds": 7
+},
+"line": "F4",
+"pk": null,
+"pos": "lw",
+"pp": null
+},
 "Brad Marchand": {
 "gtd": false,
 "injury": null,
@@ -7313,7 +7347,7 @@
 "pp": null
 },
 "Garnet Hathaway": {
-"gtd": true,
+"gtd": false,
 "injury": null,
 "last10": {
 "assists": 0,
@@ -7343,7 +7377,7 @@
 },
 "line": "F4",
 "pk": null,
-"pos": "lw",
+"pos": "rw",
 "pp": null
 },
 "Gustav Forsling": {
@@ -7414,40 +7448,6 @@
 "line": "G1",
 "pk": null,
 "pos": "g",
-"pp": null
-},
-"Lars Eller": {
-"gtd": true,
-"injury": null,
-"last10": {
-"assists": 0,
-"blocks": 3,
-"gamesPlayed": 10,
-"goals": 1,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 9,
-"toiMinutes": 119,
-"toiSeconds": 29
-},
-"last5": {
-"assists": 0,
-"blocks": 1,
-"gamesPlayed": 5,
-"goals": 1,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 4,
-"toiMinutes": 48,
-"toiSeconds": 12
-},
-"line": "F4",
-"pk": null,
-"pos": "c",
 "pp": null
 },
 "Matthew Tkachuk": {
@@ -7617,7 +7617,7 @@
 },
 "line": "F4",
 "pk": null,
-"pos": "rw",
+"pos": "c",
 "pp": null
 },
 "Seth Jones": {
