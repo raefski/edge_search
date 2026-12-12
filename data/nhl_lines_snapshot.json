@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-12T15:29:06+00:00",
+"generated_at": "2026-12-12T15:59:18+00:00",
 "goalies": {
 "2026-12-12": {
 "ANA": {
@@ -11,12 +11,12 @@
 "status": null
 },
 "BUF": {
-"goalie": "Alex Lyon",
-"status": null
+"goalie": "Ukko-Pekka Luukkonen",
+"status": "Likely"
 },
 "CBJ": {
 "goalie": "Cam Talbot",
-"status": null
+"status": "Confirmed"
 },
 "CHI": {
 "goalie": "Spencer Knight",
@@ -56,7 +56,7 @@
 },
 "NJD": {
 "goalie": "Connor Hellebuyck",
-"status": null
+"status": "Confirmed"
 },
 "NSH": {
 "goalie": "Juuse Saros",
@@ -1586,6 +1586,40 @@
 "pos": "lw",
 "pp": null
 },
+"Braden Schneider": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 1,
+"blocks": 17,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 12,
+"toiMinutes": 183,
+"toiSeconds": 37
+},
+"last5": {
+"assists": 1,
+"blocks": 11,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 5,
+"toiMinutes": 102,
+"toiSeconds": 7
+},
+"line": "D2",
+"pk": "PK2",
+"pos": "rd",
+"pp": null
+},
 "Conor Timmins": {
 "gtd": false,
 "injury": null,
@@ -1615,7 +1649,7 @@
 "toiMinutes": 96,
 "toiSeconds": 19
 },
-"line": "D2",
+"line": "D3",
 "pk": "PK1",
 "pos": "rd",
 "pp": null
@@ -1717,7 +1751,7 @@
 "toiMinutes": 83,
 "toiSeconds": 54
 },
-"line": "F1",
+"line": "F2",
 "pk": null,
 "pos": "c",
 "pp": "PP2"
@@ -1751,7 +1785,7 @@
 "toiMinutes": 79,
 "toiSeconds": 52
 },
-"line": "F3",
+"line": "F1",
 "pk": null,
 "pos": "rw",
 "pp": "PP1"
@@ -1785,9 +1819,9 @@
 "toiMinutes": 72,
 "toiSeconds": 46
 },
-"line": "F2",
+"line": "F3",
 "pk": "PK2",
-"pos": "c",
+"pos": "lw",
 "pp": "PP2"
 },
 "Konsta Helenius": {
@@ -1854,8 +1888,8 @@
 "toiSeconds": 7
 },
 "line": "D3",
-"pk": "PK2",
-"pos": "rd",
+"pk": null,
+"pos": "ld",
 "pp": null
 },
 "Olen Zellweger": {
@@ -1957,7 +1991,7 @@
 },
 "line": "F3",
 "pk": null,
-"pos": "lw",
+"pos": "rw",
 "pp": null
 },
 "Rasmus Dahlin": {
@@ -2059,7 +2093,7 @@
 },
 "line": "F1",
 "pk": null,
-"pos": "rw",
+"pos": "c",
 "pp": "PP1"
 },
 "Tyson Kozak": {
@@ -2165,40 +2199,6 @@
 "pk": "PK2",
 "pos": "lw",
 "pp": "PP1"
-},
-"Zach Metsa": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 2,
-"blocks": 9,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 8,
-"toiMinutes": 135,
-"toiSeconds": 49
-},
-"last5": {
-"assists": 2,
-"blocks": 7,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 4,
-"toiMinutes": 73,
-"toiSeconds": 26
-},
-"line": "D3",
-"pk": null,
-"pos": "ld",
-"pp": null
 }
 },
 "CAR": {
@@ -3094,40 +3094,6 @@
 "pos": "rd",
 "pp": null
 },
-"Dante Fabbro": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 0,
-"blocks": 20,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 7,
-"toiMinutes": 168,
-"toiSeconds": 38
-},
-"last5": {
-"assists": 0,
-"blocks": 14,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 4,
-"toiMinutes": 90,
-"toiSeconds": 40
-},
-"line": "D2",
-"pk": "PK2",
-"pos": "rd",
-"pp": null
-},
 "Denton Mateychuk": {
 "gtd": false,
 "injury": null,
@@ -3296,6 +3262,40 @@
 "line": "F4",
 "pk": "PK1",
 "pos": "rw",
+"pp": null
+},
+"Jake Christiansen": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 2,
+"blocks": 10,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 19,
+"toiMinutes": 142,
+"toiSeconds": 40
+},
+"last5": {
+"assists": 2,
+"blocks": 4,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 6,
+"toiMinutes": 68,
+"toiSeconds": 10
+},
+"line": "D2",
+"pk": "PK2",
+"pos": "rd",
 "pp": null
 },
 "Jet Greaves": {
@@ -3676,6 +3676,40 @@
 "pos": "lw",
 "pp": "PP1"
 },
+"Artyom Levshunov": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 0,
+"blocks": 13,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 9,
+"toiMinutes": 172,
+"toiSeconds": 52
+},
+"last5": {
+"assists": 0,
+"blocks": 8,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 3,
+"toiMinutes": 83,
+"toiSeconds": 51
+},
+"line": "D3",
+"pk": null,
+"pos": "rd",
+"pp": null
+},
 "Cole Smith": {
 "gtd": false,
 "injury": null,
@@ -3708,40 +3742,6 @@
 "line": "F4",
 "pk": "PK1",
 "pos": "lw",
-"pp": null
-},
-"Connor Mackey": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 2,
-"blocks": 10,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 6,
-"toiMinutes": 137,
-"toiSeconds": 27
-},
-"last5": {
-"assists": 0,
-"blocks": 5,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 2,
-"toiMinutes": 56,
-"toiSeconds": 5
-},
-"line": "D3",
-"pk": null,
-"pos": "rd",
 "pp": null
 },
 "Dillon Boucher": {
@@ -4191,7 +4191,7 @@
 "pp": "PP2"
 },
 "Tyler Bertuzzi": {
-"gtd": false,
+"gtd": true,
 "injury": null,
 "last10": {
 "assists": 4,
