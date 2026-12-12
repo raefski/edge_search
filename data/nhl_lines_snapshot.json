@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-12T17:59:11+00:00",
+"generated_at": "2026-12-12T18:29:27+00:00",
 "goalies": {
 "2026-12-12": {
 "ANA": {
@@ -76,7 +76,7 @@
 },
 "STL": {
 "goalie": "Joel Hofer",
-"status": null
+"status": "Confirmed"
 },
 "TBL": {
 "goalie": "Andrei Vasilevskiy",
@@ -8720,40 +8720,6 @@
 "pos": "c",
 "pp": "PP1"
 },
-"Kirill Kaprizov": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 6,
-"blocks": 4,
-"gamesPlayed": 10,
-"goals": 3,
-"points": 9,
-"powerplayAssists": 0,
-"powerplayGoals": 1,
-"powerplayPoints": 1,
-"shots": 16,
-"toiMinutes": 219,
-"toiSeconds": 30
-},
-"last5": {
-"assists": 1,
-"blocks": 2,
-"gamesPlayed": 5,
-"goals": 2,
-"points": 3,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 9,
-"toiMinutes": 105,
-"toiSeconds": 0
-},
-"line": "F1",
-"pk": null,
-"pos": "lw",
-"pp": "PP1"
-},
 "Marcus Foligno": {
 "gtd": false,
 "injury": null,
@@ -8786,7 +8752,7 @@
 "line": "F3",
 "pk": null,
 "pos": "lw",
-"pp": null
+"pp": "PP2"
 },
 "Matt Boldy": {
 "gtd": false,
@@ -9024,7 +8990,7 @@
 "line": "F4",
 "pk": null,
 "pos": "c",
-"pp": "PP2"
+"pp": "PP1"
 },
 "Zach Bogosian": {
 "gtd": false,
