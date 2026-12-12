@@ -97,8 +97,10 @@ table.lu th {text-align:left; color:#7f8a9c; font-weight:600; font-size:11px;
              border-bottom:1px solid rgba(255,255,255,.16);}
 table.lu td {padding:5px 3px; border-bottom:1px solid rgba(255,255,255,.07);}
 table.lu td.pos {color:#3fb079; font-weight:700; width:44px;}
-table.lu td.nm div {white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
-                    max-width:92px;}
+/* Full name, never truncated: first name on line 1, the rest on line 2, same
+   92px column (an ellipsis cut 'Wolf-Arrin...' at 390px, Adam 2026-12-12). */
+table.lu td.nm div {width:92px; line-height:1.2; overflow-wrap:break-word;}
+table.lu td.nm span.ln {display:block;}
 table.lu td.tip {white-space:nowrap; color:#9aa4b2;}
 table.lu td.num {text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap;}
 .warn {background:#4a1f00; border:1px solid #a04a00; color:#ffc08a; border-radius:6px;
@@ -135,7 +137,9 @@ def _tip(iso) -> str:
 
 def _name(p) -> str:
     flag = " ⚠️" if p.get("status") else ""
-    return f"{p['name']}{SOURCE_MARK.get(p.get('source'), '')}{flag}"
+    first, _, rest = str(p["name"]).partition(" ")
+    tail = f"{SOURCE_MARK.get(p.get('source'), '')}{flag}"
+    return f"{first}<span class='ln'>{rest}{tail}</span>" if rest else f"{first}{tail}"
 
 
 def table(result) -> str:
