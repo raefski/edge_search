@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-13T16:59:13+00:00",
+"generated_at": "2026-12-13T17:29:07+00:00",
 "goalies": {
 "2026-12-13": {
 "ANA": {
@@ -795,7 +795,7 @@
 "toiMinutes": 75,
 "toiSeconds": 47
 },
-"line": "F1",
+"line": "F3",
 "pk": null,
 "pos": "lw",
 "pp": "PP1"
@@ -936,40 +936,6 @@
 "pos": "ld",
 "pp": null
 },
-"Hampus Lindholm": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 1,
-"blocks": 8,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 14,
-"toiMinutes": 201,
-"toiSeconds": 3
-},
-"last5": {
-"assists": 0,
-"blocks": 5,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 6,
-"toiMinutes": 97,
-"toiSeconds": 7
-},
-"line": "D2",
-"pk": "PK1",
-"pos": "ld",
-"pp": "PP2"
-},
 "Ivan Ivan": {
 "gtd": false,
 "injury": null,
@@ -1067,7 +1033,7 @@
 "toiMinutes": 65,
 "toiSeconds": 21
 },
-"line": "F3",
+"line": "F1",
 "pk": null,
 "pos": "rw",
 "pp": "PP2"
@@ -1108,6 +1074,40 @@
 "pos": "g",
 "pp": null
 },
+"Jonathan Aspirot": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 0,
+"blocks": 21,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 9,
+"toiMinutes": 158,
+"toiSeconds": 17
+},
+"last5": {
+"assists": 0,
+"blocks": 12,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 5,
+"toiMinutes": 77,
+"toiSeconds": 7
+},
+"line": "D2",
+"pk": "PK2",
+"pos": "ld",
+"pp": null
+},
 "Marat Khusnutdinov": {
 "gtd": false,
 "injury": null,
@@ -1139,8 +1139,8 @@
 },
 "line": "F3",
 "pk": "PK1",
-"pos": "lw",
-"pp": null
+"pos": "rw",
+"pp": "PP2"
 },
 "Mark Kastelic": {
 "gtd": false,
@@ -1311,7 +1311,7 @@
 },
 "line": "F1",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": "PP1"
 },
 "Pavel Zacha": {
@@ -1446,7 +1446,7 @@
 "toiSeconds": 49
 },
 "line": "D2",
-"pk": "PK2",
+"pk": "PK1",
 "pos": "rd",
 "pp": null
 }
