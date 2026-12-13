@@ -1,10 +1,10 @@
 {
-"generated_at": "2026-12-13T23:44:11+00:00",
+"generated_at": "2026-12-13T23:59:03+00:00",
 "goalies": {
 "2026-12-13": {
 "ANA": {
-"goalie": "Lukas Dostal",
-"status": null
+"goalie": "Ville Husso",
+"status": "Confirmed"
 },
 "BOS": {
 "goalie": "Michael DiPietro",
@@ -24,7 +24,7 @@
 },
 "STL": {
 "goalie": "Jordan Binnington",
-"status": null
+"status": "Confirmed"
 },
 "TBL": {
 "goalie": "Dennis Hildeby",
@@ -485,7 +485,7 @@
 "goalieShutouts": 0,
 "goalieWins": 2
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -759,7 +759,7 @@
 "goalieShutouts": 0,
 "goalieWins": 1
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -9372,7 +9372,7 @@
 "line": "F3",
 "pk": null,
 "pos": "rw",
-"pp": "PP2"
+"pp": null
 },
 "Jordan Binnington": {
 "gtd": false,
@@ -9507,44 +9507,10 @@
 "toiMinutes": 80,
 "toiSeconds": 43
 },
-"line": "F1",
-"pk": null,
-"pos": "c",
-"pp": "PP1"
-},
-"Otto Stenberg": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 3,
-"blocks": 9,
-"gamesPlayed": 10,
-"goals": 1,
-"points": 4,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 10,
-"toiMinutes": 122,
-"toiSeconds": 2
-},
-"last5": {
-"assists": 1,
-"blocks": 6,
-"gamesPlayed": 5,
-"goals": 1,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 6,
-"toiMinutes": 63,
-"toiSeconds": 32
-},
 "line": "F2",
 "pk": null,
 "pos": "rw",
-"pp": null
+"pp": "PP1"
 },
 "Pavel Buchnevich": {
 "gtd": false,
@@ -9578,7 +9544,7 @@
 "line": "F3",
 "pk": "PK2",
 "pos": "c",
-"pp": "PP1"
+"pp": "PP2"
 },
 "Philip Broberg": {
 "gtd": false,
@@ -9647,6 +9613,40 @@
 "pk": "PK1",
 "pos": "c",
 "pp": null
+},
+"Robert Thomas": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 13,
+"blocks": 7,
+"gamesPlayed": 10,
+"goals": 2,
+"points": 15,
+"powerplayAssists": 2,
+"powerplayGoals": 0,
+"powerplayPoints": 2,
+"shots": 13,
+"toiMinutes": 190,
+"toiSeconds": 37
+},
+"last5": {
+"assists": 7,
+"blocks": 4,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 7,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 5,
+"toiMinutes": 89,
+"toiSeconds": 46
+},
+"line": "F1",
+"pk": null,
+"pos": "c",
+"pp": "PP1"
 },
 "Ross Johnston": {
 "gtd": false,
