@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-13T16:28:45+00:00",
+"generated_at": "2026-12-13T16:59:13+00:00",
 "goalies": {
 "2026-12-13": {
 "ANA": {
@@ -8,7 +8,7 @@
 },
 "BOS": {
 "goalie": "Michael DiPietro",
-"status": null
+"status": "Confirmed"
 },
 "CAR": {
 "goalie": "Pyotr Kochetkov",
@@ -2549,7 +2549,7 @@
 "pp": "PP2"
 },
 "Nikolaj Ehlers": {
-"gtd": true,
+"gtd": false,
 "injury": null,
 "last10": {
 "assists": 10,
