@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-14T18:59:10+00:00",
+"generated_at": "2026-12-14T19:29:10+00:00",
 "goalies": {
 "2026-12-14": {
 "BUF": {
@@ -31,8 +31,8 @@
 "status": "Confirmed"
 },
 "SJS": {
-"goalie": "Alex Nedeljkovic",
-"status": null
+"goalie": "Yaroslav Askarov",
+"status": "Likely"
 },
 "UTA": {
 "goalie": "Karel Vejmelka",
@@ -40,7 +40,7 @@
 },
 "VAN": {
 "goalie": "Kevin Lankinen",
-"status": null
+"status": "Likely"
 }
 },
 "2026-12-15": {
@@ -3663,13 +3663,13 @@
 "toiMinutes": 97,
 "toiSeconds": 6
 },
-"line": "D2",
+"line": "D1",
 "pk": "PK2",
 "pos": "ld",
 "pp": null
 },
 "Brock Nelson": {
-"gtd": true,
+"gtd": false,
 "injury": null,
 "last10": {
 "assists": 7,
@@ -3765,7 +3765,7 @@
 "toiMinutes": 120,
 "toiSeconds": 35
 },
-"line": "D1",
+"line": "D2",
 "pk": "PK1",
 "pos": "ld",
 "pp": "PP2"
@@ -3976,6 +3976,40 @@
 "pos": "rw",
 "pp": "PP1"
 },
+"Mike Reilly": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 0,
+"blocks": 8,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 5,
+"toiMinutes": 121,
+"toiSeconds": 34
+},
+"last5": {
+"assists": 0,
+"blocks": 3,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 1,
+"toiMinutes": 61,
+"toiSeconds": 19
+},
+"line": "D3",
+"pk": null,
+"pos": "ld",
+"pp": null
+},
 "Nazem Kadri": {
 "gtd": false,
 "injury": null,
@@ -4043,40 +4077,6 @@
 "pk": "PK2",
 "pos": "rw",
 "pp": "PP1"
-},
-"Noah Juulsen": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 1,
-"blocks": 12,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 5,
-"toiMinutes": 129,
-"toiSeconds": 58
-},
-"last5": {
-"assists": 1,
-"blocks": 5,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 2,
-"toiMinutes": 57,
-"toiSeconds": 30
-},
-"line": "D3",
-"pk": null,
-"pos": "ld",
-"pp": null
 },
 "Parker Kelly": {
 "gtd": false,
@@ -14542,6 +14542,40 @@
 }
 },
 "SJS": {
+"Adam Gaudette": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 2,
+"blocks": 1,
+"gamesPlayed": 10,
+"goals": 2,
+"points": 4,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 8,
+"toiMinutes": 122,
+"toiSeconds": 28
+},
+"last5": {
+"assists": 1,
+"blocks": 1,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 3,
+"toiMinutes": 56,
+"toiSeconds": 12
+},
+"line": "F4",
+"pk": null,
+"pos": "rw",
+"pp": "PP2"
+},
 "Alex Nedeljkovic": {
 "gtd": false,
 "injury": null,
@@ -14675,9 +14709,9 @@
 "toiMinutes": 59,
 "toiSeconds": 16
 },
-"line": "F4",
+"line": "F3",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": null
 },
 "Collin Graf": {
@@ -14981,7 +15015,7 @@
 "toiMinutes": 78,
 "toiSeconds": 2
 },
-"line": "F3",
+"line": "F2",
 "pk": null,
 "pos": "lw",
 "pp": "PP2"
@@ -15088,40 +15122,6 @@
 "pos": "ld",
 "pp": null
 },
-"Tyler Toffoli": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 3,
-"blocks": 1,
-"gamesPlayed": 10,
-"goals": 2,
-"points": 5,
-"powerplayAssists": 1,
-"powerplayGoals": 0,
-"powerplayPoints": 1,
-"shots": 13,
-"toiMinutes": 132,
-"toiSeconds": 59
-},
-"last5": {
-"assists": 1,
-"blocks": 0,
-"gamesPlayed": 5,
-"goals": 2,
-"points": 3,
-"powerplayAssists": 1,
-"powerplayGoals": 0,
-"powerplayPoints": 1,
-"shots": 6,
-"toiMinutes": 66,
-"toiSeconds": 44
-},
-"line": "F2",
-"pk": null,
-"pos": "lw",
-"pp": "PP1"
-},
 "Will Smith": {
 "gtd": false,
 "injury": null,
@@ -15154,7 +15154,7 @@
 "line": "F1",
 "pk": null,
 "pos": "rw",
-"pp": "PP2"
+"pp": "PP1"
 },
 "Yaroslav Askarov": {
 "gtd": false,
