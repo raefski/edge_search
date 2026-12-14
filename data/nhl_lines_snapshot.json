@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-14T22:44:11+00:00",
+"generated_at": "2026-12-14T23:44:33+00:00",
 "goalies": {
 "2026-12-14": {
 "BUF": {
@@ -12485,7 +12485,7 @@
 },
 "PHI": {
 "Cam York": {
-"gtd": true,
+"gtd": false,
 "injury": null,
 "last10": {
 "assists": 1,
@@ -12585,40 +12585,6 @@
 "pk": null,
 "pos": "lw",
 "pp": null
-},
-"David Jiricek": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 2,
-"blocks": 12,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 2,
-"powerplayAssists": 2,
-"powerplayGoals": 0,
-"powerplayPoints": 2,
-"shots": 9,
-"toiMinutes": 143,
-"toiSeconds": 33
-},
-"last5": {
-"assists": 1,
-"blocks": 4,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 1,
-"powerplayGoals": 0,
-"powerplayPoints": 1,
-"shots": 5,
-"toiMinutes": 64,
-"toiSeconds": 37
-},
-"line": "D3",
-"pk": null,
-"pos": "rd",
-"pp": "PP2"
 },
 "Denver Barkey": {
 "gtd": false,
@@ -12896,6 +12862,40 @@
 "pos": "rw",
 "pp": null
 },
+"Oliver Bonk": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 1,
+"blocks": 7,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 1,
+"powerplayAssists": 1,
+"powerplayGoals": 0,
+"powerplayPoints": 1,
+"shots": 8,
+"toiMinutes": 149,
+"toiSeconds": 46
+},
+"last5": {
+"assists": 1,
+"blocks": 3,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 1,
+"powerplayAssists": 1,
+"powerplayGoals": 0,
+"powerplayPoints": 1,
+"shots": 2,
+"toiMinutes": 72,
+"toiSeconds": 29
+},
+"line": "D3",
+"pk": null,
+"pos": "rd",
+"pp": "PP2"
+},
 "Owen Tippett": {
 "gtd": false,
 "injury": null,
@@ -13033,7 +13033,7 @@
 "pp": null
 },
 "Travis Konecny": {
-"gtd": true,
+"gtd": false,
 "injury": null,
 "last10": {
 "assists": 6,
