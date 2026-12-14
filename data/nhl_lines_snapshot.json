@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-13T23:59:03+00:00",
+"generated_at": "2026-12-14T00:15:28+00:00",
 "goalies": {
 "2026-12-13": {
 "ANA": {
@@ -7626,44 +7626,8 @@
 }
 },
 "PHI": {
-"Aleksei Kolosov": {
-"gtd": false,
-"injury": null,
-"last10": {
-"gamesPlayed": 10,
-"goalieGoalsAgainst": 29,
-"goalieGoalsAgainstAvg": "4.09",
-"goalieLosses": 6,
-"goalieMinutes": 424,
-"goalieOvertimeLosses": 0,
-"goalieSavePercentage": "0.837",
-"goalieSaves": 149,
-"goalieSeconds": 24,
-"goalieShotsAgainst": 178,
-"goalieShutouts": 0,
-"goalieWins": 1
-},
-"last5": {
-"gamesPlayed": 5,
-"goalieGoalsAgainst": 17,
-"goalieGoalsAgainstAvg": "4.83",
-"goalieLosses": 4,
-"goalieMinutes": 210,
-"goalieOvertimeLosses": 0,
-"goalieSavePercentage": "0.793",
-"goalieSaves": 65,
-"goalieSeconds": 49,
-"goalieShotsAgainst": 82,
-"goalieShutouts": 0,
-"goalieWins": 0
-},
-"line": "G2",
-"pk": null,
-"pos": "g",
-"pp": null
-},
 "Cam York": {
-"gtd": false,
+"gtd": true,
 "injury": null,
 "last10": {
 "assists": 1,
@@ -7725,7 +7689,7 @@
 "toiMinutes": 83,
 "toiSeconds": 49
 },
-"line": "F3",
+"line": "F2",
 "pk": "PK2",
 "pos": "c",
 "pp": "PP2"
@@ -7759,7 +7723,7 @@
 "toiMinutes": 66,
 "toiSeconds": 41
 },
-"line": "F2",
+"line": "F3",
 "pk": null,
 "pos": "lw",
 "pp": null
@@ -7827,10 +7791,46 @@
 "toiMinutes": 81,
 "toiSeconds": 37
 },
-"line": "F2",
+"line": "F3",
 "pk": null,
 "pos": "c",
 "pp": "PP1"
+},
+"Erik Portillo": {
+"gtd": false,
+"injury": null,
+"last10": {
+"gamesPlayed": 10,
+"goalieGoalsAgainst": 3,
+"goalieGoalsAgainstAvg": "1.82",
+"goalieLosses": 0,
+"goalieMinutes": 98,
+"goalieOvertimeLosses": 0,
+"goalieSavePercentage": "0.933",
+"goalieSaves": 42,
+"goalieSeconds": 37,
+"goalieShotsAgainst": 45,
+"goalieShutouts": 0,
+"goalieWins": 1
+},
+"last5": {
+"gamesPlayed": 5,
+"goalieGoalsAgainst": 1,
+"goalieGoalsAgainstAvg": "1.02",
+"goalieLosses": 0,
+"goalieMinutes": 58,
+"goalieOvertimeLosses": 0,
+"goalieSavePercentage": "0.966",
+"goalieSaves": 28,
+"goalieSeconds": 37,
+"goalieShotsAgainst": 29,
+"goalieShutouts": 0,
+"goalieWins": 1
+},
+"line": "G2",
+"pk": null,
+"pos": "g",
+"pp": null
 },
 "Jamie Drysdale": {
 "gtd": false,
@@ -8067,7 +8067,7 @@
 "toiMinutes": 75,
 "toiSeconds": 3
 },
-"line": "F3",
+"line": "F2",
 "pk": null,
 "pos": "rw",
 "pp": "PP2"
@@ -8175,7 +8175,7 @@
 "pp": null
 },
 "Travis Konecny": {
-"gtd": false,
+"gtd": true,
 "injury": null,
 "last10": {
 "assists": 6,
@@ -8271,7 +8271,7 @@
 "toiMinutes": 78,
 "toiSeconds": 51
 },
-"line": "F3",
+"line": "F2",
 "pk": null,
 "pos": "lw",
 "pp": "PP1"
@@ -8305,7 +8305,7 @@
 "toiMinutes": 80,
 "toiSeconds": 11
 },
-"line": "F2",
+"line": "F3",
 "pk": "PK2",
 "pos": "rw",
 "pp": "PP2"
