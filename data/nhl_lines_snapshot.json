@@ -1,14 +1,14 @@
 {
-"generated_at": "2026-12-14T18:29:09+00:00",
+"generated_at": "2026-12-14T18:59:10+00:00",
 "goalies": {
 "2026-12-14": {
 "BUF": {
 "goalie": "Colten Ellis",
-"status": null
+"status": "Confirmed"
 },
 "COL": {
 "goalie": "Scott Wedgewood",
-"status": "Likely"
+"status": "Confirmed"
 },
 "EDM": {
 "goalie": "Devon Levi",
@@ -7712,7 +7712,7 @@
 "toiSeconds": 4
 },
 "line": "F1",
-"pk": null,
+"pk": "PK1",
 "pos": "lw",
 "pp": "PP2"
 },
@@ -7747,7 +7747,7 @@
 },
 "line": "F2",
 "pk": null,
-"pos": "lw",
+"pos": "rw",
 "pp": "PP1"
 },
 "Brock Faber": {
@@ -7814,7 +7814,7 @@
 "toiSeconds": 30
 },
 "line": "F3",
-"pk": null,
+"pk": "PK2",
 "pos": "c",
 "pp": "PP2"
 },
@@ -7988,9 +7988,43 @@
 "toiSeconds": 32
 },
 "line": "F1",
-"pk": "PK2",
+"pk": null,
 "pos": "c",
 "pp": "PP1"
+},
+"Jonas Brodin": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 4,
+"blocks": 28,
+"gamesPlayed": 10,
+"goals": 1,
+"points": 5,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 11,
+"toiMinutes": 223,
+"toiSeconds": 38
+},
+"last5": {
+"assists": 2,
+"blocks": 19,
+"gamesPlayed": 5,
+"goals": 1,
+"points": 3,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 5,
+"toiMinutes": 106,
+"toiSeconds": 36
+},
+"line": "D2",
+"pk": "PK2",
+"pos": "ld",
+"pp": null
 },
 "Marcus Foligno": {
 "gtd": false,
@@ -8056,43 +8090,9 @@
 "toiSeconds": 16
 },
 "line": "F1",
-"pk": "PK2",
+"pk": null,
 "pos": "rw",
 "pp": "PP1"
-},
-"Matt Kiersted": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 3,
-"blocks": 13,
-"gamesPlayed": 10,
-"goals": 1,
-"points": 4,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 14,
-"toiMinutes": 162,
-"toiSeconds": 22
-},
-"last5": {
-"assists": 2,
-"blocks": 5,
-"gamesPlayed": 5,
-"goals": 1,
-"points": 3,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 10,
-"toiMinutes": 69,
-"toiSeconds": 9
-},
-"line": "D2",
-"pk": "PK2",
-"pos": "ld",
-"pp": null
 },
 "Maxim Shabanov": {
 "gtd": false,
@@ -8125,7 +8125,7 @@
 },
 "line": "F2",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": "PP1"
 },
 "Michael McCarron": {
@@ -8162,6 +8162,40 @@
 "pos": "rw",
 "pp": null
 },
+"Nick Foligno": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 1,
+"blocks": 6,
+"gamesPlayed": 10,
+"goals": 1,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 5,
+"toiMinutes": 106,
+"toiSeconds": 14
+},
+"last5": {
+"assists": 1,
+"blocks": 1,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 2,
+"toiMinutes": 53,
+"toiSeconds": 56
+},
+"line": "F4",
+"pk": null,
+"pos": "rw",
+"pp": null
+},
 "Nico Sturm": {
 "gtd": false,
 "injury": null,
@@ -8192,7 +8226,7 @@
 "toiSeconds": 2
 },
 "line": "F4",
-"pk": "PK1",
+"pk": "PK2",
 "pos": "lw",
 "pp": null
 },
@@ -8226,8 +8260,8 @@
 "toiSeconds": 12
 },
 "line": "D3",
-"pk": null,
-"pos": "rd",
+"pk": "PK1",
+"pos": "ld",
 "pp": null
 },
 "Quinn Hughes": {
@@ -8298,40 +8332,6 @@
 "pos": "c",
 "pp": "PP2"
 },
-"Tyler Pitlick": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 0,
-"blocks": 7,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 6,
-"toiMinutes": 85,
-"toiSeconds": 7
-},
-"last5": {
-"assists": 0,
-"blocks": 4,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 2,
-"toiMinutes": 43,
-"toiSeconds": 14
-},
-"line": "F4",
-"pk": null,
-"pos": "rw",
-"pp": null
-},
 "Zach Bogosian": {
 "gtd": false,
 "injury": null,
@@ -8362,8 +8362,8 @@
 "toiSeconds": 48
 },
 "line": "D3",
-"pk": "PK1",
-"pos": "ld",
+"pk": null,
+"pos": "rd",
 "pp": null
 }
 },
@@ -12135,7 +12135,7 @@
 "goalieShutouts": 1,
 "goalieWins": 3
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -12307,7 +12307,7 @@
 "goalieShutouts": 0,
 "goalieWins": 2
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
