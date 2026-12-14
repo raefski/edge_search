@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-14T16:59:06+00:00",
+"generated_at": "2026-12-14T17:29:14+00:00",
 "goalies": {
 "2026-12-14": {
 "BUF": {
@@ -16,15 +16,15 @@
 },
 "FLA": {
 "goalie": "Akira Schmid",
-"status": null
+"status": "Confirmed"
 },
 "MTL": {
 "goalie": "Jakub Dobes",
 "status": "Confirmed"
 },
 "OTT": {
-"goalie": "Linus Ullmark",
-"status": null
+"goalie": "Samuel Ersson",
+"status": "Confirmed"
 },
 "PHI": {
 "goalie": "Joseph Woll",
@@ -4968,7 +4968,7 @@
 "toiSeconds": 38
 },
 "line": "D1",
-"pk": "PK2",
+"pk": null,
 "pos": "ld",
 "pp": null
 },
@@ -5346,7 +5346,7 @@
 "line": "F4",
 "pk": null,
 "pos": "c",
-"pp": null
+"pp": "PP2"
 },
 "Lucas Raymond": {
 "gtd": false,
@@ -5448,7 +5448,7 @@
 "line": "F1",
 "pk": null,
 "pos": "rw",
-"pp": "PP2"
+"pp": null
 },
 "Michal Postava": {
 "gtd": false,
@@ -5554,6 +5554,40 @@
 "pos": "c",
 "pp": null
 },
+"Simon Edvinsson": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 3,
+"blocks": 17,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 3,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 13,
+"toiMinutes": 215,
+"toiSeconds": 8
+},
+"last5": {
+"assists": 0,
+"blocks": 6,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 9,
+"toiMinutes": 99,
+"toiSeconds": 58
+},
+"line": "D2",
+"pk": "PK2",
+"pos": "ld",
+"pp": null
+},
 "Viktor Arvidsson": {
 "gtd": false,
 "injury": null,
@@ -5587,40 +5621,6 @@
 "pk": null,
 "pos": "lw",
 "pp": "PP1"
-},
-"William Wallinder": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 3,
-"blocks": 14,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 3,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 11,
-"toiMinutes": 163,
-"toiSeconds": 54
-},
-"last5": {
-"assists": 3,
-"blocks": 2,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 3,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 8,
-"toiMinutes": 70,
-"toiSeconds": 58
-},
-"line": "D2",
-"pk": null,
-"pos": "ld",
-"pp": null
 }
 },
 "EDM": {
@@ -6031,7 +6031,7 @@
 },
 "line": "F4",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": null
 },
 "Owen Michaels": {
@@ -6201,7 +6201,7 @@
 },
 "line": "F4",
 "pk": null,
-"pos": "lw",
+"pos": "rw",
 "pp": "PP2"
 },
 "Tristan Jarry": {
@@ -6756,6 +6756,40 @@
 "pos": "g",
 "pp": null
 },
+"Lars Eller": {
+"gtd": true,
+"injury": null,
+"last10": {
+"assists": 0,
+"blocks": 3,
+"gamesPlayed": 10,
+"goals": 1,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 9,
+"toiMinutes": 119,
+"toiSeconds": 29
+},
+"last5": {
+"assists": 0,
+"blocks": 1,
+"gamesPlayed": 5,
+"goals": 1,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 4,
+"toiMinutes": 48,
+"toiSeconds": 12
+},
+"line": "F4",
+"pk": null,
+"pos": "c",
+"pp": null
+},
 "Matthew Tkachuk": {
 "gtd": true,
 "injury": null,
@@ -6891,40 +6925,6 @@
 "pk": "PK2",
 "pos": "rw",
 "pp": "PP1"
-},
-"Sandis Vilmanis": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 1,
-"blocks": 7,
-"gamesPlayed": 10,
-"goals": 1,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 9,
-"toiMinutes": 95,
-"toiSeconds": 41
-},
-"last5": {
-"assists": 0,
-"blocks": 3,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 4,
-"toiMinutes": 45,
-"toiSeconds": 30
-},
-"line": "F4",
-"pk": null,
-"pos": "c",
-"pp": null
 },
 "Seth Jones": {
 "gtd": false,
