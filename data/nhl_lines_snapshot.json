@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-14T17:59:00+00:00",
+"generated_at": "2026-12-14T18:29:09+00:00",
 "goalies": {
 "2026-12-14": {
 "BUF": {
@@ -3869,7 +3869,7 @@
 "goalieShutouts": 0,
 "goalieWins": 1
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -3940,40 +3940,6 @@
 "line": "F4",
 "pk": "PK1",
 "pos": "rw",
-"pp": null
-},
-"Maros Jedlicka": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 0,
-"blocks": 4,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 2,
-"toiMinutes": 40,
-"toiSeconds": 34
-},
-"last5": {
-"assists": 0,
-"blocks": 4,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 2,
-"toiMinutes": 40,
-"toiSeconds": 34
-},
-"line": "F4",
-"pk": null,
-"pos": "lw",
 "pp": null
 },
 "Martin Necas": {
@@ -4181,7 +4147,7 @@
 "pp": null
 },
 "Scott Wedgewood": {
-"gtd": true,
+"gtd": false,
 "injury": null,
 "last10": {
 "gamesPlayed": 10,
@@ -4211,7 +4177,7 @@
 "goalieShutouts": 2,
 "goalieWins": 4
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -4249,6 +4215,40 @@
 "pk": null,
 "pos": "rw",
 "pp": "PP2"
+},
+"Zachary L'Heureux": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 2,
+"blocks": 5,
+"gamesPlayed": 10,
+"goals": 1,
+"points": 3,
+"powerplayAssists": 1,
+"powerplayGoals": 0,
+"powerplayPoints": 1,
+"shots": 17,
+"toiMinutes": 122,
+"toiSeconds": 4
+},
+"last5": {
+"assists": 1,
+"blocks": 2,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 8,
+"toiMinutes": 56,
+"toiSeconds": 1
+},
+"line": "F4",
+"pk": null,
+"pos": "lw",
+"pp": null
 }
 },
 "DAL": {
@@ -6582,7 +6582,7 @@
 "line": "F2",
 "pk": null,
 "pos": "lw",
-"pp": "PP2"
+"pp": "PP1"
 },
 "Dmitry Kulikov": {
 "gtd": false,
@@ -6757,7 +6757,7 @@
 "pp": null
 },
 "Lars Eller": {
-"gtd": true,
+"gtd": false,
 "injury": null,
 "last10": {
 "assists": 0,
@@ -6789,40 +6789,6 @@
 "pk": null,
 "pos": "c",
 "pp": null
-},
-"Matthew Tkachuk": {
-"gtd": true,
-"injury": null,
-"last10": {
-"assists": 7,
-"blocks": 3,
-"gamesPlayed": 10,
-"goals": 1,
-"points": 8,
-"powerplayAssists": 3,
-"powerplayGoals": 0,
-"powerplayPoints": 3,
-"shots": 25,
-"toiMinutes": 161,
-"toiSeconds": 55
-},
-"last5": {
-"assists": 3,
-"blocks": 2,
-"gamesPlayed": 5,
-"goals": 1,
-"points": 4,
-"powerplayAssists": 2,
-"powerplayGoals": 0,
-"powerplayPoints": 2,
-"shots": 11,
-"toiMinutes": 75,
-"toiSeconds": 44
-},
-"line": "F2",
-"pk": null,
-"pos": "rw",
-"pp": "PP1"
 },
 "Niko Mikkola": {
 "gtd": false,
@@ -6926,6 +6892,40 @@
 "pos": "rw",
 "pp": "PP1"
 },
+"Sandis Vilmanis": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 1,
+"blocks": 7,
+"gamesPlayed": 10,
+"goals": 1,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 9,
+"toiMinutes": 95,
+"toiSeconds": 41
+},
+"last5": {
+"assists": 0,
+"blocks": 3,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 4,
+"toiMinutes": 45,
+"toiSeconds": 30
+},
+"line": "F2",
+"pk": null,
+"pos": "rw",
+"pp": null
+},
 "Seth Jones": {
 "gtd": false,
 "injury": null,
@@ -6992,7 +6992,7 @@
 "line": "D3",
 "pk": null,
 "pos": "ld",
-"pp": null
+"pp": "PP2"
 }
 },
 "LAK": {
