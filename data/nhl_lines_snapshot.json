@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-14T13:58:56+00:00",
+"generated_at": "2026-12-14T15:00:24+00:00",
 "goalies": {
 "2026-12-14": {
 "BUF": {
@@ -268,7 +268,7 @@
 "toiSeconds": 11
 },
 "line": "F2",
-"pk": "PK1",
+"pk": null,
 "pos": "c",
 "pp": "PP2"
 },
@@ -304,7 +304,7 @@
 "line": "D1",
 "pk": null,
 "pos": "ld",
-"pp": null
+"pp": "PP2"
 },
 "Ivan Ivan": {
 "gtd": false,
@@ -439,7 +439,7 @@
 "goalieShutouts": 0,
 "goalieWins": 1
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -508,9 +508,9 @@
 "toiSeconds": 27
 },
 "line": "F3",
-"pk": "PK1",
+"pk": null,
 "pos": "rw",
-"pp": "PP2"
+"pp": null
 },
 "Mark Kastelic": {
 "gtd": false,
@@ -645,7 +645,7 @@
 "goalieShutouts": 0,
 "goalieWins": 2
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -714,7 +714,7 @@
 "toiSeconds": 22
 },
 "line": "F1",
-"pk": null,
+"pk": "PK1",
 "pos": "c",
 "pp": "PP1"
 },
@@ -782,7 +782,7 @@
 "toiSeconds": 21
 },
 "line": "F4",
-"pk": null,
+"pk": "PK1",
 "pos": "lw",
 "pp": null
 },
