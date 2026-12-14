@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-14T15:00:24+00:00",
+"generated_at": "2026-12-14T15:29:15+00:00",
 "goalies": {
 "2026-12-14": {
 "BUF": {
@@ -45,7 +45,7 @@
 },
 "2026-12-15": {
 "BOS": {
-"goalie": "Michael DiPietro",
+"goalie": "Jeremy Swayman",
 "status": null
 },
 "BUF": {
@@ -109,15 +109,15 @@
 "status": null
 },
 "STL": {
-"goalie": "Jordan Binnington",
+"goalie": "Joel Hofer",
 "status": null
 },
 "TBL": {
-"goalie": "Dennis Hildeby",
+"goalie": "Andrei Vasilevskiy",
 "status": null
 },
 "TOR": {
-"goalie": "Sergei Bobrovsky",
+"goalie": "Anthony Stolarz",
 "status": null
 },
 "UTA": {
@@ -2772,7 +2772,7 @@
 "toiSeconds": 9
 },
 "line": "F4",
-"pk": "PK2",
+"pk": null,
 "pos": "lw",
 "pp": null
 },
@@ -2806,7 +2806,7 @@
 "toiSeconds": 49
 },
 "line": "F3",
-"pk": null,
+"pk": "PK2",
 "pos": "lw",
 "pp": "PP2"
 },
@@ -11177,7 +11177,7 @@
 },
 "line": "F1",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": "PP1"
 },
 "Dylan Garand": {
@@ -11689,7 +11689,7 @@
 "toiMinutes": 91,
 "toiSeconds": 56
 },
-"line": "F1",
+"line": "F2",
 "pk": "PK1",
 "pos": "lw",
 "pp": "PP2"
@@ -11723,7 +11723,7 @@
 "toiMinutes": 79,
 "toiSeconds": 34
 },
-"line": "F2",
+"line": "F1",
 "pk": null,
 "pos": "rw",
 "pp": "PP1"
@@ -11793,7 +11793,7 @@
 },
 "line": "F2",
 "pk": null,
-"pos": "lw",
+"pos": "rw",
 "pp": "PP2"
 }
 },
@@ -15393,7 +15393,7 @@
 "toiMinutes": 103,
 "toiSeconds": 45
 },
-"line": "D1",
+"line": "D2",
 "pk": "PK1",
 "pos": "rd",
 "pp": null
@@ -15565,7 +15565,7 @@
 "goalieShutouts": 1,
 "goalieWins": 2
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -15635,7 +15635,7 @@
 "goalieShutouts": 0,
 "goalieWins": 2
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -15703,7 +15703,7 @@
 "toiMinutes": 78,
 "toiSeconds": 12
 },
-"line": "D2",
+"line": "D1",
 "pk": null,
 "pos": "rd",
 "pp": "PP2"
@@ -15945,7 +15945,7 @@
 "goalieShutouts": 0,
 "goalieWins": 1
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -16016,7 +16016,7 @@
 "line": "D1",
 "pk": null,
 "pos": "ld",
-"pp": "PP2"
+"pp": "PP1"
 },
 "Dennis Hildeby": {
 "gtd": false,
@@ -16049,7 +16049,7 @@
 "goalieShutouts": 0,
 "goalieWins": 3
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -16392,7 +16392,7 @@
 "line": "F4",
 "pk": null,
 "pos": "c",
-"pp": "PP1"
+"pp": null
 },
 "Maxwell Crozier": {
 "gtd": false,
@@ -16528,7 +16528,7 @@
 "line": "F2",
 "pk": "PK2",
 "pos": "rw",
-"pp": null
+"pp": "PP2"
 },
 "Yanni Gourde": {
 "gtd": false,
@@ -16600,38 +16600,38 @@
 }
 },
 "TOR": {
-"Artur Akhtyamov": {
+"Anthony Stolarz": {
 "gtd": false,
 "injury": null,
 "last10": {
-"gamesPlayed": 7,
-"goalieGoalsAgainst": 18,
-"goalieGoalsAgainstAvg": "4.84",
-"goalieLosses": 2,
-"goalieMinutes": 222,
-"goalieOvertimeLosses": 1,
-"goalieSavePercentage": "0.873",
-"goalieSaves": 125,
-"goalieSeconds": 15,
-"goalieShotsAgainst": 142,
+"gamesPlayed": 10,
+"goalieGoalsAgainst": 27,
+"goalieGoalsAgainstAvg": "2.69",
+"goalieLosses": 4,
+"goalieMinutes": 601,
+"goalieOvertimeLosses": 2,
+"goalieSavePercentage": "0.905",
+"goalieSaves": 257,
+"goalieSeconds": 16,
+"goalieShotsAgainst": 284,
 "goalieShutouts": 0,
-"goalieWins": 1
+"goalieWins": 4
 },
 "last5": {
 "gamesPlayed": 5,
-"goalieGoalsAgainst": 14,
-"goalieGoalsAgainstAvg": "4.86",
-"goalieLosses": 2,
-"goalieMinutes": 172,
-"goalieOvertimeLosses": 0,
-"goalieSavePercentage": "0.869",
-"goalieSaves": 94,
-"goalieSeconds": 28,
-"goalieShotsAgainst": 107,
+"goalieGoalsAgainst": 12,
+"goalieGoalsAgainstAvg": "2.36",
+"goalieLosses": 0,
+"goalieMinutes": 304,
+"goalieOvertimeLosses": 1,
+"goalieSavePercentage": "0.918",
+"goalieSaves": 134,
+"goalieSeconds": 50,
+"goalieShotsAgainst": 146,
 "goalieShutouts": 0,
-"goalieWins": 0
+"goalieWins": 4
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -16666,7 +16666,7 @@
 "toiSeconds": 50
 },
 "line": "F1",
-"pk": "PK2",
+"pk": null,
 "pos": "c",
 "pp": "PP1"
 },
@@ -16734,7 +16734,7 @@
 "toiSeconds": 21
 },
 "line": "F4",
-"pk": "PK1",
+"pk": null,
 "pos": "lw",
 "pp": null
 },
@@ -16768,7 +16768,7 @@
 "toiSeconds": 1
 },
 "line": "F3",
-"pk": null,
+"pk": "PK1",
 "pos": "c",
 "pp": null
 },
@@ -16802,7 +16802,7 @@
 "toiSeconds": 51
 },
 "line": "F4",
-"pk": "PK1",
+"pk": "PK2",
 "pos": "rw",
 "pp": null
 },
@@ -16870,7 +16870,7 @@
 "toiSeconds": 27
 },
 "line": "D1",
-"pk": null,
+"pk": "PK2",
 "pos": "rd",
 "pp": "PP1"
 },
@@ -16904,7 +16904,7 @@
 "toiSeconds": 22
 },
 "line": "F1",
-"pk": null,
+"pk": "PK2",
 "pos": "lw",
 "pp": "PP2"
 },
@@ -17108,7 +17108,7 @@
 "toiSeconds": 54
 },
 "line": "D2",
-"pk": "PK2",
+"pk": null,
 "pos": "ld",
 "pp": "PP2"
 },
@@ -17142,7 +17142,7 @@
 "toiSeconds": 52
 },
 "line": "F2",
-"pk": "PK2",
+"pk": null,
 "pos": "lw",
 "pp": "PP2"
 },
@@ -17177,7 +17177,7 @@
 "goalieShutouts": 0,
 "goalieWins": 0
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -17212,7 +17212,7 @@
 "toiSeconds": 50
 },
 "line": "F4",
-"pk": null,
+"pk": "PK1",
 "pos": "c",
 "pp": null
 },
