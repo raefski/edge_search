@@ -147,16 +147,6 @@
 "StartDateEst": "2026-12-14T19:00:00.0000000",
 "last_start": "2026-12-15T01:30:00.0000000Z"
 },
-"158251": {
-"ContestStartTimeSuffix": " (Turbo)",
-"DraftGroupId": 158251,
-"DraftGroupTag": "",
-"GameCount": 3,
-"GameTypeId": 70,
-"StartDate": "2026-12-15T01:00:00.0000000Z",
-"StartDateEst": "2026-12-14T20:00:00.0000000",
-"last_start": "2026-12-15T01:00:00.0000000Z"
-},
 "158252": {
 "ContestStartTimeSuffix": " (Night)",
 "DraftGroupId": 158252,
@@ -308,6 +298,86 @@
 "StartDate": "2026-12-20T18:00:00.0000000Z",
 "StartDateEst": "2026-12-20T13:00:00.0000000",
 "last_start": "2026-12-20T21:25:00.0000000Z"
+},
+"158182": {
+"ContestStartTimeSuffix": " (Madden Stream Early)",
+"DraftGroupId": 158182,
+"DraftGroupTag": "Featured",
+"GameCount": 3,
+"GameTypeId": 158,
+"StartDate": "2026-12-15T17:00:00.0000000Z",
+"StartDateEst": "2026-12-15T12:00:00.0000000",
+"last_start": "2026-12-15T21:00:00.0000000Z"
+},
+"158183": {
+"ContestStartTimeSuffix": " (Madden Stream DAL @ WAS)",
+"DraftGroupId": 158183,
+"DraftGroupTag": "",
+"GameCount": 1,
+"GameTypeId": 159,
+"StartDate": "2026-12-15T17:00:00.0000000Z",
+"StartDateEst": "2026-12-15T12:00:00.0000000",
+"last_start": "2026-12-15T17:00:00.0000000Z"
+},
+"158184": {
+"ContestStartTimeSuffix": " (Madden Stream LV @ TB)",
+"DraftGroupId": 158184,
+"DraftGroupTag": "",
+"GameCount": 1,
+"GameTypeId": 159,
+"StartDate": "2026-12-15T19:00:00.0000000Z",
+"StartDateEst": "2026-12-15T14:00:00.0000000",
+"last_start": "2026-12-15T19:00:00.0000000Z"
+},
+"158185": {
+"ContestStartTimeSuffix": " (Madden Stream PIT @ BAL)",
+"DraftGroupId": 158185,
+"DraftGroupTag": "",
+"GameCount": 1,
+"GameTypeId": 159,
+"StartDate": "2026-12-15T21:00:00.0000000Z",
+"StartDateEst": "2026-12-15T16:00:00.0000000",
+"last_start": "2026-12-15T21:00:00.0000000Z"
+},
+"158186": {
+"ContestStartTimeSuffix": " (Madden Stream)",
+"DraftGroupId": 158186,
+"DraftGroupTag": "Featured",
+"GameCount": 3,
+"GameTypeId": 158,
+"StartDate": "2026-12-15T23:00:00.0000000Z",
+"StartDateEst": "2026-12-15T18:00:00.0000000",
+"last_start": "2026-12-16T03:00:00.0000000Z"
+},
+"158187": {
+"ContestStartTimeSuffix": " (Madden Stream CAR @ LAR)",
+"DraftGroupId": 158187,
+"DraftGroupTag": "",
+"GameCount": 1,
+"GameTypeId": 159,
+"StartDate": "2026-12-15T23:00:00.0000000Z",
+"StartDateEst": "2026-12-15T18:00:00.0000000",
+"last_start": "2026-12-15T23:00:00.0000000Z"
+},
+"158188": {
+"ContestStartTimeSuffix": " (Madden Stream CLE @ NE)",
+"DraftGroupId": 158188,
+"DraftGroupTag": "",
+"GameCount": 1,
+"GameTypeId": 159,
+"StartDate": "2026-12-16T01:00:00.0000000Z",
+"StartDateEst": "2026-12-15T20:00:00.0000000",
+"last_start": "2026-12-16T01:00:00.0000000Z"
+},
+"158189": {
+"ContestStartTimeSuffix": " (Madden Stream LAC @ BUF)",
+"DraftGroupId": 158189,
+"DraftGroupTag": "Featured",
+"GameCount": 1,
+"GameTypeId": 159,
+"StartDate": "2026-12-16T03:00:00.0000000Z",
+"StartDateEst": "2026-12-15T22:00:00.0000000",
+"last_start": "2026-12-16T03:00:00.0000000Z"
 },
 "158279": {
 "ContestStartTimeSuffix": " (Thu-Mon)",
