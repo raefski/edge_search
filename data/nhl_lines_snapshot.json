@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-16T19:30:33+00:00",
+"generated_at": "2026-12-16T19:59:01+00:00",
 "goalies": {
 "2026-12-16": {
 "ANA": {
@@ -24,14 +24,14 @@
 },
 "SJS": {
 "goalie": "Yaroslav Askarov",
-"status": "Likely"
+"status": "Confirmed"
 },
 "VAN": {
 "goalie": "Leevi Merilainen",
 "status": "Likely"
 },
 "VGK": {
-"goalie": "Carter Hart",
+"goalie": "Adin Hill",
 "status": null
 }
 },
@@ -15414,6 +15414,40 @@
 "pos": "ld",
 "pp": null
 },
+"Jonas Rondbjerg": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 2,
+"blocks": 1,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 12,
+"toiMinutes": 131,
+"toiSeconds": 48
+},
+"last5": {
+"assists": 0,
+"blocks": 0,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 6,
+"toiMinutes": 61,
+"toiSeconds": 11
+},
+"line": "F4",
+"pk": null,
+"pos": "lw",
+"pp": null
+},
 "Marc Gatcomb": {
 "gtd": false,
 "injury": null,
@@ -15582,7 +15616,7 @@
 "line": "D3",
 "pk": null,
 "pos": "rd",
-"pp": null
+"pp": "PP2"
 },
 "Parker Wotherspoon": {
 "gtd": false,
@@ -15647,9 +15681,9 @@
 "toiMinutes": 52,
 "toiSeconds": 5
 },
-"line": "F4",
+"line": "F3",
 "pk": null,
-"pos": "lw",
+"pos": "rw",
 "pp": null
 },
 "Rasmus Andersson": {
@@ -15718,7 +15752,7 @@
 "line": "D1",
 "pk": null,
 "pos": "rd",
-"pp": "PP2"
+"pp": "PP1"
 },
 "Tomas Hertl": {
 "gtd": false,
@@ -15787,40 +15821,6 @@
 "pk": null,
 "pos": "lw",
 "pp": "PP2"
-},
-"Victor Olofsson": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 4,
-"blocks": 2,
-"gamesPlayed": 10,
-"goals": 3,
-"points": 7,
-"powerplayAssists": 3,
-"powerplayGoals": 3,
-"powerplayPoints": 6,
-"shots": 20,
-"toiMinutes": 162,
-"toiSeconds": 17
-},
-"last5": {
-"assists": 3,
-"blocks": 0,
-"gamesPlayed": 5,
-"goals": 1,
-"points": 4,
-"powerplayAssists": 2,
-"powerplayGoals": 1,
-"powerplayPoints": 3,
-"shots": 8,
-"toiMinutes": 79,
-"toiSeconds": 27
-},
-"line": "F3",
-"pk": null,
-"pos": "rw",
-"pp": "PP1"
 },
 "William Karlsson": {
 "gtd": false,
