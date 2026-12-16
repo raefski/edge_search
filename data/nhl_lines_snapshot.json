@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-16T17:29:52+00:00",
+"generated_at": "2026-12-16T17:59:09+00:00",
 "goalies": {
 "2026-12-16": {
 "ANA": {
@@ -7,12 +7,12 @@
 "status": null
 },
 "COL": {
-"goalie": "Scott Wedgewood",
-"status": null
+"goalie": "Ilya Nabokov",
+"status": "Likely"
 },
 "NYI": {
 "goalie": "Semyon Varlamov",
-"status": null
+"status": "Likely"
 },
 "NYR": {
 "goalie": "Dylan Garand",
@@ -9859,8 +9859,8 @@
 "powerplayGoals": 0,
 "powerplayPoints": 0,
 "shots": 9,
-"toiMinutes": 131,
-"toiSeconds": 58
+"toiMinutes": 132,
+"toiSeconds": 16
 },
 "last5": {
 "assists": 4,
@@ -9872,8 +9872,8 @@
 "powerplayGoals": 0,
 "powerplayPoints": 0,
 "shots": 1,
-"toiMinutes": 68,
-"toiSeconds": 50
+"toiMinutes": 69,
+"toiSeconds": 8
 },
 "line": "F4",
 "pk": "PK2",
@@ -9962,7 +9962,7 @@
 "powerplayPoints": 2,
 "shots": 28,
 "toiMinutes": 181,
-"toiSeconds": 29
+"toiSeconds": 11
 },
 "last5": {
 "assists": 4,
@@ -9975,7 +9975,7 @@
 "powerplayPoints": 2,
 "shots": 13,
 "toiMinutes": 89,
-"toiSeconds": 40
+"toiSeconds": 22
 },
 "line": "F2",
 "pk": null,
@@ -10098,7 +10098,7 @@
 "powerplayPoints": 0,
 "shots": 10,
 "toiMinutes": 133,
-"toiSeconds": 39
+"toiSeconds": 57
 },
 "last5": {
 "assists": 1,
@@ -10110,8 +10110,8 @@
 "powerplayGoals": 0,
 "powerplayPoints": 0,
 "shots": 4,
-"toiMinutes": 65,
-"toiSeconds": 58
+"toiMinutes": 66,
+"toiSeconds": 16
 },
 "line": "F4",
 "pk": "PK1",
@@ -10372,7 +10372,7 @@
 "powerplayPoints": 0,
 "shots": 10,
 "toiMinutes": 130,
-"toiSeconds": 36
+"toiSeconds": 18
 },
 "last5": {
 "assists": 1,
@@ -10385,7 +10385,7 @@
 "powerplayPoints": 0,
 "shots": 4,
 "toiMinutes": 63,
-"toiSeconds": 38
+"toiSeconds": 20
 },
 "line": "F3",
 "pk": null,
