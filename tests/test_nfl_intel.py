@@ -177,3 +177,27 @@ def test_injury_on_another_team_with_the_same_name_is_ignored(games):
     ni.attach(pool, "2026-09-27", live_injuries={"awr": {"player": "A WR", "team": "OFFA",
                                                           "status": "Out"}})
     assert pool[0]["inj_status"] == ""
+
+
+def test_season_week_downloads_the_schedule_when_the_repo_copy_is_missing(tmp_path, monkeypatch):
+    """data/nflverse_games.csv is gitignored, so the phone app never has it."""
+    body = (b"season,game_type,week,gameday\n2026,REG,14,2026-12-13\n"
+            b"2026,REG,15,2026-12-17\n2026,REG,15,2026-12-20\n")
+    urls = []
+
+    class Resp(io.BytesIO):
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+
+    def fake(req, timeout=0):
+        urls.append(req.full_url)
+        return Resp(body)
+    monkeypatch.setattr(ni, "SCHEDULE", tmp_path / "missing.csv")
+    monkeypatch.setattr(ni, "CACHE", tmp_path / "cache")
+    monkeypatch.setattr(ni.urllib.request, "urlopen", fake)
+    assert ni.season_week("2026-12-20") == (2026, 15)
+    assert ni.season_week("2026-12-20") == (2026, 15)
+    assert len(urls) == 1 and urls[0].endswith("/schedules/games.csv")   # cached after one

@@ -511,15 +511,31 @@ def player_vacated(p: dict, vac: dict) -> float:
 # ---------------------------------------------------------------------------
 # One call for a slate
 # ---------------------------------------------------------------------------
+#: The desktop's copy of nflverse's schedule. It is gitignored, so a fresh clone
+#: -- Streamlit Cloud above all -- does not have it.
+SCHEDULE = ROOT / "data" / "nflverse_games.csv"
+
+
+def schedule_path() -> Path:
+    """The schedule on disk, downloaded when the desktop's copy is not there.
+
+    Until 2026-12-15 season_week opened SCHEDULE directly, so on the phone app
+    every attach() raised FileNotFoundError: ruled-out players stayed in the
+    pool and ownership ran without its matchup / last-game terms."""
+    if SCHEDULE.exists():
+        return SCHEDULE
+    return _fetch("schedules", "games.csv", time.gmtime().tm_year)
+
+
 def season_week(date: str) -> tuple[int, int] | None:
     """(season, week) of the NFL week a calendar date falls in, from nflverse's
     schedule (games.csv). A Sunday main slate shares its week's Thursday game."""
     from datetime import date as _d
-    path = ROOT / "data" / "nflverse_games.csv"
     try:
         target = _d.fromisoformat(date)
     except ValueError:
         return None
+    path = schedule_path()
     best = None
     with path.open(newline="") as fh:
         for r in csv.DictReader(fh):
