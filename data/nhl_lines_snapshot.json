@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-16T16:29:41+00:00",
+"generated_at": "2026-12-16T16:58:56+00:00",
 "goalies": {
 "2026-12-16": {
 "ANA": {
@@ -41,7 +41,7 @@
 "status": null
 },
 "CAR": {
-"goalie": "Pyotr Kochetkov",
+"goalie": "Brandon Bussi",
 "status": null
 },
 "CBJ": {
@@ -58,7 +58,7 @@
 },
 "DET": {
 "goalie": "Michal Postava",
-"status": null
+"status": "Confirmed"
 },
 "EDM": {
 "goalie": "Devon Levi",
@@ -93,7 +93,7 @@
 "status": null
 },
 "UTA": {
-"goalie": "Sebastian Cossa",
+"goalie": "Karel Vejmelka",
 "status": null
 },
 "WSH": {
@@ -1575,7 +1575,7 @@
 "goalieShutouts": 1,
 "goalieWins": 5
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -1951,7 +1951,7 @@
 "goalieShutouts": 1,
 "goalieWins": 4
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -2295,7 +2295,7 @@
 "toiMinutes": 74,
 "toiSeconds": 14
 },
-"line": "F3",
+"line": "F4",
 "pk": null,
 "pos": "rw",
 "pp": null
@@ -2329,7 +2329,7 @@
 "toiMinutes": 56,
 "toiSeconds": 43
 },
-"line": "F4",
+"line": "F3",
 "pk": null,
 "pos": "rw",
 "pp": "PP2"
@@ -3125,7 +3125,7 @@
 "pp": null
 },
 "Jonathan Huberdeau": {
-"gtd": false,
+"gtd": true,
 "injury": null,
 "last10": {
 "assists": 2,
@@ -4353,7 +4353,7 @@
 "toiMinutes": 109,
 "toiSeconds": 22
 },
-"line": "D1",
+"line": "D2",
 "pk": "PK1",
 "pos": "ld",
 "pp": null
@@ -4831,7 +4831,7 @@
 "toiMinutes": 120,
 "toiSeconds": 33
 },
-"line": "D2",
+"line": "D1",
 "pk": null,
 "pos": "ld",
 "pp": "PP2"
@@ -11999,7 +11999,7 @@
 "toiMinutes": 87,
 "toiSeconds": 15
 },
-"line": "F3",
+"line": "F1",
 "pk": null,
 "pos": "c",
 "pp": "PP2"
@@ -12140,7 +12140,7 @@
 "line": "F2",
 "pk": null,
 "pos": "rw",
-"pp": "PP2"
+"pp": null
 },
 "Jordan Binnington": {
 "gtd": false,
@@ -12278,7 +12278,7 @@
 "line": "F2",
 "pk": null,
 "pos": "c",
-"pp": "PP1"
+"pp": "PP2"
 },
 "Otto Stenberg": {
 "gtd": false,
@@ -12343,7 +12343,7 @@
 "toiMinutes": 88,
 "toiSeconds": 6
 },
-"line": "F1",
+"line": "F3",
 "pk": "PK2",
 "pos": "c",
 "pp": "PP1"
@@ -12414,7 +12414,7 @@
 "line": "F4",
 "pk": "PK1",
 "pos": "c",
-"pp": null
+"pp": "PP1"
 },
 "Ross Johnston": {
 "gtd": false,
@@ -14161,7 +14161,7 @@
 "goalieShutouts": 0,
 "goalieWins": 4
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -14401,7 +14401,7 @@
 "goalieShutouts": 0,
 "goalieWins": 1
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
