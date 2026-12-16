@@ -206,6 +206,46 @@
 "StartDate": "2026-12-17T03:30:00.0000000Z",
 "StartDateEst": "2026-12-16T22:30:00.0000000",
 "last_start": "2026-12-17T03:30:00.0000000Z"
+},
+"158388": {
+"ContestStartTimeSuffix": null,
+"DraftGroupId": 158388,
+"DraftGroupTag": "Featured",
+"GameCount": 3,
+"GameTypeId": 70,
+"StartDate": "2026-12-18T00:00:00.0000000Z",
+"StartDateEst": "2026-12-17T19:00:00.0000000",
+"last_start": "2026-12-18T02:00:00.0000000Z"
+},
+"158392": {
+"ContestStartTimeSuffix": " (DAL @ PHI)",
+"DraftGroupId": 158392,
+"DraftGroupTag": "",
+"GameCount": 1,
+"GameTypeId": 81,
+"StartDate": "2026-12-18T00:00:00.0000000Z",
+"StartDateEst": "2026-12-17T19:00:00.0000000",
+"last_start": "2026-12-18T00:00:00.0000000Z"
+},
+"158393": {
+"ContestStartTimeSuffix": " (ATL @ DEN)",
+"DraftGroupId": 158393,
+"DraftGroupTag": "Featured",
+"GameCount": 1,
+"GameTypeId": 81,
+"StartDate": "2026-12-18T02:00:00.0000000Z",
+"StartDateEst": "2026-12-17T21:00:00.0000000",
+"last_start": "2026-12-18T02:00:00.0000000Z"
+},
+"158395": {
+"ContestStartTimeSuffix": " (2H ATL @ DEN)",
+"DraftGroupId": 158395,
+"DraftGroupTag": "",
+"GameCount": 1,
+"GameTypeId": 112,
+"StartDate": "2026-12-18T03:00:00.0000000Z",
+"StartDateEst": "2026-12-17T22:00:00.0000000",
+"last_start": "2026-12-18T03:00:00.0000000Z"
 }
 },
 "NFL": {
@@ -438,6 +478,26 @@
 "StartDate": "2026-12-20T18:00:00.0000000Z",
 "StartDateEst": "2026-12-20T13:00:00.0000000",
 "last_start": "2026-12-20T18:00:00.0000000Z"
+},
+"158302": {
+"ContestStartTimeSuffix": " (2H SF @ LAC)",
+"DraftGroupId": 158302,
+"DraftGroupTag": "",
+"GameCount": 1,
+"GameTypeId": 108,
+"StartDate": "2026-12-18T02:15:00.0000000Z",
+"StartDateEst": "2026-12-17T21:15:00.0000000",
+"last_start": "2026-12-18T02:15:00.0000000Z"
+},
+"158303": {
+"ContestStartTimeSuffix": " (2H CHI @ BUF)",
+"DraftGroupId": 158303,
+"DraftGroupTag": "",
+"GameCount": 1,
+"GameTypeId": 108,
+"StartDate": "2026-12-20T02:20:00.0000000Z",
+"StartDateEst": "2026-12-19T21:20:00.0000000",
+"last_start": "2026-12-20T02:20:00.0000000Z"
 },
 "158320": {
 "ContestStartTimeSuffix": " (Sat)",
