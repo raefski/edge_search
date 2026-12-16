@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-16T15:59:17+00:00",
+"generated_at": "2026-12-16T16:28:46+00:00",
 "goalies": {
 "2026-12-16": {
 "ANA": {
@@ -20,7 +20,7 @@
 },
 "PHI": {
 "goalie": "Joseph Woll",
-"status": null
+"status": "Confirmed"
 },
 "SJS": {
 "goalie": "Yaroslav Askarov",
@@ -822,7 +822,7 @@
 "line": "F4",
 "pk": null,
 "pos": "lw",
-"pp": null
+"pp": "PP2"
 },
 "Casey Mittelstadt": {
 "gtd": false,
@@ -1232,7 +1232,7 @@
 "line": "D2",
 "pk": null,
 "pos": "ld",
-"pp": "PP2"
+"pp": null
 },
 "Matthew Poitras": {
 "gtd": false,
@@ -2880,7 +2880,7 @@
 "line": "F4",
 "pk": null,
 "pos": "rw",
-"pp": "PP2"
+"pp": null
 },
 "Aydar Suniev": {
 "gtd": false,
@@ -2914,7 +2914,7 @@
 "line": "F4",
 "pk": null,
 "pos": "lw",
-"pp": null
+"pp": "PP2"
 },
 "Devin Cooley": {
 "gtd": false,
@@ -3125,7 +3125,7 @@
 "pp": null
 },
 "Jonathan Huberdeau": {
-"gtd": true,
+"gtd": false,
 "injury": null,
 "last10": {
 "assists": 2,
@@ -6550,7 +6550,7 @@
 "line": "F4",
 "pk": null,
 "pos": "rw",
-"pp": null
+"pp": "PP2"
 },
 "Darcy Kuemper": {
 "gtd": false,
@@ -6688,7 +6688,7 @@
 "line": "F3",
 "pk": null,
 "pos": "c",
-"pp": "PP2"
+"pp": null
 },
 "Joel Armia": {
 "gtd": false,
@@ -7098,7 +7098,7 @@
 "line": "F2",
 "pk": null,
 "pos": "lw",
-"pp": "PP2"
+"pp": null
 },
 "Ben Steeves": {
 "gtd": false,
@@ -7338,7 +7338,7 @@
 "line": "F3",
 "pk": "PK2",
 "pos": "c",
-"pp": null
+"pp": "PP2"
 },
 "Jack Hughes": {
 "gtd": false,
