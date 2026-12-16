@@ -52,7 +52,7 @@ UNCHECKED: list = []
 def check(sport: str) -> int:
     want, bad = ASSUMED[sport], 0
     print(f"\n=== {sport} ===")
-    groups = dfs.draft_groups(sport)
+    groups = dfs.draft_groups(sport, live_only=True)
     classic = dfs.classic_game_types(sport)
     print(f"lobby: {len(groups)} draft groups; GameTypes named Classic: {sorted(classic) or 'none'}")
     for g in dfs.LOBBY_GAME_TYPES.get(sport) or []:

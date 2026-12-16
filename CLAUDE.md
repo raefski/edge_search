@@ -68,8 +68,8 @@ NHL, NASCAR, MMA, NBA, NCAAB — college basketball unverified live until ~11/3:
 ## DraftKings — read DRAFTKINGS_ACCESS.md before any new DK call
 
 `api.draftkings.com` needs HTTP/2 + a real browser UA (use `edge.dfs._get` /
-`edge.arb.http`) and is blocked from Streamlit Cloud; `www.draftkings.com/lobby`
-works from Cloud. Broad sweeps earn a residential IP block for hours: one
+`edge.arb.http`) and is blocked from Streamlit Cloud; since 2026-12-15 so is
+`www.draftkings.com/lobby` (pages fall back to the published `slates.json`). Broad sweeps earn a residential IP block for hours: one
 lobby listing per sport per hour, `arb_scan.py` only with `--sports`, ≥1 s
 between ad-hoc lookups.
 

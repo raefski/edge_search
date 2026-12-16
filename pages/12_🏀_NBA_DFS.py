@@ -162,6 +162,9 @@ with st.sidebar:
     except Exception as exc:                                # noqa: BLE001
         slates, slates_note = [], ""
         st.error(f"DraftKings lobby unreachable: {exc}")
+    from edge import dfs as _dfs
+    if _dfs.lobby_note("NBA"):
+        st.caption("⚠️ " + _dfs.lobby_note("NBA"))
     if slates_note:
         st.warning(slates_note)
     if link_gid and not any(s["gid"] == link_gid for s in slates):

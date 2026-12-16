@@ -239,3 +239,43 @@ def test_the_slate_index_keeps_a_group_that_left_the_lobby_until_its_snapshot_go
     snap.unlink()
     mod.write_index({"NBA": []})                                           # pruned: goes with it
     assert json.loads((tmp_path / mod.dfs.SLATE_INDEX_NAME).read_text())["NBA"] == {}
+
+
+# ── the lobby refuses Streamlit Cloud (2026-12-15) ───────────────────────────
+@pytest.fixture()
+def refused(monkeypatch, tmp_path):
+    from datetime import datetime, timedelta, timezone
+
+    def _403(url):
+        raise arb_http.HTTPError(f"HTTP Error 403: DraftKings {url}")
+    at = lambda h: (datetime.now(timezone.utc) + timedelta(hours=h)).strftime("%Y-%m-%dT%H:%M:%S.0000000Z")  # noqa: E731
+    monkeypatch.setattr(dfs, "_get", _403)
+    monkeypatch.setattr(dfs, "_SNAP_DIR", tmp_path)
+    monkeypatch.setattr(dfs, "LAST_LOBBY_SOURCE", {})
+    (tmp_path / dfs.SLATE_INDEX_NAME).write_text(json.dumps({"NBA": {
+        "1": {"DraftGroupId": 1, "GameTypeId": 70, "GameCount": 12, "StartDate": at(3)},
+        "2": {"DraftGroupId": 2, "GameTypeId": 70, "GameCount": 2, "StartDate": at(-1)}}, "MMA": {}}))
+    return tmp_path
+
+
+def test_a_refused_lobby_falls_back_to_the_published_slates_and_says_so(refused):
+    assert [g["DraftGroupId"] for g in dfs.draft_groups("NBA")] == [1]      # 2 has started
+    assert "desktop published" in dfs.lobby_note("NBA")
+    assert dfs.draft_groups("MMA") == []                                    # published, none on
+
+
+def test_a_refused_lobby_still_raises_with_nothing_published_or_live_only(refused):
+    with pytest.raises(arb_http.HTTPError):
+        dfs.draft_groups("NBA", live_only=True)                             # the publisher
+    with pytest.raises(arb_http.HTTPError):
+        dfs.draft_groups("NFL")
+    (refused / dfs.SLATE_INDEX_NAME).write_text("{not json")
+    with pytest.raises(arb_http.HTTPError):
+        dfs.draft_groups("NBA")
+    assert dfs.lobby_note("NBA") == ""
+
+
+def test_a_live_lobby_clears_the_note(refused, monkeypatch):
+    dfs.draft_groups("NBA")
+    monkeypatch.setattr(dfs, "_get", lambda url: {"DraftGroups": [{"DraftGroupId": 3}]})
+    assert dfs.draft_groups("NBA") == [{"DraftGroupId": 3}] and dfs.lobby_note("NBA") == ""

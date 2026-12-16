@@ -146,6 +146,9 @@ with st.sidebar:
     except Exception as exc:                                # noqa: BLE001
         slates = []
         st.error(f"DraftKings lobby unreachable: {exc}")
+    from edge import dfs as _dfs
+    if _dfs.lobby_note("MMA"):
+        st.caption("⚠️ " + _dfs.lobby_note("MMA"))
     gid = None
     if slates:
         labels = [f"{s['label']} · {s['fights']} fights · {_et(s['start'])}" for s in slates]

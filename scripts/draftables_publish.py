@@ -208,7 +208,7 @@ def main() -> int:
     seen: dict = {}
     for sport in SPORTS:
         try:
-            groups = dfs.draft_groups(sport)
+            groups = dfs.draft_groups(sport, live_only=True)
         except Exception as e:
             print(f"{sport}: lobby fetch failed ({e}) -- keeping existing snapshots")
             failed = True

@@ -392,6 +392,8 @@ with st.sidebar:
         names = cached_slate_names(slate_date, 0)
     except Exception as e:
         st.caption(f"(couldn't list slates: {e})")
+    if dfs.lobby_note("MLB"):
+        st.caption("⚠️ " + dfs.lobby_note("MLB"))
     labels = ["Main (auto)"] + [f"{n}  {s}Z ({_et_label(slate_date, s)})  {gc}g" for n, i, s, gc in names]
     choice = st.selectbox("Slate", labels, index=0)
     # the numeric draft-group id, NOT the bare name -- found live 2026-07-18:

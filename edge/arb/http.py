@@ -139,12 +139,10 @@ _CURL: bool | None = None
 def have_curl() -> bool:
     """Whether a usable `curl` binary exists, probed once per process.
 
-    Streamlit Cloud is the reason this is a fallback and not an assert: the
-    www.draftkings.com lobby endpoint is NOT blocked from Cloud and is served
-    fine over HTTP/1.1, so a missing `curl` there must degrade to urllib
-    rather than raise -- raising would take out a call that currently works.
-    The api.draftkings.com calls that genuinely need HTTP/2 fail closed on
-    their own (403 -> snapshot fallback in edge/dfs.py)."""
+    Streamlit Cloud is the reason this is a fallback and not an assert: `curl`
+    is not a given there. Every DK host now refuses HTTP/1.1 (the www lobby
+    since 2026-12-15), so those calls fail closed on their own: 403 -> the
+    published snapshot / slate index in edge/dfs.py."""
     global _CURL
     if _CURL is None:
         try:

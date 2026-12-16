@@ -106,8 +106,13 @@ calls that genuinely need HTTP/2 fail closed on their own.
   - `api.draftkings.com/draftgroups/.../draftables` — datacenter-blocked
     (confirmed 2026-09-16), and subject to both gates in §1a. Works fine from
     the desktop's residential IP over HTTP/2 with a real browser UA.
-  - `www.draftkings.com/lobby/getcontests` — **not** blocked even from Cloud,
-    and served fine over HTTP/1.1.
+  - `www.draftkings.com/lobby/getcontests` — open to Cloud and HTTP/1.1 until
+    **2026-12-15**, when Cloud started getting 403. Measured that evening from the
+    desktop: HTTP/2 + full Chrome UA 200; HTTP/1.1 (curl and urllib) 403;
+    HTTP/2 + `Mozilla/5.0` 403 -- the two gates of §1a now cover this host. Not
+    established: whether Cloud fails on the protocol (no `curl` there) or on its
+    datacenter IP. Either way `edge.dfs.draft_groups` falls back to the published
+    `data/draftables_snapshot/slates.json` and the page says so (`lobby_note`).
 - **Correction, 2026-09-19.** This section used to say the publish timer made
   "1–2 calls per tick (one per active draft group)" and was "low volume on its
   own". Both halves were wrong. It fetched *every* draft group in the lobby on

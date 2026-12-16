@@ -72,14 +72,70 @@ def _get(url):
 
 # --- salaries (public draftables API; no auth) -------------------------------
 
-def draft_groups(sport: str) -> list[dict]:
+#: {lobby code: "live" | "index <when>" | "failed"} from the last draft_groups call.
+LAST_LOBBY_SOURCE: dict = {}
+
+
+def lobby_note(sport: str) -> str:
+    """What a page shows when its slate list is the published one, "" when live."""
+    src = LAST_LOBBY_SOURCE.get(sport, "live")
+    if not src.startswith("index "):
+        return ""
+    return (f"DraftKings refused this server, so these are the slates the desktop published "
+            f"(list last changed {src[6:]}). A slate DK added in the last ~30 minutes may be missing.")
+
+
+def _published_groups(sport: str) -> tuple[list[dict], str] | None:
+    """(this sport's not-yet-started groups, when the list last changed) from the index
+    scripts/draftables_publish.py keeps, or None when it has nothing for the sport.
+    Started slates are dropped because the live lobby drops them at first tip."""
+    from datetime import datetime, timezone
+    from zoneinfo import ZoneInfo
+
+    from edge import repo_files
+    from edge.dfs_slate import parse_time
+    found = repo_files.read(_SNAP_DIR / SLATE_INDEX_NAME)
+    rows = found.json().get(sport) if found is not None else None
+    if rows is None:
+        return None
+    now = datetime.now(timezone.utc)
+    out = [g for g in rows.values() if (t := parse_time(g.get("StartDate"))) and t > now]
+    return out, f"{found.updated_at.astimezone(ZoneInfo('America/New_York')):%a %-I:%M %p ET}"
+
+
+def draft_groups(sport: str, live_only: bool = False) -> list[dict]:
     """DraftKings draft groups for any sport code (MLB, NFL, NBA, ...).
 
     The lobby endpoint is the same for every sport and takes the code as a
     query parameter, so this needed generalising rather than duplicating --
     see edge/dfs_sport.py for why the sport-specific parts are a table now.
+
+    When DK refuses the call, the slates come from the published index instead
+    (LAST_LOBBY_SOURCE / lobby_note say so). 2026-12-15: the www lobby, until then
+    open to Streamlit Cloud, started answering it 403 and took every DFS page down
+    while the same slates sat published on the `data` branch. `live_only` is for
+    callers that must not read that index: the publisher, which writes it.
     """
-    payload = _get(f"https://www.draftkings.com/lobby/getcontests?sport={sport}")
+    try:
+        payload = _get(f"https://www.draftkings.com/lobby/getcontests?sport={sport}")
+    except Exception as exc:
+        LAST_LOBBY_SOURCE[sport] = "failed"
+        if live_only:
+            raise
+        try:
+            published = _published_groups(sport)
+        except Exception as bad:                            # noqa: BLE001
+            print(f"edge.dfs: published slate index unreadable ({type(bad).__name__}: {bad})",
+                  file=sys.stderr)
+            published = None
+        if published is None:
+            raise
+        groups, when = published
+        LAST_LOBBY_SOURCE[sport] = f"index {when}"
+        print(f"edge.dfs: DK {sport} lobby failed ({type(exc).__name__}: {exc}) -- "
+              f"using the published slate index, last changed {when}", file=sys.stderr)
+        return groups
+    LAST_LOBBY_SOURCE[sport] = "live"
     # The same response names every game type ({GameTypeId, Name, DraftType}),
     # which is how a sport whose Classic id has never been read live (college
     # basketball) resolves Classic by NAME. Kept from this call rather than
