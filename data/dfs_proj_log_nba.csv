@@ -13990,53 +13990,370 @@ date,gid,player,team,opp,dk_pos,salary,minutes,proj,sd,floor,ceil,own,promoted,l
 2026-12-14,158252,Oso Ighodaro,PHX,ATL,C,4400,17.6,12.75,8.36,7.63,23.72,0.5,0,Confirmed,,live,0,10.42,14.37,,no props: shrunk
 2026-12-14,158252,Rasheer Fleming,PHX,ATL,SF/PF,3000,2.4,1.82,5.19,0.0,10.43,0.0,0,Confirmed,,live,0,1.33,,,model
 2026-12-14,158252,Ryan Dunn,PHX,ATL,SF/PF,3300,16.4,9.63,7.53,5.72,20.05,0.6,0,Confirmed,,live,0,11.17,13.84,,no props: shrunk
-2026-12-15,158260,Craig Porter Jr.,CLE,SAS,PG,3000,1.5,1.16,4.95,0.0,9.44,0.0,0,Confirmed,,live,0,1.42,,,model
-2026-12-15,158260,Donovan Mitchell,CLE,SAS,SG,8300,34.8,39.68,12.27,33.66,55.65,48.0,0,Confirmed,,live,1,45.17,40.53,38.9,props
-2026-12-15,158260,Evan Mobley,CLE,SAS,PF/C,6700,32.9,32.44,10.96,26.72,46.69,23.7,0,Confirmed,,live,1,27.75,36.63,30.11,props
-2026-12-15,158260,James Harden,CLE,SAS,PG,7300,34.5,34.65,11.0,28.8,48.54,29.0,0,Confirmed,,live,1,33.25,35.88,33.15,props
-2026-12-15,158260,Jarrett Allen,CLE,SAS,C,5800,27.7,26.46,10.21,21.14,39.53,18.7,0,Confirmed,,live,1,20.17,29.84,23.51,props
-2026-12-15,158260,Jaylon Tyson,CLE,SAS,PF,4300,12.2,9.42,7.45,5.5,19.9,0.4,0,Confirmed,,live,0,14.25,,,model
-2026-12-15,158260,Mario Hezonja,CLE,SAS,SF/PF,3100,4.9,4.49,6.32,1.05,13.73,0.1,0,Confirmed,,live,0,11.75,,,model
-2026-12-15,158260,Meleek Thomas,CLE,SAS,PG/SF,4400,19.1,13.61,8.18,8.76,24.36,2.1,0,Confirmed,,live,0,16.58,16.56,9.06,props
-2026-12-15,158260,Norchad Omier,CLE,SAS,SF/PF,3200,6.7,6.43,6.84,2.88,15.57,0.3,0,Confirmed,,live,0,14.33,,,model
-2026-12-15,158260,Peyton Watson,CLE,SAS,SF/PF,5000,25.5,19.94,9.83,14.23,32.83,7.4,0,Confirmed,,live,0,20.5,22.68,16.26,props
-2026-12-15,158260,Sam Merrill,CLE,SAS,SG,3900,24.3,16.35,9.08,10.7,28.06,17.0,1,Confirmed,,live,1,15.42,18.02,12.4,props
-2026-12-15,158260,Thomas Bryant,CLE,SAS,C,3000,3.9,3.74,6.05,0.33,12.45,0.1,0,Confirmed,,live,0,14.33,,,model
-2026-12-15,158260,Tyrese Proctor,CLE,SAS,PG,3700,11.7,9.12,7.73,5.16,20.15,0.3,0,Confirmed,,live,0,7.67,,,model
-2026-12-15,158260,Carter Bryant,SAS,CLE,SF/PF,4000,28.9,17.79,9.35,12.33,30.13,8.4,1,Confirmed,,live,1,8.83,22.43,13.48,props
-2026-12-15,158260,David Jones-Garcia,SAS,CLE,PG/SG,3000,3.5,3.57,6.01,0.15,12.56,0.0,0,Confirmed,,live,0,1.75,,,model
-2026-12-15,158260,Devin Vassell,SAS,CLE,PF,5500,34.1,27.12,10.34,20.85,40.03,40.2,0,Confirmed,,live,1,26.67,29.5,24.44,props
-2026-12-15,158260,Harrison Barnes,SAS,CLE,SF/PF,3600,16.2,11.11,7.9,6.8,21.93,0.6,0,Confirmed,,live,0,7.33,,,model
-2026-12-15,158260,Ja'Kobi Gillespie,SAS,CLE,PG,4000,15.2,12.12,8.0,7.13,22.82,1.2,0,Confirmed,,live,0,12.17,15.46,,no props: shrunk
-2026-12-15,158260,Jordan McLaughlin,SAS,CLE,PG,3400,15.4,9.63,7.57,5.73,20.22,0.6,0,Confirmed,,live,0,8.92,13.18,,no props: shrunk
-2026-12-15,158260,Julian Champagnie,SAS,CLE,SG/SF,4900,31.1,24.98,9.77,19.17,37.33,21.4,0,Confirmed,,live,1,16.58,26.06,22.25,props
+2026-12-15,158260,Craig Porter Jr.,CLE,SAS,PG,3000,1.5,1.17,4.95,0.0,9.45,0.0,0,Confirmed,,live,0,1.42,,,model
+2026-12-15,158260,Donovan Mitchell,CLE,SAS,SG,8300,34.8,40.0,12.33,33.95,56.05,49.3,0,Confirmed,,live,1,45.17,40.71,39.29,props
+2026-12-15,158260,Evan Mobley,CLE,SAS,PF/C,6700,32.9,32.36,10.94,26.65,46.59,23.4,0,Confirmed,,live,1,27.75,36.8,29.98,props
+2026-12-15,158260,James Harden,CLE,SAS,PG,7300,34.5,34.67,11.0,28.81,48.56,29.0,0,Confirmed,,live,1,33.25,36.04,33.15,props
+2026-12-15,158260,Jarrett Allen,CLE,SAS,C,5800,27.7,26.5,10.22,21.18,39.58,18.7,0,Confirmed,,live,1,20.17,29.97,23.53,props
+2026-12-15,158260,Jaylon Tyson,CLE,SAS,PF,4300,12.2,9.46,7.46,5.54,19.95,0.4,0,Confirmed,,live,0,14.25,,,model
+2026-12-15,158260,Mario Hezonja,CLE,SAS,SF/PF,3100,4.9,4.51,6.33,1.07,13.76,0.1,0,Confirmed,,live,0,11.75,,,model
+2026-12-15,158260,Meleek Thomas,CLE,SAS,PG/SF,4400,19.1,13.63,8.19,8.78,24.39,2.1,0,Confirmed,,live,0,16.58,16.63,9.08,props
+2026-12-15,158260,Norchad Omier,CLE,SAS,SF/PF,3200,6.7,6.45,6.84,2.89,15.59,0.3,0,Confirmed,,live,0,14.33,,,model
+2026-12-15,158260,Peyton Watson,CLE,SAS,SF/PF,5000,25.5,19.86,9.82,14.16,32.73,7.3,0,Confirmed,,live,0,20.5,22.78,16.13,props
+2026-12-15,158260,Sam Merrill,CLE,SAS,SG,3900,24.3,16.37,9.08,10.72,28.09,17.1,1,Confirmed,,live,1,15.42,18.1,12.4,props
+2026-12-15,158260,Thomas Bryant,CLE,SAS,C,3000,3.9,3.76,6.06,0.35,12.48,0.1,0,Confirmed,,live,0,14.33,,,model
+2026-12-15,158260,Tyrese Proctor,CLE,SAS,PG,3700,11.7,9.16,7.74,5.2,20.21,0.3,0,Confirmed,,live,0,7.67,,,model
+2026-12-15,158260,Carter Bryant,SAS,CLE,SF/PF,4000,28.9,17.93,9.38,12.45,30.3,8.7,1,Confirmed,,live,1,8.83,22.53,13.64,props
+2026-12-15,158260,David Jones-Garcia,SAS,CLE,PG/SG,3000,3.5,3.59,6.02,0.17,12.59,0.0,0,Confirmed,,live,0,1.75,,,model
+2026-12-15,158260,Devin Vassell,SAS,CLE,PF,5500,34.1,27.19,10.35,20.91,40.11,40.4,0,Confirmed,,live,1,26.67,29.64,24.5,props
+2026-12-15,158260,Harrison Barnes,SAS,CLE,SF/PF,3600,16.2,11.16,7.91,6.85,21.99,0.6,0,Confirmed,,live,0,7.33,,,model
+2026-12-15,158260,Ja'Kobi Gillespie,SAS,CLE,PG,4000,15.2,12.15,8.0,7.16,22.86,1.2,0,Confirmed,,live,0,12.17,15.53,,no props: shrunk
+2026-12-15,158260,Jordan McLaughlin,SAS,CLE,PG,3400,15.4,9.65,7.57,5.75,20.25,0.6,0,Confirmed,,live,0,8.92,13.24,,no props: shrunk
+2026-12-15,158260,Julian Champagnie,SAS,CLE,SG/SF,4900,31.1,24.91,9.76,19.1,37.25,21.1,0,Confirmed,,live,1,16.58,26.17,22.14,props
 2026-12-15,158260,Maliq Brown,SAS,CLE,PF,3000,1.3,1.19,5.1,0.0,8.77,0.0,0,Confirmed,,live,0,0.75,,,model
-2026-12-15,158260,Stephon Castle,SAS,CLE,SG,8400,33.5,39.9,12.32,33.4,56.27,34.0,0,Confirmed,,live,1,37.25,41.68,38.99,props
-2026-12-15,158260,Tarris Reed Jr.,SAS,CLE,C,3000,9.2,8.66,7.0,4.85,17.91,0.2,0,Confirmed,,live,0,3.83,,,model
-2026-12-15,158260,Tobias Harris,SAS,CLE,PF,4100,18.7,19.06,9.41,13.78,32.13,9.2,0,Confirmed,,live,0,16.0,18.62,15.84,props
-2026-12-15,158260,Victor Wembanyama,SAS,CLE,C,11700,32.7,62.72,14.71,56.23,80.87,75.0,0,Confirmed,,live,1,69.58,65.37,64.61,props
-2026-12-15,158260,Aaron Gordon,DEN,POR,PF/C,4800,26.8,21.67,9.48,16.22,33.85,20.3,0,Expected,,live,1,21.17,23.93,18.3,props
+2026-12-15,158260,Stephon Castle,SAS,CLE,SG,8400,33.5,39.97,12.34,33.47,56.36,34.1,0,Confirmed,,live,1,37.25,41.86,39.04,props
+2026-12-15,158260,Tarris Reed Jr.,SAS,CLE,C,3000,9.2,8.7,7.01,4.89,17.96,0.2,0,Confirmed,,live,0,3.83,,,model
+2026-12-15,158260,Tobias Harris,SAS,CLE,PF,4100,18.7,19.0,9.4,13.73,32.05,9.0,0,Confirmed,,live,0,16.0,18.71,15.75,props
+2026-12-15,158260,Victor Wembanyama,SAS,CLE,C,11700,32.7,62.44,14.67,55.97,80.54,75.0,0,Confirmed,,live,1,69.58,65.66,64.19,props
+2026-12-15,158260,Aaron Gordon,DEN,POR,PF/C,4800,26.8,21.67,9.48,16.22,33.85,20.2,0,Expected,,live,1,21.17,23.93,18.3,props
 2026-12-15,158260,Alpha Diallo,DEN,POR,SF,3000,1.7,1.4,5.01,0.0,9.13,0.0,0,Expected,,live,0,4.83,,,model
-2026-12-15,158260,Cameron Johnson,DEN,POR,SG/SF,4700,26.3,23.35,9.8,17.76,35.54,33.0,0,Expected,,live,1,22.75,23.46,20.59,props
-2026-12-15,158260,Christian Braun,DEN,POR,SG/SF,5200,31.0,25.73,9.89,20.0,37.92,29.3,0,Expected,,live,1,21.67,26.25,23.2,props
+2026-12-15,158260,Cameron Johnson,DEN,POR,SG/SF,4700,26.3,23.35,9.8,17.76,35.54,32.9,0,Expected,,live,1,22.75,23.46,20.59,props
+2026-12-15,158260,Christian Braun,DEN,POR,SG/SF,5200,31.0,25.73,9.89,20.0,37.92,29.2,0,Expected,,live,1,21.67,26.25,23.2,props
 2026-12-15,158260,DeMar DeRozan,DEN,POR,SG/SF,3900,21.8,16.79,9.08,11.6,28.94,13.5,0,Expected,,live,0,24.0,20.2,12.58,props
-2026-12-15,158260,Jamal Murray,DEN,POR,PG,8200,34.4,41.32,12.57,34.57,57.09,48.7,0,Expected,,live,1,40.33,42.57,40.68,props
-2026-12-15,158260,Julian Strawther,DEN,POR,SG,3300,15.8,17.34,9.19,12.03,29.64,28.8,0,Expected,,live,0,23.5,15.11,14.22,props
-2026-12-15,158260,Marvin Bagley III,DEN,POR,C,3100,12.5,8.83,7.85,4.98,19.95,1.2,0,Expected,,live,0,13.42,13.17,,no props: shrunk
-2026-12-15,158260,Nikola Jokic,DEN,POR,C,11200,34.7,54.72,13.51,48.25,70.67,55.9,0,Expected,,live,1,49.17,56.95,55.65,props
+2026-12-15,158260,Jamal Murray,DEN,POR,PG,8200,34.4,41.32,12.57,34.57,57.09,48.5,0,Expected,,live,1,40.33,42.57,40.68,props
+2026-12-15,158260,Julian Strawther,DEN,POR,SG,3300,15.8,17.34,9.19,12.03,29.64,28.7,0,Expected,,live,0,23.5,15.11,14.22,props
+2026-12-15,158260,Marvin Bagley III,DEN,POR,C,3100,12.5,8.83,7.85,4.98,19.95,1.1,0,Expected,,live,0,13.42,13.17,,no props: shrunk
+2026-12-15,158260,Nikola Jokic,DEN,POR,C,11200,34.7,54.72,13.51,48.25,70.67,55.8,0,Expected,,live,1,49.17,56.95,55.65,props
 2026-12-15,158260,Ryan Nembhard,DEN,POR,PG,3200,13.3,8.93,7.28,5.11,18.71,1.0,0,Expected,,live,0,13.08,12.74,,no props: shrunk
 2026-12-15,158260,Trevon Brazile,DEN,POR,PF/C,3400,17.2,10.23,7.68,5.6,20.51,2.2,0,Expected,,live,0,17.58,14.69,,no props: shrunk
 2026-12-15,158260,Tyus Jones,DEN,POR,PG,3000,2.8,2.12,5.41,0.0,10.78,0.0,0,Expected,,live,0,2.67,,,model
 2026-12-15,158260,Zeke Nnaji,DEN,POR,PF/C,3000,1.6,1.41,5.13,0.0,9.39,0.0,0,Expected,,live,0,3.25,,,model
 2026-12-15,158260,Branden Carlson,POR,DEN,C,3000,5.7,5.73,6.3,2.22,14.44,0.0,0,Expected,,live,0,4.25,,,model
 2026-12-15,158260,Chris Youngblood,POR,DEN,SF,3000,9.7,8.04,7.19,4.35,18.29,0.1,0,Expected,,live,0,2.83,,,model
-2026-12-15,158260,Deni Avdija,POR,DEN,SF/PF,9200,33.7,45.88,12.36,39.87,60.85,65.3,0,Expected,,live,1,50.17,47.09,45.85,props
+2026-12-15,158260,Deni Avdija,POR,DEN,SF/PF,9200,33.7,45.88,12.36,39.87,60.85,65.2,0,Expected,,live,1,50.17,47.09,45.85,props
 2026-12-15,158260,Donovan Clingan,POR,DEN,C,7200,29.4,36.76,11.64,30.91,51.9,27.7,0,Expected,,live,1,27.33,38.2,35.5,props
-2026-12-15,158260,Ja Morant,POR,DEN,PG/SG,6500,31.9,36.13,11.55,30.58,51.87,41.7,0,Expected,,live,1,28.42,40.1,34.33,props
+2026-12-15,158260,Ja Morant,POR,DEN,PG/SG,6500,31.9,36.13,11.55,30.58,51.87,41.6,0,Expected,,live,1,28.42,40.1,34.33,props
 2026-12-15,158260,Jayson Kent,POR,DEN,PF,3600,17.2,10.07,7.61,5.26,20.62,0.5,0,Expected,,live,0,8.25,12.97,,no props: shrunk
 2026-12-15,158260,John Tonje,POR,DEN,SF,3000,1.9,1.81,5.34,0.0,9.96,0.0,0,Expected,,live,0,1.08,,,model
 2026-12-15,158260,Micah Potter,POR,DEN,PF,3100,12.9,9.03,7.4,5.23,19.35,0.4,0,Expected,,live,0,6.83,13.66,,no props: shrunk
 2026-12-15,158260,Robert Williams,POR,DEN,C,3800,16.6,13.19,8.4,8.05,24.29,2.4,0,Expected,,live,0,13.67,19.46,,no props: shrunk
-2026-12-15,158260,Scoot Henderson,POR,DEN,PG/SG,5100,27.5,26.43,10.25,20.39,39.61,25.5,0,Expected,,live,0,23.92,25.02,24.35,props
-2026-12-15,158260,Sidy Cissoko,POR,DEN,SG,3900,27.1,19.04,9.66,13.39,31.61,25.5,0,Expected,,live,1,19.75,20.1,15.55,props
-2026-12-15,158260,Toumani Camara,POR,DEN,SF,5300,25.7,25.15,10.16,19.42,38.25,39.5,0,Expected,,live,1,28.67,22.11,23.19,props
+2026-12-15,158260,Scoot Henderson,POR,DEN,PG/SG,5100,27.5,26.43,10.25,20.39,39.61,25.4,0,Expected,,live,0,23.92,25.02,24.35,props
+2026-12-15,158260,Sidy Cissoko,POR,DEN,SG,3900,27.1,19.04,9.66,13.39,31.61,25.4,0,Expected,,live,1,19.75,20.1,15.55,props
+2026-12-15,158260,Toumani Camara,POR,DEN,SF,5300,25.7,25.15,10.16,19.42,38.25,39.4,0,Expected,,live,1,28.67,22.11,23.19,props
+2026-12-16,158376,Baylor Scheierman,BOS,WAS,SG/SF,4400,22.9,21.96,9.38,16.32,33.66,5.8,0,Confirmed,,live,0,30.42,20.0,19.39,props
+2026-12-16,158376,Chris Cenac Jr.,BOS,WAS,C,3000,2.3,2.09,5.47,0.0,10.53,0.0,0,Confirmed,,live,0,5.58,,,model
+2026-12-16,158376,Devin Carter,BOS,WAS,PG,3000,4.9,5.16,6.28,1.83,14.22,0.0,0,Confirmed,,live,0,4.5,,,model
+2026-12-16,158376,Hugo Gonzalez,BOS,WAS,SG,3700,20.9,11.52,7.81,6.93,22.2,0.3,0,Confirmed,,live,0,15.42,15.93,,no props: shrunk
+2026-12-16,158376,Jayson Tatum,BOS,WAS,SF/PF,10000,35.6,49.39,13.0,43.44,65.09,16.3,0,Confirmed,,live,1,56.67,50.43,49.84,props
+2026-12-16,158376,Jordan Walsh,BOS,WAS,SG,3900,19.0,14.31,8.69,9.21,26.17,0.7,0,Confirmed,,live,1,11.83,15.36,10.2,props
+2026-12-16,158376,Luka Garza,BOS,WAS,C,3400,16.1,10.89,7.93,6.41,21.93,0.2,0,Confirmed,,live,0,14.0,16.35,,no props: shrunk
+2026-12-16,158376,Mike Conley,BOS,WAS,PG,3400,10.1,8.46,7.2,4.77,18.12,0.1,0,Confirmed,,live,0,10.58,10.25,,no props: shrunk
+2026-12-16,158376,Mitchell Robinson,BOS,WAS,C,4100,10.8,11.46,7.99,6.69,22.05,0.3,0,Confirmed,,live,0,19.92,,,model
+2026-12-16,158376,Neemias Queta,BOS,WAS,C,5400,26.0,27.52,10.47,21.44,41.04,4.7,0,Confirmed,,live,1,24.92,28.1,25.21,props
+2026-12-16,158376,Payton Pritchard,BOS,WAS,PG/SG,5500,32.7,32.69,11.11,26.8,47.55,39.8,1,Confirmed,,live,1,30.83,31.37,31.4,props
+2026-12-16,158376,Ron Harper Jr.,BOS,WAS,SG/SF,3500,13.2,8.88,7.23,5.04,18.39,0.0,0,Confirmed,,live,0,7.08,10.63,,no props: shrunk
+2026-12-16,158376,Sam Hauser,BOS,WAS,SF/PF,4100,25.1,18.55,9.5,13.08,31.09,4.8,1,Confirmed,,live,1,22.33,20.08,14.91,props
+2026-12-16,158376,AJ Dybantsa,WAS,BOS,SF/PF,6700,34.4,30.63,10.61,24.88,44.45,2.5,0,Confirmed,,live,1,30.17,29.04,29.12,props
+2026-12-16,158376,Alexandre Sarr,WAS,BOS,C,4400,28.4,21.09,9.09,15.84,32.67,4.6,0,Confirmed,,live,1,27.58,24.86,17.37,props
+2026-12-16,158376,Anthony Davis,WAS,BOS,PF/C,9100,34.1,40.99,12.37,34.83,56.92,6.7,0,Confirmed,,live,1,46.17,40.22,40.68,props
+2026-12-16,158376,Anthony Gill,WAS,BOS,C,3000,1.2,0.82,4.88,0.0,9.03,0.0,0,Confirmed,,live,0,1.67,,,model
+2026-12-16,158376,Bilal Coulibaly,WAS,BOS,SG/SF,3600,19.1,13.34,8.27,8.15,24.34,0.2,0,Confirmed,,live,0,8.92,,,model
+2026-12-16,158376,Bub Carrington,WAS,BOS,PG,3000,7.7,5.26,6.22,1.84,13.71,0.0,0,Confirmed,,live,0,5.5,,,model
+2026-12-16,158376,Deandre Ayton,WAS,BOS,C,3000,2.4,1.87,5.1,0.0,9.68,0.0,0,Confirmed,,live,0,8.75,,,model
+2026-12-16,158376,Felix Okpara,WAS,BOS,C,3000,1.4,1.23,5.18,0.0,9.32,0.0,0,Confirmed,,live,0,2.83,,,model
+2026-12-16,158376,John Ukomadu,WAS,BOS,PF,3000,1.0,0.76,4.6,0.0,8.28,0.0,0,Confirmed,,live,0,2.25,,,model
+2026-12-16,158376,Khris Middleton,WAS,BOS,SF/PF,3200,10.8,6.58,6.99,3.05,16.34,0.0,0,Confirmed,,live,0,10.92,,,model
+2026-12-16,158376,Kyshawn George,WAS,BOS,SG,6500,32.5,28.5,10.77,22.2,42.13,3.0,0,Confirmed,,live,1,36.33,29.23,26.3,props
+2026-12-16,158376,Trae Young,WAS,BOS,PG,6900,32.6,31.61,10.54,26.45,45.9,5.4,0,Confirmed,,live,1,37.75,32.32,29.81,props
+2026-12-16,158376,Tre Johnson,WAS,BOS,PG/SG,3400,16.8,11.21,7.7,6.51,21.55,0.2,0,Confirmed,,live,0,13.67,,,model
+2026-12-16,158376,Tre Mann,WAS,BOS,PG,3000,1.5,1.09,4.97,0.0,9.54,0.0,0,Confirmed,,live,0,3.08,,,model
+2026-12-16,158376,Will Riley,WAS,BOS,PF,3400,16.2,8.92,7.37,5.0,19.38,0.1,0,Confirmed,,live,0,10.33,11.41,,no props: shrunk
+2026-12-16,158376,Chaney Johnson,BKN,DAL,SF/PF,3000,1.8,1.46,5.39,0.0,9.93,0.0,0,Confirmed,,live,0,5.92,,,model
+2026-12-16,158376,Danny Wolf,BKN,DAL,SF/PF,5000,23.4,21.68,9.24,16.37,33.41,4.0,0,Expected,,live,1,25.75,21.42,18.77,props
+2026-12-16,158376,Day'Ron Sharpe,BKN,DAL,C,6300,25.8,27.53,10.51,21.46,40.58,2.1,0,Expected,,live,1,29.33,29.41,24.99,props
+2026-12-16,158376,Egor Demin,BKN,DAL,PG/SG,3800,19.7,18.63,9.38,12.81,30.8,2.4,0,Confirmed,,live,0,19.67,16.33,15.69,props
+2026-12-16,158376,Grant Nelson,BKN,DAL,C,3300,12.1,9.92,7.54,6.06,20.31,0.2,0,Confirmed,,live,0,13.67,,,model
+2026-12-16,158376,Jordan Poole,BKN,DAL,PG,3900,16.0,11.5,7.94,6.38,22.28,0.2,0,Confirmed,,live,0,13.92,14.55,,no props: shrunk
+2026-12-16,158376,Josh Minott,BKN,DAL,SF/PF,3000,1.5,1.45,5.13,0.0,9.83,0.0,0,Confirmed,,live,0,5.67,,,model
+2026-12-16,158376,Julius Randle,BKN,DAL,PF,7500,33.8,37.22,11.94,30.96,53.2,9.9,0,Expected,,live,1,43.25,36.26,36.45,props
+2026-12-16,158376,Keon Ellis,BKN,DAL,SG/SF,3500,15.4,9.85,7.47,6.03,19.4,0.0,0,Confirmed,,live,0,6.08,,,model
+2026-12-16,158376,Mikel Brown Jr.,BKN,DAL,PG/SG,5600,28.1,27.92,10.45,21.98,41.07,12.9,0,Expected,,live,1,37.0,26.26,26.08,props
+2026-12-16,158376,Noah Clowney,BKN,DAL,SF/PF,4500,28.0,18.92,9.7,13.49,31.64,2.0,0,Confirmed,,live,0,24.67,21.96,15.05,props
+2026-12-16,158376,Trey Murphy III,BKN,DAL,SG/SF,6400,33.2,30.88,10.66,25.34,44.64,4.3,0,Expected,,live,1,27.92,32.05,28.9,props
+2026-12-16,158376,Tyler Bilodeau,BKN,DAL,PF,3000,1.0,0.9,4.97,0.0,8.81,0.0,0,Confirmed,,live,0,2.67,,,model
+2026-12-16,158376,Caleb Martin,DAL,BKN,SG,4200,23.7,19.33,9.53,13.7,31.89,1.9,0,Expected,,live,1,16.17,19.12,16.11,props
+2026-12-16,158376,Cooper Flagg,DAL,BKN,PG/SF,10200,35.9,49.12,12.83,43.28,65.09,16.4,0,Expected,,live,1,60.5,51.05,49.38,props
+2026-12-16,158376,Daniel Gafford,DAL,BKN,C,5900,27.2,29.84,10.81,23.47,43.58,26.7,0,Expected,,live,1,51.75,30.92,27.75,props
+2026-12-16,158376,Kyrie Irving,DAL,BKN,PG,7200,34.0,35.84,11.58,29.84,50.96,7.6,0,Expected,,live,1,34.42,38.62,34.21,props
+2026-12-16,158376,Marcus Sasser,DAL,BKN,PG,3000,3.0,2.31,5.39,0.0,10.96,0.0,0,Confirmed,,live,0,1.33,,,model
+2026-12-16,158376,Max Christie,DAL,BKN,SG/SF,3300,14.5,8.36,7.35,4.51,18.2,0.0,0,Confirmed,,live,0,7.5,10.65,,no props: shrunk
+2026-12-16,158376,Morez Johnson,DAL,BKN,PF/C,3700,19.6,17.1,9.24,11.87,29.57,0.8,0,Confirmed,,live,0,13.67,,,model
+2026-12-16,158376,Moussa Cisse,DAL,BKN,C,3000,2.5,2.61,5.57,0.0,11.27,0.0,0,Confirmed,,live,0,1.75,,,model
+2026-12-16,158376,Naji Marshall,DAL,BKN,SF/PF,4300,19.1,17.76,9.34,12.07,30.05,0.4,0,Confirmed,,live,0,8.75,,,model
+2026-12-16,158376,Santi Aldama,DAL,BKN,PF/C,4000,21.7,17.11,9.21,11.69,29.21,4.1,1,Expected,,live,1,18.58,21.24,12.81,props
+2026-12-16,158376,Walter Clayton Jr.,DAL,BKN,PG,3600,16.1,10.72,7.82,5.9,21.14,0.2,0,Confirmed,,live,0,11.5,14.6,,no props: shrunk
+2026-12-16,158376,Zaccharie Risacher,DAL,BKN,SG/SF,4000,22.7,18.07,9.51,12.64,30.76,1.0,0,Confirmed,,live,0,16.58,19.99,14.29,props
+2026-12-16,158376,Brandon Miller,CHA,LAC,SG/SF,6900,32.7,32.44,10.94,26.71,46.75,6.0,0,Confirmed,,live,1,36.17,32.13,30.94,props
+2026-12-16,158376,Christian Anderson,CHA,LAC,PG,4000,14.3,10.8,7.86,6.24,21.88,0.1,0,Confirmed,,live,0,15.25,12.15,,no props: shrunk
+2026-12-16,158376,Coby White,CHA,LAC,PG/SG,6500,28.8,34.03,11.36,28.03,48.45,6.1,0,Confirmed,,live,1,37.75,32.6,32.93,props
+2026-12-16,158376,Dennis Schroder,CHA,LAC,PG,4100,18.5,13.46,8.26,8.44,24.35,0.2,0,Confirmed,,live,0,10.92,14.55,9.23,props
+2026-12-16,158376,Grant Williams,CHA,LAC,SF/PF,3500,20.1,15.33,8.72,10.07,26.85,0.6,0,Confirmed,,live,0,13.33,,,model
+2026-12-16,158376,Grayson Allen,CHA,LAC,SG,5000,30.0,25.18,9.85,19.34,37.76,3.7,0,Confirmed,,live,1,21.92,27.71,22.21,props
+2026-12-16,158376,Moussa Diabate,CHA,LAC,C,5600,29.8,28.21,10.64,22.26,41.92,11.1,0,Confirmed,,live,1,33.92,27.58,26.22,props
+2026-12-16,158376,Naz Reid,CHA,LAC,PF/C,7000,34.2,32.37,10.87,26.85,46.57,2.3,0,Confirmed,,live,1,27.75,33.28,30.63,props
+2026-12-16,158376,Royce O'Neale,CHA,LAC,SF/PF,3000,2.9,2.06,5.39,0.0,9.98,0.0,0,Confirmed,,live,0,5.58,,,model
+2026-12-16,158376,Ryan Kalkbrenner,CHA,LAC,C,3300,13.9,8.65,7.54,4.96,19.3,0.1,0,Confirmed,,live,0,10.5,11.39,,no props: shrunk
+2026-12-16,158376,Sion James,CHA,LAC,SG/SF,3100,8.0,5.03,6.24,1.57,13.43,0.0,0,Confirmed,,live,0,4.17,,,model
+2026-12-16,158376,Tidjane Salaun,CHA,LAC,PF,3200,6.7,5.43,6.67,1.99,15.02,0.0,0,Confirmed,,live,0,10.08,,,model
+2026-12-16,158376,Baba Miller,LAC,CHA,PF/C,3000,2.3,2.12,5.46,0.0,10.69,0.0,0,Confirmed,,live,0,13.83,,,model
+2026-12-16,158376,Blake Wesley,LAC,CHA,PG,3000,0.9,0.69,4.78,0.0,8.66,0.0,0,Expected,,live,0,3.5,,,model
+2026-12-16,158376,Brandon Ingram,LAC,CHA,SG,7300,33.8,34.6,11.0,28.89,49.27,7.3,0,Confirmed,,live,1,40.67,31.39,33.9,props
+2026-12-16,158376,Brook Lopez,LAC,CHA,C,5100,25.1,19.03,9.59,13.35,31.73,0.6,0,Confirmed,,live,1,13.08,22.04,15.18,props
+2026-12-16,158376,Cam Christie,LAC,CHA,SG,3000,1.5,1.02,4.98,0.0,9.11,0.0,0,Confirmed,,live,0,2.75,,,model
+2026-12-16,158376,Darius Garland,LAC,CHA,PG,7100,32.6,33.4,11.07,28.19,48.09,5.3,0,Confirmed,,live,1,34.33,30.99,32.4,props
+2026-12-16,158376,Derrick Jones Jr.,LAC,CHA,SF,4400,27.9,17.53,9.15,12.07,29.89,1.8,0,Confirmed,,live,1,22.0,18.95,13.77,props
+2026-12-16,158376,Gradey Dick,LAC,CHA,SF/PF,3000,1.4,1.05,4.97,0.0,9.32,0.0,0,Confirmed,,live,0,9.58,,,model
+2026-12-16,158376,Isaiah Jackson,LAC,CHA,C,3600,16.2,15.91,8.86,10.88,27.51,1.3,0,Confirmed,,live,0,18.25,,,model
+2026-12-16,158376,Jalen Pickett,LAC,CHA,PG,3000,1.1,0.84,4.77,0.0,8.54,0.0,0,Confirmed,,live,0,2.58,,,model
+2026-12-16,158376,Keaton Wagler,LAC,CHA,PG/SG,3500,16.2,17.34,9.14,11.84,29.12,1.5,0,Confirmed,,live,0,16.58,13.87,14.45,props
+2026-12-16,158376,Kobe Sanders,LAC,CHA,SF/PF,3200,9.8,6.92,6.92,3.28,16.63,0.0,0,Confirmed,,live,0,8.25,,,model
+2026-12-16,158376,Kris Dunn,LAC,CHA,PG/SG,3500,16.9,11.99,7.93,7.19,22.89,0.2,0,Confirmed,,live,0,10.92,,,model
+2026-12-16,158376,Max Strus,LAC,CHA,SG/SF,4100,23.4,17.96,9.28,12.18,29.95,0.9,0,Confirmed,,live,0,17.08,16.98,14.7,props
+2026-12-16,158376,Nick Martinelli,LAC,CHA,SF,3000,1.0,0.89,4.61,0.0,8.8,0.0,0,Confirmed,,live,0,6.0,,,model
+2026-12-16,158376,Rui Hachimura,LAC,CHA,PF,5300,29.9,22.84,9.62,17.54,35.07,2.7,0,Confirmed,,live,1,25.83,22.74,20.05,props
+2026-12-16,158376,Buddy Hield,CHI,UTA,SG/SF,5700,15.1,16.88,9.17,11.76,28.66,0.2,0,Expected,,live,0,18.5,16.12,,no props: shrunk
+2026-12-16,158376,Dailyn Swain,CHI,UTA,SF/PF,3000,3.3,2.96,5.74,0.0,10.99,0.0,0,Expected,,live,0,10.58,,,model
+2026-12-16,158376,Drew Peterson,CHI,UTA,SF,3000,0.4,0.3,5.1,0.0,9.0,0.0,0,Expected,,live,0,5.03,,,model
+2026-12-16,158376,Isaac Okoro,CHI,UTA,SG/SF,4600,26.9,18.67,9.53,13.32,31.35,2.1,0,Expected,,live,1,25.33,19.32,15.2,props
+2026-12-16,158376,Jalen Smith,CHI,UTA,PF/C,6200,24.6,27.32,10.6,21.23,40.58,2.0,0,Expected,,live,1,24.83,27.81,25.0,props
+2026-12-16,158376,Jordan Hawkins,CHI,UTA,SG,3000,7.7,7.07,6.73,3.46,15.94,0.1,0,Expected,,live,0,13.42,,,model
+2026-12-16,158376,Josh Giddey,CHI,UTA,PG,7800,29.0,35.85,11.26,29.81,50.2,4.9,0,Expected,,live,1,33.58,36.65,34.59,props
+2026-12-16,158376,Leonard Miller,CHI,UTA,C,3000,2.4,2.44,5.53,0.0,10.85,0.0,0,Expected,,live,0,9.0,,,model
+2026-12-16,158376,Matas Buzelis,CHI,UTA,PF,6500,29.3,30.46,10.57,25.06,44.25,2.7,0,Expected,,live,1,27.42,31.37,28.47,props
+2026-12-16,158376,Nic Claxton,CHI,UTA,C,4600,21.8,18.73,9.49,12.88,31.26,1.3,0,Expected,,live,0,21.25,21.13,14.95,props
+2026-12-16,158376,Noa Essengue,CHI,UTA,PF,3600,12.2,9.35,7.31,5.41,19.02,0.1,0,Expected,,live,0,13.75,11.15,,no props: shrunk
+2026-12-16,158376,Norman Powell,CHI,UTA,SG/SF,6200,29.2,32.78,10.79,27.08,47.32,7.2,0,Expected,,live,1,28.08,31.2,31.55,props
+2026-12-16,158376,Patrick Williams,CHI,UTA,SF/PF,3800,16.5,12.58,8.11,7.67,23.69,0.2,0,Expected,,live,0,11.5,,,model
+2026-12-16,158376,Tre Jones,CHI,UTA,PG,5700,19.8,24.52,9.99,18.59,37.4,1.3,0,Expected,,live,0,22.17,23.63,22.09,props
+2026-12-16,158376,Zach Collins,CHI,UTA,C,3000,1.7,1.72,5.38,0.0,10.37,0.0,0,Expected,,live,0,10.75,,,model
+2026-12-16,158376,Ace Bailey,UTA,CHI,SF,6100,30.0,25.78,10.13,19.76,38.75,1.6,0,Expected,,live,1,20.83,30.1,22.57,props
+2026-12-16,158376,Brice Sensabaugh,UTA,CHI,SG/SF,5400,24.3,21.82,9.45,16.7,33.9,1.6,0,Expected,,live,0,29.17,27.3,17.88,props
+2026-12-16,158376,Cam Thomas,UTA,CHI,PG/SG,3300,14.3,9.58,7.26,5.62,19.1,0.2,0,Expected,,live,0,15.25,13.71,,no props: shrunk
+2026-12-16,158376,Isaiah Collier,UTA,CHI,PG,3000,3.8,4.4,6.14,1.06,12.82,0.0,0,Expected,,live,0,14.92,,,model
+2026-12-16,158376,Jaren Jackson Jr.,UTA,CHI,PF/C,5400,23.1,24.21,9.83,18.3,36.46,2.7,0,Expected,,live,1,19.25,27.77,20.93,props
+2026-12-16,158376,Jaxson Hayes,UTA,CHI,C,4300,21.6,20.88,9.38,16.03,33.35,3.3,0,Expected,,live,0,25.17,22.92,17.44,props
+2026-12-16,158376,Josh Okogie,UTA,CHI,PF,3100,8.2,5.58,6.44,2.12,14.61,0.0,0,Expected,,live,0,4.08,,,model
+2026-12-16,158376,Jusuf Nurkic,UTA,CHI,C,5800,22.3,28.86,10.71,22.79,42.96,11.1,0,Expected,,live,1,34.58,31.91,26.28,props
+2026-12-16,158376,Keyonte George,UTA,CHI,PG,7300,35.3,38.13,11.97,32.42,53.68,10.1,0,Expected,,live,1,40.83,40.71,36.84,props
+2026-12-16,158376,Kyle Filipowski,UTA,CHI,PF/C,3000,5.0,6.35,6.77,2.82,15.44,0.0,0,Expected,,live,0,11.17,,,model
+2026-12-16,158376,Lauri Markkanen,UTA,CHI,SF/PF,6600,30.6,32.42,10.79,26.66,46.19,3.4,0,Expected,,live,1,26.5,36.46,30.12,props
+2026-12-16,158376,Mo Bamba,UTA,CHI,C,3000,2.9,3.1,5.62,0.0,11.24,0.0,0,Expected,,live,0,3.58,,,model
+2026-12-16,158376,Svi Mykhailiuk,UTA,CHI,SG,3600,18.5,10.91,7.88,5.99,21.46,0.2,0,Expected,,live,0,16.58,15.07,,no props: shrunk
+2026-12-16,158376,Ausar Thompson,DET,PHX,PF,7400,30.0,34.78,11.3,28.96,49.38,3.7,0,Confirmed,,live,1,36.17,31.64,34.1,props
+2026-12-16,158376,Chaz Lanier,DET,PHX,SG/SF,3100,9.6,5.74,6.78,2.24,15.41,0.0,0,Confirmed,,live,0,2.08,,,model
+2026-12-16,158376,Daniss Jenkins,DET,PHX,PG/SG,6300,33.2,31.65,10.65,26.06,45.4,6.3,0,Confirmed,,live,1,32.42,29.91,30.31,props
+2026-12-16,158376,Duncan Robinson,DET,PHX,SG/SF,4900,29.2,23.59,9.52,18.37,36.29,4.4,0,Confirmed,,live,1,23.17,22.7,21.04,props
+2026-12-16,158376,EJ Harkless,DET,PHX,PG,3000,5.9,8.7,7.41,4.94,18.77,0.1,0,Expected,no NBA history,live,0,,13.5,,no props: shrunk
+2026-12-16,158376,Ebuka Okorie,DET,PHX,PG,3200,15.5,8.85,7.47,4.99,18.99,0.1,0,Confirmed,,live,0,13.33,12.55,,no props: shrunk
+2026-12-16,158376,Isaac Jones,DET,PHX,PF/C,3000,3.1,2.34,5.54,0.0,10.88,0.0,0,Confirmed,,live,0,2.0,,,model
+2026-12-16,158376,Jalen Duren,DET,PHX,C,6000,22.4,28.12,10.6,22.4,41.75,6.5,0,Confirmed,,live,1,28.88,29.77,25.7,props
+2026-12-16,158376,John Collins,DET,PHX,PF/C,5500,27.1,24.1,9.93,18.42,36.69,4.0,0,Confirmed,,live,1,28.5,24.41,21.4,props
+2026-12-16,158376,Kevin Huerter,DET,PHX,SG/SF,4800,24.5,21.62,9.29,16.14,33.5,1.2,0,Confirmed,,live,0,18.75,19.4,19.06,props
+2026-12-16,158376,Ronald Holland II,DET,PHX,SF/PF,3500,19.4,11.33,8.05,6.11,22.26,0.3,0,Confirmed,,live,0,16.25,16.78,,no props: shrunk
+2026-12-16,158376,Tolu Smith,DET,PHX,C,3800,20.1,13.5,8.56,8.4,24.83,0.9,0,Confirmed,,live,0,25.08,20.25,,no props: shrunk
+2026-12-16,158376,Dejounte Murray,PHX,DET,PG,5400,29.6,27.28,10.36,21.35,40.22,3.9,0,Confirmed,,live,1,18.67,30.32,24.5,props
+2026-12-16,158376,Devin Booker,PHX,DET,SG,8200,36.1,36.89,11.55,30.8,51.49,3.6,0,Confirmed,,live,1,33.67,36.47,35.99,props
+2026-12-16,158376,Dillon Brooks,PHX,DET,SF/PF,5700,32.3,27.52,10.35,21.12,40.56,8.4,0,Confirmed,,live,1,33.92,26.97,25.42,props
+2026-12-16,158376,Duop Reath,PHX,DET,C,3000,1.6,1.27,5.0,0.0,9.11,0.0,0,Confirmed,,live,0,3.83,,,model
+2026-12-16,158376,Jamaree Bouyea,PHX,DET,PG/SG,3000,8.0,6.56,6.74,2.97,15.08,0.0,0,Confirmed,,live,0,4.25,,,model
+2026-12-16,158376,Jordan Goodwin,PHX,DET,SG/SF,4300,22.5,22.83,9.64,17.39,34.81,4.2,0,Confirmed,,live,0,20.42,19.27,20.67,props
+2026-12-16,158376,Khaman Maluach,PHX,DET,C,4000,25.0,20.56,8.99,15.1,32.07,5.9,0,Confirmed,,live,1,19.5,22.11,17.17,props
+2026-12-16,158376,Miles Bridges,PHX,DET,PF,6700,30.9,28.35,10.47,22.37,42.1,2.0,0,Confirmed,,live,1,30.92,28.7,26.2,props
+2026-12-16,158376,Oso Ighodaro,PHX,DET,C,4300,22.4,16.36,9.02,10.96,28.32,0.4,0,Confirmed,,live,0,13.42,16.99,12.59,props
+2026-12-16,158376,Pat Spencer,PHX,DET,SG,3000,2.3,1.79,5.32,0.0,10.11,0.0,0,Confirmed,,live,0,1.83,,,model
+2026-12-16,158376,Rasheer Fleming,PHX,DET,SF/PF,3000,6.3,4.3,6.32,0.86,13.5,0.0,0,Confirmed,,live,0,0.67,,,model
+2026-12-16,158376,Ryan Dunn,PHX,DET,SF/PF,3400,22.6,11.17,7.71,6.56,21.7,0.2,0,Confirmed,,live,0,11.08,17.04,,no props: shrunk
+2026-12-16,158376,Alperen Sengun,HOU,MIL,PF/C,9500,19.8,41.49,12.44,35.48,57.95,7.2,0,Expected,,live,1,53.17,30.75,43.07,props
+2026-12-16,158376,Amen Thompson,HOU,MIL,PG/SG,7500,34.0,35.21,11.17,29.44,49.64,6.6,0,Expected,,live,1,43.5,39.67,33.19,props
+2026-12-16,158376,Bogdan Bogdanovic,HOU,MIL,SF,3200,4.5,4.09,6.25,0.84,13.39,0.0,0,Expected,,live,0,9.92,,,model
+2026-12-16,158376,Bruce Thornton,HOU,MIL,PG/SG,3000,1.2,1.08,4.75,0.0,8.97,0.0,0,Expected,,live,0,2.33,,,model
+2026-12-16,158376,Clint Capela,HOU,MIL,C,3000,1.6,1.87,5.3,0.0,9.71,0.0,0,Expected,,live,0,4.17,,,model
+2026-12-16,158376,Fred VanVleet,HOU,MIL,PG,5800,29.9,29.19,10.7,22.95,42.98,5.7,0,Expected,,live,1,24.5,29.37,27.18,props
+2026-12-16,158376,Isaiah Crawford,HOU,MIL,SF/PF,3100,1.5,1.46,5.25,0.0,9.59,0.0,0,Expected,,live,0,0.5,,,model
+2026-12-16,158376,Jabari Smith Jr.,HOU,MIL,SF/PF,6300,32.8,26.67,10.1,21.15,40.27,2.2,0,Expected,,live,1,28.67,33.31,23.15,props
+2026-12-16,158376,Jae'Sean Tate,HOU,MIL,SF/PF,3000,1.0,0.87,4.74,0.0,8.65,0.0,0,Expected,,live,0,0.67,,,model
+2026-12-16,158376,Kevin Durant,HOU,MIL,SF,7700,33.6,37.58,11.7,31.85,53.2,9.5,0,Expected,,live,1,47.42,42.15,35.85,props
+2026-12-16,158376,Marcus Smart,HOU,MIL,PG/SG,4200,24.7,19.28,9.65,13.65,32.32,1.7,0,Expected,,live,0,18.75,20.15,15.85,props
+2026-12-16,158376,Oscar Tshiebwe,HOU,MIL,C,3000,2.0,2.61,5.63,0.0,11.16,0.0,0,Expected,,live,0,10.17,,,model
+2026-12-16,158376,Reed Sheppard,HOU,MIL,PG/SG,4000,16.6,13.18,8.24,8.04,23.85,0.1,0,Expected,,live,0,9.25,18.13,,no props: shrunk
+2026-12-16,158376,Steven Adams,HOU,MIL,C,3700,10.9,9.6,7.39,5.68,19.41,0.2,0,Expected,,live,0,15.75,11.11,,no props: shrunk
+2026-12-16,158376,Tari Eason,HOU,MIL,SF/PF,4900,25.7,19.43,9.65,13.32,31.69,1.7,0,Expected,,live,0,27.58,27.84,,no props: shrunk
+2026-12-16,158376,AJ Green,MIL,HOU,SG/SF,3900,21.2,11.74,7.94,7.16,22.46,0.1,0,Expected,,live,0,11.0,15.16,,no props: shrunk
+2026-12-16,158376,Brayden Burries,MIL,HOU,PG/SG,5500,25.5,25.6,10.15,19.94,38.95,3.4,0,Expected,,live,0,31.58,25.35,23.2,props
+2026-12-16,158376,Caris LeVert,MIL,HOU,PG/SF,3700,21.8,11.96,7.99,7.43,22.6,0.1,1,Expected,,live,1,4.42,17.05,,no props: shrunk
+2026-12-16,158376,Cormac Ryan,MIL,HOU,PG,3000,6.0,5.36,6.68,1.74,15.06,0.0,0,Expected,,live,0,10.5,,,model
+2026-12-16,158376,Gary Trent Jr.,MIL,HOU,SF,3000,5.9,4.02,6.12,0.62,12.55,0.0,0,Expected,,live,0,3.75,,,model
+2026-12-16,158376,Jericho Sims,MIL,HOU,C,3000,7.1,5.35,6.23,1.73,13.48,0.0,0,Expected,,live,0,3.92,,,model
+2026-12-16,158376,Kel'el Ware,MIL,HOU,PF/C,6900,28.6,30.88,10.55,25.43,44.91,2.3,0,Expected,,live,1,28.25,31.54,29.0,props
+2026-12-16,158376,Kyle Kuzma,MIL,HOU,PF,5000,21.2,22.79,9.58,17.53,35.49,3.2,0,Expected,,live,1,21.67,18.46,20.77,props
+2026-12-16,158376,Ousmane Dieng,MIL,HOU,SF/PF,3700,18.3,19.48,9.68,13.74,32.3,1.1,0,Expected,,live,0,11.83,15.27,17.0,props
+2026-12-16,158376,Pete Nance,MIL,HOU,C,3900,23.2,11.87,8.0,6.96,22.66,0.3,0,Expected,,live,0,18.58,15.5,,no props: shrunk
+2026-12-16,158376,Ryan Rollins,MIL,HOU,PG,6100,28.7,29.17,10.73,23.27,42.96,1.6,0,Expected,,live,1,20.33,28.13,27.38,props
+2026-12-16,158376,Tyler Herro,MIL,HOU,PG/SG,7700,32.2,34.67,11.01,28.69,48.41,2.4,0,Expected,,live,1,28.33,32.19,33.85,props
+2026-12-16,158376,Al Horford,GSW,IND,C,3200,16.7,9.93,7.57,6.17,20.04,0.2,0,Confirmed,,live,0,13.17,15.27,,no props: shrunk
+2026-12-16,158376,Brandin Podziemski,GSW,IND,PG/SG,6800,33.7,33.21,10.95,27.14,47.1,5.1,0,Confirmed,,live,1,35.25,31.52,32.06,props
+2026-12-16,158376,Brandon Williams,GSW,IND,PG,3800,20.3,21.83,9.38,16.26,34.08,3.2,0,Confirmed,,live,0,16.17,,,model
+2026-12-16,158376,Charles Bassey,GSW,IND,C,5000,24.3,26.29,10.25,20.02,39.27,4.8,0,Confirmed,,live,1,20.58,27.35,23.74,props
+2026-12-16,158376,Draymond Green,GSW,IND,PF/C,4800,26.8,21.11,9.76,15.09,33.34,4.5,0,Confirmed,,live,1,24.17,22.21,17.88,props
+2026-12-16,158376,Gary Payton II,GSW,IND,SG/SF,3100,17.8,9.9,7.94,6.16,20.66,0.2,0,Confirmed,,live,0,9.17,15.85,,no props: shrunk
+2026-12-16,158376,Georges Niang,GSW,IND,PF,3500,21.0,10.61,7.5,6.27,20.78,0.2,0,Confirmed,,live,0,12.83,14.97,,no props: shrunk
+2026-12-16,158376,Graham Ike,GSW,IND,C,3000,2.6,2.68,5.82,0.0,11.89,0.0,0,Confirmed,,live,0,1.92,,,model
+2026-12-16,158376,Gui Santos,GSW,IND,SF/PF,4300,25.3,22.62,9.69,17.05,35.07,4.6,0,Confirmed,,live,1,18.67,22.44,19.81,props
+2026-12-16,158376,L.J. Cryer,GSW,IND,PG,3000,2.7,2.23,5.53,0.0,10.79,0.0,0,Confirmed,,live,0,5.17,,,model
+2026-12-16,158376,Malevy Leons,GSW,IND,SF/PF,3000,3.8,2.87,5.52,0.0,10.76,0.0,0,Confirmed,,live,0,3.17,,,model
+2026-12-16,158376,Will Richard,GSW,IND,SG/SF,3000,11.3,6.99,6.88,3.31,16.56,0.0,0,Confirmed,,live,0,8.5,,,model
+2026-12-16,158376,Yaxel Lendeborg,GSW,IND,SF/PF,8000,33.5,37.16,11.72,31.28,52.23,6.9,0,Confirmed,,live,1,44.5,36.85,36.27,props
+2026-12-16,158376,Aaron Nesmith,IND,GSW,SG/SF,5000,30.8,25.08,9.67,19.78,37.33,10.8,0,Confirmed,,live,1,33.83,25.24,22.53,props
+2026-12-16,158376,Andrew Nembhard,IND,GSW,PG/SG,6200,32.4,28.24,10.66,21.71,41.89,2.0,0,Confirmed,,live,1,23.25,32.28,25.4,props
+2026-12-16,158376,Ivica Zubac,IND,GSW,C,6500,29.1,31.61,10.8,26.03,45.47,7.5,0,Confirmed,,live,1,41.75,32.38,29.8,props
+2026-12-16,158376,Jalen Slawson,IND,GSW,SF,3200,11.2,8.24,7.19,4.66,17.77,0.0,0,Confirmed,,live,0,8.08,11.02,,no props: shrunk
+2026-12-16,158376,Jarace Walker,IND,GSW,SF/PF,3000,3.9,3.76,5.95,0.42,12.24,0.0,0,Confirmed,,live,0,9.67,,,model
+2026-12-16,158376,Jay Huff,IND,GSW,C,3400,5.3,5.32,6.71,1.95,14.73,0.0,0,Confirmed,,live,0,8.75,,,model
+2026-12-16,158376,Kelly Oubre Jr.,IND,GSW,SG/SF,5100,28.8,21.68,9.35,16.13,33.74,1.9,0,Confirmed,,live,0,27.0,26.75,17.8,props
+2026-12-16,158376,Larry Nance Jr.,IND,GSW,C,3100,6.5,5.78,6.55,2.38,14.92,0.0,0,Confirmed,,live,0,9.42,,,model
+2026-12-16,158376,Obi Toppin,IND,GSW,PF/C,3900,18.1,19.32,9.58,13.53,32.11,2.4,0,Confirmed,,live,0,22.58,19.74,15.98,props
+2026-12-16,158376,Pascal Siakam,IND,GSW,PF,7600,30.8,35.09,11.07,29.16,48.78,3.7,0,Confirmed,,live,1,35.33,37.61,33.41,props
+2026-12-16,158376,T.J. McConnell,IND,GSW,PG,4300,14.5,20.41,8.96,15.41,31.65,1.5,0,Confirmed,,live,0,15.92,17.91,17.74,props
+2026-12-16,158376,Tyrese Haliburton,IND,GSW,PG,8000,29.0,33.64,10.99,27.73,47.84,2.2,0,Confirmed,,live,1,34.58,40.96,30.9,props
+2026-12-16,158376,Cam Spencer,MEM,MIA,PG/SG,6600,31.2,34.74,11.1,29.22,49.88,10.7,0,Expected,,live,1,36.5,33.39,33.73,props
+2026-12-16,158376,Cedric Coward,MEM,MIA,SG,7400,29.8,39.39,11.92,33.17,54.62,20.3,0,Expected,,live,1,52.25,35.83,39.38,props
+2026-12-16,158376,Isaiah Stewart,MEM,MIA,C,4200,19.4,18.5,9.37,12.53,30.53,1.7,0,Expected,,live,0,22.33,,,model
+2026-12-16,158376,Jahmai Mashack,MEM,MIA,PG/SG,3200,11.5,7.79,7.21,4.15,17.69,0.0,0,Expected,,live,0,4.67,,,model
+2026-12-16,158376,Javon Small,MEM,MIA,PG/SG,4100,14.5,12.42,8.04,7.48,23.08,0.7,0,Expected,,live,0,25.75,15.55,,no props: shrunk
+2026-12-16,158376,Jaylen Wells,MEM,MIA,SF,4000,24.6,17.46,9.3,12.17,29.96,1.4,0,Expected,,live,1,14.5,18.92,13.68,props
+2026-12-16,158376,Jerami Grant,MEM,MIA,SF/PF,3700,20.1,18.14,9.21,12.68,29.91,1.4,0,Expected,,live,0,13.67,17.66,14.81,props
+2026-12-16,158376,Kris Murray,MEM,MIA,PF,4300,27.1,17.09,9.35,11.96,29.62,1.1,0,Expected,,live,1,18.08,19.62,13.07,props
+2026-12-16,158376,Olivier-Maxence Prosper,MEM,MIA,SF/PF,3000,5.2,4.71,5.9,1.4,12.97,0.0,0,Expected,,live,0,4.92,,,model
+2026-12-16,158376,Quinten Post,MEM,MIA,C,3000,1.6,1.42,4.97,0.0,9.16,0.0,0,Expected,,live,0,1.92,,,model
+2026-12-16,158376,Scotty Pippen Jr.,MEM,MIA,PG,3800,13.7,11.2,7.88,6.4,22.01,0.2,0,Expected,,live,0,12.0,14.48,,no props: shrunk
+2026-12-16,158376,Taylor Hendricks,MEM,MIA,SF/PF,3600,18.9,11.63,8.1,6.67,22.31,0.2,0,Expected,,live,0,14.25,16.87,,no props: shrunk
+2026-12-16,158376,Zach Edey,MEM,MIA,C,4800,22.3,22.52,9.46,17.24,34.84,4.6,0,Expected,,live,1,25.08,24.66,19.28,props
+2026-12-16,158376,Andrew Wiggins,MIA,MEM,SF/PF,3600,20.7,16.46,9.2,11.12,29.02,1.0,0,Expected,,live,0,15.67,,,model
+2026-12-16,158376,Bam Adebayo,MIA,MEM,C,7900,32.4,38.05,11.85,31.82,53.24,5.0,0,Expected,,live,1,41.5,39.66,36.93,props
+2026-12-16,158376,Bobby Portis,MIA,MEM,PF/C,3800,16.3,16.76,9.05,11.56,29.13,0.9,0,Expected,,live,0,16.17,,,model
+2026-12-16,158376,Davion Mitchell,MIA,MEM,PG,6700,33.3,30.39,10.59,25.07,44.33,2.7,0,Expected,,live,1,29.5,31.14,28.42,props
+2026-12-16,158376,Dru Smith,MIA,MEM,PG,3100,7.2,5.94,6.67,2.35,14.95,0.0,0,Expected,,live,0,12.92,,,model
+2026-12-16,158376,Giannis Antetokounmpo,MIA,MEM,PF,11000,31.3,51.62,13.63,44.87,67.93,12.6,0,Expected,,live,1,55.17,50.68,52.72,props
+2026-12-16,158376,Keshad Johnson,MIA,MEM,SF,3000,0.6,0.59,4.7,0.0,8.24,0.0,0,Expected,,live,0,1.5,,,model
+2026-12-16,158376,Klay Thompson,MIA,MEM,SG/SF,4700,25.2,22.97,9.71,17.67,35.43,5.1,0,Expected,,live,1,26.33,23.54,20.08,props
+2026-12-16,158376,Myron Gardner,MIA,MEM,SG/SF,3400,5.2,4.05,6.26,0.8,13.34,0.0,0,Expected,,live,0,9.25,,,model
+2026-12-16,158376,Nick Richards,MIA,MEM,C,3000,1.5,1.46,5.12,0.0,9.62,0.0,0,Expected,,live,0,6.58,,,model
+2026-12-16,158376,Nikola Jovic,MIA,MEM,PF/C,3300,12.2,8.53,7.19,4.67,18.15,0.1,0,Expected,,live,0,16.83,11.09,,no props: shrunk
+2026-12-16,158376,Pelle Larsson,MIA,MEM,SF,4200,26.7,20.66,9.26,15.55,32.63,3.4,0,Expected,,live,1,21.42,21.2,17.47,props
+2026-12-16,158376,Ryan Conwell,MIA,MEM,PG/SG,3700,22.3,16.58,9.33,11.19,29.02,1.4,0,Expected,,live,0,20.33,17.38,12.81,props
+2026-12-16,158376,Simone Fontecchio,MIA,MEM,SG,3000,2.4,2.23,5.45,0.0,10.64,0.0,0,Expected,,live,0,9.67,,,model
+2026-12-16,158376,Tim Hardaway Jr.,MIA,MEM,SG/SF,3000,2.1,1.56,5.4,0.0,10.03,0.0,0,Expected,,live,0,5.92,,,model
+2026-12-16,158376,Tre Donaldson,MIA,MEM,PG,3000,0.7,0.59,4.76,0.0,8.34,0.0,0,Expected,,live,0,0.33,,,model
+2026-12-16,158376,Bryce McGowens,NOP,NYK,SG/SF,3400,14.1,8.46,7.27,4.73,18.36,0.1,0,Expected,,live,0,14.0,10.25,,no props: shrunk
+2026-12-16,158376,DeAndre Jordan,NOP,NYK,C,3000,1.5,1.4,5.3,0.0,10.0,0.0,0,Expected,,live,0,16.92,,,model
+2026-12-16,158376,Derik Queen,NOP,NYK,PF/C,5100,22.5,26.49,10.27,20.77,39.72,8.3,0,Expected,,live,0,32.33,25.55,24.33,props
+2026-12-16,158376,Herbert Jones,NOP,NYK,SF,3600,23.0,15.49,8.71,10.25,27.03,0.4,0,Expected,,live,0,11.08,14.49,11.91,props
+2026-12-16,158376,Jalen Green,NOP,NYK,PG/SG,5300,27.8,25.16,10.16,19.61,38.5,4.9,0,Expected,,live,1,25.75,24.93,22.69,props
+2026-12-16,158376,Jeremiah Fears,NOP,NYK,PG,6400,28.5,29.04,10.6,23.04,43.11,1.5,0,Expected,,live,1,19.83,28.99,27.04,props
+2026-12-16,158376,Michael Porter Jr.,NOP,NYK,SF,7400,33.5,33.23,10.89,27.44,46.95,4.3,0,Expected,,live,1,36.17,33.98,31.63,props
+2026-12-16,158376,Saddiq Bey,NOP,NYK,SG/SF,5200,24.6,19.41,9.66,13.54,32.43,0.6,0,Expected,,live,0,18.92,20.91,15.88,props
+2026-12-16,158376,Terance Mann,NOP,NYK,PG,3000,1.3,0.77,4.98,0.0,8.81,0.0,0,Expected,,live,0,2.0,,,model
+2026-12-16,158376,Trendon Watford,NOP,NYK,PF/C,3200,12.3,7.91,7.19,4.21,17.6,0.0,0,Expected,,live,0,9.75,10.18,,no props: shrunk
+2026-12-16,158376,Yves Missi,NOP,NYK,C,4500,17.3,16.26,8.76,10.98,27.67,0.9,0,Expected,,live,1,19.58,15.72,12.69,props
+2026-12-16,158376,Zion Williamson,NOP,NYK,PF,7700,33.4,36.34,11.67,30.12,50.8,7.4,0,Expected,,live,1,43.08,34.97,35.53,props
+2026-12-16,158376,Andre Drummond,NYK,NOP,C,3900,8.7,9.99,7.76,5.91,20.38,0.0,0,Expected,,live,0,9.42,,,model
+2026-12-16,158376,Dalton Knecht,NYK,NOP,SF,3000,1.7,1.61,4.98,0.0,9.2,0.0,0,Expected,,live,0,0.5,,,model
+2026-12-16,158376,Jaden Akins,NYK,NOP,PG/SG,3000,0.5,0.49,4.55,0.0,8.08,0.0,0,Expected,,live,0,0.0,,,model
+2026-12-16,158376,Jalen Brunson,NYK,NOP,PG,8600,35.3,42.68,12.54,36.41,59.23,6.0,0,Expected,,live,1,34.58,41.97,42.58,props
+2026-12-16,158376,James Wiseman,NYK,NOP,C,3500,10.7,8.77,7.16,4.87,18.42,0.0,0,Expected,,live,0,7.17,10.36,,no props: shrunk
+2026-12-16,158376,Jose Alvarado,NYK,NOP,PG,3300,7.0,6.67,6.92,3.28,16.5,0.0,0,Expected,,live,0,3.17,,,model
+2026-12-16,158376,Josh Hart,NYK,NOP,SG/SF,6300,31.9,28.19,10.47,22.07,41.29,1.7,0,Expected,,live,1,20.83,29.26,25.88,props
+2026-12-16,158376,Karl-Anthony Towns,NYK,NOP,C,8700,32.5,46.3,12.51,40.7,61.12,14.2,0,Expected,,live,1,47.17,48.81,46.08,props
+2026-12-16,158376,Landry Shamet,NYK,NOP,SG/SF,4500,30.7,20.16,9.14,14.94,31.75,1.7,0,Expected,,live,0,23.83,21.27,16.8,props
+2026-12-16,158376,Mikal Bridges,NYK,NOP,SF,5900,34.4,28.53,10.83,21.88,42.07,7.3,0,Expected,,live,1,37.0,28.4,26.49,props
+2026-12-16,158376,OG Anunoby,NYK,NOP,PF,6300,32.8,31.72,10.33,26.1,45.02,6.4,0,Expected,,live,1,42.25,32.11,29.99,props
+2026-12-16,158376,Pacome Dadiet,NYK,NOP,PF,3000,2.8,2.25,5.48,0.0,10.81,0.0,0,Expected,,live,0,0.42,,,model
+2026-12-16,158376,Tyler Kolek,NYK,NOP,PG,3800,9.6,9.86,7.66,6.09,20.74,0.1,0,Expected,,live,0,13.42,,,model
+2026-12-16,158376,Tyler Nickel,NYK,NOP,SG/SF,3000,1.3,1.11,4.75,0.0,8.75,0.0,0,Expected,,live,0,1.67,,,model
+2026-12-16,158376,Craig Porter Jr.,CLE,ORL,PG,3000,1.6,1.22,5.0,0.0,9.08,0.0,0,Confirmed,,live,0,1.42,,,model
+2026-12-16,158376,Donovan Mitchell,CLE,ORL,SG,8800,34.8,40.53,12.36,33.56,55.92,7.2,0,Confirmed,,live,1,44.42,39.98,40.12,props
+2026-12-16,158376,Evan Mobley,CLE,ORL,PF/C,6800,32.6,32.98,10.86,27.23,46.7,5.3,0,Confirmed,,live,1,30.0,35.28,31.07,props
+2026-12-16,158376,James Harden,CLE,ORL,PG,7600,34.8,35.47,11.21,29.8,49.44,6.6,0,Confirmed,,live,1,38.92,35.75,34.25,props
+2026-12-16,158376,Jarrett Allen,CLE,ORL,C,6400,27.8,27.68,10.3,22.09,40.89,1.0,0,Confirmed,,live,1,19.25,29.35,25.19,props
+2026-12-16,158376,Jaylon Tyson,CLE,ORL,PF,4400,15.4,11.57,7.89,6.61,22.23,0.1,0,Confirmed,,live,0,8.67,11.42,,no props: shrunk
+2026-12-16,158376,Mario Hezonja,CLE,ORL,SF/PF,3100,3.9,3.5,5.89,0.35,11.32,0.0,0,Confirmed,,live,0,11.75,,,model
+2026-12-16,158376,Meleek Thomas,CLE,ORL,PG/SF,4300,17.4,14.9,8.55,9.81,26.06,0.3,0,Confirmed,,live,0,14.75,,,model
+2026-12-16,158376,Norchad Omier,CLE,ORL,SF/PF,3100,9.2,8.42,7.11,4.65,18.35,0.1,0,Confirmed,,live,0,14.25,,,model
+2026-12-16,158376,Peyton Watson,CLE,ORL,SF/PF,5300,23.9,20.01,9.1,14.78,31.49,0.6,0,Confirmed,,live,0,14.0,20.47,16.75,props
+2026-12-16,158376,Sam Merrill,CLE,ORL,SG,3800,25.6,18.27,9.24,13.03,31.04,5.4,1,Confirmed,,live,1,16.92,18.16,14.89,props
+2026-12-16,158376,Thomas Bryant,CLE,ORL,C,3000,2.8,2.63,5.58,0.0,11.06,0.0,0,Confirmed,,live,0,14.33,,,model
+2026-12-16,158376,Tyrese Proctor,CLE,ORL,PG,3400,10.1,7.72,7.23,4.18,17.55,0.0,0,Confirmed,,live,0,4.58,,,model
+2026-12-16,158376,Alex Morales,ORL,CLE,PG/SG,3000,2.6,1.77,5.25,0.0,9.97,0.0,0,Confirmed,,live,0,0.42,,,model
+2026-12-16,158376,Anthony Black,ORL,CLE,PG/SG,5900,29.6,31.13,10.87,25.37,44.74,8.2,0,Expected,,live,0,32.58,29.67,29.66,props
+2026-12-16,158376,Colin Castleton,ORL,CLE,C,3000,2.1,1.84,5.35,0.0,10.24,0.0,0,Confirmed,,live,0,0.92,,,model
+2026-12-16,158376,Desmond Bane,ORL,CLE,SG/SF,6800,34.5,36.09,11.62,29.58,50.97,8.0,0,Confirmed,,live,1,31.75,33.2,35.53,props
+2026-12-16,158376,Goga Bitadze,ORL,CLE,C,4700,27.3,22.1,9.53,16.83,34.7,6.6,0,Confirmed,,live,1,26.75,26.9,18.32,props
+2026-12-16,158376,Jalen Suggs,ORL,CLE,PG,6000,28.4,32.29,10.78,26.68,46.43,20.2,0,Confirmed,,live,1,37.08,28.95,31.32,props
+2026-12-16,158376,Jamal Cain,ORL,CLE,SG/SF,3200,3.4,2.57,5.67,0.0,11.28,0.0,0,Confirmed,,live,0,1.58,,,model
+2026-12-16,158376,Jase Richardson,ORL,CLE,PG/SG,3000,3.0,2.37,5.29,0.0,10.48,0.0,0,Confirmed,,live,0,3.83,,,model
+2026-12-16,158376,Jevon Carter,ORL,CLE,PG,3100,11.4,9.18,7.6,5.29,20.02,0.0,0,Confirmed,,live,0,5.92,,,model
+2026-12-16,158376,Kevin Porter Jr.,ORL,CLE,PG/SG,4500,20.9,23.12,9.56,17.8,35.83,4.7,0,Confirmed,,live,0,25.42,24.35,20.13,props
+2026-12-16,158376,Nikola Vucevic,ORL,CLE,PF/C,3300,13.6,9.4,7.38,5.53,19.01,0.1,0,Confirmed,,live,0,7.83,13.27,,no props: shrunk
+2026-12-16,158376,Tristan da Silva,ORL,CLE,SF/PF,4800,32.1,23.84,9.72,18.09,36.05,8.2,1,Confirmed,,live,1,21.58,25.9,20.79,props
+2026-12-16,158376,Wendell Carter Jr.,ORL,CLE,PF/C,5800,31.4,25.55,10.0,19.53,38.86,3.6,0,Confirmed,,live,1,24.33,28.12,22.62,props
+2026-12-16,158376,Aday Mara,OKC,SAC,PF/C,6000,25.7,28.0,10.44,22.26,41.05,6.2,0,Expected,,live,0,37.17,31.58,25.21,props
+2026-12-16,158376,Ajay Mitchell,OKC,SAC,PG/SF,6300,31.3,32.66,11.03,26.83,47.11,4.8,0,Expected,,live,1,33.17,33.12,31.04,props
+2026-12-16,158376,Alex Caruso,OKC,SAC,PF,5200,26.5,25.45,10.26,19.31,38.67,6.4,1,Expected,,live,1,20.42,25.82,22.91,props
+2026-12-16,158376,Bennett Stirtz,OKC,SAC,PG/SG,4400,20.1,14.09,8.45,9.32,25.43,0.4,0,Expected,,live,0,20.92,17.76,,no props: shrunk
+2026-12-16,158376,Brooks Barnhizer,OKC,SAC,SF,3000,2.3,2.0,5.41,0.0,10.08,0.0,0,Expected,,live,0,2.42,,,model
+2026-12-16,158376,Isaiah Hartenstein,OKC,SAC,C,6200,19.5,27.94,10.32,22.35,41.49,2.5,0,Expected,,live,1,26.33,23.34,26.63,props
+2026-12-16,158376,Jared McCain,OKC,SAC,PG/SG,5400,30.1,25.31,10.1,19.76,38.04,6.0,0,Expected,,live,1,29.5,26.65,22.58,props
+2026-12-16,158376,Jaylin Williams,OKC,SAC,C,4200,12.9,11.86,8.11,7.01,22.52,0.1,0,Expected,,live,0,8.58,13.47,,no props: shrunk
+2026-12-16,158376,Josh Dix,OKC,SAC,SG/SF,3000,1.5,1.0,5.01,0.0,8.94,0.0,0,Expected,,live,0,12.08,,,model
+2026-12-16,158376,Kenrich Williams,OKC,SAC,SF/PF,4400,21.4,20.33,9.08,15.21,31.74,1.5,0,Expected,,live,0,18.58,,,model
+2026-12-16,158376,Micah Peavy,OKC,SAC,PF,3100,3.8,2.66,5.83,0.0,11.1,0.0,0,Expected,,live,0,5.75,,,model
+2026-12-16,158376,Nikola Topic,OKC,SAC,PG,3000,4.3,3.99,6.0,0.57,13.0,0.0,0,Expected,,live,0,2.58,,,model
+2026-12-16,158376,Nique Clifford,OKC,SAC,SG/SF,3000,5.3,4.32,6.07,0.99,12.88,0.0,0,Expected,,live,0,3.67,,,model
+2026-12-16,158376,Shai Gilgeous-Alexander,OKC,SAC,PG,10500,33.3,46.26,12.44,40.04,61.42,3.9,0,Expected,,live,1,45.42,48.74,46.04,props
+2026-12-16,158376,Alex Karaban,SAC,OKC,SF/PF,3000,0.9,0.51,4.52,0.0,7.56,0.0,0,Expected,,live,0,0.67,,,model
+2026-12-16,158376,Daeqwon Plowden,SAC,OKC,SF/PF,3000,2.1,1.42,5.08,0.0,9.8,0.0,0,Expected,,live,0,6.08,,,model
+2026-12-16,158376,Darius Acuff Jr.,SAC,OKC,PG/SG,9200,35.0,38.99,12.31,32.55,54.79,4.3,0,Expected,,live,1,48.17,36.83,38.67,props
+2026-12-16,158376,De'Andre Hunter,SAC,OKC,SG,5800,33.3,25.64,10.06,20.25,38.96,6.5,0,Expected,,live,1,34.83,24.77,23.36,props
+2026-12-16,158376,Domantas Sabonis,SAC,OKC,C,8100,28.2,33.06,11.0,27.67,48.0,1.5,0,Expected,,live,1,23.75,32.09,31.76,props
+2026-12-16,158376,Dylan Cardwell,SAC,OKC,C,3200,2.3,2.07,5.27,0.0,10.39,0.0,0,Expected,,live,0,2.67,,,model
+2026-12-16,158376,Emanuel Sharp,SAC,OKC,PG/SG,3300,11.3,6.81,7.08,3.28,16.7,0.0,0,Expected,,live,0,7.25,,,model
+2026-12-16,158376,Gabe Vincent,SAC,OKC,PG/SG,3100,8.7,5.72,6.55,2.23,15.21,0.0,0,Expected,,live,0,10.17,,,model
+2026-12-16,158376,Keegan Murray,SAC,OKC,SF/PF,5600,33.3,23.91,9.69,18.98,36.81,4.6,0,Expected,,live,1,30.67,24.37,21.16,props
+2026-12-16,158376,Leaky Black,SAC,OKC,SF,3400,13.7,9.47,7.33,5.52,19.28,0.1,0,Expected,,live,0,11.92,,,model
+2026-12-16,158376,Malik Monk,SAC,OKC,PG/SG,3900,3.1,2.75,5.6,0.0,11.27,0.0,0,Expected,,live,0,10.33,,,model
+2026-12-16,158376,Maxime Raynaud,SAC,OKC,C,4100,18.7,13.32,8.47,8.32,25.13,0.5,0,Expected,,live,0,21.92,17.8,,no props: shrunk
+2026-12-16,158376,Precious Achiuwa,SAC,OKC,PF/C,4600,20.3,18.26,9.56,12.81,30.82,0.8,0,Expected,,live,0,19.17,,,model
+2026-12-16,158376,Zach LaVine,SAC,OKC,SF,6200,29.5,27.99,10.44,22.22,41.74,3.2,0,Expected,,live,1,30.08,25.55,26.29,props
+2026-12-16,158376,Carter Bryant,SAS,TOR,SF/PF,3900,24.0,12.4,8.05,7.4,23.36,0.3,0,Confirmed,,live,0,12.75,16.82,,no props: shrunk
+2026-12-16,158376,David Jones-Garcia,SAS,TOR,PG/SG,3000,4.2,3.95,5.97,0.62,12.53,0.0,0,Confirmed,,live,0,1.75,,,model
+2026-12-16,158376,Devin Vassell,SAS,TOR,SF/PF,5800,33.8,26.19,10.23,20.51,39.1,4.2,0,Expected,,live,1,28.83,26.55,23.75,props
+2026-12-16,158376,Dylan Harper,SAS,TOR,PG/SG,7000,22.9,31.22,10.68,25.91,45.07,3.6,0,Expected,,live,1,29.67,23.26,30.95,props
+2026-12-16,158376,Harrison Barnes,SAS,TOR,SF/PF,3300,15.7,9.74,7.62,5.88,19.82,0.1,0,Confirmed,,live,0,8.33,,,model
+2026-12-16,158376,Ja'Kobi Gillespie,SAS,TOR,PG,3700,14.7,10.34,7.6,5.83,20.8,0.1,0,Confirmed,,live,0,13.17,12.97,,no props: shrunk
+2026-12-16,158376,Jordan McLaughlin,SAS,TOR,PG/SG,3200,16.3,9.08,7.27,5.19,19.22,0.1,0,Confirmed,,live,0,12.5,13.14,,no props: shrunk
+2026-12-16,158376,Julian Champagnie,SAS,TOR,SG/SF,5300,31.4,22.62,9.44,17.35,34.61,1.2,0,Expected,,live,1,13.42,23.76,19.57,props
+2026-12-16,158376,Maliq Brown,SAS,TOR,PF,3000,3.5,2.94,5.69,0.0,10.97,0.0,0,Confirmed,,live,0,0.75,,,model
+2026-12-16,158376,Stephon Castle,SAS,TOR,SG,8300,33.3,37.51,11.66,31.5,52.71,7.3,0,Expected,,live,1,43.33,38.45,36.43,props
+2026-12-16,158376,Tarris Reed Jr.,SAS,TOR,C,3000,15.0,8.5,7.33,4.71,18.14,0.1,0,Confirmed,,live,0,8.25,13.01,,no props: shrunk
+2026-12-16,158376,Victor Wembanyama,SAS,TOR,C,12000,24.9,55.07,13.43,49.06,72.32,15.2,0,Expected,,live,1,70.83,45.62,58.17,props
+2026-12-16,158376,Alijah Martin,TOR,SAS,SG,3100,14.8,7.72,7.03,4.05,17.39,0.0,0,Confirmed,,live,0,9.5,10.38,,no props: shrunk
+2026-12-16,158376,Allen Graves,TOR,SAS,SF/PF,4200,17.8,11.68,8.18,6.83,22.55,0.1,0,Confirmed,,live,0,7.67,13.03,,no props: shrunk
+2026-12-16,158376,Immanuel Quickley,TOR,SAS,PG,7400,32.0,34.53,11.15,28.64,49.32,4.0,0,Expected,,live,1,35.58,30.83,33.92,props
+2026-12-16,158376,Ja'Kobe Walter,TOR,SAS,SG/SF,4800,31.5,21.95,9.39,16.57,33.7,2.2,0,Expected,,live,1,19.83,21.52,19.11,props
+2026-12-16,158376,Jakob Poeltl,TOR,SAS,C,6100,29.0,26.12,10.31,20.03,39.28,1.5,0,Expected,,live,1,25.42,27.12,23.56,props
+2026-12-16,158376,Jamal Shead,TOR,SAS,PG/SG,4500,22.0,16.8,9.23,11.28,29.05,0.3,0,Confirmed,,live,0,13.25,17.61,13.06,props
+2026-12-16,158376,Kyle Anderson,TOR,SAS,SF/PF,3000,4.1,3.39,5.67,0.06,11.47,0.0,0,Confirmed,,live,0,5.5,,,model
+2026-12-16,158376,Malachi Smith,TOR,SAS,PG/SG,3000,12.5,9.77,7.54,5.84,19.91,0.2,0,Confirmed,,live,0,11.25,,,model
+2026-12-16,158376,Nate Bittle,TOR,SAS,C,3000,8.9,6.87,6.79,3.33,15.8,0.0,0,Confirmed,,live,0,3.25,,,model
+2026-12-16,158376,RJ Barrett,TOR,SAS,SF,7600,32.0,30.0,10.65,24.5,43.57,2.0,0,Expected,,live,1,30.67,31.3,27.88,props
+2026-12-16,158376,Scottie Barnes,TOR,SAS,PG/SF,9800,35.2,47.28,12.42,42.27,63.3,9.8,0,Expected,,live,1,55.17,43.17,48.4,props
