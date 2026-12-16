@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-16T18:59:02+00:00",
+"generated_at": "2026-12-16T19:28:59+00:00",
 "goalies": {
 "2026-12-16": {
 "ANA": {
@@ -24,7 +24,7 @@
 },
 "SJS": {
 "goalie": "Yaroslav Askarov",
-"status": null
+"status": "Likely"
 },
 "VAN": {
 "goalie": "Leevi Merilainen",
@@ -3564,7 +3564,7 @@
 "toiSeconds": 27
 },
 "line": "F1",
-"pk": "PK2",
+"pk": "PK1",
 "pos": "lw",
 "pp": "PP2"
 },
@@ -3837,7 +3837,7 @@
 "goalieShutouts": 0,
 "goalieWins": 1
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -3876,40 +3876,6 @@
 "pos": "lw",
 "pp": "PP2"
 },
-"Logan O'Connor": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 1,
-"blocks": 3,
-"gamesPlayed": 10,
-"goals": 2,
-"points": 3,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 9,
-"toiMinutes": 131,
-"toiSeconds": 35
-},
-"last5": {
-"assists": 0,
-"blocks": 0,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 3,
-"toiMinutes": 63,
-"toiSeconds": 40
-},
-"line": "F4",
-"pk": "PK1",
-"pos": "rw",
-"pp": null
-},
 "Martin Necas": {
 "gtd": false,
 "injury": null,
@@ -3939,10 +3905,20 @@
 "toiMinutes": 101,
 "toiSeconds": 2
 },
-"line": "F3",
+"line": "F2",
 "pk": null,
 "pos": "rw",
 "pp": "PP1"
+},
+"Matthew DiMarsico": {
+"gtd": false,
+"injury": null,
+"last10": {},
+"last5": {},
+"line": "F4",
+"pk": null,
+"pos": "rw",
+"pp": null
 },
 "Mike Reilly": {
 "gtd": false,
@@ -4041,7 +4017,7 @@
 "toiMinutes": 66,
 "toiSeconds": 54
 },
-"line": "F2",
+"line": "F3",
 "pk": "PK2",
 "pos": "rw",
 "pp": "PP1"
@@ -4145,7 +4121,7 @@
 "goalieShutouts": 2,
 "goalieWins": 4
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -4214,7 +4190,7 @@
 "toiSeconds": 1
 },
 "line": "F4",
-"pk": null,
+"pk": "PK2",
 "pos": "lw",
 "pp": null
 }
