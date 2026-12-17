@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-17T13:59:07+00:00",
+"generated_at": "2026-12-17T15:29:06+00:00",
 "goalies": {
 "2026-12-17": {
 "BOS": {
@@ -15,7 +15,7 @@
 "status": null
 },
 "CGY": {
-"goalie": "Dustin Wolf",
+"goalie": "Devin Cooley",
 "status": null
 },
 "DAL": {
@@ -39,7 +39,7 @@
 "status": null
 },
 "PIT": {
-"goalie": "Arturs Silovs",
+"goalie": "Sergei Murashov",
 "status": null
 },
 "SEA": {
@@ -51,7 +51,7 @@
 "status": null
 },
 "TBL": {
-"goalie": "Andrei Vasilevskiy",
+"goalie": "Dennis Hildeby",
 "status": null
 },
 "TOR": {
@@ -85,7 +85,7 @@
 "status": null
 },
 "COL": {
-"goalie": "Ilya Nabokov",
+"goalie": "Scott Wedgewood",
 "status": null
 },
 "DET": {
@@ -105,7 +105,7 @@
 "status": null
 },
 "NYI": {
-"goalie": "Semyon Varlamov",
+"goalie": "Ilya Sorokin",
 "status": null
 },
 "NYR": {
@@ -121,7 +121,7 @@
 "status": null
 },
 "PIT": {
-"goalie": "Arturs Silovs",
+"goalie": "Sergei Murashov",
 "status": null
 },
 "SEA": {
@@ -3665,7 +3665,7 @@
 "goalieShutouts": 0,
 "goalieWins": 2
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -3701,7 +3701,7 @@
 "goalieShutouts": 0,
 "goalieWins": 1
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -5070,7 +5070,7 @@
 "toiSeconds": 59
 },
 "line": "F1",
-"pk": null,
+"pk": "PK1",
 "pos": "c",
 "pp": "PP2"
 },
@@ -5241,7 +5241,7 @@
 "goalieShutouts": 0,
 "goalieWins": 2
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -5412,7 +5412,7 @@
 "toiSeconds": 10
 },
 "line": "F4",
-"pk": "PK2",
+"pk": null,
 "pos": "c",
 "pp": "PP1"
 },
@@ -5480,7 +5480,7 @@
 "toiSeconds": 24
 },
 "line": "F3",
-"pk": "PK1",
+"pk": "PK2",
 "pos": "rw",
 "pp": null
 },
@@ -5549,7 +5549,7 @@
 "goalieShutouts": 2,
 "goalieWins": 4
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -11210,7 +11210,7 @@
 "toiSeconds": 6
 },
 "line": "F1",
-"pk": "PK2",
+"pk": null,
 "pos": "c",
 "pp": "PP1"
 },
@@ -11278,7 +11278,7 @@
 "toiSeconds": 46
 },
 "line": "F4",
-"pk": null,
+"pk": "PK2",
 "pos": "c",
 "pp": null
 },
@@ -11312,7 +11312,7 @@
 "toiSeconds": 52
 },
 "line": "F2",
-"pk": "PK2",
+"pk": null,
 "pos": "lw",
 "pp": "PP2"
 },
@@ -11347,7 +11347,7 @@
 "goalieShutouts": 0,
 "goalieWins": 2
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -11520,7 +11520,7 @@
 "line": "D2",
 "pk": null,
 "pos": "rd",
-"pp": null
+"pp": "PP2"
 },
 "Matthew Schaefer": {
 "gtd": false,
@@ -11554,7 +11554,7 @@
 "line": "D1",
 "pk": null,
 "pos": "rd",
-"pp": "PP2"
+"pp": "PP1"
 },
 "Mitchell Chaffee": {
 "gtd": false,
@@ -11586,7 +11586,7 @@
 "toiSeconds": 55
 },
 "line": "F4",
-"pk": null,
+"pk": "PK2",
 "pos": "rw",
 "pp": null
 },
@@ -11723,7 +11723,7 @@
 "goalieShutouts": 0,
 "goalieWins": 0
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -11828,7 +11828,7 @@
 "toiSeconds": 0
 },
 "line": "D1",
-"pk": null,
+"pk": "PK2",
 "pos": "rd",
 "pp": "PP1"
 },
@@ -11865,6 +11865,40 @@
 "pk": null,
 "pos": "rw",
 "pp": "PP1"
+},
+"Anton Blidh": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 2,
+"blocks": 3,
+"gamesPlayed": 10,
+"goals": 2,
+"points": 4,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 12,
+"toiMinutes": 90,
+"toiSeconds": 59
+},
+"last5": {
+"assists": 0,
+"blocks": 2,
+"gamesPlayed": 5,
+"goals": 2,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 6,
+"toiMinutes": 49,
+"toiSeconds": 49
+},
+"line": "F4",
+"pk": null,
+"pos": "rw",
+"pp": null
 },
 "Dylan Garand": {
 "gtd": false,
@@ -12036,42 +12070,8 @@
 "toiSeconds": 59
 },
 "line": "D2",
-"pk": "PK2",
+"pk": "PK1",
 "pos": "ld",
-"pp": null
-},
-"Matt Rempe": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 0,
-"blocks": 5,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 3,
-"toiMinutes": 80,
-"toiSeconds": 59
-},
-"last5": {
-"assists": 0,
-"blocks": 4,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 1,
-"toiMinutes": 38,
-"toiSeconds": 20
-},
-"line": "F4",
-"pk": null,
-"pos": "rw",
 "pp": null
 },
 "Matthew Robertson": {
@@ -12104,7 +12104,7 @@
 "toiSeconds": 54
 },
 "line": "D3",
-"pk": "PK2",
+"pk": "PK1",
 "pos": "ld",
 "pp": null
 },
@@ -12206,7 +12206,7 @@
 "toiSeconds": 34
 },
 "line": "F4",
-"pk": null,
+"pk": "PK2",
 "pos": "c",
 "pp": null
 },
@@ -12240,7 +12240,7 @@
 "toiSeconds": 45
 },
 "line": "F3",
-"pk": "PK2",
+"pk": null,
 "pos": "c",
 "pp": "PP2"
 },
@@ -12276,7 +12276,7 @@
 "line": "D3",
 "pk": null,
 "pos": "rd",
-"pp": "PP2"
+"pp": null
 },
 "Sean Durzi": {
 "gtd": false,
@@ -12308,9 +12308,9 @@
 "toiSeconds": 2
 },
 "line": "D2",
-"pk": "PK1",
+"pk": null,
 "pos": "rd",
-"pp": null
+"pp": "PP2"
 },
 "Taylor Raddysh": {
 "gtd": false,
@@ -12344,7 +12344,7 @@
 "line": "F4",
 "pk": null,
 "pos": "lw",
-"pp": "PP2"
+"pp": null
 },
 "Tye Kartye": {
 "gtd": false,
@@ -12378,7 +12378,7 @@
 "line": "F2",
 "pk": "PK1",
 "pos": "lw",
-"pp": null
+"pp": "PP2"
 },
 "Vladimir Tarasenko": {
 "gtd": false,
@@ -12444,7 +12444,7 @@
 "toiSeconds": 7
 },
 "line": "D1",
-"pk": "PK1",
+"pk": "PK2",
 "pos": "ld",
 "pp": "PP2"
 },
@@ -13238,7 +13238,7 @@
 "line": "D3",
 "pk": "PK1",
 "pos": "ld",
-"pp": "PP2"
+"pp": null
 },
 "Christian Dvorak": {
 "gtd": false,
@@ -13272,7 +13272,7 @@
 "line": "F2",
 "pk": "PK2",
 "pos": "c",
-"pp": "PP2"
+"pp": null
 },
 "Cole Knuble": {
 "gtd": false,
@@ -13510,7 +13510,7 @@
 "toiSeconds": 54
 },
 "line": "D3",
-"pk": "PK2",
+"pk": null,
 "pos": "rd",
 "pp": null
 },
@@ -13546,7 +13546,7 @@
 "line": "F1",
 "pk": "PK1",
 "pos": "c",
-"pp": null
+"pp": "PP2"
 },
 "Owen Tippett": {
 "gtd": false,
@@ -13614,7 +13614,7 @@
 "line": "F4",
 "pk": null,
 "pos": "rw",
-"pp": "PP2"
+"pp": "PP1"
 },
 "Rasmus Ristolainen": {
 "gtd": false,
@@ -13714,7 +13714,7 @@
 "toiSeconds": 55
 },
 "line": "D2",
-"pk": null,
+"pk": "PK2",
 "pos": "ld",
 "pp": null
 },
@@ -13750,7 +13750,7 @@
 "line": "F4",
 "pk": null,
 "pos": "lw",
-"pp": "PP1"
+"pp": "PP2"
 },
 "Travis Sanheim": {
 "gtd": false,
@@ -13784,7 +13784,7 @@
 "line": "D1",
 "pk": "PK1",
 "pos": "ld",
-"pp": null
+"pp": "PP2"
 },
 "Trevor Zegras": {
 "gtd": false,
@@ -13887,7 +13887,7 @@
 "goalieShutouts": 0,
 "goalieWins": 3
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -14399,7 +14399,7 @@
 "goalieShutouts": 0,
 "goalieWins": 4
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -15945,7 +15945,7 @@
 "goalieShutouts": 0,
 "goalieWins": 0
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -16083,7 +16083,7 @@
 "goalieShutouts": 0,
 "goalieWins": 2
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
