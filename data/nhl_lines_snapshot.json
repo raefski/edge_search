@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-17T18:28:56+00:00",
+"generated_at": "2026-12-17T18:59:00+00:00",
 "goalies": {
 "2026-12-17": {
 "BOS": {
@@ -2909,7 +2909,7 @@
 "toiMinutes": 86,
 "toiSeconds": 30
 },
-"line": "F1",
+"line": "F2",
 "pk": null,
 "pos": "c",
 "pp": "PP2"
@@ -2945,7 +2945,7 @@
 "goalieShutouts": 0,
 "goalieWins": 2
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -3013,44 +3013,10 @@
 "toiMinutes": 74,
 "toiSeconds": 14
 },
-"line": "F4",
+"line": "F2",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": null
-},
-"Conor Garland": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 2,
-"blocks": 4,
-"gamesPlayed": 10,
-"goals": 1,
-"points": 3,
-"powerplayAssists": 1,
-"powerplayGoals": 0,
-"powerplayPoints": 1,
-"shots": 11,
-"toiMinutes": 127,
-"toiSeconds": 43
-},
-"last5": {
-"assists": 1,
-"blocks": 4,
-"gamesPlayed": 5,
-"goals": 1,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 4,
-"toiMinutes": 56,
-"toiSeconds": 43
-},
-"line": "F3",
-"pk": null,
-"pos": "rw",
-"pp": "PP2"
 },
 "Damon Severson": {
 "gtd": false,
@@ -3083,6 +3049,40 @@
 },
 "line": "D1",
 "pk": "PK1",
+"pos": "rd",
+"pp": null
+},
+"Dante Fabbro": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 0,
+"blocks": 21,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 8,
+"toiMinutes": 170,
+"toiSeconds": 1
+},
+"last5": {
+"assists": 0,
+"blocks": 14,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 5,
+"toiMinutes": 86,
+"toiSeconds": 33
+},
+"line": "D3",
+"pk": null,
 "pos": "rd",
 "pp": null
 },
@@ -3149,44 +3149,10 @@
 "toiMinutes": 55,
 "toiSeconds": 12
 },
-"line": "F1",
+"line": "F2",
 "pk": null,
-"pos": "lw",
-"pp": null
-},
-"Erik Gudbranson": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 0,
-"blocks": 10,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 4,
-"toiMinutes": 129,
-"toiSeconds": 33
-},
-"last5": {
-"assists": 0,
-"blocks": 3,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 2,
-"toiMinutes": 71,
-"toiSeconds": 44
-},
-"line": "D3",
-"pk": "PK2",
-"pos": "rd",
-"pp": null
+"pos": "rw",
+"pp": "PP2"
 },
 "Isac Lundestrom": {
 "gtd": false,
@@ -3219,7 +3185,7 @@
 },
 "line": "F4",
 "pk": null,
-"pos": "lw",
+"pos": "c",
 "pp": null
 },
 "Ivan Provorov": {
@@ -3287,7 +3253,7 @@
 },
 "line": "F4",
 "pk": "PK1",
-"pos": "c",
+"pos": "rw",
 "pp": null
 },
 "Jake Christiansen": {
@@ -3320,7 +3286,7 @@
 "toiSeconds": 5
 },
 "line": "D3",
-"pk": null,
+"pk": "PK2",
 "pos": "ld",
 "pp": null
 },
@@ -3355,7 +3321,7 @@
 "goalieShutouts": 0,
 "goalieWins": 3
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -3389,7 +3355,7 @@
 "toiMinutes": 90,
 "toiSeconds": 4
 },
-"line": "F2",
+"line": "F1",
 "pk": null,
 "pos": "rw",
 "pp": "PP1"
@@ -3423,7 +3389,7 @@
 "toiMinutes": 66,
 "toiSeconds": 28
 },
-"line": "F2",
+"line": "F1",
 "pk": null,
 "pos": "c",
 "pp": "PP1"
@@ -3457,10 +3423,44 @@
 "toiMinutes": 91,
 "toiSeconds": 52
 },
-"line": "F2",
+"line": "F1",
 "pk": null,
 "pos": "lw",
 "pp": "PP1"
+},
+"Mikael Pyyhtia": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 2,
+"blocks": 1,
+"gamesPlayed": 10,
+"goals": 1,
+"points": 3,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 9,
+"toiMinutes": 91,
+"toiSeconds": 50
+},
+"last5": {
+"assists": 2,
+"blocks": 0,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 5,
+"toiMinutes": 47,
+"toiSeconds": 9
+},
+"line": "F4",
+"pk": null,
+"pos": "lw",
+"pp": null
 },
 "Sean Monahan": {
 "gtd": false,
@@ -3525,7 +3525,7 @@
 "toiMinutes": 96,
 "toiSeconds": 35
 },
-"line": "F1",
+"line": "F3",
 "pk": "PK2",
 "pos": "rw",
 "pp": "PP2"
@@ -7750,6 +7750,40 @@
 "pos": "c",
 "pp": "PP1"
 },
+"Alex Turcotte": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 2,
+"blocks": 5,
+"gamesPlayed": 10,
+"goals": 2,
+"points": 4,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 12,
+"toiMinutes": 100,
+"toiSeconds": 44
+},
+"last5": {
+"assists": 2,
+"blocks": 3,
+"gamesPlayed": 5,
+"goals": 1,
+"points": 3,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 4,
+"toiMinutes": 43,
+"toiSeconds": 45
+},
+"line": "F4",
+"pk": null,
+"pos": "rw",
+"pp": "PP2"
+},
 "Andre Lee": {
 "gtd": false,
 "injury": null,
@@ -7883,7 +7917,7 @@
 "toiMinutes": 108,
 "toiSeconds": 21
 },
-"line": "D2",
+"line": "D1",
 "pk": "PK2",
 "pos": "rd",
 "pp": "PP1"
@@ -7921,40 +7955,6 @@
 "pk": null,
 "pos": "rd",
 "pp": null
-},
-"Corey Perry": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 0,
-"blocks": 10,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 5,
-"toiMinutes": 92,
-"toiSeconds": 8
-},
-"last5": {
-"assists": 0,
-"blocks": 7,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 2,
-"toiMinutes": 45,
-"toiSeconds": 18
-},
-"line": "F4",
-"pk": null,
-"pos": "rw",
-"pp": "PP2"
 },
 "Darcy Kuemper": {
 "gtd": false,
@@ -8021,7 +8021,7 @@
 "toiMinutes": 107,
 "toiSeconds": 2
 },
-"line": "D1",
+"line": "D2",
 "pk": "PK1",
 "pos": "rd",
 "pp": "PP2"
@@ -8055,7 +8055,7 @@
 "toiMinutes": 93,
 "toiSeconds": 39
 },
-"line": "D2",
+"line": "D1",
 "pk": null,
 "pos": "ld",
 "pp": "PP2"
@@ -8157,7 +8157,7 @@
 "toiMinutes": 82,
 "toiSeconds": 47
 },
-"line": "D3",
+"line": "D2",
 "pk": "PK2",
 "pos": "ld",
 "pp": null
@@ -8259,7 +8259,7 @@
 "toiMinutes": 98,
 "toiSeconds": 31
 },
-"line": "D1",
+"line": "D3",
 "pk": "PK1",
 "pos": "ld",
 "pp": null
@@ -12516,7 +12516,7 @@
 "line": "F1",
 "pk": null,
 "pos": "lw",
-"pp": "PP2"
+"pp": "PP1"
 },
 "Artem Zub": {
 "gtd": false,
@@ -12652,7 +12652,7 @@
 "line": "F1",
 "pk": null,
 "pos": "rw",
-"pp": "PP1"
+"pp": "PP2"
 },
 "Fabian Zetterlund": {
 "gtd": false,
@@ -12858,7 +12858,7 @@
 "line": "F3",
 "pk": "PK2",
 "pos": "lw",
-"pp": "PP2"
+"pp": null
 },
 "Nick Cousins": {
 "gtd": false,
@@ -12960,7 +12960,7 @@
 "line": "F3",
 "pk": "PK1",
 "pos": "c",
-"pp": null
+"pp": "PP1"
 },
 "Samuel Ersson": {
 "gtd": false,
@@ -13064,7 +13064,7 @@
 "line": "F4",
 "pk": null,
 "pos": "c",
-"pp": "PP1"
+"pp": "PP2"
 },
 "Thomas Chabot": {
 "gtd": false,
@@ -17349,7 +17349,7 @@
 "toiMinutes": 87,
 "toiSeconds": 43
 },
-"line": "D3",
+"line": "D2",
 "pk": "PK2",
 "pos": "rd",
 "pp": null
@@ -17451,10 +17451,10 @@
 "toiMinutes": 114,
 "toiSeconds": 45
 },
-"line": "D1",
-"pk": "PK1",
+"line": "D2",
+"pk": "PK2",
 "pos": "ld",
-"pp": "PP1"
+"pp": "PP2"
 },
 "Dylan Guenther": {
 "gtd": false,
@@ -17553,43 +17553,9 @@
 "toiMinutes": 104,
 "toiSeconds": 54
 },
-"line": "D2",
+"line": "D3",
 "pk": null,
 "pos": "rd",
-"pp": null
-},
-"Kailer Yamamoto": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 2,
-"blocks": 4,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 8,
-"toiMinutes": 145,
-"toiSeconds": 19
-},
-"last5": {
-"assists": 1,
-"blocks": 3,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 7,
-"toiMinutes": 69,
-"toiSeconds": 22
-},
-"line": "F4",
-"pk": null,
-"pos": "rw",
 "pp": "PP2"
 },
 "Karel Vejmelka": {
@@ -17696,6 +17662,40 @@
 "pos": "rw",
 "pp": null
 },
+"Liam O'Brien": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 0,
+"blocks": 2,
+"gamesPlayed": 10,
+"goals": 1,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 7,
+"toiMinutes": 98,
+"toiSeconds": 32
+},
+"last5": {
+"assists": 0,
+"blocks": 2,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 4,
+"toiMinutes": 51,
+"toiSeconds": 55
+},
+"line": "F4",
+"pk": null,
+"pos": "rw",
+"pp": null
+},
 "Logan Cooley": {
 "gtd": false,
 "injury": null,
@@ -17764,6 +17764,40 @@
 "pos": "rd",
 "pp": null
 },
+"Mikhail Sergachev": {
+"gtd": true,
+"injury": null,
+"last10": {
+"assists": 4,
+"blocks": 16,
+"gamesPlayed": 10,
+"goals": 2,
+"points": 6,
+"powerplayAssists": 2,
+"powerplayGoals": 1,
+"powerplayPoints": 3,
+"shots": 27,
+"toiMinutes": 244,
+"toiSeconds": 40
+},
+"last5": {
+"assists": 3,
+"blocks": 7,
+"gamesPlayed": 5,
+"goals": 1,
+"points": 4,
+"powerplayAssists": 1,
+"powerplayGoals": 0,
+"powerplayPoints": 1,
+"shots": 9,
+"toiMinutes": 113,
+"toiSeconds": 7
+},
+"line": "D1",
+"pk": "PK1",
+"pos": "ld",
+"pp": "PP1"
+},
 "Nate Schmidt": {
 "gtd": false,
 "injury": null,
@@ -17793,8 +17827,8 @@
 "toiMinutes": 85,
 "toiSeconds": 42
 },
-"line": "D2",
-"pk": "PK2",
+"line": "D3",
+"pk": null,
 "pos": "ld",
 "pp": null
 },
@@ -17935,40 +17969,6 @@
 "pk": null,
 "pos": "lw",
 "pp": null
-},
-"Zac Jones": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 2,
-"blocks": 8,
-"gamesPlayed": 10,
-"goals": 1,
-"points": 3,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 12,
-"toiMinutes": 171,
-"toiSeconds": 24
-},
-"last5": {
-"assists": 1,
-"blocks": 2,
-"gamesPlayed": 5,
-"goals": 1,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 7,
-"toiMinutes": 74,
-"toiSeconds": 20
-},
-"line": "D3",
-"pk": null,
-"pos": "ld",
-"pp": "PP2"
 }
 },
 "VGK": {
