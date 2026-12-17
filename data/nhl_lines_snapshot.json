@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-16T22:43:59+00:00",
+"generated_at": "2026-12-17T00:13:49+00:00",
 "goalies": {
 "2026-12-16": {
 "ANA": {
@@ -9133,7 +9133,7 @@
 },
 "line": "F3",
 "pk": null,
-"pos": "lw",
+"pos": "rw",
 "pp": null
 },
 "Denver Barkey": {
@@ -9303,7 +9303,7 @@
 "toiMinutes": 68,
 "toiSeconds": 17
 },
-"line": "F4",
+"line": "F1",
 "pk": null,
 "pos": "lw",
 "pp": null
@@ -9411,7 +9411,7 @@
 "pp": "PP2"
 },
 "Porter Martone": {
-"gtd": true,
+"gtd": false,
 "injury": null,
 "last10": {
 "assists": 1,
@@ -9575,7 +9575,7 @@
 "toiMinutes": 83,
 "toiSeconds": 16
 },
-"line": "F1",
+"line": "F4",
 "pk": null,
 "pos": "lw",
 "pp": "PP1"
@@ -9679,7 +9679,7 @@
 },
 "line": "F3",
 "pk": "PK2",
-"pos": "rw",
+"pos": "lw",
 "pp": "PP2"
 }
 },
