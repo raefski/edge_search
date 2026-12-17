@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-17T23:14:12+00:00",
+"generated_at": "2026-12-17T23:43:54+00:00",
 "goalies": {
 "2026-12-17": {
 "BOS": {
@@ -32,7 +32,7 @@
 },
 "LAK": {
 "goalie": "Darcy Kuemper",
-"status": "Likely"
+"status": "Confirmed"
 },
 "NJD": {
 "goalie": "Connor Hellebuyck",
@@ -44,7 +44,7 @@
 },
 "SEA": {
 "goalie": "Philipp Grubauer",
-"status": null
+"status": "Confirmed"
 },
 "STL": {
 "goalie": "Joel Hofer",
@@ -64,7 +64,7 @@
 },
 "WSH": {
 "goalie": "Logan Thompson",
-"status": "Likely"
+"status": "Confirmed"
 }
 },
 "2026-12-18": {
@@ -16115,9 +16115,9 @@
 "toiMinutes": 93,
 "toiSeconds": 35
 },
-"line": "F2",
+"line": "F1",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": "PP2"
 },
 "Ilya Mikheyev": {
@@ -16151,7 +16151,7 @@
 },
 "line": "F3",
 "pk": "PK1",
-"pos": "rw",
+"pos": "lw",
 "pp": null
 },
 "J.J. Moser": {
@@ -16217,9 +16217,9 @@
 "toiMinutes": 108,
 "toiSeconds": 19
 },
-"line": "F1",
+"line": "F2",
 "pk": "PK2",
-"pos": "lw",
+"pos": "rw",
 "pp": "PP1"
 },
 "Jeffrey Viel": {
@@ -16290,40 +16290,6 @@
 "pos": "rd",
 "pp": "PP1"
 },
-"Lucas Mercuri": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 0,
-"blocks": 3,
-"gamesPlayed": 10,
-"goals": 2,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 14,
-"toiMinutes": 101,
-"toiSeconds": 57
-},
-"last5": {
-"assists": 0,
-"blocks": 2,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 9,
-"toiMinutes": 57,
-"toiSeconds": 27
-},
-"line": "F4",
-"pk": null,
-"pos": "c",
-"pp": null
-},
 "Mads Sogaard": {
 "gtd": false,
 "injury": null,
@@ -16389,13 +16355,13 @@
 "toiMinutes": 108,
 "toiSeconds": 49
 },
-"line": "D4",
+"line": "D3",
 "pk": null,
 "pos": "rd",
 "pp": null
 },
 "Nikita Kucherov": {
-"gtd": true,
+"gtd": false,
 "injury": null,
 "last10": {
 "assists": 6,
@@ -16496,6 +16462,40 @@
 "pos": "c",
 "pp": "PP2"
 },
+"Scott Sabourin": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 1,
+"blocks": 2,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 8,
+"toiMinutes": 98,
+"toiSeconds": 14
+},
+"last5": {
+"assists": 0,
+"blocks": 1,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 4,
+"toiMinutes": 52,
+"toiSeconds": 30
+},
+"line": "F4",
+"pk": null,
+"pos": "rw",
+"pp": null
+},
 "Victor Hedman": {
 "gtd": false,
 "injury": null,
@@ -16525,9 +16525,9 @@
 "toiMinutes": 78,
 "toiSeconds": 39
 },
-"line": "D3",
+"line": "F3",
 "pk": "PK2",
-"pos": "rd",
+"pos": "rw",
 "pp": "PP2"
 },
 "Yanni Gourde": {
@@ -16559,9 +16559,9 @@
 "toiMinutes": 74,
 "toiSeconds": 58
 },
-"line": "F3",
+"line": "F4",
 "pk": "PK2",
-"pos": "lw",
+"pos": "c",
 "pp": "PP2"
 },
 "Zemgus Girgensons": {
@@ -18721,7 +18721,7 @@
 "toiMinutes": 98,
 "toiSeconds": 37
 },
-"line": "F1",
+"line": "F2",
 "pk": "PK1",
 "pos": "rw",
 "pp": "PP1"
@@ -18995,7 +18995,7 @@
 "toiMinutes": 69,
 "toiSeconds": 43
 },
-"line": "F4",
+"line": "F1",
 "pk": null,
 "pos": "rw",
 "pp": "PP2"
@@ -19303,7 +19303,7 @@
 "toiMinutes": 82,
 "toiSeconds": 23
 },
-"line": "F2",
+"line": "F4",
 "pk": "PK2",
 "pos": "rw",
 "pp": "PP2"
