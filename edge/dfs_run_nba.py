@@ -143,6 +143,15 @@ def load_history() -> dict:
     return found.json()
 
 
+def history_players(hist: dict) -> int:
+    """How many players the history file holds; 0 (logged) means every projection tonight
+    falls back to salary-imputed and the page shows a red stop (critique cycle 41)."""
+    n = len(hist.get("players") or {})
+    if not n:
+        log.warning("nba: player history unreadable -- every projection is salary-imputed")
+    return n
+
+
 def attach_buzz(pool: list, date: str, path: Path = BUZZ_FILE) -> int:
     """Tonight's NBA DFS show mentions (scripts/buzz_nba.py: YouTube + podcasts,
     only what was readable before lock) as `buzz` on every row, for ownership
@@ -476,6 +485,10 @@ def build_board(gid: int, meta: dict, client=None) -> tuple[list, dict]:
     start = _parse_time(meta.get("start") or next(iter(games.values()), {}).get("start"))
     date = (start.astimezone(ET).date() if start else datetime.now(ET).date()).isoformat()
     hist = load_history()
+    # A fallback must be visible (critique cycle 41): on 11/10 three boards read no history
+    # at all (238 rows, every player "no NBA history" = 4.5 x salary, Giannis included) and
+    # the page only said "history through None". The page turns this count into a red stop.
+    info["history_players"] = history_players(hist)
     status = tonight_status(date)
     info["lineups_source"] = nba_lineups.LAST_SOURCE
     # NBA.com's feed has no inactive list in 2026-27 (critique cycle 3): ESPN's Out list

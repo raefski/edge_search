@@ -53,6 +53,17 @@ market cache is now keyed on the matching code (a stale join had given Jaylin Wi
 Williams's market on 10/20 and 10/25). Next leak: partial props (some lines, not P+R+A), 1.06
 picks a cash lineup at -3.2 a pick (cycle 32's lead, T24).
 
+**Live check, cycle 41 (2026-12-17): the shrink runs low, kept anyway.** Since 11/13 shrunk players
+beat their projection by +2.31 [+1.93, +2.70] (828 rows / 29 dates; +3.8 at model 15+, +6.4 for
+confirmed starters), because 78 of the 613 fit rows are 11/10, when three boards read no history
+(every player 4.5 x salary) and the page only said "history through None". A clean refit (rows
+>= 10/31 minus 11/10, plus a no-history term: (-4.271, 1.003, 0.861, -7.131)) fixes the bias
+(test +2.02 -> -0.18, 413 rows / 15 dates) but NOT the money: cash lineups -0.95 points
+[-3.06, +0.85] on test (39 boards / 15 dates), GPP +0.90 [-0.96, +2.79]. Cash takes 0.21 of them a
+lineup and the picked ones still score ~3 under the refit projection -- the low constants keep the
+optimizer off them, which is their real job. An empty history now shows a red stop on the page
+(`history_players`). Lead: rank cash on a more conservative number for these rows than GPP uses.
+
 ## Why NBA loses: the optimizer selects our errors (2026-11-08) -- cash fixed by props, cycle 27
 
 Adam asked why NBA loses (model era -57%, 58 entries / 16 nights). In the 57 entries in

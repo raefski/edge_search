@@ -2098,3 +2098,59 @@ lineup (points metric, ~40 boards); (2) cash is -77% ROI over 36c/22d -- bigger 
 (3) p90_stack5 GPP arm re-run at ~40 dates.
 
 Unattended gate (20261124-0657): **not shipped (log / harness only, verified)**
+
+## Cycle 41 (auto: no-props shrink over-corrects) -- 2026-12-17, attended -- NOT SHIPPED (cash null); history-missing stop shipped
+
+(Cycle 40, field-aware cash, null, lives on branch `critique/nba-20261128-0700` awaiting merge/drop.)
+
+Scout: `{"target": "no-props shrink over-corrects (PROPS_FREE_SHRINK, live and never refit since 11/13)", "metric":
+"Primary: paired change in actual DK points per CASH lineup (frozen live constants vs candidate; 20 seeds x 2 sets per
+board) on every logged board, bootstrapped by date. Guards: same for GPP, never pooled; player MAE on shrunk rows; field
+pctile and $ per $1 on contest boards", "harness": "build (done: scripts/nba_props_free_lab.py)", "split": "fit
+2026-10-20..11-27, test 11-28..12-16 (15 dates / 39 boards); LODO 11-13..12-16 (29 dates / 81 boards)",
+"money_at_stake": "cash -30% [-70, +11] 49e/31s; GPP -46% [-74, -17] 70e/34s", "transfer": null}`
+Runner-ups: T24 partial-props shrink (failed forward, bias +1.18); P(top 1%) GPP pick (4 dates, needs ~15); T39 cash salary
+blend (position-specific only). Name suspects: all four are different players. The scout saw the test period's
+player-level bias/MAE, so test is not fully blind for the player metric (the lineup metric was unseen).
+
+Harness: `scripts/nba_props_free_lab.py players|lineups --variant X` replays from the LOGGED projection
+(data/dfs_proj_log_nba.csv); a variant changes only rows with proj_source "no props: shrunk".
+
+Critic (dfs-model-critic) hole: the live constants were fitted on corrupted rows. 78 of the 613 fit rows are 11/10, when
+gids 156485 / 156491 / 156492 read NO history (238 rows, every player "no NBA history" = 4.5 x salary, Giannis included)
+while the history file in git that day was intact (815 players); the rest predate 10/31. The fitted model slope moved
+0.27 (old rows) -> ~1.0 (since 11/13). 23 live rows with no history (exactly 4.5 x salary) run 7-11 under, 54% zeros.
+
+Fix tested (all choices on train via rolling-origin forecasts 11/13-11/27; nothing chosen on test):
+proj = max(0.1, a + b model + c salary_k + d imputed), least squares on rows >= 10/31 minus 11/10;
+train fit (660 rows) (-4.271, 1.003, 0.861, -7.131). Rolling-origin RMSE 9.06 vs live 9.62, MAE 7.00 vs 7.36.
+
+| reading | n | live | clean refit | diff [90%, by date] |
+|---|---|---|---|---|
+| player bias (actual - proj), test | 413 rows / 15 d | +2.02 | -0.18 | |
+| player sq. error / row, test | 413 / 15 | | | -6.9 [-9.4, -4.2], 11/15 dates better |
+| player MAE, test | 413 / 15 | 6.93 | | -0.07 [-0.18, +0.04] |
+| player MAE, LODO | 828 / 29 | 7.14 | | -0.23 [-0.34, -0.12] |
+| **CASH pts / lineup, test (primary)** | 39 boards / 15 d | 255.1 | 254.2 | **-0.95 [-3.06, +0.85]**, 15 better / 20 worse |
+| GPP pts / lineup, test | 39 / 15 | 256.7 | 257.6 | +0.90 [-0.96, +2.79] |
+| cash, LODO test | 39 / 15 | | | -0.71 [-3.10, +1.27] |
+| cash, LODO all | 81 / 29 | 253.1 | 253.9 | +0.79 [-0.79, +2.27] |
+| GPP, LODO all | 81 / 29 | 253.6 | 254.8 | +1.21 [-0.03, +2.47] |
+| cash $ per $1, test (5 contest boards) | | 1.030 | 0.660 | -0.37 [-0.87, +0.00] |
+
+My own lab, simpler refit (same form as live, all train rows; players): fixed test bias +2.02 -> +1.07, MAE -0.07
+[-0.17, +0.02]; LODO MAE -0.15 [-0.22, -0.07]; LODO starters (46 / 20) +6.38 -> +3.49, MAE -1.36 [-2.03, -0.67].
+Its lineups (`nba_props_free_lab.py lineups --variant refit_all`, 16,080 lineups / 81 boards): cash test -0.60
+[-1.95, +0.39] (14 better / 18 worse), $ per $1 -0.20 [-0.45, -0.03] on 5 contest boards; GPP test -0.59 [-2.27, +0.52];
+LODO all cash +0.13 [-0.81, +1.05], GPP -0.18. Same verdict: no cash points.
+
+Why cash doesn't gain: the refit puts 0.21 of these players in a cash lineup (161 picks, only 19 distinct player-nights),
+and the picked ones score 19.8 against a refit projection of 22.8 -- calibrating the mean leaves the optimizer's picks ~3
+high (optimizer's curse). The live constants' low bias keeps cash off them, by accident.
+
+Decision: constants NOT changed (primary metric spans 0 and leans negative). Shipped the critic's separate correctness
+fix: `dfs_run_nba.history_players` counts the history file and the NBA page shows a red stop when it is 0 (a fallback
+must be visible; test in tests/test_dfs_nba.py; AppTest with an empty history shows the banner). NBA_STATUS.md notes
+the live verdict. Runner-ups: (1) rank cash on a more conservative number for these rows (the calibrated mean for GPP);
+(2) zero / shrink hard the no-NBA-history rows (23 live, 54% zeros); (3) confirmed starters inside the rule +4.5..+6.4
+under (46 rows) -- not enough alone.

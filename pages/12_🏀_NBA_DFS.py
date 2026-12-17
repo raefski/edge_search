@@ -226,6 +226,9 @@ if slate.get("locked"):       # build_slate only finds a slate in the lobby, whi
 # The alert's link answers on the first screen: at 390px the summary and news boxes put
 # the tabs ~1,400px down, with minutes left before the tip (Playwright, 2026-11-02).
 swap_top = st.container() if swap_link else None
+if info.get("history_players") == 0:
+    st.error("NBA player history could not be read: every projection below is salary x 4.5, "
+             "not the model. Don't enter these lineups; rebuild in a few minutes.")
 imp = info.get("implied") or {}
 src = info.get("lineups_source") or "none"
 st.markdown(

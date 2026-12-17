@@ -588,6 +588,12 @@ TRANSFERS = [
 
 # ── what we tested and found null (do not re-propose without saying what changed) ──
 GRAVEYARD = [
+    {"idea": "refit a projection shrink to an unbiased mean when the rule's job is keeping the cash optimizer off a pool",
+     "sports": "nba",
+     "evidence": "cycle 41 (12/17), no-props shrink: clean refit fixes player bias (+2.02 -> -0.18, 413 rows / 15 test "
+                 "dates) but cash pts / lineup -0.95 [-3.06, +0.85] (39 boards / 15 d); picked rows still score ~3 under "
+                 "the refit projection (optimizer's curse, 19 distinct player-nights)",
+     "when": "2026-12-17", "retest": "a separate, conservative ranking number for cash only (calibrated mean for GPP)"},
     {"idea": "enter the best-of-seeds GPP lineup (max sim mean / p99 / consensus / min own / seed average) instead of seed 0",
      "sports": "nba",
      "evidence": "cycle 39 (11/24), faithful 8-seed replay, 47 GPP contests / 26 dates: every rule lost to seed 0 on test "

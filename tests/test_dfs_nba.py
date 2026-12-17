@@ -689,3 +689,15 @@ def test_props_free_shrink_waits_for_the_last_90_minutes():
     assert R.props_free_starts(lock, lock - timedelta(minutes=R.PROPS_FREE_LEAD_MIN)) is None
     assert R.props_free_starts(lock, lock + timedelta(hours=2)) is None        # late swap
     assert R.props_free_starts(None, early) is None
+
+
+def test_an_unreadable_history_is_counted_as_zero_and_the_page_stops_on_it(monkeypatch):
+    # 11/10: three boards read no history (238 rows, every player 4.5 x salary) and the
+    # page only said "history through None" (critique cycle 41). A fallback must be visible.
+    from pathlib import Path
+    from edge import dfs_run_nba as R
+    assert R.history_players({"players": {}, "names": {}}) == 0
+    assert R.history_players({}) == 0
+    assert R.history_players({"players": {"1": {}, "2": {}}}) == 2
+    page = next(Path(__file__).resolve().parents[1].glob("pages/12_*NBA_DFS.py")).read_text()
+    assert 'info.get("history_players") == 0' in page and "st.error" in page
