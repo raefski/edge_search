@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-17T16:00:36+00:00",
+"generated_at": "2026-12-17T16:29:23+00:00",
 "goalies": {
 "2026-12-17": {
 "BOS": {
@@ -11,8 +11,8 @@
 "status": null
 },
 "CBJ": {
-"goalie": "Jet Greaves",
-"status": null
+"goalie": "Cam Talbot",
+"status": "Confirmed"
 },
 "CGY": {
 "goalie": "Devin Cooley",
@@ -40,7 +40,7 @@
 },
 "PIT": {
 "goalie": "Sergei Murashov",
-"status": "Likely"
+"status": "Confirmed"
 },
 "SEA": {
 "goalie": "Philipp Grubauer",
@@ -822,40 +822,6 @@
 }
 },
 "BOS": {
-"Alexander Steeves": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 0,
-"blocks": 2,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 11,
-"toiMinutes": 126,
-"toiSeconds": 30
-},
-"last5": {
-"assists": 0,
-"blocks": 1,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 4,
-"toiMinutes": 69,
-"toiSeconds": 23
-},
-"line": "F4",
-"pk": null,
-"pos": "lw",
-"pp": "PP2"
-},
 "Casey Mittelstadt": {
 "gtd": false,
 "injury": null,
@@ -888,7 +854,7 @@
 "line": "F1",
 "pk": null,
 "pos": "lw",
-"pp": "PP1"
+"pp": "PP2"
 },
 "Charlie McAvoy": {
 "gtd": false,
@@ -958,6 +924,40 @@
 "pos": "rd",
 "pp": null
 },
+"David Pastrnak": {
+"gtd": true,
+"injury": null,
+"last10": {
+"assists": 8,
+"blocks": 1,
+"gamesPlayed": 10,
+"goals": 3,
+"points": 11,
+"powerplayAssists": 5,
+"powerplayGoals": 0,
+"powerplayPoints": 5,
+"shots": 28,
+"toiMinutes": 180,
+"toiSeconds": 53
+},
+"last5": {
+"assists": 4,
+"blocks": 0,
+"gamesPlayed": 5,
+"goals": 1,
+"points": 5,
+"powerplayAssists": 2,
+"powerplayGoals": 0,
+"powerplayPoints": 2,
+"shots": 6,
+"toiMinutes": 82,
+"toiSeconds": 53
+},
+"line": "F1",
+"pk": null,
+"pos": "rw",
+"pp": "PP1"
+},
 "Fraser Minten": {
 "gtd": false,
 "injury": null,
@@ -987,7 +987,7 @@
 "toiMinutes": 84,
 "toiSeconds": 13
 },
-"line": "F3",
+"line": "F2",
 "pk": null,
 "pos": "c",
 "pp": "PP2"
@@ -1091,7 +1091,7 @@
 },
 "line": "F3",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": "PP2"
 },
 "Jeremy Swayman": {
@@ -1193,7 +1193,7 @@
 "toiMinutes": 77,
 "toiSeconds": 32
 },
-"line": "F1",
+"line": "F2",
 "pk": null,
 "pos": "rw",
 "pp": null
@@ -1295,7 +1295,7 @@
 "toiMinutes": 62,
 "toiSeconds": 40
 },
-"line": "F2",
+"line": "F3",
 "pk": null,
 "pos": "c",
 "pp": "PP2"
@@ -1365,7 +1365,7 @@
 "toiMinutes": 85,
 "toiSeconds": 26
 },
-"line": "F2",
+"line": "F3",
 "pk": null,
 "pos": "rw",
 "pp": "PP1"
@@ -1467,7 +1467,7 @@
 "toiMinutes": 63,
 "toiSeconds": 10
 },
-"line": "F3",
+"line": "F4",
 "pk": "PK1",
 "pos": "lw",
 "pp": null
@@ -9876,40 +9876,6 @@
 "pos": "lw",
 "pp": null
 },
-"Ben Steeves": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 4,
-"blocks": 3,
-"gamesPlayed": 7,
-"goals": 0,
-"points": 4,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 8,
-"toiMinutes": 83,
-"toiSeconds": 36
-},
-"last5": {
-"assists": 3,
-"blocks": 2,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 3,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 5,
-"toiMinutes": 52,
-"toiSeconds": 33
-},
-"line": "F4",
-"pk": null,
-"pos": "lw",
-"pp": null
-},
 "Brenden Dillon": {
 "gtd": false,
 "injury": null,
@@ -10217,7 +10183,7 @@
 },
 "line": "F4",
 "pk": "PK2",
-"pos": "rw",
+"pos": "lw",
 "pp": null
 },
 "Jesper Bratt": {
@@ -10286,6 +10252,40 @@
 "line": "D1",
 "pk": "PK2",
 "pos": "ld",
+"pp": null
+},
+"Lenni Hameenaho": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 7,
+"blocks": 5,
+"gamesPlayed": 10,
+"goals": 2,
+"points": 9,
+"powerplayAssists": 1,
+"powerplayGoals": 0,
+"powerplayPoints": 1,
+"shots": 11,
+"toiMinutes": 112,
+"toiSeconds": 57
+},
+"last5": {
+"assists": 3,
+"blocks": 4,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 3,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 5,
+"toiMinutes": 56,
+"toiSeconds": 45
+},
+"line": "F4",
+"pk": null,
+"pos": "rw",
 "pp": null
 },
 "Luke Evangelista": {
@@ -13892,6 +13892,40 @@
 "pos": "g",
 "pp": null
 },
+"Atley Calvert": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 1,
+"blocks": 1,
+"gamesPlayed": 10,
+"goals": 2,
+"points": 3,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 10,
+"toiMinutes": 110,
+"toiSeconds": 20
+},
+"last5": {
+"assists": 1,
+"blocks": 0,
+"gamesPlayed": 5,
+"goals": 2,
+"points": 3,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 5,
+"toiMinutes": 54,
+"toiSeconds": 54
+},
+"line": "F4",
+"pk": null,
+"pos": "rw",
+"pp": null
+},
 "Ben Kindel": {
 "gtd": false,
 "injury": null,
@@ -13925,40 +13959,6 @@
 "pk": null,
 "pos": "c",
 "pp": "PP2"
-},
-"Blake Lizotte": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 3,
-"blocks": 8,
-"gamesPlayed": 10,
-"goals": 2,
-"points": 5,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 13,
-"toiMinutes": 137,
-"toiSeconds": 57
-},
-"last5": {
-"assists": 2,
-"blocks": 6,
-"gamesPlayed": 5,
-"goals": 1,
-"points": 3,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 6,
-"toiMinutes": 69,
-"toiSeconds": 57
-},
-"line": "F4",
-"pk": "PK2",
-"pos": "c",
-"pp": null
 },
 "Bryan Rust": {
 "gtd": false,
@@ -14025,7 +14025,7 @@
 },
 "line": "F4",
 "pk": "PK2",
-"pos": "lw",
+"pos": "c",
 "pp": null
 },
 "Declan Carlile": {
@@ -14263,7 +14263,7 @@
 },
 "line": "F4",
 "pk": "PK1",
-"pos": "rw",
+"pos": "lw",
 "pp": null
 },
 "Rickard Rakell": {
@@ -14296,7 +14296,7 @@
 "toiSeconds": 29
 },
 "line": "F1",
-"pk": null,
+"pk": "PK2",
 "pos": "lw",
 "pp": "PP1"
 },
@@ -15914,42 +15914,6 @@
 }
 },
 "TBL": {
-"Andrei Vasilevskiy": {
-"gtd": true,
-"injury": null,
-"last10": {
-"gamesPlayed": 10,
-"goalieGoalsAgainst": 19,
-"goalieGoalsAgainstAvg": "2.01",
-"goalieLosses": 3,
-"goalieMinutes": 566,
-"goalieOvertimeLosses": 2,
-"goalieSavePercentage": "0.911",
-"goalieSaves": 194,
-"goalieSeconds": 35,
-"goalieShotsAgainst": 213,
-"goalieShutouts": 0,
-"goalieWins": 4
-},
-"last5": {
-"gamesPlayed": 5,
-"goalieGoalsAgainst": 12,
-"goalieGoalsAgainstAvg": "2.69",
-"goalieLosses": 2,
-"goalieMinutes": 268,
-"goalieOvertimeLosses": 2,
-"goalieSavePercentage": "0.874",
-"goalieSaves": 83,
-"goalieSeconds": 0,
-"goalieShotsAgainst": 95,
-"goalieShutouts": 0,
-"goalieWins": 0
-},
-"line": "G2",
-"pk": null,
-"pos": "g",
-"pp": null
-},
 "Anthony Cirelli": {
 "gtd": false,
 "injury": null,
@@ -16154,7 +16118,7 @@
 "line": "F2",
 "pk": null,
 "pos": "rw",
-"pp": "PP1"
+"pp": "PP2"
 },
 "Ilya Mikheyev": {
 "gtd": false,
@@ -16185,10 +16149,10 @@
 "toiMinutes": 90,
 "toiSeconds": 31
 },
-"line": "F1",
+"line": "F3",
 "pk": "PK1",
 "pos": "rw",
-"pp": "PP2"
+"pp": null
 },
 "J.J. Moser": {
 "gtd": false,
@@ -16360,6 +16324,42 @@
 "pos": "c",
 "pp": null
 },
+"Mads Sogaard": {
+"gtd": false,
+"injury": null,
+"last10": {
+"gamesPlayed": 10,
+"goalieGoalsAgainst": 21,
+"goalieGoalsAgainstAvg": "4.3",
+"goalieLosses": 2,
+"goalieMinutes": 292,
+"goalieOvertimeLosses": 0,
+"goalieSavePercentage": "0.841",
+"goalieSaves": 111,
+"goalieSeconds": 10,
+"goalieShotsAgainst": 132,
+"goalieShutouts": 0,
+"goalieWins": 2
+},
+"last5": {
+"gamesPlayed": 5,
+"goalieGoalsAgainst": 8,
+"goalieGoalsAgainstAvg": "3.48",
+"goalieLosses": 1,
+"goalieMinutes": 138,
+"goalieOvertimeLosses": 0,
+"goalieSavePercentage": "0.855",
+"goalieSaves": 47,
+"goalieSeconds": 0,
+"goalieShotsAgainst": 55,
+"goalieShutouts": 0,
+"goalieWins": 1
+},
+"line": "G2",
+"pk": null,
+"pos": "g",
+"pp": null
+},
 "Maxwell Crozier": {
 "gtd": false,
 "injury": null,
@@ -16389,10 +16389,44 @@
 "toiMinutes": 108,
 "toiSeconds": 49
 },
-"line": "D3",
+"line": "D4",
 "pk": null,
 "pos": "rd",
 "pp": null
+},
+"Nikita Kucherov": {
+"gtd": true,
+"injury": null,
+"last10": {
+"assists": 6,
+"blocks": 3,
+"gamesPlayed": 10,
+"goals": 5,
+"points": 11,
+"powerplayAssists": 1,
+"powerplayGoals": 2,
+"powerplayPoints": 3,
+"shots": 26,
+"toiMinutes": 195,
+"toiSeconds": 1
+},
+"last5": {
+"assists": 1,
+"blocks": 2,
+"gamesPlayed": 5,
+"goals": 2,
+"points": 3,
+"powerplayAssists": 1,
+"powerplayGoals": 1,
+"powerplayPoints": 2,
+"shots": 9,
+"toiMinutes": 93,
+"toiSeconds": 23
+},
+"line": "F1",
+"pk": null,
+"pos": "rw",
+"pp": "PP1"
 },
 "Ryan McDonagh": {
 "gtd": false,
@@ -16462,40 +16496,6 @@
 "pos": "c",
 "pp": "PP2"
 },
-"Scott Sabourin": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 1,
-"blocks": 2,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 8,
-"toiMinutes": 98,
-"toiSeconds": 14
-},
-"last5": {
-"assists": 0,
-"blocks": 1,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 4,
-"toiMinutes": 52,
-"toiSeconds": 30
-},
-"line": "F4",
-"pk": null,
-"pos": "rw",
-"pp": null
-},
 "Victor Hedman": {
 "gtd": false,
 "injury": null,
@@ -16525,9 +16525,9 @@
 "toiMinutes": 78,
 "toiSeconds": 39
 },
-"line": "F3",
+"line": "D3",
 "pk": "PK2",
-"pos": "rw",
+"pos": "rd",
 "pp": "PP2"
 },
 "Yanni Gourde": {
