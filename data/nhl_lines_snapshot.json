@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-17T23:43:54+00:00",
+"generated_at": "2026-12-17T23:59:11+00:00",
 "goalies": {
 "2026-12-17": {
 "BOS": {
@@ -2909,7 +2909,7 @@
 "toiMinutes": 86,
 "toiSeconds": 30
 },
-"line": "F2",
+"line": "F1",
 "pk": null,
 "pos": "c",
 "pp": "PP2"
@@ -2979,9 +2979,9 @@
 "toiMinutes": 100,
 "toiSeconds": 45
 },
-"line": "F3",
+"line": "F1",
 "pk": "PK1",
-"pos": "c",
+"pos": "rw",
 "pp": "PP1"
 },
 "Cole Sillinger": {
@@ -3013,7 +3013,7 @@
 "toiMinutes": 74,
 "toiSeconds": 14
 },
-"line": "F2",
+"line": "F3",
 "pk": null,
 "pos": "lw",
 "pp": null
@@ -3151,7 +3151,7 @@
 },
 "line": "F2",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": "PP2"
 },
 "Isac Lundestrom": {
@@ -3355,7 +3355,7 @@
 "toiMinutes": 90,
 "toiSeconds": 4
 },
-"line": "F1",
+"line": "F3",
 "pk": null,
 "pos": "rw",
 "pp": "PP1"
@@ -3389,7 +3389,7 @@
 "toiMinutes": 66,
 "toiSeconds": 28
 },
-"line": "F1",
+"line": "F3",
 "pk": null,
 "pos": "c",
 "pp": "PP1"
@@ -3491,9 +3491,9 @@
 "toiMinutes": 84,
 "toiSeconds": 5
 },
-"line": "F3",
+"line": "F2",
 "pk": "PK2",
-"pos": "lw",
+"pos": "c",
 "pp": "PP2"
 },
 "Valeri Nichushkin": {
@@ -3525,7 +3525,7 @@
 "toiMinutes": 96,
 "toiSeconds": 35
 },
-"line": "F3",
+"line": "F2",
 "pk": "PK2",
 "pos": "rw",
 "pp": "PP2"
@@ -15461,7 +15461,7 @@
 "toiMinutes": 87,
 "toiSeconds": 15
 },
-"line": "F1",
+"line": "F3",
 "pk": null,
 "pos": "c",
 "pp": "PP2"
@@ -15672,7 +15672,7 @@
 "line": "D3",
 "pk": null,
 "pos": "ld",
-"pp": "PP2"
+"pp": null
 },
 "Logan Mailloux": {
 "gtd": false,
@@ -15742,40 +15742,6 @@
 "pos": "c",
 "pp": "PP2"
 },
-"Otto Stenberg": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 2,
-"blocks": 9,
-"gamesPlayed": 10,
-"goals": 1,
-"points": 3,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 13,
-"toiMinutes": 123,
-"toiSeconds": 33
-},
-"last5": {
-"assists": 1,
-"blocks": 6,
-"gamesPlayed": 5,
-"goals": 1,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 8,
-"toiMinutes": 62,
-"toiSeconds": 56
-},
-"line": "F3",
-"pk": null,
-"pos": "rw",
-"pp": null
-},
 "Pavel Buchnevich": {
 "gtd": false,
 "injury": null,
@@ -15807,8 +15773,8 @@
 },
 "line": "F3",
 "pk": "PK2",
-"pos": "c",
-"pp": "PP1"
+"pos": "rw",
+"pp": "PP2"
 },
 "Philip Broberg": {
 "gtd": false,
@@ -15875,6 +15841,40 @@
 },
 "line": "F4",
 "pk": "PK1",
+"pos": "c",
+"pp": "PP1"
+},
+"Robert Thomas": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 12,
+"blocks": 8,
+"gamesPlayed": 10,
+"goals": 1,
+"points": 13,
+"powerplayAssists": 1,
+"powerplayGoals": 0,
+"powerplayPoints": 1,
+"shots": 12,
+"toiMinutes": 192,
+"toiSeconds": 35
+},
+"last5": {
+"assists": 8,
+"blocks": 4,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 8,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 6,
+"toiMinutes": 84,
+"toiSeconds": 48
+},
+"line": "F1",
+"pk": null,
 "pos": "c",
 "pp": "PP1"
 },
