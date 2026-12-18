@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-18T16:29:21+00:00",
+"generated_at": "2026-12-18T16:59:08+00:00",
 "goalies": {
 "2026-12-18": {
 "ANA": {
@@ -32,7 +32,7 @@
 },
 "MTL": {
 "goalie": "Jakub Dobes",
-"status": null
+"status": "Confirmed"
 },
 "NSH": {
 "goalie": "Juuse Saros",
@@ -933,7 +933,7 @@
 "pp": null
 },
 "David Pastrnak": {
-"gtd": true,
+"gtd": false,
 "injury": null,
 "last10": {
 "assists": 7,
@@ -8476,7 +8476,7 @@
 "line": "F4",
 "pk": null,
 "pos": "rw",
-"pp": "PP2"
+"pp": null
 },
 "Andre Lee": {
 "gtd": false,
@@ -8651,7 +8651,7 @@
 "pp": null
 },
 "Darcy Kuemper": {
-"gtd": false,
+"gtd": true,
 "injury": null,
 "last10": {
 "gamesPlayed": 10,
@@ -8718,7 +8718,7 @@
 "line": "D2",
 "pk": "PK1",
 "pos": "rd",
-"pp": "PP2"
+"pp": null
 },
 "Erik Gustafsson": {
 "gtd": false,
@@ -8786,7 +8786,7 @@
 "line": "F3",
 "pk": null,
 "pos": "c",
-"pp": null
+"pp": "PP2"
 },
 "Joel Armia": {
 "gtd": false,
@@ -8820,7 +8820,7 @@
 "line": "F3",
 "pk": "PK2",
 "pos": "rw",
-"pp": null
+"pp": "PP2"
 },
 "Joel Edmundson": {
 "gtd": false,
@@ -10568,7 +10568,7 @@
 "line": "F2",
 "pk": null,
 "pos": "lw",
-"pp": null
+"pp": "PP2"
 },
 "Brenden Dillon": {
 "gtd": false,
@@ -10774,7 +10774,7 @@
 "line": "F3",
 "pk": "PK2",
 "pos": "c",
-"pp": "PP2"
+"pp": null
 },
 "Jack Hughes": {
 "gtd": false,
