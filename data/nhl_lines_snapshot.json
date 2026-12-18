@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-18T16:59:08+00:00",
+"generated_at": "2026-12-18T17:29:08+00:00",
 "goalies": {
 "2026-12-18": {
 "ANA": {
@@ -44,7 +44,7 @@
 },
 "NYR": {
 "goalie": "Joonas Korpisalo",
-"status": "Likely"
+"status": "Confirmed"
 },
 "OTT": {
 "goalie": "Linus Ullmark",
@@ -69,8 +69,8 @@
 },
 "2026-12-19": {
 "BOS": {
-"goalie": "Jeremy Swayman",
-"status": null
+"goalie": "Michael DiPietro",
+"status": "Confirmed"
 },
 "CBJ": {
 "goalie": "Cam Talbot",
@@ -6418,7 +6418,7 @@
 "line": "F2",
 "pk": "PK2",
 "pos": "c",
-"pp": "PP2"
+"pp": "PP1"
 },
 "Ben Chiarot": {
 "gtd": false,
@@ -6556,7 +6556,7 @@
 "line": "F1",
 "pk": "PK2",
 "pos": "c",
-"pp": "PP1"
+"pp": "PP2"
 },
 "J.T. Compher": {
 "gtd": false,
