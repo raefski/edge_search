@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-18T20:59:00+00:00",
+"generated_at": "2026-12-18T21:14:11+00:00",
 "goalies": {
 "2026-12-18": {
 "ANA": {
@@ -2336,7 +2336,7 @@
 "toiSeconds": 44
 },
 "line": "F4",
-"pk": null,
+"pk": "PK2",
 "pos": "lw",
 "pp": null
 },
@@ -2780,7 +2780,7 @@
 "toiSeconds": 20
 },
 "line": "F3",
-"pk": "PK2",
+"pk": null,
 "pos": "rw",
 "pp": "PP2"
 },
@@ -5916,7 +5916,7 @@
 "line": "F1",
 "pk": null,
 "pos": "lw",
-"pp": null
+"pp": "PP2"
 },
 "Kyle Burroughs": {
 "gtd": false,
@@ -6188,7 +6188,7 @@
 "line": "F3",
 "pk": "PK1",
 "pos": "c",
-"pp": "PP2"
+"pp": null
 },
 "Thomas Harley": {
 "gtd": false,
@@ -15049,9 +15049,9 @@
 "goalieMinutes": 611,
 "goalieOvertimeLosses": 1,
 "goalieSavePercentage": "0.91",
-"goalieSaves": 273,
+"goalieSaves": 272,
 "goalieSeconds": 4,
-"goalieShotsAgainst": 300,
+"goalieShotsAgainst": 299,
 "goalieShutouts": 0,
 "goalieWins": 6
 },
@@ -15062,10 +15062,10 @@
 "goalieLosses": 1,
 "goalieMinutes": 311,
 "goalieOvertimeLosses": 1,
-"goalieSavePercentage": "0.914",
-"goalieSaves": 138,
+"goalieSavePercentage": "0.913",
+"goalieSaves": 137,
 "goalieSeconds": 2,
-"goalieShotsAgainst": 151,
+"goalieShotsAgainst": 150,
 "goalieShutouts": 0,
 "goalieWins": 3
 },
@@ -18912,7 +18912,7 @@
 "line": "D3",
 "pk": null,
 "pos": "rd",
-"pp": "PP2"
+"pp": null
 },
 "Kailer Yamamoto": {
 "gtd": false,
@@ -18946,7 +18946,7 @@
 "line": "F4",
 "pk": null,
 "pos": "rw",
-"pp": null
+"pp": "PP2"
 },
 "Karel Vejmelka": {
 "gtd": false,
