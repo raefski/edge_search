@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-18T18:30:13+00:00",
+"generated_at": "2026-12-18T18:59:08+00:00",
 "goalies": {
 "2026-12-18": {
 "ANA": {
@@ -40,7 +40,7 @@
 },
 "NYI": {
 "goalie": "Ilya Sorokin",
-"status": null
+"status": "Likely"
 },
 "NYR": {
 "goalie": "Joonas Korpisalo",
@@ -93,7 +93,7 @@
 "status": null
 },
 "LAK": {
-"goalie": "Darcy Kuemper",
+"goalie": "Anton Forsberg",
 "status": null
 },
 "MIN": {
@@ -7278,6 +7278,40 @@
 "pos": "c",
 "pp": null
 },
+"Justin Brazeau": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 0,
+"blocks": 7,
+"gamesPlayed": 10,
+"goals": 1,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 10,
+"toiMinutes": 102,
+"toiSeconds": 49
+},
+"last5": {
+"assists": 0,
+"blocks": 4,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 3,
+"toiMinutes": 49,
+"toiSeconds": 31
+},
+"line": "F4",
+"pk": null,
+"pos": "lw",
+"pp": "PP1"
+},
 "Kasperi Kapanen": {
 "gtd": false,
 "injury": null,
@@ -7310,7 +7344,7 @@
 "line": "F2",
 "pk": "PK1",
 "pos": "rw",
-"pp": "PP1"
+"pp": null
 },
 "Leon Draisaitl": {
 "gtd": false,
@@ -7381,7 +7415,7 @@
 "pp": null
 },
 "Matthew Savoie": {
-"gtd": true,
+"gtd": false,
 "injury": null,
 "last10": {
 "assists": 2,
@@ -7446,40 +7480,6 @@
 "line": "D1",
 "pk": null,
 "pos": "ld",
-"pp": null
-},
-"Max Jones": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 0,
-"blocks": 0,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 3,
-"toiMinutes": 64,
-"toiSeconds": 4
-},
-"last5": {
-"assists": 0,
-"blocks": 0,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 1,
-"toiMinutes": 29,
-"toiSeconds": 38
-},
-"line": "F4",
-"pk": null,
-"pos": "lw",
 "pp": null
 },
 "Owen Michaels": {
@@ -8543,7 +8543,7 @@
 "goalieShutouts": 0,
 "goalieWins": 3
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -8650,38 +8650,38 @@
 "pos": "rd",
 "pp": null
 },
-"Darcy Kuemper": {
-"gtd": true,
+"Carter George": {
+"gtd": false,
 "injury": null,
 "last10": {
-"gamesPlayed": 10,
-"goalieGoalsAgainst": 26,
-"goalieGoalsAgainstAvg": "2.72",
-"goalieLosses": 3,
-"goalieMinutes": 572,
-"goalieOvertimeLosses": 0,
-"goalieSavePercentage": "0.904",
-"goalieSaves": 245,
-"goalieSeconds": 18,
-"goalieShotsAgainst": 271,
-"goalieShutouts": 1,
-"goalieWins": 6
+"gamesPlayed": 2,
+"goalieGoalsAgainst": 2,
+"goalieGoalsAgainstAvg": "2.93",
+"goalieLosses": 0,
+"goalieMinutes": 40,
+"goalieOvertimeLosses": 1,
+"goalieSavePercentage": "0.895",
+"goalieSaves": 17,
+"goalieSeconds": 19,
+"goalieShotsAgainst": 19,
+"goalieShutouts": 0,
+"goalieWins": 0
 },
 "last5": {
-"gamesPlayed": 5,
-"goalieGoalsAgainst": 16,
-"goalieGoalsAgainstAvg": "3.65",
-"goalieLosses": 3,
-"goalieMinutes": 262,
-"goalieOvertimeLosses": 0,
-"goalieSavePercentage": "0.879",
-"goalieSaves": 116,
-"goalieSeconds": 43,
-"goalieShotsAgainst": 132,
+"gamesPlayed": 2,
+"goalieGoalsAgainst": 2,
+"goalieGoalsAgainstAvg": "2.93",
+"goalieLosses": 0,
+"goalieMinutes": 40,
+"goalieOvertimeLosses": 1,
+"goalieSavePercentage": "0.895",
+"goalieSaves": 17,
+"goalieSeconds": 19,
+"goalieShotsAgainst": 19,
 "goalieShutouts": 0,
-"goalieWins": 1
+"goalieWins": 0
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
