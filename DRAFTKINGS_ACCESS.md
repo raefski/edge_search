@@ -132,6 +132,14 @@ calls that genuinely need HTTP/2 fail closed on their own.
     carry **no salary field at all** and returned "unpriced" forever. These back
     off by doubling (30min → 1h → 2h → 4h → cap) per consecutive salary-less
     answer, capped at `--cold-hours` (6h) near tip-off and 4× that further out.
+  - **Salaries are frozen; statuses are not** (added 2026-12-18). The 6-hour
+    heartbeat left DK's OUT tags off the phone's snapshot at lock (Malkin NHL,
+    Messer CFB, same day). A priced group is now re-fetched every tick while one
+    of its games starts within `--status-hours` (2h), post-lock groups with games
+    still to start included: **+87 / +159 / +116 requests** on the 12/18-20 lobby
+    (upper bound, Fri/Sat/Sun), so ~250-320/day in all, still ~85% below the old
+    poll. `scripts/dfs_autolog.py` adds ~6 per slate (`SNAP_WINDOW`, last 30 min,
+    1.1 s apart).
   - The backoff is keyed on **observed** salary-less responses, not on a
     `GameTypeId` allow-list, so it cannot silently drop a slate the picker
     offers, and a gid seen for the first time is never throttled — a newly

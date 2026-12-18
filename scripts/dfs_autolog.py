@@ -26,6 +26,7 @@ import json
 import sqlite3
 import subprocess
 import sys
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -52,6 +53,12 @@ ODDS_FRESH_MIN = 15
 #: Contest-fill snapshots (scripts/dfs_overlay.py) for a sport whose slate locks
 #: within this many minutes: one lobby request per sport per run, only then.
 FILL_WINDOW = 120
+#: Re-snapshot DK's draftables (statuses) for a slate locking within this many
+#: minutes, every run (~5 min): one request per such slate, ~6 per lock. The phone
+#: reads only the published snapshot (DK blocks Streamlit Cloud), and on 2026-12-18
+#: Malkin (NHL) and Messer (CFB) were OUT on DK but not in the phone's snapshot
+#: at lock -- draftables-publish ticks every 30 min, too coarse for the last hour.
+SNAP_WINDOW = 30
 LOBBY_CODE = {"nhl": "NHL", "nfl": "NFL", "ncaaf": "CFB", "nascar": "NAS", "mma": "MMA", "mlb": "MLB",
               "nba": "NBA", "ncaab": "CBB"}
 
@@ -163,6 +170,30 @@ def commit_logs(patterns: list[str], msg: str) -> None:
     print("   published logs" if ok else "   (logs not published; left on disk)")
 
 
+def refresh_snapshots(gids: list[int]) -> bool:
+    """Re-fetch these groups' draftables and publish the snapshot dir if any changed
+    (save_draftables_snapshot rewrites a file only when its bytes change)."""
+    from edge import data_branch, dfs
+    changed = False
+    for i, gid in enumerate(dict.fromkeys(gids)):
+        if i:
+            time.sleep(1.1)              # DRAFTKINGS_ACCESS.md: >= 1 s between lookups
+        path = dfs._SNAP_DIR / f"{gid}.json"
+        before = path.read_text() if path.exists() else None
+        try:
+            dfs.save_draftables_snapshot(gid)
+        except Exception as exc:                            # noqa: BLE001
+            print(f"   snapshot {gid}: fetch failed ({exc})")
+            continue
+        if path.exists() and path.read_text() != before:
+            changed = True
+            print(f"   snapshot {gid}: statuses changed")
+    if changed:
+        ok = data_branch.publish_one(dfs._SNAP_DIR, "draftables (pre-lock statuses)")
+        print("   published snapshots" if ok else "   (snapshots not published; left on disk)")
+    return changed
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--dry-run", action="store_true")
@@ -188,6 +219,7 @@ def main() -> int:
     collected = set()
     STATE.parent.mkdir(parents=True, exist_ok=True)
     fill_due = set()
+    snap_due: list[int] = []
     for sport in args.sport or SPORTS:
         lister, cmd, profile, logs = SPORTS[sport]
         hit = cache.get(sport)
@@ -206,6 +238,8 @@ def main() -> int:
             key = f"{sport}:{gid}"
             if t is not None and 0 < (t - now).total_seconds() / 60 <= FILL_WINDOW:
                 fill_due.add(sport)
+            if t is not None and 0 < (t - now).total_seconds() / 60 <= SNAP_WINDOW:
+                snap_due.append(int(gid))
             if t is None or key in state or key.startswith("_"):
                 continue
             lead = (t - now).total_seconds() / 60
@@ -230,6 +264,8 @@ def main() -> int:
                 commit_logs(logs, f"dfs autolog: {sport} {gid} {label} ({t:%Y-%m-%d %H:%M}Z lock)")
             else:
                 print(f"   FAILED (exit {r.returncode}); will retry while the slate is in the window")
+    if snap_due and not args.dry_run:
+        refresh_snapshots(snap_due)
     if fill_due and not args.dry_run:
         from scripts import dfs_overlay
         snap = []

@@ -127,7 +127,9 @@ def _should_fetch(gid: int, g: dict, attempts: dict, args) -> bool:
     """
     path = dfs._SNAP_DIR / f"{gid}.json"
     now = time.time()
-    if path.exists() and path.stat().st_size > 0:            # priced: frozen
+    if path.exists() and path.stat().st_size > 0:            # priced: salaries frozen
+        if status_hot(path, now, args.status_hours):
+            return True
         return args.refresh_hours <= 0 or (
             now - path.stat().st_mtime) >= args.refresh_hours * 3600
     last, misses = attempts.get(gid, (0.0, 0))
@@ -137,6 +139,34 @@ def _should_fetch(gid: int, g: dict, attempts: dict, args) -> bool:
     # misses-1 so the FIRST retry still lands on the next 30-minute tick:
     # a slate DK prices minutes after listing it must not wait an hour.
     return (now - last) >= min(1800 * (2 ** max(0, misses - 1)), cap)
+
+
+def status_hot(path: Path, now: float, hours: float) -> bool:
+    """Whether a PRICED group's player statuses are worth a request on this tick:
+    some game in it starts within the next `hours`.
+
+    Salaries are frozen once posted; DK's injury tags (OUT/Q/D) are not, and they
+    move most in the hours before a game -- exactly when the 6-hour heartbeat was
+    least likely to fire. Two money-losing misses on 2026-12-18, both OUT on DK and
+    in the desktop's live build but missing from the phone's snapshot: Malkin
+    (NHL 158441, snapshot written 12:59, so "frozen" until ~19:00 -- the 7:00 PM
+    lock) and Messer (CFB 158024, the OUT tag reached the data branch 30 s before
+    the 11:00 lock). Keyed on EVERY game start, not the first, so a later game in
+    a started slate stays covered (the late-swap window, 2026-11-01 Poeltl), while
+    a Thu-Mon NFL group is not fetched every tick for four days."""
+    if hours <= 0:
+        return False
+    return any(now < t <= now + hours * 3600 for t in _starts(path))
+
+
+def _starts(path: Path) -> list[float]:
+    """Every distinct game start in a snapshot, epoch seconds."""
+    try:
+        rows = json.loads(path.read_text())
+    except (OSError, ValueError):
+        return []
+    raw = {(p.get("competition") or {}).get("startTime") for p in rows if isinstance(p, dict)}
+    return sorted(t.timestamp() for t in (parse_time(r) for r in raw if r) if t)
 
 
 def _last_start(path: Path) -> str | None:
@@ -194,6 +224,11 @@ def main() -> int:
     ap.add_argument("--refresh-hours", type=float, default=6.0,
                     help="re-fetch an already-priced group at most this often "
                          "(salaries are frozen per group; 0 = every tick)")
+    ap.add_argument("--status-hours", type=float, default=2.0,
+                    help="re-fetch a priced group EVERY tick while one of its games "
+                         "starts within this many hours, for "
+                         "DK's OUT/Q tags (0 = off). Cost: ~1 request per such "
+                         "group per tick: +80-150 requests/day measured on the 12/18-20 lobby")
     ap.add_argument("--gap", type=float, default=0.5,
                     help="seconds between DK requests")
     ap.add_argument("--hot-hours", type=float, default=36.0,
@@ -239,6 +274,27 @@ def main() -> int:
                 # so a 403 storm fired every request back-to-back with no gap
                 # -- the exact burst shape most likely to earn an IP-reputation
                 # flag, happening precisely when already being refused.
+                fetched += 1
+                time.sleep(args.gap)
+
+    # Groups DK dropped from the lobby at their FIRST tip but with games still to
+    # start: a scratch there is a late swap, and the lobby loop never sees them.
+    if args.status_hours > 0:
+        now_s = time.time()
+        for f in sorted(dfs._SNAP_DIR.glob("*.json")):
+            if not f.stem.isdigit() or int(f.stem) in live:
+                continue
+            starts = _starts(f)
+            # Only groups whose FIRST game has started: a failed lobby call leaves
+            # a whole sport out of `live`, and that must not become a burst.
+            if not starts or starts[0] > now_s or not status_hot(f, now_s, args.status_hours):
+                continue
+            try:
+                n = dfs.save_draftables_snapshot(int(f.stem))
+                print(f"  post-lock {f.stem}: {n or 'no rows (kept)'}")
+            except Exception as e:
+                print(f"  post-lock {f.stem}: fetch failed ({e}) -- keeping the snapshot")
+            finally:
                 fetched += 1
                 time.sleep(args.gap)
 

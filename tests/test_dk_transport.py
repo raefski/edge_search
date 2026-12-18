@@ -120,7 +120,7 @@ def test_draftables_live_path_marks_itself_live(monkeypatch, tmp_path):
 # --- the poll-volume throttle ------------------------------------------------
 
 def _args(**kw):
-    base = dict(refresh_hours=6.0, hot_hours=36.0, cold_hours=6.0)
+    base = dict(refresh_hours=6.0, hot_hours=36.0, cold_hours=6.0, status_hours=2.0)
     base.update(kw)
     return argparse.Namespace(**base)
 
@@ -147,6 +147,37 @@ def test_priced_group_is_not_refetched_before_the_heartbeat(dp, tmp_path):
     import os
     os.utime(tmp_path / "7.json", (old, old))
     assert dp._should_fetch(7, _group(time.time() + 3600), {}, _args()) is True
+
+
+def _snap(path, *starts):
+    from datetime import datetime, timezone
+    path.write_text(json.dumps([{"salary": 3000, "competition": {"startTime": datetime.fromtimestamp(
+        t, timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.0000000Z")}} for t in starts]))
+
+
+def test_a_priced_group_is_refetched_every_tick_near_a_game_for_statuses(dp, tmp_path):
+    # 2026-12-18: Malkin (NHL) and Messer (CFB) were OUT on DK at lock but not in the
+    # phone's snapshot -- a priced group sat "frozen" for 6 hours right up to lock.
+    now = time.time()
+    _snap(tmp_path / "7.json", now + 3600)                        # locks in 1 h
+    assert dp._should_fetch(7, _group(now + 3600), {}, _args()) is True
+    assert dp._should_fetch(7, _group(now + 3600), {}, _args(status_hours=0)) is False
+    _snap(tmp_path / "8.json", now + 5 * 3600)                    # 5 h out: heartbeat only
+    assert dp._should_fetch(8, _group(now + 5 * 3600), {}, _args()) is False
+
+
+def test_status_window_follows_every_game_not_just_the_first(dp, tmp_path):
+    now = time.time()
+    # Started slate with a late game in 90 min: late-swap scratches still matter.
+    _snap(tmp_path / "1.json", now - 3600, now + 5400)
+    assert dp.status_hot(tmp_path / "1.json", now, 2.0)
+    # Thu-Mon NFL group: Thursday played, Sunday 3 days away -> not every tick.
+    _snap(tmp_path / "2.json", now - 86400, now + 3 * 86400)
+    assert not dp.status_hot(tmp_path / "2.json", now, 2.0)
+    _snap(tmp_path / "3.json", now - 7200)                        # all started
+    assert not dp.status_hot(tmp_path / "3.json", now, 2.0)
+    (tmp_path / "4.json").write_text("not json")
+    assert not dp.status_hot(tmp_path / "4.json", now, 2.0)
 
 
 def test_a_brand_new_group_is_always_fetched_on_the_tick_it_appears(dp):
@@ -279,3 +310,25 @@ def test_a_live_lobby_clears_the_note(refused, monkeypatch):
     dfs.draft_groups("NBA")
     monkeypatch.setattr(dfs, "_get", lambda url: {"DraftGroups": [{"DraftGroupId": 3}]})
     assert dfs.draft_groups("NBA") == [{"DraftGroupId": 3}] and dfs.lobby_note("NBA") == ""
+
+
+def test_autolog_republishes_snapshots_only_when_a_status_changed(tmp_path, monkeypatch):
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("dfs_autolog_t", ROOT / "scripts" / "dfs_autolog.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    from edge import data_branch, dfs
+    monkeypatch.setattr(dfs, "_SNAP_DIR", tmp_path)
+    monkeypatch.setattr(mod.time, "sleep", lambda s: None)
+    statuses = {"Evgeni Malkin": "NONE"}
+
+    def save(gid):
+        (tmp_path / f"{gid}.json").write_text(json.dumps(statuses))
+        return 1
+    monkeypatch.setattr(dfs, "save_draftables_snapshot", save)
+    pushed = []
+    monkeypatch.setattr(data_branch, "publish_one", lambda path, label: pushed.append(label) or True)
+    assert mod.refresh_snapshots([158441, 158441]) is True            # new file
+    assert mod.refresh_snapshots([158441]) is False and len(pushed) == 1
+    statuses["Evgeni Malkin"] = "OUT"
+    assert mod.refresh_snapshots([158441]) is True and len(pushed) == 2
