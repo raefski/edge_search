@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-17T23:59:11+00:00",
+"generated_at": "2026-12-18T00:13:57+00:00",
 "goalies": {
 "2026-12-17": {
 "BOS": {
@@ -36,7 +36,7 @@
 },
 "NJD": {
 "goalie": "Connor Hellebuyck",
-"status": "Likely"
+"status": "Confirmed"
 },
 "PIT": {
 "goalie": "Sergei Murashov",
@@ -56,7 +56,7 @@
 },
 "TOR": {
 "goalie": "Anthony Stolarz",
-"status": null
+"status": "Confirmed"
 },
 "UTA": {
 "goalie": "Karel Vejmelka",
@@ -16903,7 +16903,7 @@
 "toiMinutes": 81,
 "toiSeconds": 18
 },
-"line": "F3",
+"line": "F2",
 "pk": null,
 "pos": "lw",
 "pp": "PP1"
@@ -16937,7 +16937,7 @@
 "toiMinutes": 81,
 "toiSeconds": 6
 },
-"line": "F1",
+"line": "F2",
 "pk": null,
 "pos": "rw",
 "pp": "PP2"
@@ -17039,7 +17039,7 @@
 "toiMinutes": 83,
 "toiSeconds": 40
 },
-"line": "F3",
+"line": "F1",
 "pk": null,
 "pos": "rw",
 "pp": "PP1"
@@ -17107,7 +17107,7 @@
 "toiMinutes": 77,
 "toiSeconds": 14
 },
-"line": "F2",
+"line": "F3",
 "pk": null,
 "pos": "lw",
 "pp": "PP2"
@@ -17279,7 +17279,7 @@
 "toiMinutes": 88,
 "toiSeconds": 11
 },
-"line": "F2",
+"line": "F3",
 "pk": null,
 "pos": "rw",
 "pp": "PP2"
