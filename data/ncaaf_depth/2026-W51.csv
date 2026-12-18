@@ -1080,3 +1080,328 @@ captured_at,team_id,team,slug,conference,updated,version,section,slot,pos,depth,
 2026-12-17T19:08:42+00:00,90383,Connecticut,connecticut,IND,12/17/2026 1:00PM ET,dabaa6e51c27,reserve,0,RES,2,11,Avery Dunn,averydunn,"Dunn, Avery",RS SR/TR,1,0,139833
 2026-12-17T19:08:42+00:00,90383,Connecticut,connecticut,IND,12/17/2026 1:00PM ET,dabaa6e51c27,reserve,0,RES,3,4,Braedyn Moore,braedynmoore,"Moore, Braedyn",RS JR/TR,1,0,162421
 2026-12-17T19:08:42+00:00,90383,Connecticut,connecticut,IND,12/17/2026 1:00PM ET,dabaa6e51c27,reserve,0,RES,4,6,Renick Dorilas,renickdorilas,"Dorilas, Renick",RS FR/TR,1,0,175749
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,offense,0,WR-X,1,30,Derek Meadows,derekmeadows,"Meadows, Derek",SO,0,0,174021
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,offense,0,WR-X,2,5,Noah Rogers,noahrogers,"Rogers, Noah",RS JR/TR,1,0,168202
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,offense,1,WR-Z,1,7,Rico Scott,ricoscott,"Scott, Rico",RS SO,0,0,170093
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,offense,1,WR-Z,2,8,Cederian Morgan,cederianmorgan,"Morgan, Cederian",FR,0,1,178819
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,offense,1,WR-Z,3,14,Tyler Henderson,tylerhenderson,"Henderson, Tyler",JR/TR,1,0,180369
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,offense,2,WR-H,1,3,Lotzeir Brooks,lotzeirbrooks,"Brooks, Lotzeir",SO,0,0,174013
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,offense,2,WR-H,2,23,MJ Chirgwin,mjchirgwin,"Chirgwin, MJ",RS SR,0,0,159533
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,offense,3,LT,1,77,Jackson Lloyd,jacksonlloyd,"Lloyd, Jackson",RS FR,0,0,174018
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,offense,3,LT,2,69,Baker Hickman,bakerhickman,"Hickman, Baker",RS JR,0,0,165196
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,offense,4,LG,1,71,Nick Brooks,nickbrooks,"Brooks, Nick",SO/TR,1,0,175652
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,offense,4,LG,2,62,Davis Peterson,davispeterson,"Peterson, Davis",RS SO,0,0,165200
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,offense,5,C,1,52,Mal Waldrep Jr.,malwaldrep,"Waldrep Jr., Mal",RS FR,0,0,174028
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,offense,5,C,2,59,JD Martin,jdmartin,"Martin, JD",RS SO,0,0,171064
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,offense,6,RG,1,79,Kaden Strayhorn,kadenstrayhorn,"Strayhorn, Kaden",RS FR/TR,1,0,174070
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,offense,6,RG,2,75,Ethan Fields,ethanfields,"Fields, Ethan",RS JR/TR,1,0,160132
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,offense,6,RG,3,68,Billy Roby,billyroby,"Roby, Billy",RS SO,0,0,165201
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,offense,7,RT,1,65,Tyrell Miller,tyrellmiller,"Miller, Tyrell",JR/TR,1,0,178832
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,offense,7,RT,2,72,Ty Haywood,tyhaywood,"Haywood, Ty",RS FR/TR,1,0,176405
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,offense,7,RT,3,53,Mac Smith,macsmith,"Smith, Mac",RS JR,0,0,165204
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,offense,8,TE,1,81,Kaleb Edwards,kalebedwards,"Edwards, Kaleb",SO,0,0,174030
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,offense,8,TE,2,9,Marshall Pritchett,marshallpritchett,"Pritchett, Marshall",SO,0,0,174023
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,offense,8,TE,3,87,Danny Lewis Jr.,dannylewis,"Lewis Jr., Danny",RS SR,0,0,156789
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,offense,8,TE,4,88,Jay Lindsey,jaylindsey,"Lindsey, Jay",RS SO,0,0,171063
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,offense,8,TE,5,18,Mack Sutter,macksutter,"Sutter, Mack",FR,0,1,178821
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,offense,9,QB,1,12,Keelon Russell,keelonrussell,"Russell, Keelon",RS FR,0,0,174024
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,offense,9,QB,2,15,Jett Thomalla,jettthomalla,"Thomalla, Jett",FR,0,1,178814
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,offense,9,QB,3,13,John Gazzaniga,johngazzaniga,"Gazzaniga, John",RS FR,0,0,177675
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,offense,10,RB,1,4,Daniel Hill,danielhill,"Hill, Daniel",RS SO,0,0,167933
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,offense,10,RB,2,17,Trae'shawn Brown,traeshawnbrown,"Brown, Trae'shawn",FR,0,1,178828
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,offense,10,RB,3,6,Kevin Riley,kevinriley,"Riley, Kevin",RS SO,0,0,170007
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,offense,10,RB,4,20,Khalifa Keith,khalifakeith,"Keith, Khalifa",RS JR/TR,1,0,160803
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,offense,10,RB,5,25,J'Alan Terry,jalanterry,"Terry, J'Alan",FR,0,1,183540
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,defense,0,DE,1,14,Fatutoa Henry,fatutoahenry,"Henry, Fatutoa",RS SR/TR,0,0,72749
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,defense,0,DE,2,9,Desmond Umeozulu,desmondumeozulu,"Umeozulu, Desmond",SR/TR,1,0,161297
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,defense,1,NT,1,99,Terrance Green,terrancegreen,"Green, Terrance",RS JR/TR,1,0,159939
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,defense,1,NT,2,88,Isaia Faga,isaiafaga,"Faga, Isaia",RS SO,0,0,167946
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,defense,1,NT,3,25,Steve Bolo Mboumoua,stevebolomboumoua,"Mboumoua, Steve Bolo",RS SO/TR,0,0,170096
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,defense,2,DT,1,90,London Simmons,londonsimmons,"Simmons, London",SO,0,0,174026
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,defense,2,DT,2,22,Kedrick Bingley-Jones,kedrickbingleyjones,"Bingley-Jones, Kedrick",RS SR/TR,1,0,78864
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,defense,2,DT,3,94,Edric Hill,edrichill,"Hill, Edric",RS JR,0,0,161399
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,defense,3,WOLF,1,0,Yhonzae Pierre,yhonzaepierre,"Pierre, Yhonzae",RS JR,0,0,159846
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,defense,3,WOLF,2,8,Justin Hill,justinhill,"Hill, Justin",SO,0,0,174031
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,defense,3,WOLF,3,20,Jah-Marien Latham,jahmarienlatham,"Latham, Jah-Marien",GR,0,0,140050
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,defense,3,WOLF,4,41,Jamarion Matthews,jamarionmatthews,"Matthews, Jamarion",FR,0,1,178822
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,defense,4,STING,1,4,Luke Metz,lukemetz,"Metz, Luke",SO,0,0,174022
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,defense,4,STING,2,36,QB Reese,qbreese,"Reese, QB",RS SO,0,0,171066
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,defense,4,STING,3,35,Abduall Sanders Jr.,abduallsanders,"Sanders Jr., Abduall",RS FR,0,0,174025
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,defense,5,MLB,1,7,Caleb Woodson,calebwoodson,"Woodson, Caleb",SR/TR,1,0,160169
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,defense,5,MLB,2,11,Xavier Griffin,xaviergriffin,"Griffin, Xavier",FR,0,1,178815
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,defense,5,MLB,3,15,Duke Johnson II,dukejohnson,"Johnson II, Duke",SO,0,0,174032
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,defense,6,LCB,1,5,Dijon Lee Jr.,dijonlee,"Lee Jr., Dijon",SO,0,0,174017
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,defense,6,LCB,2,16,Jorden Edmonds,jordenedmonds,"Edmonds, Jorden",FR,0,1,178816
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,defense,7,SS,1,3,Keon Sabb,keonsabb,"Sabb, Keon",RS SR/TR,0,0,80624
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,defense,7,SS,2,12,Zavier Mincey,zaviermincey,"Mincey, Zavier",JR,0,0,167938
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,defense,8,FS,1,18,Bray Hubbard,brayhubbard,"Hubbard, Bray",SR,0,0,159849
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,defense,8,FS,2,13,Ivan Taylor,ivantaylor,"Taylor, Ivan",SO,0,0,174027
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,defense,9,RCB,1,28,Carmelo O'Neal,carmelooneal,"O'Neal, Carmelo",JR/TR,1,0,178812
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,defense,9,RCB,2,17,Zyan Gibson,zyangibson,"Gibson, Zyan",FR,0,1,178820
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,defense,10,NB,1,6,Red Morgan,redmorgan,"Morgan, Red",JR,0,0,167939
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,defense,10,NB,2,19,Chuck McDonald III,chuckmcdonald,"McDonald III, Chuck",RS FR,0,0,174020
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,special,0,PT,1,32,Alex Asparuhov,alexasparuhov,"Asparuhov, Alex",RS FR,0,0,174012
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,special,0,PT,2,33,Adam Watford,adamwatford,"Watford, Adam",SR/TR,1,0,178813
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,special,1,PK,1,31,Conor Talty,conortalty,"Talty, Conor",RS JR,0,0,163452
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,special,1,PK,2,90,Lorcan Quinn,lorcanquinn,"Quinn, Lorcan",SO/TR,1,0,177397
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,special,2,KO,1,90,Lorcan Quinn,lorcanquinn,"Quinn, Lorcan",SO/TR,1,0,177397
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,special,2,KO,2,31,Conor Talty,conortalty,"Talty, Conor",RS JR,0,0,163452
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,special,3,LS,1,55,Alex Rozier,alexrozier,"Rozier, Alex",GR,0,0,157297
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,special,3,LS,2,61,Ethan Stangle,ethanstangle,"Stangle, Ethan",RS SR/TR,1,0,157403
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,special,4,H,1,32,Alex Asparuhov,alexasparuhov,"Asparuhov, Alex",RS FR,0,0,174012
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,special,5,PR,1,7,Rico Scott,ricoscott,"Scott, Rico",RS SO,0,0,170093
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,special,5,PR,2,5,Dijon Lee Jr.,dijonlee,"Lee Jr., Dijon",SO,0,0,174017
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,special,6,KR,1,5,Dijon Lee Jr.,dijonlee,"Lee Jr., Dijon",SO,0,0,174017
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,special,6,KR,2,7,Rico Scott,ricoscott,"Scott, Rico",RS SO,0,0,170093
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,reserve,0,RES,1,23,Cayden Jones,caydenjones,"Jones, Cayden",JR,0,0,167935
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,reserve,0,RES,2,92,Jeremiah Beaman,jeremiahbeaman,"Beaman, Jeremiah",RS SO,0,0,167929
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,reserve,0,RES,3,50,Casey Poe,caseypoe,"Poe, Casey",RS SO,0,0,167942
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,reserve,0,RES,4,10,Jireh Edwards,jirehedwards,"Edwards, Jireh",FR,0,1,178818
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,reserve,0,RES,5,29,Nick Sherman,nicksherman,"Sherman, Nick",JR/TR,1,0,178833
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,reserve,1,RES,1,40,Josh Ford,joshford,"Ford, Josh",JR/TR,1,0,169339
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,reserve,1,RES,2,26,Mhari Johnson,mharijohnson,"Johnson, Mhari",FR,0,1,178827
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,reserve,1,RES,3,13,EJ Crowell,ejcrowell,"Crowell, EJ",FR,0,1,178817
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,reserve,1,RES,4,54,Jayvin James,jayvinjames,"James, Jayvin",RS JR/TR,1,0,161382
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,reserve,1,RES,5,70,William Sanders,williamsanders,"Sanders, William",RS SO,0,0,167944
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,reserve,2,RES,1,55,Racin Delgatty,racindelgatty,"Delgatty, Racin",RS JR/TR,1,0,178811
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,reserve,2,RES,2,64,Michael Carroll,michaelcarroll,"Carroll, Michael",SO,0,0,174029
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,reserve,2,RES,3,1,Devan Thompkins,devanthompkins,"Thompkins, Devan",RS SR/TR,1,0,153232
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,reserve,3,PORT,1,10,Austin Mack,austinmack,"Mack, Austin",RS JR/TR,0,0,167947
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,reserve,4,DRAFT,1,1,Ryan Coleman-Williams,ryancolemanwilliams,"Coleman-Williams, Ryan",JR,0,0,170008
+2026-12-18T19:08:43+00:00,89923,Alabama,alabama,SEC,12/18/2026 1:21PM ET,55d3582df1d9,reserve,4,DRAFT,2,2,Zabien Brown,zabienbrown,"Brown, Zabien",JR,0,0,167930
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,offense,0,WR-X,1,3,Kyler Kasper,kylerkasper,"Kasper, Kyler",RS JR/TR,1,0,158757
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,offense,0,WR-X,2,18,Reggie Frischknecht,reggiefrischknecht,"Frischknecht, Reggie",JR/TR,0,0,176577
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,offense,1,WR-Z,1,13,Jojo Phillips,jojophillips,"Phillips, Jojo",RS JR,0,0,161205
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,offense,1,WR-Z,2,5,Jaron Pula,jaronpula,"Pula, Jaron",FR,0,1,179525
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,offense,2,WR-SL,1,1,Legend Glasker,legendglasker,"Glasker, Legend",FR,0,1,179518
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,offense,2,WR-SL,2,19,Tiger Bachmeier,tigerbachmeier,"Bachmeier, Tiger",SR/TR,0,0,161215
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,offense,2,WR-SL,3,23,Terrance Saryon,terrancesaryon,"Saryon, Terrance",FR,0,1,179531
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,offense,3,LT,1,58,Paki Finau,pakifinau,"Finau, Paki",RS SO/TR,1,0,168122
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,offense,3,LT,2,59,Siosiua Latu-Finau,siosiualatufinau,"Latu-Finau, Siosiua",RS FR,0,0,178519
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,offense,4,LG,1,51,Sonny Makasini,sonnymakasini,"Makasini, Sonny",RS SR,0,0,154449
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,offense,4,LG,2,72,Joe Brown,joebrown,"Brown, Joe",RS SO,0,0,169142
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,offense,5,C,1,63,Bruce Mitchell,brucemitchell,"Mitchell, Bruce",RS SR,0,0,154455
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,offense,5,C,2,67,Trevor Pay,trevorpay,"Pay, Trevor",RS SO,0,0,171438
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,offense,6,RG,1,64,Kyle Sfarcioc,kylesfarcioc,"Sfarcioc, Kyle",RS SR/TR,0,0,174446
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,offense,6,RG,2,56,Zak Yamauchi,zakyamauchi,"Yamauchi, Zak",SO/TR,1,0,78271
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,offense,7,RT,1,52,Bott Mulitalo,bottmulitalo,"Mulitalo, Bott",FR,0,1,179523
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,offense,7,RT,2,75,Andrew Gentry,andrewgentry,"Gentry, Andrew",RS SR/TR,0,0,152735
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,offense,8,TE,1,7,Walker Lyons,walkerlyons,"Lyons, Walker",JR/TR,1,0,172697
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,offense,8,TE,2,2,Roger Saleapaga II,rogersaleapaga,"Saleapaga II, Roger",JR/TR,1,0,169457
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,offense,8,TE,3,82,Noah Moeaki,noahmoeaki,"Moeaki, Noah",RS SO,0,0,171436
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,offense,9,QB,1,47,Bear Bachmeier,bearbachmeier,"Bachmeier, Bear",SO,0,0,174785
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,offense,9,QB,2,10,Treyson Bourguet,treysonbourguet,"Bourguet, Treyson",RS SR/TR,0,0,79743
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,offense,9,QB,3,17,Enoch Watson,enochwatson,"Watson, Enoch",FR,0,1,179535
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,offense,10,RB,1,4,LJ Martin,ljmartin,"Martin, LJ",SR,0,0,161201
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,offense,10,RB,2,12,Preston Rex,prestonrex,"Rex, Preston",RS SR,0,0,156414
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,offense,10,RB,3,20,Journee Tonga,journeetonga,"Tonga, Journee",FR,0,1,183607
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,offense,10,RB,4,25,Devaughn Eka,devaughneka,"Eka, Devaughn",FR,0,1,179516
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,defense,0,DE,1,45,Viliami Po'uha,viliamipouha,"Po'uha, Viliami",JR,0,0,169132
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,defense,0,DE,2,97,Kinilau Fonohema,kinilaufonohema,"Fonohema, Kinilau",RS SO,0,0,171432
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,defense,1,NT,1,57,Keanu Tanuvasa,keanutanuvasa,"Tanuvasa, Keanu",RS SR/TR,0,0,156617
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,defense,1,NT,2,94,Anisi Purcell,anisipurcell,"Purcell, Anisi",RS SR/TR,0,0,174445
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,defense,1,NT,3,93,Kelepi Latu-Finau,kelepilatufinau,"Latu-Finau, Kelepi",RS FR,0,0,178518
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,defense,2,DT,1,96,Justin Kirkland,justinkirkland,"Kirkland, Justin",RS SR/TR,0,0,162362
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,defense,2,DT,2,99,Ulavai Fetuli,ulavaifetuli,"Fetuli, Ulavai",RS FR,0,0,178516
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,defense,2,DT,3,58,David Tangilanu,davidtangilanu,"Tangilanu, David",FR,0,1,179532
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,defense,3,LOLB,1,13,Tausili Akana,tausiliakana,"Akana, Tausili",RS JR/TR,0,0,160416
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,defense,3,LOLB,2,90,Hunter Clegg,hunterclegg,"Clegg, Hunter",SO,0,0,174444
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,defense,3,LOLB,3,46,Kendal Wall,kendalwall,"Wall, Kendal",RS FR,0,0,178522
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,defense,4,ROVER,1,16,Isaiah Glasker,isaiahglasker,"Glasker, Isaiah",RS SR,0,0,154427
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,defense,4,ROVER,2,31,Jake Clifton,jakeclifton,"Clifton, Jake",JR/TR,1,0,155854
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,defense,4,ROVER,3,54,Siale Esera,sialeesera,"Esera, Siale",RS JR,0,0,161210
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,defense,5,MACK,1,4,Cade Uluave,cadeuluave,"Uluave, Cade",SR/TR,1,0,163787
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,defense,5,MACK,2,21,Miles Hall,mileshall,"Hall, Miles",RS JR,0,0,161212
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,defense,5,MACK,3,18,Ace Kaufusi,acekaufusi,"Kaufusi, Ace",RS JR,0,0,161211
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,defense,6,ROLB,1,5,Nusi Taumoepeau,nusitaumoepeau,"Taumoepeau, Nusi",SO,0,0,174795
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,defense,6,ROLB,2,30,Braxton Lindsey,braxtonlindsey,"Lindsey, Braxton",FR,0,1,179520
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,defense,7,LCB,1,15,Jayven Williams,jayvenwilliams,"Williams, Jayven",RS SR/TR,1,0,170881
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,defense,7,LCB,2,27,Matthias Leach,matthiasleach,"Leach, Matthias",RS SO,0,0,171435
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,defense,7,LCB,3,20,Kevin Doe,kevindoe,"Doe, Kevin",RS JR,0,0,165135
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,defense,8,SS,1,11,Faletau Satuala,faletausatuala,"Satuala, Faletau",RS SO,0,0,170551
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,defense,8,SS,2,7,Kennan Pula,kennanpula,"Pula, Kennan",FR,0,1,179526
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,defense,8,SS,3,17,Jarinn Kalama,jarinnkalama,"Kalama, Jarinn",RS SO,0,0,171434
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,defense,9,FS,1,3,Raider Damuni,raiderdamuni,"Damuni, Raider",SR,0,0,161208
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,defense,9,FS,2,22,Tommy Prassas,tommyprassas,"Prassas, Tommy",JR,0,0,169133
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,defense,9,FS,3,24,Payton VanSteenkiste,paytonvansteenkiste,"VanSteenkiste, Payton",RS SO,0,0,169138
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,defense,10,RCB,1,1,Therrian Alexander III,therrianalexander,"Alexander III, Therrian",JR,0,0,169112
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,defense,10,RCB,2,26,Jordyn Criss,jordyncriss,"Criss, Jordyn",RS FR,0,0,178515
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,defense,11,NB,1,0,Evan Johnson,evanjohnson,"Johnson, Evan",RS SR,0,0,156400
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,defense,11,NB,2,32,Cannon DeVries,cannondevries,"DeVries, Cannon",SO,0,0,175480
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,defense,11,NB,3,2,Jonathan Kabeya,jonathankabeya,"Kabeya, Jonathan",JR,0,0,171433
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,defense,11,NB,4,28,Crew Clark,crewclark,"Clark, Crew",RS FR,0,0,175477
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,special,0,PT,1,19,Fuller Shurtz,fullershurtz,"Shurtz, Fuller",RS FR,0,0,175490
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,special,0,PT,2,36,Cole Shulman,coleshulman,"Shulman, Cole",FR,0,1,183606
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,special,1,PK,1,97,Matthias Dunn,matthiasdunn,"Dunn, Matthias",RS JR,0,0,162613
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,special,1,PK,2,99,Brody Laga,brodylaga,"Laga, Brody",FR,0,1,183603
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,special,2,KO,1,99,Brody Laga,brodylaga,"Laga, Brody",FR,0,1,183603
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,special,2,KO,2,97,Matthias Dunn,matthiasdunn,"Dunn, Matthias",RS JR,0,0,162613
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,special,3,H,1,19,Fuller Shurtz,fullershurtz,"Shurtz, Fuller",RS FR,0,0,175490
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,special,3,H,2,36,Cole Shulman,coleshulman,"Shulman, Cole",FR,0,1,183606
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,special,4,LS,1,88,Ty Smith,tysmith,"Smith, Ty",RS SO/TR,0,0,171598
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,special,4,LS,2,49,Rayden Heintz,raydenheintz,"Heintz, Rayden",RS SO/TR,1,0,183601
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,special,4,LS,3,47,Berkley Alfrey,berkleyalfrey,"Alfrey, Berkley",RS FR,0,0,175475
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,special,5,PR,1,32,Cannon DeVries,cannondevries,"DeVries, Cannon",SO,0,0,175480
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,special,5,PR,2,19,Tiger Bachmeier,tigerbachmeier,"Bachmeier, Tiger",SR/TR,0,0,161215
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,special,6,KR,1,32,Cannon DeVries,cannondevries,"DeVries, Cannon",SO,0,0,175480
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,special,6,KR,2,1,Legend Glasker,legendglasker,"Glasker, Legend",FR,0,1,179518
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,special,6,KR,3,19,Tiger Bachmeier,tigerbachmeier,"Bachmeier, Tiger",SR/TR,0,0,161215
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,reserve,0,RES,1,74,Trevin Ostler,trevinostler,"Ostler, Trevin",RS SR,0,0,156412
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,reserve,0,RES,2,30,Sione Moa,sionemoa,"Moa, Sione",RS SO,0,0,169131
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,reserve,0,RES,3,48,Bodie Schoonover,bodieschoonover,"Schoonover, Bodie",RS SR,0,0,156416
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,reserve,0,RES,4,52,Vincent Tautua,vincenttautua,"Tautua, Vincent",RS FR,0,0,175494
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,reserve,0,RES,5,83,Will Zundel,willzundel,"Zundel, Will",RS SO,0,0,169140
+2026-12-18T19:08:43+00:00,90222,BYU,brigham-young,BIG12,12/18/2026 2:01PM ET,c8523d72c7b9,reserve,1,PORT,1,0,Tei Nacua,teinacua,"Nacua, Tei",RS SO,0,0,170549
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,offense,0,WR-X,1,2,JD Willoughby,jdwilloughby,"Willoughby, JD",RS JR/TR,1,0,164340
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,offense,0,WR-X,2,14,Cam Abshire,camabshire,"Abshire, Cam",RS SR/TR,1,0,176857
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,offense,0,WR-X,3,81,Logan Barnes,loganbarnes,"Barnes, Logan",FR,0,1,182253
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,offense,1,WR-Z,1,11,Ryder Treadway,rydertreadway,"Treadway, Ryder",SO/TR,1,0,178050
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,offense,1,WR-Z,2,5,Shamar Porter,shamarporter,"Porter, Shamar",RS JR/TR,0,0,167563
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,offense,1,WR-Z,3,8,Zy'marion Lang,zymarionlang,"Lang, Zy'marion",RS SO/TR,1,0,170406
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,offense,1,WR-Z,4,16,Kamren Flowers,kamrenflowers,"Flowers, Kamren",RS FR/TR,1,0,178039
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,offense,2,WR-SL,1,9,Julian Allen,julianallen,"Allen, Julian",RS JR/TR,1,0,164344
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,offense,2,WR-SL,2,0,Ky Wilson,kywilson,"Wilson, Ky",SR/TR,1,0,182264
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,offense,2,WR-SL,3,21,Raymond Liggins III,raymondliggins,"Liggins III, Raymond",FR,0,1,183844
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,offense,3,LT,1,78,Isiah Switzer,isiahswitzer,"Switzer, Isiah",RS FR/TR,1,0,178048
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,offense,3,LT,2,67,Hannes Hammer,hanneshammer,"Hammer, Hannes",RS JR/TR,1,0,160158
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,offense,4,LG,1,55,Fred Johnson,fredjohnson,"Johnson, Fred",RS SO/TR,1,0,170561
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,offense,4,LG,2,73,Raphael Greene-Nyarko,raphaelgreenenyarko,"Greene-Nyarko, Raphael",RS FR/TR,1,0,174918
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,offense,4,LG,3,56,Tamarus Walker,tamaruswalker,"Walker, Tamarus",RS JR/TR,0,0,164472
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,offense,5,C,1,52,Deron McLaughlin,deronmclaughlin,"McLaughlin, Deron",RS SO,0,0,172284
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,offense,5,C,2,58,Terrence Moore,terrencemoore,"Moore, Terrence",RS SR/TR,1,0,147485
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,offense,5,C,3,51,Joe McGann,joemcgann,"McGann, Joe",RS FR,0,0,175692
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,offense,6,RG,1,69,Ty Chan,tychan,"Chan, Ty",RS SR/TR,0,0,155579
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,offense,6,RG,2,62,Ben Mulholland,benmulholland,"Mulholland, Ben",RS SO/TR,1,0,182258
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,offense,7,RT,1,79,Christian Richter,christianrichter,"Richter, Christian",RS SR/TR,1,0,170245
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,offense,7,RT,2,77,Mason Howard,masonhoward,"Howard, Mason",RS SR/TR,1,0,78568
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,offense,8,TE,1,83,Xavier Watson,xavierwatson,"Watson, Xavier",RS FR,0,0,175696
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,offense,8,TE,2,80,Alex Godavitarne,alexgodavitarne,"Godavitarne, Alex",RS SR/TR,1,0,182254
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,offense,8,TE,3,42,Mike Burton,mikeburton,"Burton, Mike",RS SR/TR,0,0,178684
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,offense,9,QB,1,7,Kalieb Osborne,kaliebosborne,"Osborne, Kalieb",RS SO/TR,1,0,170409
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,offense,9,QB,2,12,Tucker McDonald,tuckermcdonald,"McDonald, Tucker",RS JR,0,0,163108
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,offense,9,QB,3,4,Jake Merklinger,jakemerklinger,"Merklinger, Jake",RS SO/TR,1,0,169172
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,offense,9,QB,4,13,Bo Polston,bopolston,"Polston, Bo",FR,0,1,182259
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,offense,10,RB,1,23,Cyncir Bowers,cyncirbowers,"Bowers, Cyncir",JR/TR,1,0,176517
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,offense,10,RB,2,3,Kenji Christian,kenjichristian,"Christian, Kenji",RS SR/TR,1,0,75777
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,offense,10,RB,3,6,Trey Cornist,treycornist,"Cornist, Trey",RS JR/TR,1,0,163629
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,defense,0,LDE,1,52,Joshua Mickens,joshuamickens,"Mickens, Joshua",RS JR/TR,1,0,161021
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,defense,0,LDE,2,9,Zakaih Saez,zakaihsaez,"Saez, Zakaih",RS JR/TR,1,0,160238
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,defense,0,LDE,3,17,Shamar Riser-Pressley,shamarriserpressley,"Riser-Pressley, Shamar",RS SO/TR,1,0,173105
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,defense,1,LDT,1,3,Esean Carter,eseancarter,"Carter, Esean",RS SR/TR,0,0,151759
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,defense,1,LDT,2,14,Desmond Aladuge,desmondaladuge,"Aladuge, Desmond",RS JR/TR,1,0,161612
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,defense,2,RDT,1,2,Tahjae Mullix,tahjaemullix,"Mullix, Tahjae",RS SR/TR,1,0,174034
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,defense,2,RDT,2,95,Melvin Hills III,melvinhills,"Hills III, Melvin",RS SO/TR,1,0,171325
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,defense,2,RDT,3,55,Andrew Laurich,andrewlaurich,"Laurich, Andrew",RS JR/TR,1,0,163700
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,defense,3,RDE,1,15,Anas Luqman,anasluqman,"Luqman, Anas",RS SR/TR,1,0,175910
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,defense,3,RDE,2,97,Chamberlain Campbell,chamberlaincampbell,"Campbell, Chamberlain",RS JR/TR,1,0,164486
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,defense,4,WLB,1,44,John Lista,johnlista,"Lista, John",RS SR/TR,1,0,182263
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,defense,4,WLB,2,5,Rickey Williams,rickeywilliams,"Williams, Rickey",RS SO/TR,1,0,168474
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,defense,5,MLB,1,0,K'Von Sherman,kvonsherman,"Sherman, K'Von",SR/TR,1,0,170411
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,defense,5,MLB,2,20,Luke Murphy,lukemurphy,"Murphy, Luke",RS SR/TR,1,0,78431
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,defense,6,STAR,1,37,Hayden Pegg,haydenpegg,"Pegg, Hayden",RS JR,0,0,166593
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,defense,6,STAR,2,10,Jayden Davis,jaydendavis,"Davis, Jayden",RS SR/TR,1,0,156711
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,defense,6,STAR,3,18,Kylish Hicks,kylishhicks,"Hicks, Kylish",RS SR,0,0,159014
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,defense,7,LCB,1,7,Ty McKinstry,tymckinstry,"McKinstry, Ty",JR/TR,1,0,170421
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,defense,7,LCB,2,24,Zion Paret,zionparet,"Paret, Zion",SO/TR,1,0,174986
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,defense,7,LCB,3,16,Moussa Kane,moussakane,"Kane, Moussa",RS JR/TR,1,0,161624
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,defense,8,SS,1,12,Saxton Suchanic,saxtonsuchanic,"Suchanic, Saxton",RS FR,0,0,175694
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,defense,8,SS,2,23,Steve Miller,stevemiller,"Miller, Steve",RS FR/TR,1,0,175741
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,defense,9,FS,1,22,Jalil Martin,jalilmartin,"Martin, Jalil",RS SR/TR,1,0,163870
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,defense,9,FS,2,21,Tracy Revels,tracyrevels,"Revels, Tracy",RS JR/TR,1,0,164359
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,defense,10,RCB,1,13,Jayden Price,jaydenprice,"Price, Jayden",RS FR/TR,1,0,178043
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,defense,10,RCB,2,29,Jalen Brown,jalenbrown,"Brown, Jalen",SO/TR,1,0,183854
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,special,0,PT,1,49,Tommy Warner,tommywarner,"Warner, Tommy",SO/TR,1,0,182260
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,special,1,PK,1,89,Mike Baker,mikebaker,"Baker, Mike",RS SO/TR,1,0,170694
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,special,1,PK,2,98,Jack O'Connor,jackoconnor,"O'Connor, Jack",FR,0,1,183847
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,special,2,KO,1,89,Mike Baker,mikebaker,"Baker, Mike",RS SO/TR,1,0,170694
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,special,2,KO,2,98,Jack O'Connor,jackoconnor,"O'Connor, Jack",FR,0,1,183847
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,special,3,LS,1,59,David LaGanga,davidlaganga,"LaGanga, David",RS SR/TR,1,0,175015
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,special,4,H,1,49,Tommy Warner,tommywarner,"Warner, Tommy",SO/TR,1,0,182260
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,special,5,PR,1,9,Julian Allen,julianallen,"Allen, Julian",RS JR/TR,1,0,164344
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,special,5,PR,2,0,Ky Wilson,kywilson,"Wilson, Ky",SR/TR,1,0,182264
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,special,5,PR,3,21,Raymond Liggins III,raymondliggins,"Liggins III, Raymond",FR,0,1,183844
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,special,6,KR,1,0,Ky Wilson,kywilson,"Wilson, Ky",SR/TR,1,0,182264
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,special,6,KR,2,23,Cyncir Bowers,cyncirbowers,"Bowers, Cyncir",JR/TR,1,0,176517
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,special,6,KR,3,2,JD Willoughby,jdwilloughby,"Willoughby, JD",RS JR/TR,1,0,164340
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,special,6,KR,4,9,Julian Allen,julianallen,"Allen, Julian",RS JR/TR,1,0,164344
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,reserve,0,RES,1,19,Javon Brown,javonbrown,"Brown, Javon",RS SO/TR,1,0,173121
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,reserve,0,RES,2,11,Avery Dunn,averydunn,"Dunn, Avery",RS SR/TR,1,0,139833
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,reserve,0,RES,3,4,Braedyn Moore,braedynmoore,"Moore, Braedyn",RS JR/TR,1,0,162421
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,reserve,0,RES,4,6,Renick Dorilas,renickdorilas,"Dorilas, Renick",RS FR/TR,1,0,175749
+2026-12-18T19:08:43+00:00,90383,Connecticut,connecticut,IND,12/18/2026 1:13PM ET,3ddabb4beddf,reserve,0,RES,5,86,Matt Ragan,mattragan,"Ragan, Matt",RS SR/TR,1,0,153443
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,offense,0,WR-X,1,0,Branden Hoch,brandenhoch,"Hoch, Branden",SO,0,0,174982
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,offense,1,WR-Z,1,3,Tucker Holloway,tuckerholloway,"Holloway, Tucker",GR/TR,1,0,154243
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,offense,1,WR-Z,2,16,Elijah West,elijahwest,"West, Elijah",FR,0,1,181210
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,offense,2,WR-Y,1,4,Antojuan Woody,antojuanwoody,"Woody, Antojuan",JR/TR,1,0,181212
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,offense,2,WR-Y,2,13,Jahmari Powell-Wonson,jahmaripowellwonson,"Powell-Wonson, Jahmari",RS SO/TR,1,0,167813
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,offense,3,LT,1,57,Ja'Kavion Nonar,jakavionnonar,"Nonar, Ja'Kavion",RS SR/TR,0,0,78800
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,offense,4,LG,1,73,Kortez Winslow,kortezwinslow,"Winslow, Kortez",RS JR/TR,1,0,181211
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,offense,4,LG,2,58,Aiden Jones,aidenjones,"Jones, Aiden",RS SO/TR,1,0,181217
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,offense,5,C,1,62,Vincent Fiacable,vincentfiacable,"Fiacable, Vincent",GR/TR,0,0,146615
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,offense,6,RG,1,60,Aqil Meredith-Smith,aqilmeredithsmith,"Meredith-Smith, Aqil",SO/TR,1,0,181199
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,offense,6,RG,2,64,Vincent Forney,vincentforney,"Forney, Vincent",RS SO/TR,0,0,174980
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,offense,7,RT,1,74,Ben Galloway,bengalloway,"Galloway, Ben",RS JR/TR,1,0,160896
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,offense,7,RT,2,75,Mauricio Hinds,mauriciohinds,"Hinds, Mauricio",RS SO,0,0,169629
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,offense,8,TE,1,1,AJ Johnson,ajjohnson,"Johnson, AJ",GR/TR,1,0,181214
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,offense,8,TE,2,86,Owen Pollock,owenpollock,"Pollock, Owen",FR,0,1,181201
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,offense,8,TE,3,88,Marcus Vinson,marcusvinson,"Vinson, Marcus",RS SR/TR,1,0,79352
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,offense,9,QB,1,10,Caden Veltkamp,cadenveltkamp,"Veltkamp, Caden",GR/TR,0,0,167647
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,offense,9,QB,2,18,Drew Devillier,drewdevillier,"Devillier, Drew",RS SO/TR,1,0,171794
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,offense,9,QB,3,7,Jordan Magwood,jordanmagwood,"Magwood, Jordan",RS FR,0,0,174985
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,offense,9,QB,4,12,Jeremiah Daoud,jeremiahdaoud,"Daoud, Jeremiah",FR,0,1,181187
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,offense,10,RB,1,5,Leonard Farrow,leonardfarrow,"Farrow, Leonard",RS SR/TR,1,0,181189
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,offense,10,RB,2,21,Ethan Ervin,ethanervin,"Ervin, Ethan",RS FR,0,0,174977
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,offense,10,RB,3,22,Brady Tillman III,bradytillman,"Tillman III, Brady",RS JR/TR,1,0,164676
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,offense,10,RB,4,28,Kaden Shields-Dutton,kadenshieldsdutton,"Shields-Dutton, Kaden",JR,0,0,169643
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,defense,0,DE,1,5,Deshaun Batiste,deshaunbatiste,"Batiste, Deshaun",RS SR/TR,0,0,168603
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,defense,0,DE,2,11,Gavench Marcelin,gavenchmarcelin,"Marcelin, Gavench",JR,0,0,169634
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,defense,1,NT,1,1,CJ Doggette Jr.,cjdoggette,"Doggette Jr., CJ",GR/TR,0,0,79517
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,defense,1,NT,2,62,Enyce Sledge,enycesledge,"Sledge, Enyce",GR/TR,0,0,78815
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,defense,1,NT,3,13,Earl Miller Jr.,earlmiller,"Miller Jr., Earl",GR/TR,0,0,177049
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,defense,2,DT,1,98,Blake Burris,blakeburris,"Burris, Blake",GR/TR,1,0,168412
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,defense,2,DT,2,14,Tycoolhill Luman,tycoolhillluman,"Luman, Tycoolhill",RS SO/TR,0,0,172683
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,defense,2,DT,3,2,Wilky Denaud,wilkydenaud,"Denaud, Wilky",RS JR/TR,0,0,78811
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,defense,3,RUSH,1,9,Jonathan Bax,jonathanbax,"Bax, Jonathan",SR/TR,1,0,160608
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,defense,3,RUSH,2,12,Jay Crable,jaycrable,"Crable, Jay",RS JR/TR,1,0,164397
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,defense,3,RUSH,3,31,Kenyon Garner,kenyongarner,"Garner, Kenyon",JR/TR,1,0,181192
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,defense,4,WLB,1,6,Leon Hart Jr.,leonhart,"Hart Jr., Leon",GR/TR,0,0,154682
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,defense,4,WLB,2,7,Khmari Johnson,khmarijohnson,"Johnson, Khmari",SR/TR,0,0,177045
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,defense,4,WLB,3,43,Hector Chavez,hectorchavez,"Chavez, Hector",SO,0,0,174976
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,defense,5,MLB,1,18,Joseph Sipp Jr.,josephsipp,"Sipp Jr., Joseph",RS SR/TR,1,0,158697
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,defense,5,MLB,2,21,Nate Fischer,natefischer,"Fischer, Nate",JR/TR,1,0,181190
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,defense,6,LCB,1,23,JK Johnson,jkjohnson,"Johnson, JK",GR/TR,1,0,160708
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,defense,6,LCB,2,24,Ahlston Ware,ahlstonware,"Ware, Ahlston",JR/TR,1,0,181208
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,defense,7,SS,1,19,Tyson Rooks,tysonrooks,"Rooks, Tyson",GR/TR,1,0,152824
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,defense,7,SS,2,0,Damon Allen,damonallen,"Allen, Damon",SO,0,0,174970
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,defense,8,FS,1,20,Bo Simpson-Nealy,bosimpsonnealy,"Simpson-Nealy, Bo",RS JR/TR,1,0,181204
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,defense,8,FS,2,22,Jayden Sweeney,jaydensweeney,"Sweeney, Jayden",GR/TR,0,0,154044
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,defense,9,RCB,1,27,Travis Jackson,travisjackson,"Jackson, Travis",FR,0,1,181213
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,defense,9,RCB,2,4,Damarius McGhee,damariusmcghee,"McGhee, Damarius",GR/TR,0,0,161885
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,defense,9,RCB,3,26,Amar Reynolds,amarreynolds,"Reynolds, Amar",RS SO/TR,1,0,168945
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,defense,10,NB,1,8,Chris Tooley III,christooley,"Tooley III, Chris",RS JR,0,0,163981
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,defense,10,NB,2,3,Derrick Rogers,derrickrogers,"Rogers, Derrick",RS JR/TR,0,0,165560
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,defense,10,NB,3,16,Wallace Foster IV,wallacefoster,"Foster IV, Wallace",RS SO/TR,1,0,168999
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,special,0,PT,1,91,Reed Chandley,reedchandley,"Chandley, Reed",JR/TR,1,0,175609
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,special,0,PT,2,49,Alex Grace,alexgrace,"Grace, Alex",RS SO/TR,0,0,177052
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,special,1,PK,1,41,Collin Rogers,collinrogers,"Rogers, Collin",GR/TR,1,0,156339
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,special,1,PK,2,49,Alex Grace,alexgrace,"Grace, Alex",RS SO/TR,0,0,177052
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,special,2,KO,1,41,Collin Rogers,collinrogers,"Rogers, Collin",GR/TR,1,0,156339
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,special,2,KO,2,49,Alex Grace,alexgrace,"Grace, Alex",RS SO/TR,0,0,177052
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,special,3,LS,1,56,Blake Thomas,blakethomas,"Thomas, Blake",FR,0,1,181218
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,special,3,LS,2,54,Walker Adkinson,walkeradkinson,"Adkinson, Walker",GR/TR,0,0,174971
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,special,4,H,1,91,Reed Chandley,reedchandley,"Chandley, Reed",JR/TR,1,0,175609
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,special,6,KR,1,5,Leonard Farrow,leonardfarrow,"Farrow, Leonard",RS SR/TR,1,0,181189
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,special,6,KR,2,3,Derrick Rogers,derrickrogers,"Rogers, Derrick",RS JR/TR,0,0,165560
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,reserve,0,RES,1,11,Brooks Johnson,brooksjohnson,"Johnson, Brooks",RS SR/TR,1,0,157181
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,reserve,0,RES,2,6,RJ Garcia II,rjgarcia,"Garcia II, RJ",GR/TR,1,0,78624
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,reserve,0,RES,3,26,Chase Hanning,chasehanning,"Hanning, Chase",RS JR,0,0,177043
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,reserve,0,RES,4,50,Owen Cheatham,owencheatham,"Cheatham, Owen",FR,0,1,181186
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,reserve,0,RES,5,87,Peter Cannon,petercannon,"Cannon, Peter",FR,0,1,181185
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,reserve,1,RES,1,65,Braden Cunningham,bradencunningham,"Cunningham, Braden",RS SO,0,0,169623
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,reserve,1,RES,2,8,Easton Messer,eastonmesser,"Messer, Easton",RS SR/TR,0,0,157711
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,reserve,1,RES,3,91,Lebron Edmond,lebronedmond,"Edmond, Lebron",RS SO/TR,1,0,181188
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,reserve,2,PORT,1,2,Kelby Valsin,kelbyvalsin,"Valsin, Kelby",RS JR/TR,1,0,161362
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,reserve,2,PORT,2,9,Dominique Henry,dominiquehenry,"Henry, Dominique",RS SR/TR,0,0,79522
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,reserve,2,PORT,3,10,Josh Roberts,joshroberts,"Roberts, Josh",SO,0,0,174990
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,reserve,2,PORT,4,77,Keon Rohé,keonrohe,"Rohé, Keon",RS SO,0,0,169641
+2026-12-18T19:08:43+00:00,90521,Florida Atlantic,florida-atlantic,AAC,12/18/2026 1:47PM ET,2235e80c1af6,reserve,2,PORT,5,18,Jackson Forte,jacksonforte,"Forte, Jackson",RS JR/TR,0,0,177041
