@@ -19,6 +19,56 @@
 "StartDate": "2026-12-18T22:30:00.0000000Z",
 "StartDateEst": "2026-12-18T17:30:00.0000000",
 "last_start": "2026-12-18T22:30:00.0000000Z"
+},
+"158509": {
+"ContestStartTimeSuffix": null,
+"DraftGroupId": 158509,
+"DraftGroupTag": "Featured",
+"GameCount": 10,
+"GameTypeId": 98,
+"StartDate": "2026-12-19T17:00:00.0000000Z",
+"StartDateEst": "2026-12-19T12:00:00.0000000",
+"last_start": "2026-12-19T22:00:00.0000000Z"
+},
+"158510": {
+"ContestStartTimeSuffix": " (KU vs OSU)",
+"DraftGroupId": 158510,
+"DraftGroupTag": "",
+"GameCount": 1,
+"GameTypeId": 97,
+"StartDate": "2026-12-19T17:00:00.0000000Z",
+"StartDateEst": "2026-12-19T12:00:00.0000000",
+"last_start": "2026-12-19T17:00:00.0000000Z"
+},
+"158511": {
+"ContestStartTimeSuffix": " (MSU vs GONZ)",
+"DraftGroupId": 158511,
+"DraftGroupTag": "",
+"GameCount": 1,
+"GameTypeId": 97,
+"StartDate": "2026-12-19T22:00:00.0000000Z",
+"StartDateEst": "2026-12-19T17:00:00.0000000",
+"last_start": "2026-12-19T22:00:00.0000000Z"
+},
+"158512": {
+"ContestStartTimeSuffix": " (Night)",
+"DraftGroupId": 158512,
+"DraftGroupTag": "Featured",
+"GameCount": 8,
+"GameTypeId": 98,
+"StartDate": "2026-12-19T23:30:00.0000000Z",
+"StartDateEst": "2026-12-19T18:30:00.0000000",
+"last_start": "2026-12-20T03:00:00.0000000Z"
+},
+"158513": {
+"ContestStartTimeSuffix": " (DPU vs STJN)",
+"DraftGroupId": 158513,
+"DraftGroupTag": "",
+"GameCount": 1,
+"GameTypeId": 97,
+"StartDate": "2026-12-20T01:30:00.0000000Z",
+"StartDateEst": "2026-12-19T20:30:00.0000000",
+"last_start": "2026-12-20T01:30:00.0000000Z"
 }
 },
 "CFB": {
@@ -101,6 +151,126 @@
 "StartDate": "2026-12-20T00:30:00.0000000Z",
 "StartDateEst": "2026-12-19T19:30:00.0000000",
 "last_start": "2026-12-20T00:30:00.0000000Z"
+},
+"158037": {
+"ContestStartTimeSuffix": null,
+"DraftGroupId": 158037,
+"DraftGroupTag": "Featured",
+"GameCount": 2,
+"GameTypeId": 94,
+"StartDate": "2026-12-21T16:00:00.0000000Z",
+"StartDateEst": "2026-12-21T11:00:00.0000000",
+"last_start": "2026-12-21T19:30:00.0000000Z"
+},
+"158039": {
+"ContestStartTimeSuffix": " (APPST vs MTSU)",
+"DraftGroupId": 158039,
+"DraftGroupTag": "",
+"GameCount": 1,
+"GameTypeId": 95,
+"StartDate": "2026-12-21T16:00:00.0000000Z",
+"StartDateEst": "2026-12-21T11:00:00.0000000",
+"last_start": "2026-12-21T16:00:00.0000000Z"
+},
+"158040": {
+"ContestStartTimeSuffix": " (WMU vs TXST)",
+"DraftGroupId": 158040,
+"DraftGroupTag": "",
+"GameCount": 1,
+"GameTypeId": 95,
+"StartDate": "2026-12-21T19:30:00.0000000Z",
+"StartDateEst": "2026-12-21T14:30:00.0000000",
+"last_start": "2026-12-21T19:30:00.0000000Z"
+},
+"158041": {
+"ContestStartTimeSuffix": null,
+"DraftGroupId": 158041,
+"DraftGroupTag": "Featured",
+"GameCount": 2,
+"GameTypeId": 94,
+"StartDate": "2026-12-22T22:00:00.0000000Z",
+"StartDateEst": "2026-12-22T17:00:00.0000000",
+"last_start": "2026-12-23T01:30:00.0000000Z"
+},
+"158043": {
+"ContestStartTimeSuffix": " (TOL vs GSU)",
+"DraftGroupId": 158043,
+"DraftGroupTag": "",
+"GameCount": 1,
+"GameTypeId": 95,
+"StartDate": "2026-12-22T22:00:00.0000000Z",
+"StartDateEst": "2026-12-22T17:00:00.0000000",
+"last_start": "2026-12-22T22:00:00.0000000Z"
+},
+"158044": {
+"ContestStartTimeSuffix": " (ASU vs UW)",
+"DraftGroupId": 158044,
+"DraftGroupTag": "",
+"GameCount": 1,
+"GameTypeId": 95,
+"StartDate": "2026-12-23T01:30:00.0000000Z",
+"StartDateEst": "2026-12-22T20:30:00.0000000",
+"last_start": "2026-12-23T01:30:00.0000000Z"
+},
+"158045": {
+"ContestStartTimeSuffix": null,
+"DraftGroupId": 158045,
+"DraftGroupTag": "Featured",
+"GameCount": 4,
+"GameTypeId": 94,
+"StartDate": "2026-12-23T19:00:00.0000000Z",
+"StartDateEst": "2026-12-23T14:00:00.0000000",
+"last_start": "2026-12-24T02:00:00.0000000Z"
+},
+"158047": {
+"ContestStartTimeSuffix": " (ULL vs JACST)",
+"DraftGroupId": 158047,
+"DraftGroupTag": "",
+"GameCount": 1,
+"GameTypeId": 95,
+"StartDate": "2026-12-23T19:00:00.0000000Z",
+"StartDateEst": "2026-12-23T14:00:00.0000000",
+"last_start": "2026-12-23T19:00:00.0000000Z"
+},
+"158048": {
+"ContestStartTimeSuffix": " (UTSA vs AF)",
+"DraftGroupId": 158048,
+"DraftGroupTag": "",
+"GameCount": 1,
+"GameTypeId": 95,
+"StartDate": "2026-12-23T22:30:00.0000000Z",
+"StartDateEst": "2026-12-23T17:30:00.0000000",
+"last_start": "2026-12-23T22:30:00.0000000Z"
+},
+"158049": {
+"ContestStartTimeSuffix": " (Night)",
+"DraftGroupId": 158049,
+"DraftGroupTag": "",
+"GameCount": 2,
+"GameTypeId": 94,
+"StartDate": "2026-12-24T00:30:00.0000000Z",
+"StartDateEst": "2026-12-23T19:30:00.0000000",
+"last_start": "2026-12-24T02:00:00.0000000Z"
+},
+"158050": {
+"ContestStartTimeSuffix": " (STAN vs ORST)",
+"DraftGroupId": 158050,
+"DraftGroupTag": "",
+"GameCount": 1,
+"GameTypeId": 95,
+"StartDate": "2026-12-24T00:30:00.0000000Z",
+"StartDateEst": "2026-12-23T19:30:00.0000000",
+"last_start": "2026-12-24T00:30:00.0000000Z"
+},
+"158051": {
+"ContestStartTimeSuffix": " (LIB vs UNM)",
+"DraftGroupId": 158051,
+"DraftGroupTag": "",
+"GameCount": 1,
+"GameTypeId": 95,
+"StartDate": "2026-12-24T02:00:00.0000000Z",
+"StartDateEst": "2026-12-23T21:00:00.0000000",
+"last_start": "2026-12-24T02:00:00.0000000Z"
 }
 },
 "MLB": {},
