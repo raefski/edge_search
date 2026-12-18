@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-18T15:59:26+00:00",
+"generated_at": "2026-12-18T16:29:21+00:00",
 "goalies": {
 "2026-12-18": {
 "ANA": {
@@ -35,8 +35,8 @@
 "status": null
 },
 "NSH": {
-"goalie": "Justus Annunen",
-"status": null
+"goalie": "Juuse Saros",
+"status": "Confirmed"
 },
 "NYI": {
 "goalie": "Ilya Sorokin",
@@ -44,7 +44,7 @@
 },
 "NYR": {
 "goalie": "Joonas Korpisalo",
-"status": null
+"status": "Likely"
 },
 "OTT": {
 "goalie": "Linus Ullmark",
@@ -16982,7 +16982,7 @@
 "line": "F2",
 "pk": null,
 "pos": "rw",
-"pp": null
+"pp": "PP2"
 },
 "Jordan Binnington": {
 "gtd": false,
@@ -17154,7 +17154,7 @@
 "line": "F3",
 "pk": "PK2",
 "pos": "rw",
-"pp": "PP2"
+"pp": "PP1"
 },
 "Philip Broberg": {
 "gtd": false,
@@ -17222,7 +17222,7 @@
 "line": "F4",
 "pk": "PK1",
 "pos": "c",
-"pp": "PP1"
+"pp": null
 },
 "Robert Thomas": {
 "gtd": false,
