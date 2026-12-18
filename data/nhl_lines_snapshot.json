@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-18T22:59:11+00:00",
+"generated_at": "2026-12-18T23:44:04+00:00",
 "goalies": {
 "2026-12-18": {
 "ANA": {
@@ -60,7 +60,7 @@
 },
 "SEA": {
 "goalie": "Joey Daccord",
-"status": null
+"status": "Confirmed"
 },
 "VGK": {
 "goalie": "Carter Hart",
@@ -14630,6 +14630,40 @@
 "pos": "c",
 "pp": "PP1"
 },
+"Bill Zonnon": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 0,
+"blocks": 0,
+"gamesPlayed": 2,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 1,
+"toiMinutes": 26,
+"toiSeconds": 17
+},
+"last5": {
+"assists": 0,
+"blocks": 0,
+"gamesPlayed": 2,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 1,
+"toiMinutes": 26,
+"toiSeconds": 17
+},
+"line": "F4",
+"pk": null,
+"pos": "c",
+"pp": null
+},
 "Bryan Rust": {
 "gtd": false,
 "injury": null,
@@ -14695,7 +14729,7 @@
 },
 "line": "F4",
 "pk": "PK1",
-"pos": "c",
+"pos": "lw",
 "pp": null
 },
 "Declan Carlile": {
@@ -14761,10 +14795,10 @@
 "toiMinutes": 55,
 "toiSeconds": 53
 },
-"line": "F4",
+"line": "F3",
 "pk": null,
 "pos": "lw",
-"pp": null
+"pp": "PP2"
 },
 "Erik Karlsson": {
 "gtd": false,
@@ -14798,40 +14832,6 @@
 "line": "D1",
 "pk": null,
 "pos": "rd",
-"pp": "PP1"
-},
-"Evgeni Malkin": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 6,
-"blocks": 4,
-"gamesPlayed": 10,
-"goals": 3,
-"points": 9,
-"powerplayAssists": 2,
-"powerplayGoals": 0,
-"powerplayPoints": 2,
-"shots": 26,
-"toiMinutes": 181,
-"toiSeconds": 7
-},
-"last5": {
-"assists": 2,
-"blocks": 2,
-"gamesPlayed": 5,
-"goals": 1,
-"points": 3,
-"powerplayAssists": 1,
-"powerplayGoals": 0,
-"powerplayPoints": 1,
-"shots": 11,
-"toiMinutes": 89,
-"toiSeconds": 37
-},
-"line": "F2",
-"pk": null,
-"pos": "rw",
 "pp": "PP1"
 },
 "Hendrix Lapierre": {
@@ -14967,7 +14967,7 @@
 },
 "line": "F3",
 "pk": "PK2",
-"pos": "lw",
+"pos": "rw",
 "pp": null
 },
 "Rutger McGroarty": {
@@ -15174,7 +15174,7 @@
 "line": "F1",
 "pk": null,
 "pos": "lw",
-"pp": "PP2"
+"pp": "PP1"
 },
 "Ville Koivunen": {
 "gtd": false,
@@ -15205,7 +15205,7 @@
 "toiMinutes": 62,
 "toiSeconds": 11
 },
-"line": "F3",
+"line": "F2",
 "pk": null,
 "pos": "rw",
 "pp": "PP2"
@@ -15277,7 +15277,7 @@
 },
 "line": "F4",
 "pk": "PK2",
-"pos": "lw",
+"pos": "c",
 "pp": null
 },
 "Bobby McMann": {
@@ -15309,7 +15309,7 @@
 "toiMinutes": 78,
 "toiSeconds": 59
 },
-"line": "F2",
+"line": "F4",
 "pk": null,
 "pos": "lw",
 "pp": "PP2"
@@ -15411,9 +15411,9 @@
 "toiMinutes": 89,
 "toiSeconds": 36
 },
-"line": "F4",
+"line": "F2",
 "pk": "PK2",
-"pos": "c",
+"pos": "rw",
 "pp": null
 },
 "Jacob Melanson": {
@@ -15485,7 +15485,7 @@
 "pp": "PP1"
 },
 "Jared McCann": {
-"gtd": true,
+"gtd": false,
 "injury": null,
 "last10": {
 "assists": 2,
@@ -15513,7 +15513,7 @@
 "toiMinutes": 86,
 "toiSeconds": 37
 },
-"line": "F1",
+"line": "F2",
 "pk": null,
 "pos": "lw",
 "pp": "PP1"
@@ -15651,9 +15651,9 @@
 "toiMinutes": 82,
 "toiSeconds": 0
 },
-"line": "F2",
+"line": "F1",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": "PP1"
 },
 "Matthew Wood": {
