@@ -176,7 +176,7 @@ forbid automation signed in or not). The limits that came with it — keep them:
   (`/mycontests/historycsv`, the link on that page) and his finished contests'
   exports (`/contest/exportfullstandingscsv/<id>`, as a browser download).
   Never enter a contest, edit a lineup or open another user's page with it.
-- **Slow:** twice a day, at most 12 exports a run, 8–20 s apart. Signed out or a
+- **Slow:** once a day (06:20 ET), at most 25 exports a run, 8–20 s apart. Signed out or a
   401/403 → stop, exit 3, one ntfy push a day; never a retry loop.
 
 What DK did to automated browsers (2026-12-18): sign-in from Playwright's

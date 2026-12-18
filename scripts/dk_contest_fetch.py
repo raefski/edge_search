@@ -21,7 +21,7 @@ with it:
   * It reads only: his own contest list and his own contests' exports.
     It never enters a contest, edits a lineup or opens another user's page.
   * Slow on purpose: one listing call, then >= GAP_S seconds between
-    downloads and at most MAX_PER_RUN per run, twice a day (the timer).
+    downloads and at most MAX_PER_RUN per run, once a day (the timer, 06:20 ET).
   * A signed-out session or a 401/403 stops the run at once and pushes one
     phone alert ("sign in to DK again"); it never retries in a loop.
 """
@@ -63,11 +63,11 @@ EXPORT = "https://www.draftkings.com/contest/exportfullstandingscsv/{cid}"
 DATA = ROOT / "data"
 INBOX = DATA / "contest_inbox"
 LEDGER = STATE / "ledger.json"
-#: pacing: a random 8-20 s between downloads, at most 12 a run (the backlog of a
-#: busy night is ~10 contests; two runs a day keep up). Slower than a person
-#: clicking through the same pages.
+#: pacing: a random 8-20 s between downloads, at most 25 a run. One run a day
+#: (06:20 ET, Adam 2026-12-18): he enters <= ~20 contests a day, and a
+#: multi-entry contest is one export. Slower than a person clicking through.
 GAP_S = (8.0, 20.0)
-MAX_PER_RUN = 12
+MAX_PER_RUN = 25
 #: only contests from the last DAYS days: older ones are either filed already or
 #: were skipped on purpose; `fetch --days N` reaches further back once
 DAYS = 10
