@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-18T19:59:04+00:00",
+"generated_at": "2026-12-18T20:00:10+00:00",
 "goalies": {
 "2026-12-18": {
 "ANA": {
@@ -15411,10 +15411,10 @@
 "toiMinutes": 89,
 "toiSeconds": 36
 },
-"line": "F2",
+"line": "F4",
 "pk": "PK2",
-"pos": "rw",
-"pp": "PP1"
+"pos": "c",
+"pp": null
 },
 "Jacob Melanson": {
 "gtd": false,
@@ -15482,6 +15482,40 @@
 "line": "F3",
 "pk": null,
 "pos": "rw",
+"pp": "PP1"
+},
+"Jared McCann": {
+"gtd": true,
+"injury": null,
+"last10": {
+"assists": 2,
+"blocks": 3,
+"gamesPlayed": 10,
+"goals": 3,
+"points": 5,
+"powerplayAssists": 0,
+"powerplayGoals": 2,
+"powerplayPoints": 2,
+"shots": 24,
+"toiMinutes": 159,
+"toiSeconds": 32
+},
+"last5": {
+"assists": 0,
+"blocks": 2,
+"gamesPlayed": 5,
+"goals": 1,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 1,
+"powerplayPoints": 1,
+"shots": 11,
+"toiMinutes": 86,
+"toiSeconds": 37
+},
+"line": "F1",
+"pk": null,
+"pos": "lw",
 "pp": "PP1"
 },
 "Joey Daccord": {
@@ -15617,9 +15651,9 @@
 "toiMinutes": 82,
 "toiSeconds": 0
 },
-"line": "F1",
+"line": "F2",
 "pk": null,
-"pos": "lw",
+"pos": "rw",
 "pp": "PP1"
 },
 "Matthew Wood": {
@@ -15689,40 +15723,6 @@
 "pk": null,
 "pos": "c",
 "pp": "PP1"
-},
-"Oscar Fisker M\u00f8lgaard": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 3,
-"blocks": 6,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 3,
-"powerplayAssists": 2,
-"powerplayGoals": 0,
-"powerplayPoints": 2,
-"shots": 2,
-"toiMinutes": 128,
-"toiSeconds": 35
-},
-"last5": {
-"assists": 1,
-"blocks": 3,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 1,
-"toiMinutes": 58,
-"toiSeconds": 49
-},
-"line": "F4",
-"pk": null,
-"pos": "c",
-"pp": null
 },
 "Philipp Grubauer": {
 "gtd": false,
