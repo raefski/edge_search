@@ -2099,9 +2099,92 @@ lineup (points metric, ~40 boards); (2) cash is -77% ROI over 36c/22d -- bigger 
 
 Unattended gate (20261124-0657): **not shipped (log / harness only, verified)**
 
-## Cycle 41 (auto: no-props shrink over-corrects) -- 2026-12-17, attended -- NOT SHIPPED (cash null); history-missing stop shipped
+## Cycle 40 (queued target: field-aware cash + under-projected chalk; T38, lesson L17 from NHL) -- 2026-11-28, unattended -- NOT SHIPPED (null)
 
-(Cycle 40, field-aware cash, null, lives on branch `critique/nba-20261128-0700` awaiting merge/drop.)
+Target (queued by Adam): build cash to beat the simulated chalk line; replay in nba_lineup_lab with a
+leave-one-date-out cash-ownership fit, dollar-scored against current production. Premise: top-10 cash
+entrants put 92% on 50%+ owned players vs Adam 57%; players the field likes more than our board still beat
+our projection by +3.0 (11 slates, measured with ACTUAL, post-lock ownership).
+Metric: cash $ returned per $1 (primary), cashed, field percentile; 40 cash contests / 25 dates (28 boards),
+cash only, 90% ranges over dates. Props blend, props-free shrink AND cash-ownership fit refit without each date.
+
+**Baseline** (`nba_lineup_lab.py sets --base-only`): pctile .505, cashed 43%, **$0.85**; >= 10/31 (27 / 17)
+.443, 34%, $0.67.
+
+**Built** (`nba_lineup_lab.py fieldcash`, `edge/dfs_nba_field.py`, lab only): (1) cash ownership = the
+SLATE_OWN form fitted to cash %Drafted (value 12.28, salary 1.45, promoted 0.09, recent 0.74, cheap starter
+0.15; folds 12.04..12.77 on value); (2) 400 sampled field lineups scored in the player sim's own worlds,
+line = the 56th percentile (DK pays 44%); (3) a climb on smoothed P(clear), started from production's lineup
+too. Sampler checked on real boards: with real ownership every band lands within ~1 pt (50%+: 70.3 -> 69.4);
+with predicted ownership the 15-25% band runs low (19.1 -> 15.2), the rest within ~1.5.
+
+| arm (20 seeds x 2 sets a board) | dates | pctile | cashed | $ per $1 | $ diff [90%] | pctile diff [90%] |
+|---|---|---|---|---|---|---|
+| production (own 30th pct) | all | .505 | 43% | 0.85 | | |
+| field-aware | all | .476 | 42% | 0.84 | -0.02 [-0.14, +0.12] | -.029 [-.079, +.018] |
+| field-aware + line offset | all | .476 | 41% | 0.81 | -0.04 [-0.13, +0.06] | -.029 [-.062, +.002] |
+| field-aware + offset, REAL cash own (ceiling) | all | .502 | 43% | 0.86 | +0.01 [-0.05, +0.08] | -.003 [-.025, +.020] |
+| field-aware | >= 10/31 (27 / 17) | .409 | 33% | 0.66 | -0.01 [-0.19, +0.21] | -.034 [-.107, +.042] |
+| field-aware | >= 11/13 (20 / 10) | .340 | 22% | 0.44 | -0.10 [-0.38, +0.16] | -.061 [-.169, +.037] |
+| field-aware + offset | >= 11/13 | .361 | 25% | 0.50 | -0.04 [-0.23, +0.18] | -.040 [-.106, +.031] |
+
+(Line offset: a field drawn from marginals scores under the real one -- real cash line minus sampled line on
+actual points, real ownership: +9.6, sd 9.3, 40 contests; each date uses the other dates' mean, 8.3..10.5.
+Without its two best dates the field-aware $ diff is -0.07.)
+
+**Why it is null.** Production's lineups average a sim 30th percentile of 256.0; the simulated cash line
+(held-out ownership, no offset) medians 256.9. Maximising the 30th percentile is already nearly maximising
+P(clear that line). By the model's OWN estimate (28 boards, seed 0, held-out ownership, no offset) P(clear)
+goes from .749 by +.010 mean, +.0025 median (max +.083); 13 / 28 lineups are identical. NHL gained on small
+slates where its 25th percentile did not sit on the line. Check that gap first in NCAAB (same lesson, open).
+
+**The premise on today's board.** Replayed production cash lineups already sum 360 real cash ownership vs the
+average field entry's 387, with 47% of picks 50%+ owned vs the field's 54% (field-aware: 371 / 50%; with real
+own 373 / 50%). The 57% was Adam's pooled entries, mostly the pre-11/13 model; this replay is not his entries
+and the top-10 entrants' 92% was not recomputed on this measure.
+
+**Under-projected chalk: not available before lock.** 2,022 players projected 15+ / 25 dates, actual ~ 1 +
+proj + salary + cash ownership, each date held out: predicted (pre-lock) ownership coef +0.008 pts per
+ownership point, MAE +0.004 [+0.001, +0.009] (worse); real post-lock ownership +0.035, MAE -0.009 [-0.033,
++0.014]. Our predicted ownership is a function of projection, salary and recent form, so it holds nothing the
+field knows and we do not. The +3.0 came from the field's ACTUAL ownership.
+
+Side result (not the target, nothing shipped): for CASH %Drafted the cash fit is far better than the shipped
+GPP-fitted SLATE_OWN, held out by date: MAE 4.28 vs 5.47 (3,887 players / 28 boards); our share on the
+field's top play 71% vs 38% (real 85%). Worth a cash ownership column if the app ever shows one. (No buzz in
+either: logged boards do not carry it.)
+
+**Critic** (fresh dfs-model-critic, given the cash metric only; 30-minute box; its numbers, not re-run by me).
+Biggest hole: **partial-props players** (some DK lines, not all of points/reb/ast) keep the raw model: 0.98 a
+cash lineup at -3.75 pts a pick [-6.2, -1.2] (18 dates). A shrink a + b*model + c*salary_k at model >= 10
+(all-date 5.96, .658, .045; refit per date): $0.85 -> $1.00 (+0.15 [+0.005, +0.33]), cashed 43 -> 50%, pctile
++.037 [-.006, +.087]. Fragile: without 10/28 and 11/16 the $ gain is +.018 [-.048, +.064]; 11 dates better /
+13 worse; a fit on dates < 10/31 worsens later player MAE (+0.30 [+0.005, +0.64]); second look at cycle 32's
+idea (T24); GPP and live parity not checked. NOT implemented: one cycle, one target. To run it:
+`python3 -m harness critique-loop --queue nba "partial props shrink in cash (T24, cycle 40 critic)"`.
+
+Other runner-ups: T39 (cash-only salary blend, NCAAF's L18) stays open -- it changes the ranking, not the
+objective, so this null says nothing about it. Critic: a salary term on full-market players lost on one seed
+set; outside projections add nothing yet (496 rows / 7 dates).
+
+Decision: **no production change.** T38 -> null in scripts/dfs_transfer.py. Harness kept: `fieldcash`.
+
+Unattended gate (20261128-0700): **review** -- waiting for Adam: harness critique-loop --merge / --drop
+
+| split | state | n | clusters | main RMSE | candidate RMSE | loss diff [90%] | verdict |
+|---|---|---|---|---|---|---|---|
+| guard | confirmed | 6,680 | 35 | 5.8499 | 5.8499 | +0.0000 [+0.0000, +0.0000] | holds |
+| guard | inactives | 6,680 | 35 | 6.2275 | 6.2275 | +0.0000 [+0.0000, +0.0000] | holds |
+| primary | confirmed | 31,123 | 164 | 6.0510 | 6.0510 | +0.0000 [+0.0000, +0.0000] | unchanged |
+| primary | inactives | 31,123 | 164 | 6.4423 | 6.4423 | +0.0000 [+0.0000, +0.0000] | unchanged |
+| primary | tip-45 confirmed | 195 | 9 | 5.5938 | 5.5938 | +0.0000 [+0.0000, +0.0000] | unchanged |
+| primary | tip-45 expected | 8,186 | 33 | 5.2383 | 5.2383 | +0.0000 [+0.0000, +0.0000] | unchanged |
+| primary | tip-90 confirmed | 71 | 3 | 4.7877 | 4.7877 | +0.0000 [+0.0000, +0.0000] | unchanged |
+| primary | tip-90 expected | 8,310 | 33 | 5.5351 | 5.5351 | +0.0000 [+0.0000, +0.0000] | unchanged |
+- no primary state better beyond noise
+- the cycle aimed at 'field-aware cash (T38, L17) + under-projected chalk: cash $ per $1, nba_lineup_lab replay, LOO cash-ownership fit', which this gate does not measure (minutes); gate said fail: Adam decides on the cycle's held-out numbers
+
+## Cycle 41 (auto: no-props shrink over-corrects) -- 2026-12-17, attended -- NOT SHIPPED (cash null); history-missing stop shipped
 
 Scout: `{"target": "no-props shrink over-corrects (PROPS_FREE_SHRINK, live and never refit since 11/13)", "metric":
 "Primary: paired change in actual DK points per CASH lineup (frozen live constants vs candidate; 20 seeds x 2 sets per

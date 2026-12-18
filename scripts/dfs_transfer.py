@@ -484,13 +484,18 @@ TRANSFERS = [
                           "(actual .42), P(clear) .74-.94 vs 39% real: no field-aware objective can see past "
                           "that. Lead: realised cash own adds +6 pts per 100% owned beyond our proj (ceiling "
                           "+10.8 pts/lineup) -- needs an own_hat from OUTSIDE our board (dfs_outside_ncaab)."}},
-    {"id": "T38", "lesson": "L17", "sport": "nba", "kind": "projection", "status": "measure",
+    {"id": "T38", "lesson": "L17", "sport": "nba", "kind": "projection", "status": "null",
      "idea": "cash lineup on its own 30th percentile ignores a small, chalk-heavy Double Up field",
      "where": "edge/dfs_nba_theory.py CASH_PCT; edge/dfs_field.py, dfs_sim.optimize_cash_vs_field",
      "data": "38 cash exports / 27 slates (field median 23; top player 86% owned, top-8 summed 502%)",
      "probe": None, "target": "cash lineups: field-aware objective, nba lineup replay with a LOO cash-ownership fit",
-     "measured": {"at": "2026-11-25", "pts_lineup": 0.0,
-                  "note": "Before 11/8: 15 far-from-chalk entries beat .20 of the field, 2 near beat .91 (r +0.67); "
+     "measured": {"at": "2026-11-28", "pts_lineup": 0.0,
+                  "note": "NULL (NBA cycle 40, 11/28, scripts/nba_lineup_lab.py fieldcash, 40 cash contests / 25 "
+                          "dates, 40 lineups a board, LOO cash-ownership fit): $ per $1 0.85 -> 0.84 (-0.02 [-0.14, "
+                          "+0.12]), pctile -.029 [-.079, +.018]; with REAL cash ownership +0.01 [-0.05, +0.08]. The "
+                          "simulated line (256.9) sits on production's own 30th pct (256.0): model P(clear) +1.0 pt, "
+                          "13/28 identical. Check that gap first in any other sport (NCAAB). Earlier read: "
+                          "Before 11/8: 15 far-from-chalk entries beat .20 of the field, 2 near beat .91 (r +0.67); "
                           "from 11/8: far .42 (6) vs near .51 (15), r +0.15 -- the props blend moved lineups toward "
                           "chalk; the objective itself is untested. NBA_STATUS: 'there is no field-aware cash'."}},
     {"id": "T39", "lesson": "L18", "sport": "nba", "kind": "projection", "status": "measure",

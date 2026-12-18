@@ -421,7 +421,10 @@ pick / since_return (republish it with the code). Not fixed: 2026-27 opening-wee
   re-climbs the unlocked slots. Same day: board rows now carry `start`. Without it,
   `assign_slots` never put the latest tips in G/F/UTIL (DK's late-swap convention) for NBA.
 - `edge/dfs_leverage_sports.hoops` builds the leverage map for NBA results, but page 12
-  doesn't show it yet, and there is no field-aware cash.
+  doesn't show it yet. **Field-aware cash was tested and not shipped** (critique cycle 40,
+  11/28; `scripts/nba_lineup_lab.py fieldcash`, `edge/dfs_nba_field.py`, lab only): 40 cash
+  contests / 25 dates, $0.85 → $0.84 per $1 (−0.02 [−0.14, +0.12]); +0.01 even with the real
+  cash ownership. The simulated cash line sits on our lineup's own 30th percentile.
 - First real slate: **10/20, DK draft group 154575** (3 games). Watch: starters flipping Expected → Confirmed (lineup log `data/nba_lineup_log.csv` records when), the first urgent push, and whether projections for stars look sane once inactives post.
 
 ## Merged 2026-10-16: the web session's parallel basketball build

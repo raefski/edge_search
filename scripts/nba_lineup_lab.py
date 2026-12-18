@@ -6,6 +6,7 @@ pre-lock board, scored with box-score DK points against the real contest fields.
     python3 scripts/nba_lineup_lab.py report [--variant V]   # field percentile / cash line, by split
     python3 scripts/nba_lineup_lab.py field [--variant V]    # the field's lineups ranked by our proj
     python3 scripts/nba_lineup_lab.py sets [--n 20]          # 20-lineup sets per board, every date held out
+    python3 scripts/nba_lineup_lab.py fieldcash                # cycle 40: field-aware cash, held out
     python3 scripts/nba_lineup_lab.py gate OUT               # rows for harness/critique_gate.py
 
 Why it exists (critique cycle "nba lineups", 2026-11-08). Adam's NBA entries lost -57%
@@ -151,7 +152,8 @@ def build(ps: list[dict], variant: str = "shipped", gid: int | None = None) -> d
 # 16 workers + the cache take a full report from ~25 min to ~2 min cold, seconds warm.
 CACHE = ROOT / "data" / "nba_lineup_lab_cache"
 SOURCES = ("edge/dfs_nba_theory.py", "edge/dfs_opt_nba.py", "edge/dfs_opt_climb.py",
-           "edge/nba_ceiling_quantiles.py", "edge/dfs_run_nba.py", "scripts/nba_lineup_lab.py")
+           "edge/nba_ceiling_quantiles.py", "edge/dfs_run_nba.py", "edge/dfs_nba_field.py",
+           "scripts/nba_lineup_lab.py")
 # every core (Adam 11/9: "maximize my computer's hardware"; the desktop has 20). Work goes to
 # ONE pool as small jobs -- a board for single builds, a single lineup for sets -- across every
 # date and variant at once: pooling one date at a time (2-6 jobs a date) kept ~5 of 20 cores
@@ -604,6 +606,12 @@ def seed_lineup(pool: list[dict], mode: str, seed: int, spec: dict | None = None
     CONSTRUCT entry) swaps production's optimize for climb.search with that construction."""
     sim = theory.simulate(pool, n_sims=N_SIMS, seed=seed)
     theory.summarise(sim, pool)
+    if spec and "field" in spec:                   # cycle 40: field-aware cash
+        from edge import dfs_nba_field as FA
+        r = FA.optimize_cash(pool, sim, own_pct=_oracle_own(pool) if spec["field"] == "oracle" else None,
+                             weights=spec["field"] if spec["field"] != "oracle" else FA.CASH_OWN,
+                             iters=SET_ITERS, seed=seed, line_offset=spec.get("offset", 0.0))
+        return [p["name"] for _, p in r["slots"]] if r else None
     if not spec:
         r = dfs_opt_nba.optimize(pool, sim, mode=mode, iters=SET_ITERS, seed=seed)
         return [p["name"] for _, p in r["slots"]] if r else None
@@ -645,9 +653,15 @@ def _set_job(args):
 CONSTRUCT: dict = {}
 
 
+#: restrict a run to these modes (empty = both); `fieldcash` builds cash only
+MODES: set = set()
+
+
 def _wanted(gid: int, variant: str, mode: str) -> bool:
     """Build a mode only where it is scored (a contest of that type on the board) and,
     for a construction variant, only the modes it changes."""
+    if MODES and mode not in MODES:
+        return False
     spec = CONSTRUCT.get(variant)
     if spec and mode not in spec["modes"]:
         return False
@@ -1082,6 +1096,211 @@ def field_report(variants: list[str]) -> int:
     return 0
 
 
+# ---- field-aware cash (critique cycle 40, 2026-11-28; lesson L17 / transfer T38) ----
+def cash_own_actual() -> dict:
+    """{gid: {norm name: %Drafted in the draft group's CASH exports, field-weighted}}.
+    Cash only: GPP ownership is never pooled in."""
+    c = sqlite3.connect(SL.DB)
+    acc, tot = defaultdict(lambda: defaultdict(float)), defaultdict(float)
+    for cid, dg, n in c.execute("select contest_id, draft_group, field from contest where sport='NBA' "
+                                "and type='cash' and slate_date >= '2026-10-01'").fetchall():
+        tot[dg] += n
+        for pn, own in c.execute("select player_norm, max(pct_drafted) from player_result "
+                                 "where contest_id=? group by player_norm", (cid,)):
+            acc[dg][pn] += n * float(own or 0.0)
+    return {g: {pn: v / tot[g] for pn, v in d.items()} for g, d in acc.items()}
+
+
+_OWN: dict = {}
+
+
+def _oracle_own(pool: list) -> np.ndarray:
+    """The REAL cash %Drafted on this board (post-lock: a diagnostic ceiling, never a build)."""
+    if not _OWN:
+        _OWN.update(cash_own_actual())
+    act = _OWN.get(pool[0]["_gid"]) or {}
+    return np.array([act.get(norm(p["name"]), 0.0) for p in pool])
+
+
+def fit_cash_own(data: list, start=None) -> tuple:
+    """Squared-error fit of edge.dfs_nba_field.CASH_OWN on [(date, features, actual %)]."""
+    from scipy.optimize import minimize
+    from edge import dfs_nba_field as FA
+
+    def loss(k):
+        return sum(float(((FA.own_from(f, tuple(k)) - y) ** 2).sum()) for _, f, y in data) \
+            / sum(len(y) for _, _, y in data)
+    r = minimize(loss, np.array(start or FA.CASH_OWN, float), method="Powell",
+                 options={"xtol": 1e-3, "ftol": 1e-6, "maxiter": 4000})
+    return tuple(round(float(x), 4) for x in r.x)
+
+
+def cash_own_data(B: dict, base: dict) -> list:
+    """[(date, features, actual cash %, rows, gid)] for boards with a cash export, each pool
+    through that date's held-out production transform."""
+    from edge import dfs_nba_field as FA
+    act = cash_own_actual()
+    out = []
+    for gid, ps in sorted(B.items()):
+        if gid not in act:
+            continue
+        pool = _set_pool(ps, base[ps[0]["date"]], gid)
+        y = np.array([act[gid].get(norm(p["name"]), 0.0) for p in pool])
+        out.append((ps[0]["date"], FA.features(pool), y, pool, gid))
+    return out
+
+
+def fieldcash(n: int = SET_N, seeds: tuple = SET_SEEDS, oracle: bool = True) -> int:
+    """Production cash (own 30th percentile) vs the field-aware cash lineup, every date held
+    out: the props blend, the props-free shrink AND the cash-ownership fit refit without it."""
+    from edge import dfs_nba_field as FA
+    F = fields()
+    B = {g: ps for g, ps in boards().items() if any(t == "cash" for _, t, _, _ in F.get(g, []))}
+    allB = {g: ps for g, ps in boards().items() if g in F}
+    reg = register_props(allB)
+    base = _lodo_names(allB, reg["rows"], None, shrink_rows(allB))
+    data = cash_own_data(B, base)
+    allk = fit_cash_own([d[:3] for d in data])
+    folds = {d: fit_cash_own([x[:3] for x in data if x[0] != d], list(allk))
+             for d in sorted({x[0] for x in data})}
+    print(f"cash-ownership fit, all dates (value, salary, promoted, recent, cheap starter): {allk}")
+    print("fold range: " + ", ".join(f"{min(v):.2f}..{max(v):.2f}" for v in zip(*folds.values())))
+    # ownership accuracy, held out by date: the cash fit vs the shipped GPP-fitted SLATE_OWN
+    for lab, pred in (("cash fit, held out", lambda d, f, pool: FA.own_from(f, folds[d])),
+                      ("shipped GPP-fitted SLATE_OWN", lambda d, f, pool: np.array(
+                          [p["own"] for p in theory.add_ownership([dict(p) for p in pool])]))):
+        err, top, real = [], [], []
+        for d, f, y, pool, _ in data:
+            o = pred(d, f, pool)
+            err += list(np.abs(o - y))
+            top.append(o[int(np.argmax(y))])
+            real.append(y.max())
+        print(f"  {lab}: MAE {np.mean(err):.2f} over {len(err):,} players / {len(data)} boards; "
+              f"our share on the field's top play {np.mean(top):.0f}% vs real {np.mean(real):.0f}%")
+    # the under-projected-chalk question at player level: does PRE-LOCK predicted cash
+    # ownership explain what the blended projection misses? (slope fit without each date)
+    rows = []
+    for d, f, y, pool, gid in data:
+        o = FA.own_from(f, folds[d])
+        for p, a, b in zip(pool, o, y):
+            if p["proj"] >= 15:
+                rows.append((d, p["proj"], player_points(gid, d, p["name"]), p["salary"] / 1000, a, b))
+    D = np.array([r[0] for r in rows])
+    R_ = np.array([r[1:] for r in rows], float)
+    for lab, col in (("predicted (pre-lock)", 3), ("actual (post-lock, ceiling)", 4)):
+        X = np.c_[np.ones(len(R_)), R_[:, 0], R_[:, 2], R_[:, col]]
+        Z = X[:, :3]
+        dm = np.zeros(len(R_))
+        for d in np.unique(D):
+            tr, te = D != d, D == d
+            full = np.linalg.lstsq(X[tr], R_[tr, 1], rcond=None)[0]
+            red = np.linalg.lstsq(Z[tr], R_[tr, 1], rcond=None)[0]
+            dm[te] = np.abs(R_[te, 1] - X[te] @ full) - np.abs(R_[te, 1] - Z[te] @ red)
+        m, lo, hi = _boot(D, dm)
+        coef = np.linalg.lstsq(X, R_[:, 1], rcond=None)[0]
+        print(f"  chalk term, {lab} cash own: coef {coef[3]:+.3f} pts per own point; held-out MAE vs "
+              f"proj+salary alone {m:+.3f} [{lo:+.3f}, {hi:+.3f}] ({len(R_)} players at 15+ / {len(set(D))} dates)")
+    # a field drawn from marginals scores under the real one (real lineups are built, not
+    # drawn): real cash line minus the sampled line, both on ACTUAL points, with the REAL
+    # ownership so only the sampler is measured. Each date's offset = the other dates' mean.
+    gaps = defaultdict(list)
+    for d, f, y, pool, gid in data:
+        fl = FA.sample_field(pool, y / 100.0, seed=0)
+        act = np.array([player_points(gid, d, p["name"]) for p in pool])
+        q = float(np.quantile(act[fl].sum(1), 1.0 - FA.PAY_FRAC))
+        gaps[d] += [line - q for _, t, _, line in F[gid] if t == "cash"]
+    offs = {d: round(float(np.mean([x for e, v in gaps.items() if e != d for x in v])), 2) for d in gaps}
+    every = [x for v in gaps.values() for x in v]
+    print(f"cash line: real minus sampled (real ownership, actual points) {np.mean(every):+.1f} "
+          f"(sd {np.std(every):.1f}, {len(every)} contests); held-out offset {min(offs.values())}..{max(offs.values())}")
+    sys.stdout.flush()
+
+    MODES.clear()
+    MODES.add("cash")
+    labelled = [("production (own 30th pct)", {d: base[d] for d in {x[0] for x in data}})]
+    none = {d: 0.0 for d in folds}
+    arms = [("field-aware, held-out cash ownership", dict(folds), none),
+            ("field-aware, held-out ownership + line offset", dict(folds), offs)]
+    if oracle:
+        arms.append(("field-aware + offset, REAL cash ownership (post-lock ceiling)",
+                     {d: "oracle" for d in folds}, offs))
+    for label, ks, off in arms:
+        nm = {}
+        for d, k in ks.items():
+            name = f"{base[d]}|field[{k if isinstance(k, str) else ','.join(map(str, k))}]+{off[d]}"
+            VARIANTS[name] = VARIANTS[base[d]]
+            CONSTRUCT[name] = {"modes": {"cash"}, "field": k, "offset": off[d]}
+            nm[d] = name
+        labelled.append((label, nm))
+    compare_sets(B, labelled, n, seeds, title="Field-aware cash")
+    return fieldcash_detail(B, labelled, data, n, seeds)
+
+
+def fieldcash_detail(B: dict, labelled: list, data: list, n: int, seeds: tuple) -> int:
+    """From the cached sets: later-date splits, $ without the two best dates, and what each
+    arm's lineups look like against the real cash field."""
+    F, act = fields(), cash_own_actual()
+    by_date = lambda d: {g: ps for g, ps in B.items() if ps[0]["date"] == d}    # noqa: E731
+    built = build_sets_many([(by_date(d), name) for _, nm in labelled for d, name in nm.items()], n, seeds)
+    res, lus = {}, {}
+    for lab, nm in labelled:
+        merged = {s: {g: lu for name in nm.values() for g, lu in built.get((name, s), {}).items()}
+                  for s in sorted({s for _, s in built})}
+        res[lab] = pool_rows([set_rows(m, B) for m in merged.values()])
+        lus[lab] = {g: [lu for m in merged.values() for lu in m.get(g, {}).get("cash", [])] for g in B}
+    base_lab = labelled[0][0]
+    base = res[base_lab]
+    print("\n| variant | split | contests | dates | field pctile | cashed | $ per $1 | $ diff [90%] | "
+          "$ diff without its 2 best dates | pctile diff [90%] |")
+    print("|---|---|---|---|---|---|---|---|---|---|")
+    for lab, _ in labelled:
+        for split, keep in (("< 10/31", lambda d: d < SPLIT), (">= 11/09", lambda d: d >= "2026-11-09"),
+                            (">= 11/13", lambda d: d >= "2026-11-13"), ("all", lambda d: True)):
+            ks = [k for k in res[lab] if k in base and keep(res[lab][k]["date"])]
+            if not ks:
+                continue
+            cl = np.array([base[k]["date"] for k in ks])
+            dr = np.array([res[lab][k]["ret"] - base[k]["ret"] for k in ks])
+            dp = np.array([res[lab][k]["pctile"] - base[k]["pctile"] for k in ks])
+            drop = sorted(np.unique(cl), key=lambda d: -dr[cl == d].sum())[:2]
+            rest = dr[~np.isin(cl, drop)]
+            m, lo, hi = _boot(cl, dr)
+            mp, lop, hip = _boot(cl, dp)
+            mean = lambda f: np.mean([res[lab][k][f] for k in ks])    # noqa: E731
+            print(f"| {lab} | {split} | {len(ks)} | {len(set(cl))} | {mean('pctile'):.3f} | {mean('cashed'):.0%} | "
+                  f"{mean('ret'):.3f} | {m:+.3f} [{lo:+.3f}, {hi:+.3f}] | "
+                  f"{rest.mean() if len(rest) else float('nan'):+.3f} | {mp:+.3f} [{lop:+.3f}, {hip:+.3f}] |")
+    print("\n| lineups | boards | summed real cash own | share of picks 50%+ owned | players differing from "
+          "production (of 8) | salary | mean actual - proj per lineup |")
+    print("|---|---|---|---|---|---|---|")
+    proj = {g: {p["name"]: p["proj"] for p in pool} for _, _, _, pool, g in data}
+    sal = {g: {p["name"]: p["salary"] for p in pool} for _, _, _, pool, g in data}
+    for lab, _ in labelled:
+        own, hot, diff, money, miss = [], [], [], [], []
+        for g, sets in lus[lab].items():
+            if not sets:
+                continue
+            d = B[g][0]["date"]
+            os_ = [[act[g].get(norm(x), 0.0) for x in lu] for lu in sets]
+            own.append(np.mean([sum(o) for o in os_]))
+            hot.append(np.mean([np.mean([v >= 50 for v in o]) for o in os_]))
+            diff.append(np.mean([8 - len(set(a) & set(b)) for a, b in zip(sets, lus[base_lab][g])]))
+            money.append(np.mean([sum(sal[g][x] for x in lu) for lu in sets]))
+            miss.append(np.mean([sum(player_points(g, d, x) - proj[g][x] for x in lu) for lu in sets]))
+        print(f"| {lab} | {len(own)} | {np.mean(own):.0f} | {np.mean(hot):.0%} | {np.mean(diff):.2f} | "
+              f"{np.mean(money):,.0f} | {np.mean(miss):+.1f} |")
+    # the field itself, for scale
+    c = sqlite3.connect(SL.DB)
+    own, hot = [], []
+    for g in B:
+        a = act.get(g)
+        if a:
+            own.append(sum(v * v for v in a.values()) / 100.0)
+            hot.append(sum(v for v in a.values() if v >= 50) / 800.0)
+    print(f"| the real cash field (average entry) | {len(own)} | {np.mean(own):.0f} | {np.mean(hot):.0%} | - | - | - |")
+    return 0
+
+
 def gate(path: str) -> int:
     """critique_gate rows: one per (mode, contest); pred = 1 - field percentile (a loss: 0 =
     beat everyone), actual = 0, so a lower loss = a better lineup (use loss "abs"). State =
@@ -1116,6 +1335,10 @@ def main() -> int:
     cn = sub.add_parser("construct", help="lineup construction variants (caps, percentiles, fades, stacks)")
     cn.add_argument("--seeds", default=",".join(map(str, SET_SEEDS)))
     cn.add_argument("--only", action="append", help="substring of a construction label (repeatable)")
+    fc = sub.add_parser("fieldcash", help="cycle 40: field-aware cash vs production, held out")
+    fc.add_argument("--seeds", default=",".join(map(str, SET_SEEDS)))
+    fc.add_argument("--n", type=int, default=SET_N)
+    fc.add_argument("--no-oracle", action="store_true")
     fr = sub.add_parser("field", help="the field's lineups ranked by each variant (no optimizer)")
     fr.add_argument("--variant", action="append")
     r = sub.add_parser("report")
@@ -1130,6 +1353,8 @@ def main() -> int:
     if a.cmd == "sets":
         globals()["SET_KIND"] = a.kind
         return sets_lodo(with_free=not a.base_only, n=a.n, seeds=tuple(int(x) for x in a.seeds.split(",")))
+    if a.cmd == "fieldcash":
+        return fieldcash(n=a.n, seeds=tuple(int(x) for x in a.seeds.split(",")), oracle=not a.no_oracle)
     if a.cmd == "construct":
         return construct(seeds=tuple(int(x) for x in a.seeds.split(",")), only=a.only)
     if a.cmd == "spread":
