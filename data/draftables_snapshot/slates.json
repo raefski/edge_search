@@ -229,16 +229,6 @@
 }
 },
 "NFL": {
-"157884": {
-"ContestStartTimeSuffix": " (Mon-Thu)",
-"DraftGroupId": 157884,
-"DraftGroupTag": "",
-"GameCount": 2,
-"GameTypeId": 1,
-"StartDate": "2026-12-15T01:15:00.0000000Z",
-"StartDateEst": "2026-12-14T20:15:00.0000000",
-"last_start": "2026-12-18T01:15:00.0000000Z"
-},
 "157983": {
 "ContestStartTimeSuffix": null,
 "DraftGroupId": 157983,
@@ -348,16 +338,6 @@
 "StartDate": "2026-12-21T01:20:00.0000000Z",
 "StartDateEst": "2026-12-20T20:20:00.0000000",
 "last_start": "2026-12-22T01:15:00.0000000Z"
-},
-"158286": {
-"ContestStartTimeSuffix": " (SF @ LAC)",
-"DraftGroupId": 158286,
-"DraftGroupTag": "Featured",
-"GameCount": 1,
-"GameTypeId": 96,
-"StartDate": "2026-12-18T01:15:00.0000000Z",
-"StartDateEst": "2026-12-17T20:15:00.0000000",
-"last_start": "2026-12-18T01:15:00.0000000Z"
 },
 "158287": {
 "ContestStartTimeSuffix": " (SEA @ PHI)",
@@ -515,8 +495,8 @@
 "DraftGroupTag": "",
 "GameCount": 1,
 "GameTypeId": 108,
-"StartDate": "2026-12-18T02:15:00.0000000Z",
-"StartDateEst": "2026-12-17T21:15:00.0000000",
+"StartDate": "2026-12-18T02:39:00.0000000Z",
+"StartDateEst": "2026-12-17T21:39:00.0000000",
 "last_start": "2026-12-18T02:15:00.0000000Z"
 },
 "158303": {
@@ -547,6 +527,16 @@
 "GameTypeId": 1,
 "StartDate": "2026-12-20T01:20:00.0000000Z",
 "StartDateEst": "2026-12-19T20:20:00.0000000",
+"last_start": "2026-12-21T01:20:00.0000000Z"
+},
+"158358": {
+"ContestStartTimeSuffix": " (DET @ MIN)",
+"DraftGroupId": 158358,
+"DraftGroupTag": "",
+"GameCount": 1,
+"GameTypeId": 385,
+"StartDate": "2026-12-21T01:20:00.0000000Z",
+"StartDateEst": "2026-12-20T20:20:00.0000000",
 "last_start": "2026-12-21T01:20:00.0000000Z"
 }
 },
