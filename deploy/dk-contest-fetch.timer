@@ -1,0 +1,15 @@
+[Unit]
+Description=DK contest exports, twice a day
+
+[Timer]
+Unit=dk-contest-fetch.service
+# 09:20 ET: every night slate (West-coast NBA/NHL, MNF) is final and DK has settled it.
+# 16:20: Sunday early/afternoon NFL and anything settled late. At most 12 downloads a
+# run, 8-20 s apart; the random delay keeps the time from being identical every day.
+OnCalendar=*-*-* 09:20:00
+OnCalendar=*-*-* 16:20:00
+RandomizedDelaySec=900
+Persistent=true
+
+[Install]
+WantedBy=timers.target

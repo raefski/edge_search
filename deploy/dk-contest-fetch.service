@@ -1,0 +1,27 @@
+# Download Adam's finished DK contest-standings exports (signed in as him) into
+# data/contest_inbox/, then run import-contests. See scripts/dk_contest_fetch.py and
+# DRAFTKINGS_ACCESS.md §"Signed-in contest exports" for what Adam agreed to (2026-12-18).
+# DK blocks headless browsers, so this opens a VISIBLE Chromium window for a minute or
+# two -- hence the WSLg display variables. Signed out -> exit 3 + one ntfy push a day:
+# sign in again with `python3 scripts/dk_contest_fetch.py login`.
+#
+#   cp deploy/dk-contest-fetch.service deploy/dk-contest-fetch.timer ~/.config/systemd/user/
+#   systemctl --user daemon-reload
+#   systemctl --user enable --now dk-contest-fetch.timer
+#   journalctl --user -u dk-contest-fetch -n 50
+[Unit]
+Description=Download finished DK contest exports and import them
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/edge_search
+Environment=DISPLAY=:0
+Environment=WAYLAND_DISPLAY=wayland-0
+# Chromium's system libraries (libnspr4, libnss3, ...) live outside apt here; ~/.bashrc
+# exports this for the shell, systemd does not read it (first timer run failed 12-18).
+Environment=LD_LIBRARY_PATH=%h/.local/chromium-deps/usr/lib/x86_64-linux-gnu:%h/.local/chromium-deps/lib/x86_64-linux-gnu
+ExecStart=/usr/bin/env python3 scripts/dk_contest_fetch.py fetch
+Restart=no
+Nice=10
+TimeoutStartSec=2400

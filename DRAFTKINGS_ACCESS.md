@@ -159,6 +159,37 @@ calls that genuinely need HTTP/2 fail closed on their own.
   identical block independently — not fixable by header changes there
   either (`PICKEM_STATUS.md`).
 
+### Signed-in contest exports — `scripts/dk_contest_fetch.py`, `deploy/dk-contest-fetch.timer`
+
+**The one place this repo acts as Adam's DK account.** Contest-standings
+exports and the entry-history CSV are served only to the account that entered,
+so §3's "replaying a real session ... anything that would touch account
+credentials" applied. Adam gave the explicit yes on **2026-12-18**, after being
+told the risk moves from the IP (hours-long block) to the account (DK's terms
+forbid automation signed in or not). The limits that came with it — keep them:
+
+- **Adam signs in himself** (`dk_contest_fetch.py login`, a visible window):
+  password, 2FA and location check are typed by him; no credential is stored.
+  The session lives in the browser profile `~/.config/edge_search/dk_profile`,
+  outside the repo — never commit, copy or publish it.
+- **Read only, his own data:** `/mycontests` (one page load), the history CSV
+  (`/mycontests/historycsv`, the link on that page) and his finished contests'
+  exports (`/contest/exportfullstandingscsv/<id>`, as a browser download).
+  Never enter a contest, edit a lineup or open another user's page with it.
+- **Slow:** twice a day, at most 12 exports a run, 8–20 s apart. Signed out or a
+  401/403 → stop, exit 3, one ntfy push a day; never a retry loop.
+
+What DK did to automated browsers (2026-12-18): sign-in from Playwright's
+Chromium with a spoofed Windows Chrome UA → "Something went wrong" (the UA
+disagreed with the browser's client hints); the browser's own UA with
+`--enable-automation` dropped → sign-in worked. A **headless** load of
+`/mycontests`, even signed in → Akamai "Access Denied"; the same page in a
+visible window → fine. Hence the timer opens a visible window on the desktop.
+An in-page `fetch()` of a big-field export threw "Failed to fetch"; a real
+download (clicking the link) works for every size. Going further (headless
+stealth, CDP into Adam's everyday Chrome, cookie extraction) is a new
+escalation and needs a new conversation, not this precedent.
+
 ## 3. If a block happens again
 
 - One lightweight request is fine to confirm status. Don't retry-loop

@@ -64,6 +64,10 @@ JOBS: dict[str, Job] = {j.name: j for j in [
     _j("import-contests", "ingest", "scripts/dfs_import_contests.py",
        doc="file DK contest exports from data/contest_inbox/<sport>/<cash|gpp>/ + Windows "
            "Downloads, tag them from DK, update contests.db, grade each by its draft group"),
+    _j("dk-contest-fetch", "ingest", "scripts/dk_contest_fetch.py", "fetch", timeout=2400,
+       timer="dk-contest-fetch.timer", tests=("tests/test_dk_contest_fetch.py",),
+       doc="download Adam's finished DK contest exports + entry history, signed in as him "
+           "(visible window; `scripts/dk_contest_fetch.py login` when signed out), then import-contests"),
     _j("entry-history", "evaluate", "scripts/dfs_entry_history.py",
        doc="real-money ROI from DK entry-history exports"),
     _j("roi-dashboard-rows", "evaluate", "scripts/dfs_roi_rows.py",
