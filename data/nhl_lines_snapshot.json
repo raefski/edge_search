@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-18T17:29:08+00:00",
+"generated_at": "2026-12-18T17:59:13+00:00",
 "goalies": {
 "2026-12-18": {
 "ANA": {
@@ -16,11 +16,11 @@
 },
 "CHI": {
 "goalie": "Drew Commesso",
-"status": "Likely"
+"status": "Confirmed"
 },
 "COL": {
 "goalie": "Scott Wedgewood",
-"status": null
+"status": "Confirmed"
 },
 "DET": {
 "goalie": "Daniil Tarasov",
@@ -12560,40 +12560,6 @@
 "pos": "rw",
 "pp": "PP1"
 },
-"Anton Blidh": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 2,
-"blocks": 3,
-"gamesPlayed": 10,
-"goals": 2,
-"points": 4,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 12,
-"toiMinutes": 90,
-"toiSeconds": 59
-},
-"last5": {
-"assists": 0,
-"blocks": 2,
-"gamesPlayed": 5,
-"goals": 2,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 6,
-"toiMinutes": 49,
-"toiSeconds": 49
-},
-"line": "F4",
-"pk": null,
-"pos": "rw",
-"pp": null
-},
 "Dylan Garand": {
 "gtd": false,
 "injury": null,
@@ -12766,6 +12732,40 @@
 "line": "D2",
 "pk": "PK1",
 "pos": "ld",
+"pp": null
+},
+"Matt Rempe": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 0,
+"blocks": 5,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 3,
+"toiMinutes": 80,
+"toiSeconds": 59
+},
+"last5": {
+"assists": 0,
+"blocks": 4,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 1,
+"toiMinutes": 38,
+"toiSeconds": 20
+},
+"line": "F4",
+"pk": null,
+"pos": "rw",
 "pp": null
 },
 "Matthew Robertson": {
