@@ -192,7 +192,17 @@ class ArbConfig:
         # the NFL names above were checked.
         "basketball_nba": ["popular", "player-points", "player-rebounds",
                            "player-assists"],
+        # College basketball, probed live 2026-12-19 (KU @ OSU, PROV @ SYR): `popular`
+        # carries the points lines; rebounds, assists and points+rebounds each live
+        # only on their own tab; `player-threes` and `player-defense` were empty.
+        "basketball_ncaab": ["popular", "player-rebounds", "player-assists",
+                             "player-combos"],
     })
+    # Sports whose tabs after the first are asked for ONLY when the first carried a
+    # player prop. FanDuel lists ~80 college games on a Saturday and posts props on a
+    # handful (12-19: SHU @ GU had none on any tab, KU @ OSU had all four), so
+    # `popular` is the probe and the three prop tabs follow only where it found one.
+    fanduel_tabs_need_props: tuple = ("basketball_ncaab",)
     # Profit-boost tokens offered to YOUR account. Not discoverable: both books
     # put promotions behind a login and issue them per account. Set from the
     # Streamlit sidebar, scripts/arb_scan.py --boost, or here.

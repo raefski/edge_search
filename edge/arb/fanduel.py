@@ -190,6 +190,38 @@ PLAYER_PROP_RE = re.compile(
 # same anchor keeps them out.
 PLAYER_PROP_CFB_RE = re.compile(
     r"^PLAYER_(?:HIGH|MEDIUM|LOW)_(?:ALT_)?(?P<stat>[A-Z0-9_]+?)_CFB$")
+# Basketball writes its two-sided player lines as PLAYER_[letter_]TOTAL_<stat>:
+#   PLAYER_D_TOTAL_POINTS               NBA      "Donovan Clingan Over"  handicap 10.5
+#   PLAYER_TOTAL_POINTS                 college  "John Mobley Jr. (OSU) Over" handicap 20.5
+#   PLAYER_I_TOTAL_POINTS_+_REB_+_AST   NBA combo
+# Probed live 2026-12-19 (KU @ OSU, PROV @ SYR, POR @ CHA, every player tab). Before
+# this, odds.db held NO FanDuel basketball player prop: the NBA shape reached
+# PLAYER_PROP_RE as stat "TOTAL_POINTS", which is in no table, and was dropped; the
+# college shape (no letter) and every "+" combo missed PLAYER_PROP_RE entirely and
+# fell to the tolerant fallback, which filed each player's points as a GAME TOTAL
+# with no subject (24 such "totals" at 10.5-20.5 on the 12-19 NCAAB scan, beside the
+# real 159.5). The NCAAB board read only "Over"/"Under" outcomes so it was not
+# corrupted -- the lines were just lost. Checked BEFORE PLAYER_PROP_RE; a stat not in
+# the table is dropped, never handed to the game-market fallback.
+PLAYER_TOTAL_RE = re.compile(r"^PLAYER_(?:[A-Z]_)?TOTAL_(?P<stat>[A-Z0-9_+]+)$")
+PLAYER_TOTAL_STATS = {
+    "POINTS": "player_points",
+    "REBOUNDS": "player_rebounds",
+    "ASSISTS": "player_assists",
+    "BLOCKS": "player_blocks",
+    "STEALS": "player_steals",
+    "MADE_3_POINT_FIELD_GOALS": "player_threes",
+    "POINTS_+_REBOUNDS": "player_points_rebounds",
+    "POINTS_+_ASSISTS": "player_points_assists",
+    "REBOUNDS_+_ASSISTS": "player_rebounds_assists",
+    "POINTS_+_REB_+_AST": "player_points_rebounds_assists",
+    "POINTS_+_REBOUNDS_+_ASSISTS": "player_points_rebounds_assists",
+}
+# College runners carry the school: "John Mobley Jr. (OSU) Over". DraftKings writes
+# "John Mobley Jr.", so the tag is cut from the subject or the two books' lines on
+# one player never meet (and edge/dfs_run_ncaab resolves within the game's two
+# teams anyway). Only a short code in capitals, at the very end.
+TEAM_TAG_RE = re.compile(r"\s*\([A-Z0-9&.' ]{2,8}\)$")
 # One table serves every sport FanDuel writes this way, which is the point:
 # adding NBA is adding rows here, not writing a second parser.
 PLAYER_PROP_STATS = {
@@ -354,6 +386,10 @@ def _classify(market_type: str) -> tuple[str, float | None] | None:
     # Before the tolerant game-market fallback below, deliberately: a player
     # prop that reached that fallback would be keyed `totals` with no subject
     # and merge straight into the real game total.
+    ptm = PLAYER_TOTAL_RE.match(mt)
+    if ptm:
+        key = PLAYER_TOTAL_STATS.get(ptm.group("stat"))
+        return (key, None) if key else None
     ppm = PLAYER_PROP_CFB_RE.match(mt) or PLAYER_PROP_RE.match(mt)
     if ppm:
         key = PLAYER_PROP_STATS.get(ppm.group("stat"))
@@ -600,6 +636,7 @@ class FanDuelScrape:
                     if parsed is None:
                         continue
                     side, subject, point = parsed
+                    subject = TEAM_TAG_RE.sub("", subject)
                 else:                                  # game market
                     from .normalize import normalize_outcome
                     label, line = name, handicap

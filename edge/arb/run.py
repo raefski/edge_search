@@ -39,6 +39,13 @@ def _wanted(cfg: ArbConfig) -> set[str] | None:
     return set(cfg.sports) if getattr(cfg, "sports", None) else None
 
 
+def _has_player_market(payload: dict) -> bool:
+    """Whether a FanDuel event payload carries any PLAYER_ market."""
+    markets = (payload.get("attachments") or {}).get("markets") or {}
+    return any(str(m.get("marketType") or "").startswith("PLAYER_")
+               for m in markets.values())
+
+
 def _fanduel_pass(board: Board, cfg: ArbConfig, stats: dict) -> None:
     """FanDuel first, because its event list is the spine the rest attach to.
 
@@ -140,7 +147,7 @@ def _fanduel_pass(board: Board, cfg: ArbConfig, stats: dict) -> None:
 
     for key, eid in prop_queue:
         time.sleep(cfg.request_gap_seconds)
-        for tab in cfg.tabs_for(key):
+        for i, tab in enumerate(cfg.tabs_for(key)):
             try:
                 payload = fd.event_markets(eid, tab=tab)
             except Exception:                      # noqa: BLE001
@@ -148,6 +155,11 @@ def _fanduel_pass(board: Board, cfg: ArbConfig, stats: dict) -> None:
             quotes += fd.ingest_event(board, payload, key,
                                       strict_match=False)["quotes"]
             time.sleep(cfg.request_gap_seconds)
+            # See config.fanduel_tabs_need_props: no player prop on the first tab
+            # means none on the rest for this game.
+            if (i == 0 and key in cfg.fanduel_tabs_need_props
+                    and not _has_player_market(payload)):
+                break
 
     for key, eid in alt_queue:
         time.sleep(cfg.request_gap_seconds)

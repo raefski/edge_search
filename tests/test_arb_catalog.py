@@ -1294,8 +1294,10 @@ def test_one_players_total_is_not_the_games_total():
     filed as the GAME total -- the same shape as the DraftKings team total,
     and it also pollutes the totals ladder the middle finder walks."""
     from edge.arb.fanduel import classify
-    assert classify("PLAYER_A_TOTAL_POINTS") is None
-    assert classify("PLAYER_B_TOTAL_POINTS") is None
+    # Since 2026-12-19 it is the PLAYER's points line (fanduel.PLAYER_TOTAL_RE),
+    # which is what it always was -- never the game's total.
+    assert classify("PLAYER_A_TOTAL_POINTS") == ("player_points", None)
+    assert classify("PLAYER_B_TOTAL_POINTS") == ("player_points", None)
     # the trailing underscore matters: PLAYER_A is a prefix of PLAYER_ASSISTS,
     # and the game total itself must survive
     assert classify("TOTAL_POINTS_(OVER/UNDER)")[0] == "totals"

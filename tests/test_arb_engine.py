@@ -750,6 +750,83 @@ def test_fanduel_classifies_college_player_props(market_type, expected):
     assert classify(market_type, "americanfootball_ncaaf") == expected
 
 
+@pytest.mark.parametrize("market_type,expected", [
+    # college: no player letter
+    ("PLAYER_TOTAL_POINTS", ("player_points", None)),
+    ("PLAYER_TOTAL_REBOUNDS", ("player_rebounds", None)),
+    ("PLAYER_TOTAL_ASSISTS", ("player_assists", None)),
+    ("PLAYER_TOTAL_POINTS_+_REBOUNDS", ("player_points_rebounds", None)),
+    # NBA: lettered
+    ("PLAYER_D_TOTAL_POINTS", ("player_points", None)),
+    ("PLAYER_C_TOTAL_MADE_3_POINT_FIELD_GOALS", ("player_threes", None)),
+    ("PLAYER_A_TOTAL_BLOCKS", ("player_blocks", None)),
+    ("PLAYER_D_TOTAL_POINTS_+_ASSISTS", ("player_points_assists", None)),
+    ("PLAYER_C_TOTAL_REBOUNDS_+_ASSISTS", ("player_rebounds_assists", None)),
+    ("PLAYER_I_TOTAL_POINTS_+_REB_+_AST", ("player_points_rebounds_assists", None)),
+    # a period line and an unknown stat are dropped, never filed as the game total
+    ("PLAYER_B_1ST_QUARTER_POINTS", None),
+    ("PLAYER_TOTAL_POINTS_ODD_EVEN", None),
+    # the real game total is untouched
+    ("TOTAL_POINTS_(OVER/UNDER)", ("totals", None)),
+])
+def test_fanduel_classifies_basketball_player_totals(market_type, expected):
+    """2026-12-19: no FanDuel basketball player prop in odds.db. NBA's
+    PLAYER_D_TOTAL_POINTS was dropped; college's PLAYER_TOTAL_POINTS and every
+    '+' combo were filed as the GAME total with no subject."""
+    from edge.arb.fanduel import classify
+    assert classify(market_type, "basketball_ncaab") == expected
+
+
+def _fd_cbb_payload():
+    """KU @ OSU as FanDuel served it 2026-12-19, trimmed to one player line and
+    the game total."""
+    def runner(name, hc, dec):
+        return {"runnerName": name, "handicap": hc, "runnerStatus": "ACTIVE",
+                "winRunnerOdds": {"trueOdds": {"decimalOdds": {"decimalOdds": dec}}}}
+    return {"attachments": {
+        "events": {"36451027": {"name": "Kansas @ Ohio State",
+                                "openDate": "2026-12-19T17:00:00.000Z"}},
+        "markets": {
+            "1": {"eventId": 36451027, "marketType": "PLAYER_TOTAL_POINTS",
+                  "marketName": "John Mobley Jr. (OSU) - Total Points",
+                  "runners": [runner("John Mobley Jr. (OSU) Over", 20.5, 1.93),
+                              runner("John Mobley Jr. (OSU) Under", 20.5, 1.83)]},
+            "2": {"eventId": 36451027, "marketType": "TOTAL_POINTS_(OVER/UNDER)",
+                  "marketName": "Total Points",
+                  "runners": [runner("Over", 159.5, 1.91), runner("Under", 159.5, 1.91)]},
+        }}}
+
+
+def test_fanduel_college_player_line_lands_on_the_player():
+    """The '(OSU)' tag is cut so the subject is DraftKings' spelling, both sides
+    meet in one group, and the game total holds only the game total."""
+    from edge.arb.fanduel import FanDuelScrape
+    board = Board()
+    FanDuelScrape(state="ct").ingest_event(board, _fd_cbb_payload(), "basketball_ncaab",
+                                           strict_match=False)
+    keys = {(g.key.market, g.key.subject, g.key.point): set(g.quotes)
+            for g in board.groups.values()}
+    assert keys[("player_points", "John Mobley Jr.", 20.5)] == {"over", "under"}
+    assert [k for k in keys if k[0] == "totals"] == [("totals", None, 159.5)]
+
+
+def test_ncaab_profile_reaches_a_full_saturday_on_fanduel():
+    """82 men's games on 12-19, ~30 at noon: at 20 the soonest-first queue never
+    reached the slate's afternoon games. Prop tabs follow only where `popular`
+    found a player line."""
+    from edge.arb.run import _has_player_market
+    from edge.odds.profiles import PROFILES
+    cfg = PROFILES["dfs_ncaab"].config()
+    assert cfg.prop_events_per_league >= 100 and cfg.fanduel_max_events >= 100
+    assert cfg.tabs_for("basketball_ncaab")[0] == "popular"
+    assert {"player-rebounds", "player-assists", "player-combos"} <= set(
+        cfg.tabs_for("basketball_ncaab"))
+    assert "basketball_ncaab" in cfg.fanduel_tabs_need_props
+    assert _has_player_market(_fd_cbb_payload())
+    assert not _has_player_market({"attachments": {"markets": {
+        "2": {"marketType": "TOTAL_POINTS_(OVER/UNDER)"}}}})
+
+
 def test_ncaaf_profile_reaches_a_full_saturday_on_fanduel():
     """The FanDuel prop queue is soonest-first and capped twice (per league and
     globally); at 20 a 104-game Saturday stopped at the noon kickoffs."""

@@ -215,13 +215,19 @@ PROFILES: dict[str, Profile] = {
         # from DK's own FPPG (edge/dfs_run_ncaab.py). An empty prop board is
         # a thin board, not a broken one.
         required_markets=(),
-        props=True, prop_events=SLATE_EVENTS, alt_lines=False,
+        # 120, not SLATE_EVENTS, as dfs_ncaaf: the cap binds only FanDuel (DraftKings
+        # serves college at league level) and FanDuel's queue is soonest first. On
+        # 2026-12-19 FanDuel listed 82 men's games, ~30 tipping 12:00-1:00 ET, so at 20
+        # the queue never reached the noon slate's 3-5 PM games (MSU @ GONZ, VT @ UCF).
+        # Games with no FanDuel props cost one request (config.fanduel_tabs_need_props).
+        props=True, prop_events=120, alt_lines=False,
         # DraftKings posts college props as one-sided milestone ladders (2026-11-02:
         # 1,168 of 1,168 prop quotes "over"), as in NCAAF. A main-line client serves
         # one rung per player and no projection.
         full_ladders=True,
         max_age_seconds=1800,
-        est_seconds=40,
+        # 122 s measured 2026-12-19 (83 events) once FanDuel's queue reached every game.
+        est_seconds=120,
         publish_markets=(
             "player_points", "player_rebounds", "player_assists", "player_threes",
             "player_points_rebounds_assists", "player_points_rebounds",

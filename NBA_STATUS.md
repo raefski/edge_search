@@ -617,6 +617,21 @@ props / Torvik splits and home/away are not logged). 4 cash slates (6 Double Ups
 sets field pctile .417 / cashed 41% / $0.82 per $1 vs the boards as run .299 / 32% / $0.63 -- not
 enough data. `gate OUT` writes critique-gate rows (pred = 1 - field pctile), not wired into the gate yet.
 
+**FanDuel college props, 2026-12-19.** Until today the board ran on DraftKings' props alone. FanDuel's
+college lines (`PLAYER_TOTAL_POINTS`, two-sided O/U, "John Mobley Jr. (OSU) Over") were scraped but filed
+as GAME totals with no player (24 on the 12-19 scan; the game-line reader takes only "Over"/"Under" outcomes,
+so implied totals were never corrupted). Rebounds, assists and points+rebounds were dropped. NBA's
+`PLAYER_D_TOTAL_POINTS` was dropped too, so odds.db had no FanDuel basketball prop at all (the NBA board reads
+DK only, `dfs_slate.player_markets_by_event(book="draftkings")`, so NBA projections do not change).
+Fixed in `edge/arb/fanduel.PLAYER_TOTAL_RE` (the "(OSU)" tag is cut, so DK and FD spellings meet). The
+dfs_ncaab profile now queues 120 FanDuel events, not 20: 82 men's games, ~30 of them at noon, kept the queue
+from reaching 3-5 PM tips. It also asks for the rebounds, assists and combos tabs, but only where `popular`
+had a player line. First scan (09:50 ET, 122 s): FanDuel had props on 3 games, all DK-covered, for 11 board
+players. The props name audit was 64 joined, 0 loose, 0 refused. `player_props` averages every book's mean, so
+FD lines feed the board directly. PROPS_CAL was fitted on DK-only means, so re-check it once FD-covered slates
+are graded. **Open:** does FanDuel cover games DK skips? Count it at lock across 5+ slates (12-19 morning:
+no).
+
 **After each contest:**
 1. `harness run import-contests`, then `harness run ncaab-box-grade -- <gid>`, then `--fit`.
 2. `harness run calibrate-nba -- data/contest-standings-N.csv --sport ncaab` for floor/ceiling coverage;
