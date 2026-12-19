@@ -748,6 +748,38 @@ def log_unladdered(rows: list[dict], gid, meta: dict, root: Path | None = None) 
     return {"logged": True, "n": len(rows)}
 
 
+#: Per-slate log of every DK player RotoWire tagged at build time (2026-12-19), so
+#: its OUT can be graded for false outs (dropped, then played) before it is trusted
+#: further. Last build of the day per gid wins, like the unladdered log. A build
+#: where the feed failed writes one row with an empty player and the source, so
+#: a gap in the log is visible rather than reading as "nobody tagged".
+RW_OUT_LOG = "dfs_rw_out_ncaaf.csv"
+RW_OUT_COLS = ("date", "gid", "built_at", "player", "team", "rw_status", "dk_status", "dropped", "source")
+
+
+def log_rw_out(rw: dict, gid, meta: dict, root: Path | None = None) -> dict:
+    """Replace this draft group's rows in data/dfs_rw_out_ncaaf.csv (today or later only)."""
+    from datetime import datetime, timezone
+    date = _slate_date(meta)
+    if not date or date < dfs_forward_log.today_et():
+        return {"logged": False, "n": 0}
+    f = (root or Path(__file__).resolve().parents[1]) / "data" / RW_OUT_LOG
+    prior = list(csv.DictReader(f.open(newline=""))) if f.exists() else []
+    keep = [r for r in prior if not (r.get("date") == date and r.get("gid") == str(gid))]
+    base = {"date": date, "gid": gid, "built_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+            "source": rw.get("source", "")}
+    rows = [{**base, "player": p, "team": t, "rw_status": s, "dk_status": d, "dropped": x}
+            for p, t, s, d, x in rw.get("rows") or []]
+    if not rows:
+        rows = [{**base, "player": "", "team": "", "rw_status": "", "dk_status": "", "dropped": ""}]
+    with f.open("w", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=RW_OUT_COLS)
+        w.writeheader()
+        w.writerows(keep)
+        w.writerows(rows)
+    return {"logged": True, "n": len(rows)}
+
+
 def cash_lineup(pool: list, iters: int = 700, seed: int = 0, w: float | None = None,
                 k: dict | None = None) -> dict | None:
     """The CASH lineup: chosen on the salary-blended projection
@@ -805,7 +837,7 @@ def build_slate(client, draft_group=None, iters: int = 700, book: str = "draftki
     active, dk_out = dfs.drop_dk_out(salaries)
     # DK's tag alone let Messer (FAU, OUT) into the 2026-12-18 phone lineup:
     # December opt-outs / portal / bowl injuries reach RotoWire first.
-    rw = {"source": "off", "out": [], "questionable": []}
+    rw = {"source": "off", "out": [], "questionable": [], "rows": []}
     if rotowire:
         from edge import ncaaf_rotowire
         active, rw = ncaaf_rotowire.drop_out(active, slate_dates(salaries))
@@ -833,6 +865,10 @@ def build_slate(client, draft_group=None, iters: int = 700, book: str = "draftki
         except Exception as exc:                            # noqa: BLE001
             # A logging failure must never take the lineups down with it.
             log.warning("dfs_run_ncaaf: forward-test logging failed: %s", exc)
+        try:
+            log_rw_out(rw, gid, meta)
+        except Exception as exc:                            # noqa: BLE001
+            log.warning("dfs_run_ncaaf: RotoWire out logging failed: %s", exc)
         try:
             log_unladdered(no_ladder, gid, meta)
         except Exception as exc:                            # noqa: BLE001

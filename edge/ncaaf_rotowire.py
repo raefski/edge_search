@@ -100,7 +100,7 @@ def drop_out(salaries: dict, dates: set[str]) -> tuple[dict, dict]:
         tagged = statuses(dates)
     except Exception as exc:                                # noqa: BLE001
         return salaries, {"source": f"RotoWire unavailable ({type(exc).__name__})",
-                          "out": [], "questionable": []}
+                          "out": [], "questionable": [], "rows": []}
     hits = match(salaries, tagged)
     drop = {k for k, r in hits if r["status"] in OUT_TAGS}
     names = lambda pred: sorted({f"{salaries[k]['name']} ({salaries[k].get('team', '')}, {r['status']})"  # noqa: E731
@@ -108,5 +108,10 @@ def drop_out(salaries: dict, dates: set[str]) -> tuple[dict, dict]:
     info = {"source": f"RotoWire {datetime.now():%H:%M}, {len(tagged)} tagged",
             # Only the ones DK has NOT already tagged OUT: that is the information added.
             "out": names(lambda k, r: k in drop and (salaries[k].get("dk_status") or "NONE") not in ("OUT", "O")),
-            "questionable": names(lambda k, r: r["status"] not in OUT_TAGS)}
+            "questionable": names(lambda k, r: r["status"] not in OUT_TAGS),
+            # One row per tagged DK player, for the per-slate log
+            # (dfs_run_ncaaf.log_rw_out): grade false outs against box scores.
+            "rows": sorted({(salaries[k]["name"], salaries[k].get("team") or "", r["status"],
+                             "" if (salaries[k].get("dk_status") or "NONE") == "NONE"
+                             else salaries[k]["dk_status"], int(k in drop)) for k, r in hits})}
     return {k: v for k, v in salaries.items() if k not in drop}, info

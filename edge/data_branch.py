@@ -67,6 +67,7 @@ FEEDS: tuple[str, ...] = (
     "data/dfs_lineups_*.csv",             # scripts/dfs_autolog.py
     "data/dfs_outside_*.csv",             # NBA autolog: other sites' projections + lineups (edge/dfs_outside.py)
     "data/dfs_unladdered_ncaaf.csv",      # edge/dfs_run_ncaaf.log_unladdered (who the field can draft that we never see)
+    "data/dfs_rw_out_ncaaf.csv",          # edge/dfs_run_ncaaf.log_rw_out (RotoWire tags at build: grade false outs)
     "data/overlay_payouts_live.json",     # harness/overlay.py (the page prices from it)
     "data/ncaaf_availability",            # scripts/ncaaf_availability_capture.py (history, not rebuildable)
     "data/ncaaf_depth",                   # scripts/ncaaf_depth_capture.py (history, not rebuildable)

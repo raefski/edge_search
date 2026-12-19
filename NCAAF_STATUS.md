@@ -545,5 +545,8 @@ season, so `edge/ncaaf_rotowire.py` now drops players RotoWire's DFS feed tags O
 (Q/D/P are listed on the page, kept). The page shows which sources were read and who RotoWire
 removed that DK had not tagged. Measured 12/18: 3 untagged OUTs on the 12/19 12:00 slate, 4 on
 the larger default slate. Not yet measured: how often RotoWire's OUT is wrong (a player it drops
-who plays). `stats["rw_out"]` is on the build result but not yet written to a per-slate log;
-add that before judging it.
+who plays). Every logged build writes each RotoWire-tagged DK player to
+`data/dfs_rw_out_ncaaf.csv` (rw_status, dk_status, dropped; a dead feed writes one empty-player row
+with its source), published with the autolog's logs since 12/19: grade false outs from it at 5+ slates.
+The conference availability capture (`data/ncaaf_availability`) has no bowl reports: its last file
+is W49 (championship week).

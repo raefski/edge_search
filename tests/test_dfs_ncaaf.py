@@ -632,3 +632,22 @@ def test_rotowire_failure_is_visible_and_drops_nobody(monkeypatch):
     sal = {"a": {"name": "X", "team": "FAU"}}
     left, info = R.drop_out(sal, {"2026-12-18"})
     assert left == sal and info["source"].startswith("RotoWire unavailable")
+
+
+def test_log_rw_out_keeps_every_tag_and_marks_a_dead_feed(tmp_path, monkeypatch):
+    import csv
+    from edge import dfs_forward_log
+    from edge import dfs_run_ncaaf as R
+    monkeypatch.setattr(dfs_forward_log, "today_et", lambda: "2026-12-19")
+    monkeypatch.setattr(R, "_slate_date", lambda meta: meta["d"])
+    (tmp_path / "data").mkdir()
+    rw = {"source": "RotoWire 11:00, 2 tagged",
+          "rows": [("Easton Messer", "FAU", "OUT", "", 1), ("RJ Garcia II", "FAU", "QUE", "Q", 0)]}
+    assert R.log_rw_out(rw, 7, {"d": "2026-12-19"}, root=tmp_path)["n"] == 2
+    dead = {"source": "RotoWire unavailable (HTTPError)", "rows": []}
+    assert R.log_rw_out(dead, 8, {"d": "2026-12-19"}, root=tmp_path)["n"] == 1
+    assert not R.log_rw_out(rw, 7, {"d": "2026-12-18"}, root=tmp_path)["logged"]
+    rows = list(csv.DictReader((tmp_path / "data" / R.RW_OUT_LOG).open()))
+    assert [(r["gid"], r["player"], r["dropped"]) for r in rows] == [
+        ("7", "Easton Messer", "1"), ("7", "RJ Garcia II", "0"), ("8", "", "")]
+    assert rows[2]["source"].startswith("RotoWire unavailable")
