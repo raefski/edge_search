@@ -205,19 +205,52 @@ def chart(analysis: dict, y: str, selected: int | None) -> None:
     st.altair_chart(alt.layer(*layers).properties(height=290), width="stretch")
 
 
-def leverage_view(analysis: dict, key: str) -> dict | None:
+def capped(analysis: dict, max_proj_cost: float) -> tuple[dict, int, int]:
+    """(analysis with only the candidates projecting within `max_proj_cost` points
+    of the optimiser's own lineup (fade 0), index of that lineup, number hidden).
+    `best` moves to the best EV (or ceiling) among the survivors.
+
+    WHY (NBA, 2026-12-19). On 12/18 the map offered a lineup at 57% predicted
+    summed ownership for 2.7 projected points; the field owned it at 162%, the
+    chalkiest of every lineup we logged (our ownership missed Sarr 11 vs 47%,
+    Dybantsa 5 vs 31%, Porter 6 vs 27%: the worst top-5 miss in 21 NBA GPP slates
+    since 11/13). And at equal projection, ownership made no clear NBA ROI
+    difference on 11 GPPs. So the map may break ties, never buy leverage with points."""
+    cands = analysis.get("cands") or []
+    if not cands:
+        return analysis, 0, 0
+    opt = next((i for i, c in enumerate(cands) if c.get("fade") == 0), 0)
+    floor = cands[opt]["proj"] - max_proj_cost
+    keep = [i for i, c in enumerate(cands) if i == opt or c["proj"] >= floor]
+    new = [cands[i] for i in keep]
+    score = "ev" if analysis.get("contest") and all("ev" in c for c in new) else "ceil"
+    out = {**analysis, "cands": new, "best": max(range(len(new)), key=lambda i: new[i][score])}
+    return out, keep.index(opt), len(cands) - len(new)
+
+
+def leverage_view(analysis: dict, key: str, max_proj_cost: float | None = None) -> dict | None:
     """Chart + chooser. Returns the chosen candidate (its `result` is the
-    sport's lineup to render), or None when there is nothing to show."""
+    sport's lineup to render), or None when there is nothing to show.
+    `max_proj_cost`: hide lineups projecting more than this many points below
+    the optimiser's own, and default to the optimiser's (see capped)."""
     cands = analysis.get("cands") or []
     if not cands:
         st.caption("No GPP lineups to compare on this slate.")
         return None
+    default, hidden = None, 0
+    if max_proj_cost is not None:
+        analysis, default, hidden = capped(analysis, max_proj_cost)
+        cands = analysis["cands"]
     best = analysis.get("best") or 0
     order = sorted(range(len(cands)), key=lambda i: -cands[i]["own"])     # chalk first
     labels = [_label(cands[i], i == best, analysis.get("contest")) for i in order]
     y = st.radio("Points axis", ["Ceiling", "Projection"], horizontal=True,
                  key=f"{key}_lev_y", label_visibility="collapsed")
-    pick = st.selectbox("Chalk ↔ contrarian", labels, index=order.index(best),
+    if hidden:
+        st.caption(f"{hidden} lineup(s) hidden: each gave up more than {max_proj_cost:g} projected "
+                   "point(s) for lower ownership, a trade that has not paid in this sport.")
+    pick = st.selectbox("Chalk ↔ contrarian", labels,
+                        index=order.index(best if default is None else default),
                         key=f"{key}_lev_pick_{(analysis.get('contest') or {}).get('field', 0)}",
                         help="Top = the chalkiest lineup (the optimiser's own), bottom = the "
                              "most contrarian. ⭐ = best expected payout in your contest.")

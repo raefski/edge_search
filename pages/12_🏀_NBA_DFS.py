@@ -107,6 +107,12 @@ def _nba_logged_lineups(date: str):
 # 15 minutes, not 3: every expiry re-ran the whole simulation + optimiser, and the
 # leverage map and Optimal % below rebuilt on top -- Cloud throttled the app's CPU
 # on 10/27. News is what makes a build stale, and 🔄 Refresh clears these.
+#: Projected points the leverage map may give up for ownership on this page. 1.0 =
+#: "near-equal" by eye; not fitted (no NBA evidence that ANY projection-for-
+#: ownership trade pays: 11 GPPs, 2026-11; 12/18 the map's pick was the field's chalk).
+NBA_LEVERAGE_MAX_COST = 1.0
+
+
 @st.cache_data(ttl=900, show_spinner=False)
 def _nba_build(gid, sims: int, iters: int, own_weight: float, _nonce: int):
     return R.build_slate(draft_group=gid, n_sims=sims, iters=iters, own_weight=own_weight)
@@ -362,7 +368,9 @@ with t_gpp:
                     "predicted ROI (+0.33 per SD); at equal projection, chalk vs contrarian made no clear ROI "
                     "difference (-0.15, 5 of 11 nights). Don't pay projection for leverage: use the map "
                     "to break ties between near-equal lineups.</div>", unsafe_allow_html=True)
-        chosen = LU.leverage_view(an, key="nba")
+        # Ties only: lineups more than 1 projected point below the optimiser's are
+        # hidden and the optimiser's own is the default (edge/dfs_leverage_ui.capped, 12/19).
+        chosen = LU.leverage_view(an, key="nba", max_proj_cost=NBA_LEVERAGE_MAX_COST)
         if chosen:
             render(chosen["result"], "gpp")
     else:
