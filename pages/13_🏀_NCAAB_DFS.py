@@ -38,6 +38,14 @@ fresh()   # a Cloud deploy reloads every repo module (edge/pagereload.py)
 from edge import dfs_opt_ncaab, dfs_run_ncaab as R, ncaab_scratch  # noqa: E402
 
 
+#: Projected points the leverage map may give up for ownership (2026-12-19, same cap as
+#: NBA). Not fitted: no college evidence a projection-for-ownership trade pays (no
+#: shape rule beat our build, 11 slates, 12/17), and our ownership misses the field's
+#: chalk badly -- the field's top-5 averaged 49% vs our 16.5% predicted on 13 GPP
+#: slates 11/2-12/12 (selected on the field's side, so an upper bound on the miss).
+CBB_LEVERAGE_MAX_COST = 1.0
+
+
 @st.cache_data(ttl=300, show_spinner=False)
 def _cbb_slates(_nonce: int):
     from edge import dfs, ncaab
@@ -351,7 +359,9 @@ with t_gpp:
         with st.spinner("Building lineups from chalk to contrarian…"):
             an = (_cbb_leverage_for(gid, sims, iters, nonce, contest) if contest
                   else _cbb_leverage(gid, sims, iters, nonce))
-        chosen = LU.leverage_view(an, key="cbb")
+        # Ties only, as on the NBA page: lineups more than CBB_LEVERAGE_MAX_COST projected
+        # points below the optimiser's are hidden, the optimiser's is the default.
+        chosen = LU.leverage_view(an, key="cbb", max_proj_cost=CBB_LEVERAGE_MAX_COST)
         if chosen:
             gpp_pick = chosen["result"]
             render(gpp_pick, "gpp")
