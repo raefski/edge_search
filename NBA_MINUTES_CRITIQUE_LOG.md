@@ -2171,6 +2171,8 @@ Decision: **no production change.** T38 -> null in scripts/dfs_transfer.py. Harn
 
 Unattended gate (20261128-0700): **review** -- waiting for Adam: harness critique-loop --merge / --drop
 
+Vetoed by Adam (2026-12-19): not merged (null; its lab note already landed with cycle 40). Cleared so the queued 12/19 ownership cycle can run.
+
 | split | state | n | clusters | main RMSE | candidate RMSE | loss diff [90%] | verdict |
 |---|---|---|---|---|---|---|---|
 | guard | confirmed | 6,680 | 35 | 5.8499 | 5.8499 | +0.0000 [+0.0000, +0.0000] | holds |

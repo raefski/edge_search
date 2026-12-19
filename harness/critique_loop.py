@@ -773,7 +773,13 @@ def main(sport: str | None = None, dry_run: bool = False, show: bool = False,
             sp = _sport(st, drop or resume)
             if drop and sp["pending"]:
                 cand = Path(sp["pending"]["wt"])
-                land_log(drop, cand, f"Vetoed by Adam ({_now():%Y-%m-%d}): not merged.")
+                if cand.exists():
+                    land_log(drop, cand, f"Vetoed by Adam ({_now():%Y-%m-%d}): not merged.")
+                else:
+                    # 2026-12-19: the 11/28 NBA candidate's worktree and branch were already
+                    # gone, and land_log's git call in it crashed the veto, leaving the sport
+                    # blocked. Nothing left to carry; the state still has to clear.
+                    print(f"{drop}: worktree {cand} is gone; nothing to carry to the log")
                 drop_worktree(cand, sp["pending"]["branch"])
                 sp["history"].append({"at": _now().strftime("%Y%m%d-%H%M"), "outcome": "vetoed",
                                       "hole": sp["pending"]["hole"]})
