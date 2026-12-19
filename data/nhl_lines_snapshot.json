@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-19T16:29:44+00:00",
+"generated_at": "2026-12-19T16:59:02+00:00",
 "goalies": {
 "2026-12-19": {
 "BOS": {
@@ -51,8 +51,8 @@
 "status": null
 },
 "TBL": {
-"goalie": "Andrei Vasilevskiy",
-"status": null
+"goalie": "Dennis Hildeby",
+"status": "Confirmed"
 },
 "TOR": {
 "goalie": "Anthony Stolarz",
@@ -141,7 +141,7 @@
 "status": null
 },
 "TBL": {
-"goalie": "Andrei Vasilevskiy",
+"goalie": "Dennis Hildeby",
 "status": null
 },
 "WPG": {
@@ -10270,40 +10270,6 @@
 "pos": "ld",
 "pp": null
 },
-"Lenni Hameenaho": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 6,
-"blocks": 4,
-"gamesPlayed": 10,
-"goals": 2,
-"points": 8,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 10,
-"toiMinutes": 103,
-"toiSeconds": 46
-},
-"last5": {
-"assists": 2,
-"blocks": 4,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 2,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 3,
-"toiMinutes": 55,
-"toiSeconds": 41
-},
-"line": "F4",
-"pk": null,
-"pos": "rw",
-"pp": null
-},
 "Luke Evangelista": {
 "gtd": false,
 "injury": null,
@@ -10405,6 +10371,40 @@
 "pk": "PK1",
 "pos": "c",
 "pp": "PP1"
+},
+"Stefan Noesen": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 0,
+"blocks": 4,
+"gamesPlayed": 10,
+"goals": 1,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 8,
+"toiMinutes": 111,
+"toiSeconds": 18
+},
+"last5": {
+"assists": 0,
+"blocks": 2,
+"gamesPlayed": 5,
+"goals": 1,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 5,
+"toiMinutes": 62,
+"toiSeconds": 42
+},
+"line": "F4",
+"pk": null,
+"pos": "rw",
+"pp": null
 },
 "Timo Meier": {
 "gtd": false,
@@ -15930,42 +15930,6 @@
 }
 },
 "TBL": {
-"Andrei Vasilevskiy": {
-"gtd": true,
-"injury": null,
-"last10": {
-"gamesPlayed": 10,
-"goalieGoalsAgainst": 19,
-"goalieGoalsAgainstAvg": "2.01",
-"goalieLosses": 3,
-"goalieMinutes": 566,
-"goalieOvertimeLosses": 2,
-"goalieSavePercentage": "0.911",
-"goalieSaves": 194,
-"goalieSeconds": 35,
-"goalieShotsAgainst": 213,
-"goalieShutouts": 0,
-"goalieWins": 4
-},
-"last5": {
-"gamesPlayed": 5,
-"goalieGoalsAgainst": 12,
-"goalieGoalsAgainstAvg": "2.69",
-"goalieLosses": 2,
-"goalieMinutes": 268,
-"goalieOvertimeLosses": 2,
-"goalieSavePercentage": "0.874",
-"goalieSaves": 83,
-"goalieSeconds": 0,
-"goalieShotsAgainst": 95,
-"goalieShutouts": 0,
-"goalieWins": 0
-},
-"line": "G1",
-"pk": null,
-"pos": "g",
-"pp": null
-},
 "Anthony Cirelli": {
 "gtd": false,
 "injury": null,
@@ -16099,7 +16063,7 @@
 "goalieShutouts": 0,
 "goalieWins": 2
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -16341,6 +16305,42 @@
 "pk": null,
 "pos": "rd",
 "pp": "PP1"
+},
+"Mads Sogaard": {
+"gtd": false,
+"injury": null,
+"last10": {
+"gamesPlayed": 10,
+"goalieGoalsAgainst": 21,
+"goalieGoalsAgainstAvg": "4.3",
+"goalieLosses": 2,
+"goalieMinutes": 292,
+"goalieOvertimeLosses": 0,
+"goalieSavePercentage": "0.841",
+"goalieSaves": 111,
+"goalieSeconds": 10,
+"goalieShotsAgainst": 132,
+"goalieShutouts": 0,
+"goalieWins": 2
+},
+"last5": {
+"gamesPlayed": 5,
+"goalieGoalsAgainst": 8,
+"goalieGoalsAgainstAvg": "3.48",
+"goalieLosses": 1,
+"goalieMinutes": 138,
+"goalieOvertimeLosses": 0,
+"goalieSavePercentage": "0.855",
+"goalieSaves": 47,
+"goalieSeconds": 0,
+"goalieShotsAgainst": 55,
+"goalieShutouts": 0,
+"goalieWins": 1
+},
+"line": "G2",
+"pk": null,
+"pos": "g",
+"pp": null
 },
 "Maxwell Crozier": {
 "gtd": false,
