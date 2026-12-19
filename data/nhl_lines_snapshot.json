@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-19T17:59:12+00:00",
+"generated_at": "2026-12-19T18:29:21+00:00",
 "goalies": {
 "2026-12-19": {
 "BOS": {
@@ -125,7 +125,7 @@
 "status": null
 },
 "NYR": {
-"goalie": "Joonas Korpisalo",
+"goalie": "Dylan Garand",
 "status": null
 },
 "OTT": {
@@ -11913,10 +11913,44 @@
 "goalieShutouts": 0,
 "goalieWins": 2
 },
-"line": "G2",
+"line": "G1",
 "pk": null,
 "pos": "g",
 "pp": null
+},
+"Gabriel Perreault": {
+"gtd": true,
+"injury": null,
+"last10": {
+"assists": 1,
+"blocks": 4,
+"gamesPlayed": 10,
+"goals": 3,
+"points": 4,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 18,
+"toiMinutes": 167,
+"toiSeconds": 34
+},
+"last5": {
+"assists": 1,
+"blocks": 2,
+"gamesPlayed": 5,
+"goals": 1,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 9,
+"toiMinutes": 81,
+"toiSeconds": 36
+},
+"line": "F1",
+"pk": null,
+"pos": "lw",
+"pp": "PP1"
 },
 "J.T. Miller": {
 "gtd": false,
@@ -11981,7 +12015,7 @@
 "toiMinutes": 65,
 "toiSeconds": 7
 },
-"line": "F3",
+"line": "F4",
 "pk": null,
 "pos": "rw",
 "pp": null
@@ -12017,7 +12051,7 @@
 "goalieShutouts": 0,
 "goalieWins": 2
 },
-"line": "G1",
+"line": "G2",
 "pk": null,
 "pos": "g",
 "pp": null
@@ -12054,40 +12088,6 @@
 "line": "D2",
 "pk": "PK1",
 "pos": "ld",
-"pp": null
-},
-"Matt Rempe": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 0,
-"blocks": 5,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 3,
-"toiMinutes": 80,
-"toiSeconds": 13
-},
-"last5": {
-"assists": 0,
-"blocks": 1,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 0,
-"toiMinutes": 38,
-"toiSeconds": 40
-},
-"line": "F4",
-"pk": null,
-"pos": "rw",
 "pp": null
 },
 "Matthew Robertson": {
@@ -12153,7 +12153,7 @@
 "toiMinutes": 64,
 "toiSeconds": 31
 },
-"line": "F3",
+"line": "F4",
 "pk": null,
 "pos": "lw",
 "pp": null
@@ -12226,6 +12226,40 @@
 "pos": "c",
 "pp": null
 },
+"Pavel Dorofeyev": {
+"gtd": true,
+"injury": null,
+"last10": {
+"assists": 2,
+"blocks": 2,
+"gamesPlayed": 10,
+"goals": 4,
+"points": 6,
+"powerplayAssists": 2,
+"powerplayGoals": 1,
+"powerplayPoints": 3,
+"shots": 29,
+"toiMinutes": 158,
+"toiSeconds": 18
+},
+"last5": {
+"assists": 1,
+"blocks": 1,
+"gamesPlayed": 5,
+"goals": 1,
+"points": 2,
+"powerplayAssists": 1,
+"powerplayGoals": 0,
+"powerplayPoints": 1,
+"shots": 18,
+"toiMinutes": 77,
+"toiSeconds": 8
+},
+"line": "F2",
+"pk": null,
+"pos": "rw",
+"pp": "PP2"
+},
 "Ryan McLeod": {
 "gtd": false,
 "injury": null,
@@ -12258,7 +12292,7 @@
 "line": "F3",
 "pk": null,
 "pos": "c",
-"pp": "PP2"
+"pp": null
 },
 "Scott Morrow": {
 "gtd": false,
@@ -12295,7 +12329,7 @@
 "pp": null
 },
 "Sean Durzi": {
-"gtd": false,
+"gtd": true,
 "injury": null,
 "last10": {
 "assists": 2,
@@ -12327,40 +12361,6 @@
 "pk": null,
 "pos": "rd",
 "pp": "PP2"
-},
-"Taylor Raddysh": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 1,
-"blocks": 3,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 4,
-"toiMinutes": 91,
-"toiSeconds": 21
-},
-"last5": {
-"assists": 0,
-"blocks": 1,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 2,
-"toiMinutes": 37,
-"toiSeconds": 48
-},
-"line": "F4",
-"pk": null,
-"pos": "lw",
-"pp": null
 },
 "Tye Kartye": {
 "gtd": false,
@@ -12425,10 +12425,10 @@
 "toiMinutes": 85,
 "toiSeconds": 58
 },
-"line": "F1",
+"line": "F3",
 "pk": null,
-"pos": "lw",
-"pp": "PP1"
+"pos": "rw",
+"pp": "PP2"
 },
 "Vladislav Gavrikov": {
 "gtd": false,
@@ -12462,7 +12462,7 @@
 "line": "D1",
 "pk": "PK2",
 "pos": "ld",
-"pp": "PP2"
+"pp": null
 },
 "Will Cuylle": {
 "gtd": false,
@@ -12493,9 +12493,9 @@
 "toiMinutes": 86,
 "toiSeconds": 3
 },
-"line": "F2",
+"line": "F3",
 "pk": null,
-"pos": "rw",
+"pos": "lw",
 "pp": "PP2"
 }
 },
