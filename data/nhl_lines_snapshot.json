@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-19T15:58:55+00:00",
+"generated_at": "2026-12-19T16:28:54+00:00",
 "goalies": {
 "2026-12-19": {
 "BOS": {
@@ -8,7 +8,7 @@
 },
 "CBJ": {
 "goalie": "Jet Greaves",
-"status": "Likely"
+"status": "Confirmed"
 },
 "CGY": {
 "goalie": "Devin Cooley",
@@ -72,7 +72,7 @@
 },
 "WSH": {
 "goalie": "Logan Thompson",
-"status": null
+"status": "Confirmed"
 }
 },
 "2026-12-20": {
@@ -594,7 +594,7 @@
 "line": "F3",
 "pk": null,
 "pos": "lw",
-"pp": "PP2"
+"pp": null
 },
 "Nikita Nesterenko": {
 "gtd": false,
@@ -798,7 +798,7 @@
 "line": "D2",
 "pk": null,
 "pos": "rd",
-"pp": null
+"pp": "PP2"
 },
 "Ville Husso": {
 "gtd": false,
@@ -1866,40 +1866,6 @@
 "pos": "rw",
 "pp": "PP2"
 },
-"Louis Crevier": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 1,
-"blocks": 6,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 1,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 10,
-"toiMinutes": 112,
-"toiSeconds": 4
-},
-"last5": {
-"assists": 0,
-"blocks": 3,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 7,
-"toiMinutes": 49,
-"toiSeconds": 19
-},
-"line": "D3",
-"pk": null,
-"pos": "rd",
-"pp": null
-},
 "Olen Zellweger": {
 "gtd": false,
 "injury": null,
@@ -2207,6 +2173,40 @@
 "pk": "PK2",
 "pos": "lw",
 "pp": "PP1"
+},
+"Zach Metsa": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 2,
+"blocks": 9,
+"gamesPlayed": 10,
+"goals": 1,
+"points": 3,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 8,
+"toiMinutes": 136,
+"toiSeconds": 24
+},
+"last5": {
+"assists": 2,
+"blocks": 4,
+"gamesPlayed": 5,
+"goals": 1,
+"points": 3,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 6,
+"toiMinutes": 67,
+"toiSeconds": 59
+},
+"line": "D3",
+"pk": null,
+"pos": "rd",
+"pp": null
 }
 },
 "CBJ": {
@@ -3990,7 +3990,7 @@
 "line": "F2",
 "pk": null,
 "pos": "lw",
-"pp": null
+"pp": "PP2"
 },
 "Roman Kantserov": {
 "gtd": false,
@@ -4092,7 +4092,7 @@
 "line": "F3",
 "pk": null,
 "pos": "c",
-"pp": "PP2"
+"pp": null
 },
 "Sam Rinzel": {
 "gtd": false,
@@ -4501,7 +4501,7 @@
 "toiMinutes": 69,
 "toiSeconds": 6
 },
-"line": "F3",
+"line": "F4",
 "pk": null,
 "pos": "rw",
 "pp": null
@@ -4809,7 +4809,7 @@
 "toiMinutes": 69,
 "toiSeconds": 8
 },
-"line": "F4",
+"line": "F3",
 "pk": "PK2",
 "pos": "rw",
 "pp": null
@@ -5740,7 +5740,7 @@
 "line": "F2",
 "pk": "PK2",
 "pos": "c",
-"pp": "PP1"
+"pp": "PP2"
 },
 "Anton Johansson": {
 "gtd": false,
@@ -5912,7 +5912,7 @@
 "line": "F1",
 "pk": "PK2",
 "pos": "c",
-"pp": "PP2"
+"pp": "PP1"
 },
 "J.T. Compher": {
 "gtd": false,
@@ -9070,40 +9070,6 @@
 }
 },
 "MTL": {
-"Adam Engstrom": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 0,
-"blocks": 4,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 5,
-"toiMinutes": 143,
-"toiSeconds": 38
-},
-"last5": {
-"assists": 0,
-"blocks": 4,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 2,
-"toiMinutes": 70,
-"toiSeconds": 23
-},
-"line": "D3",
-"pk": null,
-"pos": "rd",
-"pp": null
-},
 "Alex Newhook": {
 "gtd": false,
 "injury": null,
@@ -9167,7 +9133,7 @@
 "toiMinutes": 91,
 "toiSeconds": 54
 },
-"line": "D2",
+"line": "D3",
 "pk": "PK1",
 "pos": "rd",
 "pp": null
@@ -9273,6 +9239,40 @@
 "pk": null,
 "pos": "lw",
 "pp": "PP1"
+},
+"David Reinbacher": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 3,
+"blocks": 4,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 3,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 9,
+"toiMinutes": 146,
+"toiSeconds": 7
+},
+"last5": {
+"assists": 2,
+"blocks": 3,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 2,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 3,
+"toiMinutes": 73,
+"toiSeconds": 34
+},
+"line": "D2",
+"pk": null,
+"pos": "rd",
+"pp": null
 },
 "Dylan Larkin": {
 "gtd": false,
@@ -9511,7 +9511,7 @@
 "toiMinutes": 121,
 "toiSeconds": 42
 },
-"line": "D1",
+"line": "D2",
 "pk": null,
 "pos": "ld",
 "pp": "PP1"
@@ -9545,7 +9545,7 @@
 "toiMinutes": 116,
 "toiSeconds": 33
 },
-"line": "D2",
+"line": "D1",
 "pk": "PK1",
 "pos": "ld",
 "pp": null
@@ -10578,6 +10578,40 @@
 "pos": "ld",
 "pp": "PP2"
 },
+"Daemon Hunt": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 0,
+"blocks": 10,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 9,
+"toiMinutes": 130,
+"toiSeconds": 36
+},
+"last5": {
+"assists": 0,
+"blocks": 4,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 3,
+"toiMinutes": 63,
+"toiSeconds": 45
+},
+"line": "D2",
+"pk": null,
+"pos": "rd",
+"pp": null
+},
 "Filip Forsberg": {
 "gtd": false,
 "injury": null,
@@ -10676,7 +10710,7 @@
 "toiSeconds": 36
 },
 "line": "D3",
-"pk": null,
+"pk": "PK1",
 "pos": "rd",
 "pp": null
 },
@@ -10819,40 +10853,6 @@
 "pk": null,
 "pos": "rw",
 "pp": "PP2"
-},
-"Nick Perbix": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 0,
-"blocks": 9,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 7,
-"toiMinutes": 168,
-"toiSeconds": 26
-},
-"last5": {
-"assists": 0,
-"blocks": 4,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 2,
-"toiMinutes": 78,
-"toiSeconds": 5
-},
-"line": "D2",
-"pk": "PK1",
-"pos": "rd",
-"pp": null
 },
 "Nicolas Hague": {
 "gtd": false,
@@ -14006,7 +14006,7 @@
 "line": "D2",
 "pk": "PK2",
 "pos": "rd",
-"pp": "PP1"
+"pp": "PP2"
 },
 "Chandler Stephenson": {
 "gtd": false,
@@ -14040,7 +14040,7 @@
 "line": "F2",
 "pk": "PK1",
 "pos": "c",
-"pp": "PP2"
+"pp": "PP1"
 },
 "Frederick Gaudreau": {
 "gtd": false,
@@ -14142,7 +14142,7 @@
 "line": "F3",
 "pk": null,
 "pos": "rw",
-"pp": "PP1"
+"pp": "PP2"
 },
 "Jared McCann": {
 "gtd": false,
@@ -14246,7 +14246,7 @@
 "line": "F1",
 "pk": null,
 "pos": "rw",
-"pp": "PP2"
+"pp": "PP1"
 },
 "Joshua Mahura": {
 "gtd": false,
@@ -14314,7 +14314,7 @@
 "line": "F1",
 "pk": null,
 "pos": "lw",
-"pp": "PP1"
+"pp": "PP2"
 },
 "Matthew Wood": {
 "gtd": false,
@@ -14554,7 +14554,7 @@
 "line": "D1",
 "pk": null,
 "pos": "ld",
-"pp": "PP2"
+"pp": "PP1"
 }
 },
 "SJS": {
