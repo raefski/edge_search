@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-19T19:59:04+00:00",
+"generated_at": "2026-12-19T20:29:01+00:00",
 "goalies": {
 "2026-12-19": {
 "BOS": {
@@ -60,7 +60,7 @@
 },
 "UTA": {
 "goalie": "Karel Vejmelka",
-"status": null
+"status": "Confirmed"
 },
 "VAN": {
 "goalie": "Leevi Merilainen",
@@ -93,8 +93,8 @@
 "status": null
 },
 "COL": {
-"goalie": "Scott Wedgewood",
-"status": null
+"goalie": "Ilya Nabokov",
+"status": "Confirmed"
 },
 "DAL": {
 "goalie": "Jake Oettinger",
@@ -6906,40 +6906,6 @@
 "pos": "ld",
 "pp": "PP2"
 },
-"Shakir Mukhamadullin": {
-"gtd": false,
-"injury": null,
-"last10": {
-"assists": 0,
-"blocks": 10,
-"gamesPlayed": 10,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 7,
-"toiMinutes": 139,
-"toiSeconds": 16
-},
-"last5": {
-"assists": 0,
-"blocks": 2,
-"gamesPlayed": 5,
-"goals": 0,
-"points": 0,
-"powerplayAssists": 0,
-"powerplayGoals": 0,
-"powerplayPoints": 0,
-"shots": 2,
-"toiMinutes": 71,
-"toiSeconds": 46
-},
-"line": "D3",
-"pk": null,
-"pos": "ld",
-"pp": null
-},
 "Tristan Jarry": {
 "gtd": false,
 "injury": null,
@@ -6974,6 +6940,40 @@
 "line": "G2",
 "pk": null,
 "pos": "g",
+"pp": null
+},
+"Ty Emberson": {
+"gtd": false,
+"injury": null,
+"last10": {
+"assists": 0,
+"blocks": 6,
+"gamesPlayed": 10,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 8,
+"toiMinutes": 123,
+"toiSeconds": 25
+},
+"last5": {
+"assists": 0,
+"blocks": 3,
+"gamesPlayed": 5,
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 6,
+"toiMinutes": 62,
+"toiSeconds": 40
+},
+"line": "D3",
+"pk": null,
+"pos": "ld",
 "pp": null
 },
 "Vasily Podkolzin": {
@@ -17435,7 +17435,7 @@
 },
 "line": "F1",
 "pk": null,
-"pos": "lw",
+"pos": "rw",
 "pp": "PP1"
 },
 "Dmitri Simashev": {
@@ -17710,41 +17710,41 @@
 "line": "F3",
 "pk": "PK1",
 "pos": "rw",
-"pp": null
+"pp": "PP2"
 },
-"Logan Cooley": {
+"Liam O'Brien": {
 "gtd": false,
 "injury": null,
 "last10": {
-"assists": 5,
-"blocks": 3,
+"assists": 0,
+"blocks": 2,
 "gamesPlayed": 10,
-"goals": 5,
-"points": 10,
-"powerplayAssists": 1,
-"powerplayGoals": 1,
-"powerplayPoints": 2,
-"shots": 27,
-"toiMinutes": 185,
-"toiSeconds": 13
+"goals": 1,
+"points": 1,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 7,
+"toiMinutes": 98,
+"toiSeconds": 32
 },
 "last5": {
-"assists": 4,
-"blocks": 1,
+"assists": 0,
+"blocks": 2,
 "gamesPlayed": 5,
-"goals": 2,
-"points": 6,
-"powerplayAssists": 1,
-"powerplayGoals": 1,
-"powerplayPoints": 2,
-"shots": 13,
-"toiMinutes": 91,
-"toiSeconds": 49
+"goals": 0,
+"points": 0,
+"powerplayAssists": 0,
+"powerplayGoals": 0,
+"powerplayPoints": 0,
+"shots": 4,
+"toiMinutes": 51,
+"toiSeconds": 55
 },
-"line": "F2",
+"line": "F4",
 "pk": null,
-"pos": "c",
-"pp": "PP1"
+"pos": "lw",
+"pp": null
 },
 "MacKenzie Weegar": {
 "gtd": false,
@@ -17879,7 +17879,7 @@
 },
 "line": "F1",
 "pk": null,
-"pos": "rw",
+"pos": "c",
 "pp": "PP1"
 },
 "Sebastian Cossa": {
@@ -17947,10 +17947,10 @@
 "toiMinutes": 86,
 "toiSeconds": 28
 },
-"line": "F1",
+"line": "F2",
 "pk": null,
 "pos": "c",
-"pp": "PP2"
+"pp": "PP1"
 },
 "Yegor Borikov": {
 "gtd": false,
@@ -17981,7 +17981,7 @@
 "toiMinutes": 56,
 "toiSeconds": 27
 },
-"line": "F4",
+"line": "F1",
 "pk": null,
 "pos": "lw",
 "pp": null
