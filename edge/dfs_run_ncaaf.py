@@ -153,6 +153,14 @@ def classic_groups(groups: list[dict] | None = None) -> list[dict]:
     return dfs_slate.classic_rows(groups, CLASSIC_GAME_TYPE)
 
 
+def slate_dates(salaries: dict) -> set[str]:
+    """ET calendar dates ('YYYY-MM-DD') of the slate's games."""
+    from zoneinfo import ZoneInfo
+    et = ZoneInfo("America/New_York")
+    return {t.astimezone(et).strftime("%Y-%m-%d")
+            for t in (dfs_slate.parse_time(v.get("start")) for v in salaries.values()) if t}
+
+
 def resolve_slate(draft_group=None, groups: list[dict] | None = None):
     """(gid, meta) for the slate to build. Defaults to DK's MAIN slate.
 
@@ -766,7 +774,8 @@ def cash_lineup(pool: list, iters: int = 700, seed: int = 0, w: float | None = N
 def build_slate(client, draft_group=None, iters: int = 700, book: str = "draftkings",
                 stack_n: int | None = None, bring_back: int | None = None,
                 own_gamma: float | None = None, own_weight: float = 0.0,
-                groups: list[dict] | None = None, persist: bool = True) -> dict:
+                groups: list[dict] | None = None, persist: bool = True,
+                rotowire: bool = True) -> dict:
     """Pool + a CASH lineup + a GPP lineup for one DK CFB Classic slate.
 
     Returns {gid, meta, slates, pool, stats, cash, gpp, games, teams, log} or,
@@ -794,8 +803,15 @@ def build_slate(client, draft_group=None, iters: int = 700, book: str = "draftki
     # The ladder join alone kept ruled-out players in the pool: books leave
     # stale props up after DK tags a player OUT.
     active, dk_out = dfs.drop_dk_out(salaries)
+    # DK's tag alone let Messer (FAU, OUT) into the 2026-12-18 phone lineup:
+    # December opt-outs / portal / bowl injuries reach RotoWire first.
+    rw = {"source": "off", "out": [], "questionable": []}
+    if rotowire:
+        from edge import ncaaf_rotowire
+        active, rw = ncaaf_rotowire.drop_out(active, slate_dates(salaries))
     pool, stats = build_pool(client, active, book=book)
     stats["dk_out"] = dk_out
+    stats["rw_source"], stats["rw_out"], stats["rw_questionable"] = rw["source"], rw["out"], rw["questionable"]
     no_ladder = unladdered(active, pool)
     stats["unladdered"] = len(no_ladder)
     games = slate_games(salaries)

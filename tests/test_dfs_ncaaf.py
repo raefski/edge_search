@@ -597,3 +597,38 @@ def test_cash_lineup_matches_the_lab_replay():
     lab = L.build([dict(p, pos=list(p["pos"])) for p in pool], "cash", iters=120,
                   cash_w=theory.CASH_SALARY_W)
     assert sorted(p["name"] for p, _ in prod["lineup"]) == sorted(lab)
+
+
+# ── RotoWire OUT list beyond DK's tag (2026-12-18 Messer) ──────────────────────
+def test_rotowire_out_drops_untagged_players_and_reports_only_what_it_added(monkeypatch):
+    from edge import ncaaf_rotowire as R
+    sal = {"WR:1": {"name": "Easton Messer", "team": "FAU", "dk_status": "NONE"},
+           "FLEX:1": {"name": "Easton Messer", "team": "FAU", "dk_status": "NONE"},
+           "WR:2": {"name": "RJ Garcia II", "team": "FAU", "dk_status": "NONE"},
+           "WR:3": {"name": "Dominique Henry", "team": "FAU", "dk_status": "OUT"},
+           "QB:4": {"name": "Caden Veltkamp", "team": "FAU", "dk_status": "NONE"}}
+    monkeypatch.setattr(R, "statuses", lambda dates: [
+        {"player": "Easton Messer", "city": "Florida Atlantic", "abbr": "FLAATL", "status": "OUT"},
+        {"player": "RJ Garcia", "city": "Florida Atlantic", "abbr": "FLAATL", "status": "QUE"},
+        {"player": "Dominique Henry", "city": "Florida Atlantic", "abbr": "FLAATL", "status": "OUT"}])
+    left, info = R.drop_out(sal, {"2026-12-18"})
+    assert set(left) == {"WR:2", "QB:4"}                       # every slot row of Messer goes
+    assert info["out"] == ["Easton Messer (FAU, OUT)"]         # Henry was DK-tagged already
+    assert info["questionable"] == ["RJ Garcia II (FAU, QUE)"]  # Q is reported, kept
+
+
+def test_rotowire_name_shared_by_two_schools_needs_the_team(monkeypatch):
+    from edge import ncaaf_rotowire as R
+    sal = {"a": {"name": "John Smith", "team": "FAU"}, "b": {"name": "John Smith", "team": "BAMA"}}
+    hit = R.match(sal, [{"player": "John Smith", "city": "Alabama", "status": "OUT"}])
+    assert [k for k, _ in hit] == ["b"]
+
+
+def test_rotowire_failure_is_visible_and_drops_nobody(monkeypatch):
+    from edge import ncaaf_rotowire as R
+    def boom(dates):
+        raise OSError("403")
+    monkeypatch.setattr(R, "statuses", boom)
+    sal = {"a": {"name": "X", "team": "FAU"}}
+    left, info = R.drop_out(sal, {"2026-12-18"})
+    assert left == sal and info["source"].startswith("RotoWire unavailable")

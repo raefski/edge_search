@@ -534,3 +534,16 @@ data**; re-judge at 5+ converged cash slates with FD lines. FD's main line itsel
 on 244 graded players with both, FD MAE beats the DK ladder at QB 7.65/7.79, RB 7.70/8.07,
 WR 4.75/5.11. FD-only QBs ran high (17.1 projected vs 11.8 scored, n = 13): a QB DK will not
 ladder is often one whose start is in doubt.
+
+## Availability: RotoWire OUT list on top of DK's tag (2026-12-18)
+
+Until 12/18 the only out source was DK's tag (`dfs.drop_dk_out`). Easton Messer (FAU, $7,500)
+reached the 12/18 phone lineup OUT: the phone's draftables snapshot was older than DK's tag
+(fixed in `scripts/draftables_publish.py`: priced groups re-fetched every tick within 2 h of a
+game). College has no league injury report outside the CFP, and December is opt-out / portal
+season, so `edge/ncaaf_rotowire.py` now drops players RotoWire's DFS feed tags OUT/OFS/SUS
+(Q/D/P are listed on the page, kept). The page shows which sources were read and who RotoWire
+removed that DK had not tagged. Measured 12/18: 3 untagged OUTs on the 12/19 12:00 slate, 4 on
+the larger default slate. Not yet measured: how often RotoWire's OUT is wrong (a player it drops
+who plays). `stats["rw_out"]` is on the build result but not yet written to a per-slate log;
+add that before judging it.

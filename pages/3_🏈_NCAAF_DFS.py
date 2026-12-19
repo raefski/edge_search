@@ -263,6 +263,19 @@ st.markdown(
     f"QB rush TDs from their season: {stats.get('qb_rush_td_season', 0)} "
     f"({stats.get('qb_rush_td_source', 'unknown')})</div>", unsafe_allow_html=True)
 
+# AVAILABILITY BEYOND DK'S TAG (2026-12-18: Messer OUT, untagged on the phone's
+# snapshot, in the lineup). Always say which sources were read, so a dead feed
+# is visible instead of looking like "nobody is out".
+_src = stats.get("rw_source", "off")
+_rw_out = stats.get("rw_out") or []
+_cls = "warn" if _src.startswith("RotoWire unavailable") else "summary"
+st.markdown(
+    f"<div class='{_cls}'><b>Out list:</b> DK tag ({len(stats.get('dk_out') or [])} out) + {_src}"
+    + (f"<br><b>Removed by RotoWire, DK not tagged:</b> {', '.join(_rw_out)}" if _rw_out else "")
+    + (f"<br>Questionable (kept): {', '.join(stats['rw_questionable'][:12])}"
+       if stats.get("rw_questionable") else "")
+    + "</div>", unsafe_allow_html=True)
+
 if stats.get("name_alias"):
     st.markdown("<div class='summary'><b>Matched by team + last name</b> (DK's salary "
                 "list and its sportsbook spell them differently): "
